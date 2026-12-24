@@ -1,8 +1,9 @@
 name: Copy company numbers from the SEC
 
 on:
-  schedule:
-    - cron: "23 11 * * 1-5"   # weekday mornings, before the market opens
+  # Off until the first good run. Then: weekday mornings, before the market opens.
+  # schedule:
+  #   - cron: "23 11 * * 1-5"
   workflow_dispatch:
   push:
     paths: ["copy_sec.py", "stocks.json", ".github/workflows/copy.yml"]
@@ -26,7 +27,7 @@ jobs:
         run: python3 -m unittest discover -s tests
       - name: Copy the numbers
         env:
-          SEC_CONTACT: "${{ github.repository_owner }} ${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}  # who is calling, kept private
         run: python3 copy_sec.py
       - name: Save them
         run: |
