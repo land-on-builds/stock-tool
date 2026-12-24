@@ -59,13 +59,20 @@ PER_SHARE = {"eps": ["EarningsPerShareDiluted", "EarningsPerShareBasicAndDiluted
 SHARE_COUNT = {"diluted": ["WeightedAverageNumberOfDilutedSharesOutstanding",
                            "WeightedAverageNumberOfShareOutstandingBasicAndDiluted"]}
 # Money held on one day. Each line is added up; inside a line, the first label
-# the company uses that day wins.
+# the company uses that day wins. A line marked "must" can't be missing.
 HELD = {
     "cash": [["CashAndCashEquivalentsAtCarryingValue"],
              ["ShortTermInvestments", "MarketableSecuritiesCurrent",
-              "AvailableForSaleSecuritiesDebtSecuritiesCurrent"]],
-    "debt": [["LongTermDebtNoncurrent", "LongTermDebt"], ["LongTermDebtCurrent", "DebtCurrent"]],
+              "AvailableForSaleSecuritiesDebtSecuritiesCurrent", "DebtSecuritiesCurrent"],
+             ["MarketableSecuritiesNoncurrent"]],
+    "debt": [["LongTermDebtAndCapitalLeaseObligations", "LongTermDebtNoncurrent", "LongTermNotesPayable",
+              "SurplusNotes", "LongTermDebt"],
+             ["LongTermDebtAndCapitalLeaseObligationsCurrent", "DebtCurrent", "LongTermDebtCurrent",
+              "NotesPayableCurrent", "ShortTermBorrowings"],
+             ["CommercialPaper"]],
 }
+# Labels that already hold the lines after them, so adding those would count money twice.
+WHOLE = {"LongTermDebt", "DebtCurrent"}
 # Gains and costs that can make a year look better or worse than it was.
 UNUSUAL = {
     "GainLossOnInvestments": "gain or loss on investments",
@@ -259,13 +266,17 @@ class Company:
 
     def held(self, lines, end):
         pieces, gone = [], []
-        for choices in lines:
+        for i, choices in enumerate(lines):
+            if pieces and pieces[-1][1]["label"] in WHOLE:
+                break
             for label in choices:
                 row = self.history(label, "USD").get((None, end.isoformat()))
                 if row:
                     pieces.append((1, row))
                     break
             else:
+                if i == 0:
+                    raise Problem("the main line is missing: none of " + ", ".join(choices))
                 for label in choices:
                     recent = [r for (_, stop), r in self.history(label, "USD").items()
                               if 0 < (end - day(stop)).days <= 200 and r["val"]]
@@ -349,6 +360,13 @@ def numbers_for(c):
             lines[code] = c.line(choices, unit)
         return lines[code]
 
+    def year(code, end):
+        """The 12 months to that day. A list of lists means several lines added up."""
+        choices = own.get(code) or FLOWS[code]
+        if isinstance(choices[0], list):
+            return [piece for one in choices for piece in c.year_to(c.line(one, "USD"), end)]
+        return c.year_to(line(code), end)
+
     def put(code, unit, work):
         if code in s.get("skip", []):
             return
@@ -372,7 +390,7 @@ def numbers_for(c):
     a_year = dt.timedelta(days=365)
     put("shares", "n", lambda: copied(c.shares(), "n"))
     for code in ("sales", "ni", "ocf", "capex", "buy", "div"):
-        put(code, "m", lambda code=code: copied(c.year_to(line(code), c.end), "m"))
+        put(code, "m", lambda code=code: copied(year(code, c.end), "m"))
     put("eps", "u", lambda: copied(c.year_to(line("eps", "USD/shares"), c.end), "u"))
     put("growth", "p", lambda: share_of(c.year_to(line("sales"), c.end), c.year_to(line("sales"), c.end - a_year), "growth"))
     for back, code in enumerate(("gq", "g3", "g2", "g1")):
@@ -380,13 +398,15 @@ def numbers_for(c):
         put(code, "p", lambda when=when: share_of(c.quarter(line("sales"), when), c.quarter(line("sales"), when - a_year), "growth"))
 
     def spare():
-        come, spent = c.year_to(line("ocf"), c.end), c.year_to(line("capex"), c.end)
+        come, spent = year("ocf", c.end), year("capex", c.end)
         return copied(come + [(-sign, r) for sign, r in spent], "m")
     put("fcf", "m", spare)
 
     def before_interest():
         """Profit before interest, this year so far."""
-        if s.get("before_interest") == "pretax plus interest":
+        try:
+            line("opinc")
+        except Problem:  # no operating profit line: add interest back to profit before tax
             pre, owed = c.so_far(line("pretax"), c.end), c.so_far(line("int"), c.end)
             if not pre or not owed or pre["start"] != owed["start"]:
                 raise Problem("profit before tax and interest don't cover the same months")
@@ -430,7 +450,10 @@ def years_for(c, keep=6):
     s, own, table = c.stock, c.stock.get("labels", {}), {}
     for code in ("sales", "ni", "eps", "ocf", "capex", "opinc", "gross", "pretax"):
         unit = "USD/shares" if code == "eps" else "USD"
-        for label in own.get(code) or FLOWS.get(code) or PER_SHARE[code]:
+        labels = own.get(code) or FLOWS.get(code) or PER_SHARE[code]
+        if isinstance(labels[0], list):
+            continue
+        for label in labels:
             for (start, end), r in c.history(label, unit).items():
                 if start and 350 <= length(r) <= 380 and r["form"].startswith("10-K"):
                     table.setdefault(end, {}).setdefault(code, r)
