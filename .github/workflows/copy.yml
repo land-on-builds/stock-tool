@@ -1,9 +1,8 @@
 name: Copy company numbers from the SEC
 
 on:
-  # Off until the first good run. Then: weekday mornings, before the market opens.
-  # schedule:
-  #   - cron: "23 11 * * 1-5"
+  schedule:
+    - cron: "23 11 * * 1-5"   # weekday mornings, before the market opens
   workflow_dispatch:
     inputs:
       show_labels:
