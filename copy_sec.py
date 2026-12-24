@@ -106,13 +106,15 @@ class Feed:
     """Fetches pages from the SEC, politely: named, and at most 5 a second."""
 
     def __init__(self, contact, folder=None):
-        self.contact, self.folder, self.last = contact, folder, 0.0
+        self.contact, self.folder, self.last, self.waited = contact, folder, 0.0, False
 
     def get(self, url):
         if self.folder:
             with open(os.path.join(self.folder, re.sub(r"[^A-Za-z0-9.\-]+", "_", url.split("//")[1])), "rb") as f:
                 return f.read()
-        for attempt in range(5):
+        attempt = -1
+        while True:
+            attempt += 1
             time.sleep(max(0.0, self.last + 0.2 - time.time()))
             self.last = time.time()
             ask = urllib.request.Request(url, headers={"User-Agent": self.contact, "Accept-Encoding": "gzip"})
@@ -122,7 +124,15 @@ class Feed:
                     return gzip.decompress(body) if answer.headers.get("Content-Encoding") == "gzip" else body
             except urllib.error.HTTPError as e:
                 if e.code == 403:
-                    raise Refused(url, e)
+                    no = Refused(url, e)
+                    if "Request Rate Threshold" in str(no) and not self.waited:
+                        # This computer is shared, and someone asked too much. The SEC
+                        # clears that after 10 minutes. Wait once, never more.
+                        print("The SEC says this computer is over its limit. Waiting 11 minutes.", flush=True)
+                        self.waited = True
+                        time.sleep(660)
+                        continue
+                    raise no
                 if e.code not in (429, 500, 502, 503, 504) or attempt == 4:
                     raise
             except (urllib.error.URLError, TimeoutError):
@@ -464,19 +474,32 @@ def unusual_for(c):
 
 # ------------------------------------------------------- reading one company
 
-def fill_company_numbers(feed, stocks):
-    """The SEC files each company under a number. Look up any that stocks.json leaves out."""
-    if all(s.get("cik") for s in stocks):
+def fill_company_numbers(feed, stocks, memory):
+    """The SEC files each company under a number. Look up any that stocks.json
+    leaves out, once, and remember them."""
+    if os.path.exists(memory):
+        with open(memory, encoding="utf-8") as f:
+            known = json.load(f)
+        for s in stocks:
+            if not s.get("cik") and s["ticker"] in known:
+                s["cik"] = [known[s["ticker"]]]
+    else:
+        known = {}
+    missing = [s for s in stocks if not s.get("cik")]
+    if not missing:
         return
     try:
         listed = {r["ticker"].upper(): str(r["cik_str"])
                   for r in feed.json("https://www.sec.gov/files/company_tickers.json").values()}
-    except (OSError, ValueError, KeyError) as e:
+    except (Refused, OSError, ValueError, KeyError) as e:
         print("Couldn't read the SEC's ticker list:", e)
         listed = {}
-    for s in stocks:
-        if not s.get("cik"):
-            s["cik"] = [listed[s["ticker"]]] if s["ticker"] in listed else []
+    for s in missing:
+        s["cik"] = [listed[s["ticker"]]] if s["ticker"] in listed else []
+    if listed:
+        found = {s["ticker"]: s["cik"][0] for s in missing if s["cik"]}
+        with open(memory, "w", encoding="utf-8") as f:
+            json.dump(dict(known, **found), f, indent=0, sort_keys=True)
 
 def read_company(feed, stock):
     filings, facts, tickers = {}, [], set()
@@ -578,10 +601,10 @@ def main(argv=None):
         sys.exit("SEC_CONTACT is empty. The SEC asks every program to say who is calling.")
     with open(a.stocks, encoding="utf-8") as f:
         stocks = json.load(f)["stocks"]
-    fill_company_numbers(Feed(contact, a.saved), stocks)
     only = set(a.only.split(",")) if a.only else None
     feed, now = Feed(contact, a.saved), dt.datetime.now(dt.timezone.utc)
     path = lambda name: os.path.join(a.out, name)
+    fill_company_numbers(feed, stocks, path("company_numbers.json"))
     old_numbers, old_years, old_look = read_csv(path("numbers.csv")), read_csv(path("years.csv")), read_csv(path("look.csv"))
     before = {r["key"]: r for r in old_numbers}
     numbers, years, look, trouble = [], [], [], []
