@@ -589,6 +589,26 @@ def year_lines(c):
     return out
 
 
+def show_labels(c):
+    """For fixing stocks.json: every label about debt, cash, interest and so on that has a number now."""
+    want = re.compile("debt|notes|borrow|commercialpaper|cashand|marketable|shortterminv|investments(current|noncurrent)|availablefor|interest(exp|and|cost)|"
+                      "claims|benefits|paymentsto(acquire|explore)|repurchase|dividends|operatingincome|beforeincometaxes|revenue|dilutedshares|lossadj", re.I)
+    skip = re.compile("maturit|fairvalue|unrealized|percentage|proceeds|perShare|policy(text)?block|purchaseobligation|deferred|taxes(paid|payable)|accrued", re.I)
+    for (label, unit), rows in sorted(c.labels.items()):
+        if unit in ("USD", "shares") and want.search(label) and not skip.search(label):
+            for r in rows:
+                if r["end"] == c.end.isoformat() and r["accn"] == c.newest["accn"]:
+                    n = length(r) if r.get("start") else 0
+                    if not 80 <= n <= 100 or n == length_so_far(c):
+                        print("LABEL", c.stock["ticker"], label, n, f"{r['val'] / MILLION:.1f}")
+
+
+def length_so_far(c):
+    rows = [length(r) for r in c.labels.get(("NetIncomeLoss", "USD"), []) + c.labels.get(("ProfitLoss", "USD"), [])
+            if r["end"] == c.end.isoformat() and r["accn"] == c.newest["accn"] and length(r) < 380]
+    return max(rows, default=0)
+
+
 def main(argv=None):
     a = argparse.ArgumentParser(description="Copy company numbers from the SEC")
     a.add_argument("--out", default=HERE)
@@ -624,6 +644,8 @@ def main(argv=None):
                 numbers.append(dict(r, status=f"old number kept: {e}"))
             years += keep(old_years); look += keep(old_look)
             continue
+        if os.environ.get("SHOW_LABELS") == "yes":
+            show_labels(c)
         mine = number_lines(c, numbers_for(c), before, now.date().isoformat())
         trouble += [f"{r['key']}: {r['status']}" for r in mine if r["status"] != "ok"]
         numbers += mine

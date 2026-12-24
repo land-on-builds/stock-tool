@@ -5,6 +5,10 @@ on:
   # schedule:
   #   - cron: "23 11 * * 1-5"
   workflow_dispatch:
+    inputs:
+      show_labels:
+        description: "yes = also list each company's SEC labels in the log"
+        default: "no"
   push:
     paths: ["copy_sec.py", "stocks.json", ".github/workflows/copy.yml"]
 
@@ -28,6 +32,7 @@ jobs:
       - name: Copy the numbers
         env:
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}  # who is calling, kept private
+          SHOW_LABELS: ${{ inputs.show_labels }}
         run: python3 copy_sec.py
       - name: Save them
         run: |
