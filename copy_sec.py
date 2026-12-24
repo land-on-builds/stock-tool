@@ -91,6 +91,17 @@ UNUSUAL_SHARE = 0.05  # flag anything over 5% of the last 12 months' profit befo
 
 # ---------------------------------------------------------------- the SEC feed
 
+class Refused(Exception):
+    """The SEC said no. Stop the whole run and show its reason; never keep asking."""
+
+    def __init__(self, url, e):
+        body = e.read()
+        if e.headers.get("Content-Encoding") == "gzip":
+            body = gzip.decompress(body)
+        words = re.sub(r"<(style|script).*?</\1>|<[^>]+>", " ", body.decode("utf-8", "replace"), flags=re.S)
+        super().__init__(f"{url} was refused: " + re.sub(r"\s+", " ", words).strip()[:900])
+
+
 class Feed:
     """Fetches pages from the SEC, politely: named, and at most 5 a second."""
 
@@ -110,6 +121,8 @@ class Feed:
                     body = answer.read()
                     return gzip.decompress(body) if answer.headers.get("Content-Encoding") == "gzip" else body
             except urllib.error.HTTPError as e:
+                if e.code == 403:
+                    raise Refused(url, e)
                 if e.code not in (429, 500, 502, 503, 504) or attempt == 4:
                     raise
             except (urllib.error.URLError, TimeoutError):
@@ -608,4 +621,7 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Refused as no:
+        sys.exit(f"Stopped, and nothing was changed. {no}")

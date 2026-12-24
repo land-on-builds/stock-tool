@@ -26,7 +26,7 @@ jobs:
         run: python3 -m unittest discover -s tests
       - name: Copy the numbers
         env:
-          SEC_CONTACT: "stock-tool (github.com/${{ github.repository }}) ${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
+          SEC_CONTACT: "${{ github.repository_owner }} ${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
         run: python3 copy_sec.py
       - name: Save them
         run: |
