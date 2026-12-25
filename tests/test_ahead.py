@@ -76,6 +76,12 @@ class ItsOwnWords(unittest.TestCase):
                           "Q4 2026 Full Year 2026 All in millions Low - High Low - High: Adjusted EBITDA $5-$9 ($51)-($47)"])
         self.assertEqual(ahead.its_own_table("Revenue 2020 - 2021\nGuidance\nWe had a good year."), [])
 
+    def test_words_run_together(self):  # Lemonade's own letter
+        text = ("Guidance Below is our view of how we expect Q4 and FY 26 to shape up. Q4 2026 Full Year 2026 All in millions Low - High Low - High "
+                "In force premium (IFP) $1,632-$1,639 $1,632-$1,639 Revenue $342-$346 $1,231-$1,235 Adjusted EBITDA1 $5-$9 ($51)-($47) Stock-based compensation expense $24 $")
+        self.assertEqual(ahead.run_on_table(text)[1], "Q4 2026 Full Year 2026 All in millions Low - High Low - High: Revenue $342-$346 $1,231-$1,235")
+        self.assertEqual(ahead.run_on_table("Guidance was met. Revenue $342-$346 in 2026."), [])
+
 
 class Signed(unittest.TestCase):
     def test_debt_by_year_needs_the_whole_table(self):

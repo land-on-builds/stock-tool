@@ -131,6 +131,23 @@ def its_own_table(text):
     return []
 
 
+# Some letters are pictures with the words run together behind them, so there are no rows to read.
+COLUMNS = re.compile(r"(?:(?:Q[1-4]|FY(?: ?\d\d)?|Full[- ]Year|Fiscal Year|20\d\d|All in|\(?in|millions\)?|thousands\)?|Low|High|Prior|Previous|Current|Updated|Guidance|Outlook|[-–])\s+){4,}")
+SPAN = r"\(?\$?\d[\d,.]*\)?[MB%]? ?[-–—] ?\(?\$?\d[\d,.]*\)?[MB%]?"
+RUN_ON_ROW = re.compile(rf"([A-Z][A-Za-z ()&/,.\d]{{2,60}}?)\s+((?:{SPAN}(?:\s+|$)){{1,3}})")
+
+
+def run_on_table(text):
+    text = " ".join(text.split())
+    for m in COLUMNS.finditer(text):
+        if not re.search(r"\b(guidance|outlook)\b", text[max(0, m.start() - 400):m.end()], re.I) or not re.search(r"20\d\d|FY", m.group()):
+            continue
+        rows = [r for r in RUN_ON_ROW.finditer(text[m.end():m.end() + 700]) if ABOUT_MONEY.search(r[1].rstrip("0123456789")) and "$" in r[2] + ("$" if "%" in r[2] else "")]
+        if len(rows) >= 2:
+            return [f"{m.group().strip()}: {r[1].strip()} {r[2].strip()}" for r in rows][:MOST]
+    return []
+
+
 def newest_release(c):
     """The newest earnings release: an 8-K filed under item 2.02."""
     best = None
@@ -163,7 +180,8 @@ def said(feed, c, before):
     if not rows:
         for page in pages[:2]:
             address = "https://www.sec.gov" + page
-            rows = rows or [{"part": "said", "label": words, "link": address} for words in its_own_table(plain(feed.get(address).decode("utf-8", "replace")))]
+            rows = rows or [{"part": "said", "label": words, "link": address} for page_words in [plain(feed.get(address).decode("utf-8", "replace"))]
+                            for words in its_own_table(page_words) or run_on_table(page_words)]
     if not rows:  # remember that we looked
         rows = [{"part": "said", "label": "", "link": "https://www.sec.gov" + pages[0] if pages else new["folder"] + "/"}]
     return [dict(r, stock=c.stock["ticker"], order=i, as_of=new["as_of"], form="8-K", filed=new["filed"]) for i, r in enumerate(rows)]
