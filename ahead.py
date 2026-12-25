@@ -49,6 +49,9 @@ def plain(page):
     page = re.sub(r"<(style|script|head).*?</\1>", " ", page, flags=re.S | re.I)
     page = re.sub(r"<sup\b.*?</sup>", "", page, flags=re.S | re.I)  # footnote marks
     page = re.sub(r"\s+", " ", page)
+    # a short table cell is one piece, however many paragraphs it's built from
+    page = re.sub(r"<td\b[^>]*>(?:(?!<td\b|</td>).){0,2000}</td>", lambda m: m.group() if len(re.sub(r"<[^>]+>", "", m.group())) > 160
+                  else re.sub(r"</?(p|div|br)\b[^>]*>", " ", m.group(), flags=re.I), page, flags=re.S | re.I)
     page = re.sub(r"</(p|div|tr|li|h\d|table)>|<br[^>]*>", "\n", page, flags=re.I)
     page = re.sub(r"</t[dh]>", " ", page, flags=re.I)
     return html.unescape(re.sub(r"<[^>]+>", "", page))

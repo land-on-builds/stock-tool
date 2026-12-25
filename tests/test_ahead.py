@@ -68,7 +68,7 @@ class ItsOwnWords(unittest.TestCase):
         self.assertEqual(ahead.its_own_words("We had a great quarter.\nRevenue was $5 billion.\nWe expect to keep investing."), [])
 
     def test_a_forecast_that_is_only_a_table(self):
-        row = lambda *cells: "<tr>" + "".join(f"<td>{x}</td>" for x in cells) + "</tr>"
+        row = lambda *cells: "<tr>" + "".join(f"<td><div><p>{x}</p></div></td>" for x in cells) + "</tr>"
         page = ("<p>Guidance</p><p>Below is our view.</p><table>" + row("", "Q4 2026", "Full Year 2026") + row("All in millions", "Low - High", "Low - High")
                 + row("Revenue", "$342-$346", "$1,231-$1,235") + row("Adjusted EBITDA", "$5-$9", "($51)-($47)") + "</table>")
         self.assertEqual(ahead.its_own_table(ahead.plain(page)),
