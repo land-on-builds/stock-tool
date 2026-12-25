@@ -13,7 +13,9 @@ import copy_sec as sec
 
 
 def pack(kind, stock, body):
-    print("PACK", kind, stock, base64.b64encode(gzip.compress(json.dumps(body, separators=(",", ":")).encode(), 9)).decode())
+    text = base64.b64encode(gzip.compress(json.dumps(body, separators=(",", ":")).encode(), 9)).decode()
+    for i in range(0, len(text), 9000):  # GitHub drops very long log lines
+        print("PACK", kind, stock, text[i:i + 9000])
 
 
 def words(page):
