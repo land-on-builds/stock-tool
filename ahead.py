@@ -11,6 +11,7 @@ Nothing is predicted here. If a company gives no forecast, there is no line.
 """
 import datetime as dt
 import html
+import os
 import re
 
 import copy_sec as sec
@@ -25,7 +26,8 @@ Problem = sec.Problem
 
 LOOKS_AHEAD = re.compile(
     r"\b(is|are|was|be) (now |currently |still )?(expected|projected|forecast(ed)?|anticipated) (to|at)\b"
-    r"|\b(we|company|management|it|[A-Z][A-Za-z&.\-]+)( now| currently| still| continues? to)? (expects?|anticipates?|projects?|forecasts?)\b"
+    r"|\b(we|company|management|it)( now| currently| still| continues? to)? (expects?|anticipates?|projects?|forecasts?)\b"
+    r"|\b(?-i:[A-Z][A-Za-z&.\-]+)( now| currently| still| continues? to)? (expects?|anticipates?)\b"
     r"|\b(rais|narrow|reaffirm|reiterat|lower|updat|increas|adjust)(es|ing|ed|e)?\b.{0,80}\b(guidance|outlook|forecast|target|range)\b"
     r"|\b(guidance|outlook|forecast) (range )?(of|for|to|is|remains)\b", re.I)
 ABOUT_MONEY = re.compile(
@@ -35,7 +37,7 @@ AMOUNT = re.compile(r"\$ ?\d|\d(\.\d+)? ?(%|percent|billion|million|MBbls)", re.
 NOT_A_FORECAST = re.compile(
     r"forward-looking|non-GAAP financial measures? (defined|that)|is defined as|are defined as|Private Securities|webcast|conference call"
     r"|(ahead of|exceed(ed|ing)?|beat|above|in.line with|consistent with|within|versus|better than|delivered) (our |the |its |original |prior |initial )*(guidance|expectations|forecast|outlook)"
-    r"|risks? and uncertaint|could cause|there can be no assurance|consensus|clinical|patients|topline results|Phase \d", re.I)
+    r"|risks? and uncertaint|based on the following|could cause|there can be no assurance|consensus|clinical|patients|topline results|Phase \d", re.I)
 HEADING = re.compile(r"\b(outlook|guidance|expects|as follows|forecast)\b.{0,40}:?$", re.I)
 LOOKS_BACK = re.compile(r"\b(grew|rose|fell|declined|increased|decreased|was|were|totaled|compared (to|with) the|primarily due|driven by|(up|down) \d[\d.,]*%?)\b", re.I)
 A_RANGE = re.compile(r"\bto \$?\d|approximately|\babout\b|between|range|plus or minus|at least|around|~|[–-] ?\$?\d", re.I)
@@ -122,7 +124,7 @@ def said(feed, c, before):
     if not new:
         return []
     old = [r for r in before if r["part"] == "said"]
-    if old and new["folder"] in old[0]["link"]:
+    if old and new["folder"] in old[0]["link"] and os.environ.get("AGAIN") != "yes":
         return old
     index = feed.get(f"{new['folder']}/{new['accn']}-index.htm").decode("utf-8", "replace")
     pages = [m for row in re.findall(r"<tr.*?</tr>", index, re.S) if re.search(r">\s*EX-99", row)
@@ -216,27 +218,22 @@ def by_year(c, part, need):
 
 def signed(c, made):
     sales = made["sales"]["value"] if isinstance(made.get("sales"), dict) else 0
-    out, done = [], set()
-    for part, words, lines, least in ONE_LINE:
-        if part in done:
-            continue
-        for end in (c.end.isoformat(), None):
-            if end is None:  # some lines are only in the yearly report
-                years = [f for f in c.filings.values() if f["form"] == "10-K" and f["period"]]
-                if not years:
-                    break
-                end = max(f["period"] for f in years)
+    out, done, ends = [], set(), [c.end.isoformat()]
+    yearly = [f["period"] for f in c.filings.values() if f["form"] == "10-K" and f["period"]]
+    if yearly:  # some lines are only in the yearly report
+        ends.append(max(yearly))
+    for end in ends:  # the newest date first, whichever way the company labels the line
+        for part, words, lines, least in ONE_LINE:
             rows = [on_day(c, labels, end) for labels in lines]
-            if not rows[0]:
+            if part in done or not rows[0]:
                 continue
             rows = [r for r in rows if r]
             value = sum(r["val"] for r in rows) / MILLION
+            done.add(part)
             if sales and value >= least * sales:
-                done.add(part)
                 out.append({"part": part, "order": 0, "label": words, "value": sec.tidy(float(value)), "unit": "m", "as_of": end,
                             "form": rows[0]["form"], "filed": rows[0]["filed"], "link": sec.link(c, rows[0]),
                             "math": sec.in_words([(1, r) for r in rows], "m")})
-            break
 
     def owed(end):
         try:
