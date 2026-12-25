@@ -6,10 +6,10 @@ on:
   workflow_dispatch:
     inputs:
       show_labels:
-        description: "yes = also list each company's SEC labels in the log; pages = only list statement pages"
+        description: "yes = also list each company's SEC labels in the log"
         default: "no"
   push:
-    paths: ["copy_sec.py", "stocks.json", ".github/workflows/copy.yml"]
+    paths: ["copy_sec.py", "statements.py", "stocks.json", ".github/workflows/copy.yml"]
 
 permissions:
   contents: write
@@ -28,21 +28,21 @@ jobs:
         run: git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
       - name: Test the math first
         run: python3 -m unittest discover -s tests
-      - name: List the statement pages, for testing
-        if: ${{ inputs.show_labels == 'pages' }}
-        env:
-          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
-        run: python3 statements.py
       - name: Copy the numbers
-        if: ${{ inputs.show_labels != 'pages' }}
         env:
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}  # who is calling, kept private
           SHOW_LABELS: ${{ inputs.show_labels }}
         run: python3 copy_sec.py
+      - name: Copy the full statements
+        if: ${{ !cancelled() }}   # a problem with the numbers shouldn't stop these, or the other way round
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+        run: python3 statements.py
       - name: Save them
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add numbers.csv years.csv look.csv runs.csv $(ls company_numbers.json 2>/dev/null)
+          git add numbers.csv years.csv look.csv runs.csv $(ls -d company_numbers.json statements statement_runs.csv 2>/dev/null)
           git diff --cached --quiet || git commit -m "SEC numbers, $(date -u +%F)"
           git push
