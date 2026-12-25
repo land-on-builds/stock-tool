@@ -28,13 +28,19 @@ jobs:
         run: git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
       - name: Test the math first
         run: python3 -m unittest discover -s tests
+      - name: List what the SEC has, for testing
+        if: ${{ inputs.show_labels == 'dump' }}
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+        run: python3 dump.py
       - name: Copy the numbers
+        if: ${{ inputs.show_labels != 'dump' }}
         env:
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}  # who is calling, kept private
           SHOW_LABELS: ${{ inputs.show_labels }}
         run: python3 copy_sec.py
       - name: Copy the full statements
-        if: ${{ !cancelled() }}   # a problem with the numbers shouldn't stop these, or the other way round
+        if: ${{ !cancelled() && inputs.show_labels != 'dump' }}   # a problem with the numbers shouldn't stop these, or the other way round
         env:
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
         run: python3 statements.py
