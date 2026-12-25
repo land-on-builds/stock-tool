@@ -8,6 +8,8 @@ simple math (add, subtract, divide) and writes:
   numbers.csv  one line per number: the value, the dates it covers, the math,
                the SEC labels it was copied from and a link to the filing
   years.csv    one line per company per year
+  ahead.csv    what the company says it expects, and money already signed (ahead.py)
+  watch.csv    fixed checks for what moved the wrong way (ahead.py)
   look.csv     big unusual gains and costs that a person should read about
   runs.csv     one line per run: when, how many numbers, what went wrong
 
@@ -54,10 +56,13 @@ FLOWS = {
     "buy": ["PaymentsForRepurchaseOfCommonStock"],
     "div": ["PaymentsOfDividendsCommonStock", "PaymentsOfDividends", "PaymentsOfOrdinaryDividends"],
     "gross": ["GrossProfit"],
+    "tax": ["IncomeTaxExpenseBenefit"],
+    "costs": ["CostOfRevenue", "CostOfGoodsAndServicesSold"],
 }
 PER_SHARE = {"eps": ["EarningsPerShareDiluted", "EarningsPerShareBasicAndDiluted"]}
 SHARE_COUNT = {"diluted": ["WeightedAverageNumberOfDilutedSharesOutstanding",
-                           "WeightedAverageNumberOfShareOutstandingBasicAndDiluted"]}
+                           "WeightedAverageNumberOfShareOutstandingBasicAndDiluted",
+                           "WeightedAverageNumberOfSharesOutstandingBasic"]}
 # Money held on one day. Each line is added up; inside a line, the first label
 # the company uses that day wins. A line marked "must" can't be missing.
 HELD = {
@@ -71,6 +76,8 @@ HELD = {
               "NotesPayableCurrent", "ShortTermBorrowings"],
              ["CommercialPaper"]],
 }
+OWNERS = ["StockholdersEquity", "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest", "PartnersCapital"]
+PLAIN_TAX = 0.21  # used only when a company's own tax rate makes no sense (a loss, or a big refund)
 # Labels that already hold the lines after them, so adding those would count money twice.
 WHOLE = {"LongTermDebt", "DebtCurrent"}
 # Gains and costs that can make a year look better or worse than it was.
@@ -282,11 +289,26 @@ class Company:
                               if 0 < (end - day(stop)).days <= 200 and r["val"]]
                     if recent:
                         gone.append(label)
+        whole = self.history("LongTermDebt", "USD").get((None, end.isoformat()))
+        if gone and pieces and whole and whole["val"] == total(pieces):
+            gone = []  # the company's own total says nothing is missing
         if gone:
             raise Problem("a label it used until recently is missing: " + ", ".join(gone))
         if not pieces:
             raise Problem("none of the labels tried has a number for that day")
         return pieces
+
+    def near_day(self, end):
+        """The balance sheet date closest to a day a year ago (fiscal years shift by a few days)."""
+        days = {day(r["end"]) for name in OWNERS for r in self.labels.get((name, "USD"), []) if r["form"] in COUNTED}
+        close = [d for d in days if abs((d - end).days) <= 10]
+        if not close:
+            raise Problem("no balance sheet about " + end.isoformat())
+        return min(close, key=lambda d: abs((d - end).days))
+
+    def near(self, label, end):
+        """One label's number on that balance sheet date, or None."""
+        return self.history(label, "USD").get((None, self.near_day(end).isoformat()))
 
     # -- shares on the cover page
 
@@ -325,6 +347,12 @@ def shares_by_class(xml, filing):
     if () in found:
         return [(1, found[()])]
     return [(1, r) for _, r in sorted(found.items())]
+
+
+def no_such_line(c, labels):
+    """True if none of its reports from the last two years use any of these labels."""
+    two_years = (c.end - dt.timedelta(days=760)).isoformat()
+    return not any(r["end"] > two_years and r["val"] for label in labels for r in c.history(label, "USD").values())
 
 
 def total(pieces):
@@ -389,8 +417,24 @@ def numbers_for(c):
 
     a_year = dt.timedelta(days=365)
     put("shares", "n", lambda: copied(c.shares(), "n"))
-    for code in ("sales", "ni", "ocf", "capex", "buy", "div"):
+    for code in ("sales", "ni", "ocf", "capex"):
         put(code, "m", lambda code=code: copied(year(code, c.end), "m"))
+
+    def handed_back(code):
+        """Buybacks or dividends. No such line in two years of reports means none."""
+        try:
+            return copied(year(code, c.end), "m")
+        except Problem:
+            labels = own.get(code) or FLOWS[code]
+            if not no_such_line(c, labels):
+                now = c.so_far(line(code), c.end)
+                if now and not any(r["end"] <= now["start"] and r["val"] for label in labels for r in c.history(label, "USD").values()):
+                    return copied([(1, now)], "m")  # it only started this year
+                raise
+            sold = year("sales", c.end)
+            return {"value": 0.0, "math": "No such line in its reports for the last two years", "rows": [r for _, r in sold]}
+    for code in ("buy", "div"):
+        put(code, "m", lambda code=code: handed_back(code))
     put("eps", "u", lambda: copied(c.year_to(line("eps", "USD/shares"), c.end), "u"))
     put("growth", "p", lambda: share_of(c.year_to(line("sales"), c.end), c.year_to(line("sales"), c.end - a_year), "growth"))
     for back, code in enumerate(("gq", "g3", "g2", "g1")):
@@ -424,7 +468,80 @@ def numbers_for(c):
     put("op", "m", lambda: copied(before_interest(), "m"))
     put("int", "m", lambda: copied(interest(), "m"))
     put("cover", "x", lambda: share_of(before_interest(), interest(), "times"))
-    put("mnow", "p", lambda: share_of(c.year_to(line("opinc"), c.end), c.year_to(line("sales"), c.end), "share"))
+    insurer, lender = "x2" in s.get("extra", {}), "cash" in s.get("skip", [])
+
+    def before_interest_and_tax():
+        """The 12 months' profit before interest and tax."""
+        try:
+            return c.year_to(line("opinc"), c.end)
+        except Problem:  # no operating profit line: add interest back to profit before tax
+            made = c.year_to(line("pretax"), c.end)
+            return made if no_such_line(c, own.get("int") or FLOWS["int"]) else made + c.year_to(line("int"), c.end)
+
+    def kept():
+        """What's left of each sales dollar before interest and tax. A bank's interest
+        is its main cost, so for a bank it's what's left after everything."""
+        made = before_interest_and_tax() if not lender else c.year_to(line(s.get("kept", "ni")), c.end)
+        return share_of(made, c.year_to(line("sales"), c.end), "share")
+    put("mnow", "p", kept)
+
+    def owners(end):
+        for label in OWNERS:
+            row = c.near(label, end)
+            if row:
+                preferred = c.near("PreferredStockValue", end) if lender or insurer else None
+                return [(1, row)] + ([(-1, preferred)] if preferred else [])
+        raise Problem("no line for the owners' money")
+
+    def lent(end):
+        if no_such_line(c, [x for one in HELD["debt"] for x in one]):
+            return []
+        return c.held(own.get("debt") or HELD["debt"], c.near_day(end))
+
+    def earned():
+        """Return on its money. Banks and insurers: profit against the owners' money.
+        Everyone else: profit before interest, after tax, against the owners' money
+        plus what it borrowed. The average of now and a year ago."""
+        before = c.end - a_year
+        if lender or insurer:
+            made, now, then = c.year_to(line("ni"), c.end), owners(c.end), owners(before)
+            top, words = total(made), in_words(made, "m")
+        else:
+            made, now, then = before_interest_and_tax(), owners(c.end) + lent(c.end), owners(before) + lent(before)
+            pre, tax = c.year_to(line("pretax"), c.end), c.year_to(line("tax"), c.end)
+            rate = total(tax) / total(pre) if total(pre) > 0 else -1
+            if not 0 <= rate <= 0.4:
+                rate, tax, pre = PLAIN_TAX, [], []
+            top = total(made) * (1 - rate)
+            words = f"({in_words(made, 'm')}) after {rate:.1%} tax"
+            made = made + tax + pre
+        money = (total(now) + total(then)) / 2
+        if money <= 0:
+            raise Problem("it owes more than it has, so a return on its money means nothing")
+        return {"value": top / money, "math": f"{words}  divided by  the average of ({in_words(now, 'm')}) and ({in_words(then, 'm')})",
+                "rows": [r for _, r in made + now + then]}
+    put("ret", "p", earned)
+
+    def worst_year():
+        """The biggest drop in yearly profit since 2020. A loss counts as 100%."""
+        made = {}
+        for label in reversed(own.get("ni") or FLOWS["ni"]):
+            for (start, end), r in c.history(label, "USD").items():
+                if start and end >= "2019-06" and 350 <= length(r) <= 380:
+                    made[end] = r
+        got = [made[e] for e in sorted(made)]
+        if len(got) < 4 or (c.end - day(got[-1]["end"])).days > 380:
+            raise Problem("fewer than four years of profit to compare")
+        drops = [(1.0 if b["val"] <= 0 else 1 - b["val"] / a["val"], a, b) for a, b in zip(got, got[1:]) if a["val"] > 0 or b["val"] <= 0]
+        if not any(r["val"] > 0 for r in got):
+            raise Problem("it lost money every year")
+        size, a, b = max(drops, key=lambda d: d[0], default=(0, got[0], got[-1]))
+        if size <= 0:
+            return {"value": 0.0, "math": "Profit rose every year from " + pretty(got[0]["end"]) + " to " + pretty(got[-1]["end"]), "rows": got}
+        return {"value": size, "rows": [a, b],
+                "math": (f"A loss: {b['val'] / MILLION:,.0f} (year to {pretty(b['end'])})" if b["val"] <= 0
+                         else f"1 - {b['val'] / MILLION:,.0f} (year to {pretty(b['end'])}) / {a['val'] / MILLION:,.0f} (year to {pretty(a['end'])})")}
+    put("worst", "p", worst_year)
     put("sh", "p", lambda: share_of(c.quarter_or_year(line("diluted", "shares")), c.quarter_or_year(line("diluted", "shares"), a_year), "growth"))
     for code in ("cash", "debt"):
         put(code, "m", lambda code=code: copied(c.held(own.get(code) or HELD[code], c.end), "m"))
@@ -435,10 +552,11 @@ def numbers_for(c):
 
 
 def quarter_or_year(self, line, back=dt.timedelta(0)):
-    """Average share counts can't be subtracted, so use a reported quarter, or the year."""
-    row = self.stretch(line, self.end - back, 80, 100) or self.stretch(line, self.end - back, 350, 380)
+    """Average share counts can't be added up, so use this year so far against the same months last year."""
+    now = self.so_far(line, self.end) or self.stretch(line, self.end, 80, 380)
+    row = now and self.stretch(line, self.end - back, length(now) - 10, length(now) + 10)
     if not row:
-        raise Problem("no average share count for the newest quarter")
+        raise Problem("no average share count for the same months a year apart")
     return [(1, row)]
 
 
@@ -448,7 +566,7 @@ Company.quarter_or_year = quarter_or_year
 def years_for(c, keep=6):
     """One line per fiscal year, from the yearly reports."""
     s, own, table = c.stock, c.stock.get("labels", {}), {}
-    for code in ("sales", "ni", "eps", "ocf", "capex", "opinc", "gross", "pretax"):
+    for code in ("sales", "ni", "eps", "ocf", "capex", "opinc", "gross", "pretax", "costs"):
         unit = "USD/shares" if code == "eps" else "USD"
         labels = own.get(code) or FLOWS.get(code) or PER_SHARE[code]
         if isinstance(labels[0], list):
@@ -468,8 +586,28 @@ def years_for(c, keep=6):
                 row[code] = {"val": total(pieces), "accn": pieces[0][1]["accn"]}
             except Problem:
                 pass
+        if "gross" not in row and "costs" in row and "sales" in row:
+            row["gross"] = dict(row["sales"], val=row["sales"]["val"] - row["costs"]["val"])
         out.append((end, row))
-    return list(reversed(out))
+    out.reverse()
+    # Old reports count shares from before a stock split. Put every year on today's count.
+    many, before = 1, None
+    for end, row in reversed(out):
+        if "eps" not in row or "ni" not in row or not row["eps"]["val"]:
+            continue
+        shares = row["ni"]["val"] / row["eps"]["val"]
+        if before:
+            jump = before / (shares * many) if shares * many > 0 else 0
+            if jump >= 2.8 and abs(jump - round(jump)) <= 0.06 * jump:
+                many *= round(jump)
+            elif jump >= 1.8:  # a 2-for-1 split, or a lot of new shares? Can't tell, so leave the older years out
+                for old_end, old in out:
+                    if old_end <= end:
+                        old.pop("eps", None)
+                break
+        row["eps"] = dict(row["eps"], val=row["eps"]["val"] / many)
+        before = shares * many if shares > 0 else before
+    return out
 
 
 def unusual_for(c):
@@ -525,12 +663,12 @@ def fill_company_numbers(feed, stocks, memory):
             json.dump(dict(known, **found), f, indent=0, sort_keys=True)
 
 def read_company(feed, stock):
-    filings, facts, tickers = {}, [], set()
+    filings, facts, tickers, everything = {}, [], set(), {}
     for cik in stock["cik"]:
         full = str(cik).zfill(10)
         about = feed.json(f"{FEED}/submissions/CIK{full}.json")
         tickers |= {t.upper() for t in about.get("tickers") or []}
-        recent = about["filings"]["recent"]
+        recent = everything[str(int(cik))] = about["filings"]["recent"]
         for i, accn in enumerate(recent["accessionNumber"]):
             if recent["form"][i] in COUNTED:
                 filings[accn] = {"accn": accn, "form": recent["form"][i], "filed": recent["filingDate"][i],
@@ -543,7 +681,9 @@ def read_company(feed, stock):
     def page(filing):
         folder = f"{FILES}/{filing['cik']}/{filing['accn'].replace('-', '')}"
         return feed.get(folder + "/" + re.sub(r"\.html?$", "_htm.xml", filing["doc"]))
-    return Company(stock, filings, facts, page)
+    c = Company(stock, filings, facts, page)
+    c.recent = everything
+    return c
 
 
 def link(c, row):
@@ -633,6 +773,7 @@ def length_so_far(c):
 
 
 def main(argv=None):
+    import ahead as forward
     a = argparse.ArgumentParser(description="Copy company numbers from the SEC")
     a.add_argument("--out", default=HERE)
     a.add_argument("--stocks", default=os.path.join(HERE, "stocks.json"))
@@ -650,12 +791,14 @@ def main(argv=None):
     fill_company_numbers(feed, stocks, path("company_numbers.json"))
     old_numbers, old_years, old_look = read_csv(path("numbers.csv")), read_csv(path("years.csv")), read_csv(path("look.csv"))
     before = {r["key"]: r for r in old_numbers}
-    numbers, years, look, trouble = [], [], [], []
+    old_ahead, old_watch = read_csv(path("ahead.csv")), read_csv(path("watch.csv"))
+    numbers, years, look, ahead, watch, trouble = [], [], [], [], [], []
     for stock in stocks:
         t = stock["ticker"]
         keep = lambda rows: [r for r in rows if r["stock"] == t]
         if only and t not in only:
             numbers += keep(old_numbers); years += keep(old_years); look += keep(old_look)
+            ahead += keep(old_ahead); watch += keep(old_watch)
             continue
         try:
             if not stock["cik"]:
@@ -665,21 +808,31 @@ def main(argv=None):
             trouble.append(f"{t}: {e}")
             for r in keep(old_numbers):
                 numbers.append(dict(r, status=f"old number kept: {e}"))
-            years += keep(old_years); look += keep(old_look)
+            years += keep(old_years); look += keep(old_look); ahead += keep(old_ahead); watch += keep(old_watch)
             continue
         if os.environ.get("SHOW_LABELS") == "yes":
             show_labels(c)
-        mine = number_lines(c, numbers_for(c), before, now.date().isoformat())
+        made = numbers_for(c)
+        mine = number_lines(c, made, before, now.date().isoformat())
         trouble += [f"{r['key']}: {r['status']}" for r in mine if r["status"] != "ok"]
         numbers += mine
         years += year_lines(c)
         look += [{"stock": t, "what": words, "amount": tidy(amount), "share_of_profit": tidy(share), "math": math,
                   "label": label, "link": link(c, row)} for label, words, amount, share, math, row in unusual_for(c)]
+        ahead += forward.signed(c, made)
+        watch += forward.watch(c, made)
+        try:
+            ahead += forward.said(feed, c, keep(old_ahead))
+        except (urllib.error.URLError, KeyError, ValueError, OSError) as e:
+            trouble.append(f"{t}: its earnings release couldn't be read: {e}")
+            ahead += [r for r in keep(old_ahead) if r["part"] == "said"]
     if not any(r["status"] == "ok" for r in numbers):
         sys.exit("Nothing could be copied, so nothing was changed.\n" + "\n".join(trouble))
     write_csv(path("numbers.csv"), NUMBER_COLUMNS, numbers)
     write_csv(path("years.csv"), YEAR_COLUMNS, years)
     write_csv(path("look.csv"), LOOK_COLUMNS, look)
+    write_csv(path("ahead.csv"), forward.AHEAD_COLUMNS, ahead)
+    write_csv(path("watch.csv"), forward.WATCH_COLUMNS, watch)
     runs = read_csv(path("runs.csv"))[-399:]
     runs.append({"ran_at": now.strftime("%Y-%m-%d %H:%M UTC"), "stocks": len({r["stock"] for r in numbers}),
                  "numbers": sum(r["status"] == "ok" for r in numbers), "problems": len(trouble), "what": " | ".join(trouble)})
@@ -689,6 +842,7 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
+    sys.modules.setdefault("copy_sec", sys.modules["__main__"])  # so ahead.py shares this file's parts
     try:
         main()
     except Refused as no:

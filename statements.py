@@ -11,7 +11,8 @@ company: statements/<stock>.csv
   when   year or quarter: which report it came from
   kind   title (units and link), dates (what each column covers), head, line or total
   label  the company's own words
-  v1-v8  the numbers, as filed. Nothing is worked out or renamed.
+  v1-v7  the numbers, as filed. Nothing is worked out or renamed.
+  tag    the SEC's label for the line, so a number elsewhere can point to it
 
 A statement is only written if its assets match its liabilities plus equity.
 If something can't be read, the last good file stays and runs.csv says why.
@@ -27,8 +28,8 @@ from html.parser import HTMLParser
 
 import copy_sec as sec
 
-WIDTH = 8
-COLUMNS = ["part", "when", "kind", "label"] + [f"v{i + 1}" for i in range(WIDTH)]
+WIDTH = 7
+COLUMNS = ["part", "when", "kind", "label"] + [f"v{i + 1}" for i in range(WIDTH)] + ["tag"]
 RUN_COLUMNS = ["ran_at", "stocks", "new", "problems", "what"]
 FORMS = {"10-K": "year", "10-KT": "year", "10-Q": "quarter", "10-QT": "quarter"}
 Problem = sec.Problem
@@ -192,8 +193,8 @@ def check(part, table):
 
 def read_company(feed, stock, reports):
     rows = []
-    add = lambda part, when, kind, label, values: rows.append(dict(
-        {"part": part, "when": when, "kind": kind, "label": label}, **{f"v{i + 1}": v for i, v in enumerate(values)}))
+    add = lambda part, when, kind, label, values, tag="": rows.append(dict(
+        {"part": part, "when": when, "kind": kind, "label": label, "tag": tag}, **{f"v{i + 1}": v for i, v in enumerate(values)}))
     for when in ("year", "quarter"):
         if when not in reports:
             continue
@@ -212,8 +213,8 @@ def read_company(feed, stock, reports):
                 raise Problem(f"{part}, {r['form']}: {len(table['dates'])} columns is more than this keeps")
             add(part, when, "title", table["title"], [found[1]])
             add(part, when, "dates", "", table["dates"])
-            for kind, label, _, values in table["lines"]:
-                add(part, when, kind, label, values)
+            for kind, label, tag, values in table["lines"]:
+                add(part, when, kind, label, values, re.sub(r"^us-gaap_", "", tag))
     return rows
 
 
@@ -233,7 +234,8 @@ def main():
             if not stock["cik"]:
                 raise Problem("the SEC doesn't list this ticker")
             reports = newest_reports(feed, stock)
-            have = {r["v1"] for r in sec.read_csv(path) if r["part"] == "report"}
+            old = sec.read_csv(path)
+            have = {r["v1"] for r in old if r["part"] == "report" and "tag" in r}
             if have == {r["link"] for r in reports.values()} and os.environ.get("AGAIN") != "yes":
                 continue  # nothing new was filed, so don't ask for the pages again
             sec.write_csv(path, COLUMNS, read_company(feed, stock, reports))
