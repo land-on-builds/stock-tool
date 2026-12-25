@@ -267,7 +267,8 @@ GOOGL,said,0,,,,,2026-10-28,8-K,2026-10-28,https://www.sec.gov/Archives/edgar/da
 GS,said,0,,,,,2026-10-13,8-K,2026-10-13,https://www.sec.gov/Archives/edgar/data/886982/000088698226000529/a3q26gsearningsresults.htm,
 GTLB,signed,0,"Sales under contract, not delivered yet",1200.0,m,,2026-10-31,10-Q,2026-12-02,https://www.sec.gov/Archives/edgar/data/1653482/000162828026076558/gtlb-20261031.htm,"1,200 (Oct 31, 2026)"
 GTLB,paid,0,"Customers already paid for this, and it still owes the work",572.09,m,,2026-01-31,10-Q,2026-06-02,https://www.sec.gov/Archives/edgar/data/1653482/000162828026039793/gtlb-20260430.htm,"545.1 (Jan 31, 2026) + 26.99 (Jan 31, 2026)"
-GTLB,said,0,,,,,2026-11-27,8-K,2026-12-01,https://www.sec.gov/Archives/edgar/data/1653482/000162828026076476/gitlab-ex99120261031fy27.htm,
+GTLB,said,0,"Q4 FY 2027 Guidance FY 2027 Guidance: Revenue $312 - $314 $1,156 - $1,158",,,,2026-11-27,8-K,2026-12-01,https://www.sec.gov/Archives/edgar/data/1653482/000162828026076476/gitlab-ex99120261031fy27.htm,
+GTLB,said,1,Q4 FY 2027 Guidance FY 2027 Guidance: Non-GAAP operating income $33 - $35 $156 - $158,,,,2026-11-27,8-K,2026-12-01,https://www.sec.gov/Archives/edgar/data/1653482/000162828026076476/gitlab-ex99120261031fy27.htm,
 HD,owes_rent,0,Rent it has signed up to pay,11638.0,m,,2026-02-01,10-K,2026-03-18,https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm,"11,638 (Feb 1, 2026)"
 HD,said,0,Total sales growth of approximately 4.5%.,,,,2026-11-17,8-K,2026-11-17,https://www.sec.gov/Archives/edgar/data/354950/000035495026000184/hd_exhibit991x11012026.htm,
 HD,said,1,Comparable sales growth of approximately 1.4%.,,,,2026-11-17,8-K,2026-11-17,https://www.sec.gov/Archives/edgar/data/354950/000035495026000184/hd_exhibit991x11012026.htm,
