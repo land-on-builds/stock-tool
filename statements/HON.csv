@@ -1,288 +1,288 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2025-12-31,https://www.sec.gov/Archives/edgar/data/773840/000077384026000013/hon-20251231.htm,filed 2026-02-17,,,,,,
 income,year,title,CONSOLIDATED STATEMENT OF OPERATIONS - USD ($),https://www.sec.gov/Archives/edgar/data/773840/000077384026000013/R3.htm,,,,,,,
 income,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-income,year,line,Net sales,37442000000,34717000000,33009000000,,,,,
-income,year,head,"Costs, expenses and other",,,,,,,,
-income,year,line,Cost of products and services sold,23613000000,21360000000,20637000000,,,,,
-income,year,line,Research and development expenses,1812000000,1454000000,1375000000,,,,,
-income,year,line,"Selling, general and administrative expenses",5450000000,5235000000,4887000000,,,,,
-income,year,line,Impairment of goodwill,724000000,0,0,,,,,
-income,year,line,Impairment of assets held for sale,270000000,219000000,0,,,,,
-income,year,line,Other (income) expense,-1247000000,-843000000,-830000000,,,,,
-income,year,line,Interest and other financial charges,1344000000,1048000000,749000000,,,,,
-income,year,total,"Total costs, expenses and other",31966000000,28473000000,26818000000,,,,,
-income,year,total,Income from continuing operations before taxes,5476000000,6244000000,6191000000,,,,,
-income,year,line,Tax expense,1008000000,1249000000,1262000000,,,,,
-income,year,total,Net income from continuing operations,4468000000,4995000000,4929000000,,,,,
-income,year,line,Net income from discontinued operations,304000000,745000000,743000000,,,,,
-income,year,total,Net income,4772000000,5740000000,5672000000,,,,,
-income,year,line,Less: Net income attributable to noncontrolling interest,43000000,35000000,14000000,,,,,
-income,year,total,Net income attributable to Honeywell,4729000000,5705000000,5658000000,,,,,
-income,year,head,Earnings per share of common stock—basic:,,,,,,,,
-income,year,line,Earnings per share of common stock from continuing operations - basic (in dollars per share),6.98,7.63,7.41,,,,,
-income,year,line,Earnings per share of common stock from discontinued operations - basic (in dollars per share),0.42,1.13,1.12,,,,,
-income,year,total,Total earnings per share of common stock—basic (in dollars per share),7.40,8.76,8.53,,,,,
-income,year,head,Earnings per share of common stock—assuming dilution:,,,,,,,,
-income,year,line,Earnings per share of common stock from continuing operations - assuming dilution (in dollars per share),6.94,7.58,7.36,,,,,
-income,year,line,Earnings per share of common stock from discontinued operations - assuming dilution (in dollars per share),0.42,1.13,1.11,,,,,
-income,year,total,Total earnings per share of common stock—assuming dilution (in dollars per share),7.36,8.71,8.47,,,,,
-income,year,head,Product,,,,,,,,
-income,year,line,Net sales,24515000000,22841000000,22345000000,,,,,
-income,year,head,"Costs, expenses and other",,,,,,,,
-income,year,line,Cost of products and services sold,16153000000,15017000000,14836000000,,,,,
-income,year,head,Service,,,,,,,,
-income,year,line,Net sales,12927000000,11876000000,10664000000,,,,,
-income,year,head,"Costs, expenses and other",,,,,,,,
-income,year,line,Cost of products and services sold,7460000000,6343000000,5801000000,,,,,
+income,year,line,Net sales,37442000000,34717000000,33009000000,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,"Costs, expenses and other",,,,,,,,CostsAndExpensesAbstract
+income,year,line,Cost of products and services sold,23613000000,21360000000,20637000000,,,,,CostOfGoodsAndServicesSold
+income,year,line,Research and development expenses,1812000000,1454000000,1375000000,,,,,ResearchAndDevelopmentExpense
+income,year,line,"Selling, general and administrative expenses",5450000000,5235000000,4887000000,,,,,SellingGeneralAndAdministrativeExpense
+income,year,line,Impairment of goodwill,724000000,0,0,,,,,GoodwillImpairmentLoss
+income,year,line,Impairment of assets held for sale,270000000,219000000,0,,,,,ImpairmentOfLongLivedAssetsToBeDisposedOf
+income,year,line,Other (income) expense,-1247000000,-843000000,-830000000,,,,,OtherNonoperatingIncomeExpense
+income,year,line,Interest and other financial charges,1344000000,1048000000,749000000,,,,,InterestAndDebtExpense
+income,year,total,"Total costs, expenses and other",31966000000,28473000000,26818000000,,,,,hon_CostsAndOperatingAndNonoperatingExpenses
+income,year,total,Income from continuing operations before taxes,5476000000,6244000000,6191000000,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,Tax expense,1008000000,1249000000,1262000000,,,,,IncomeTaxExpenseBenefit
+income,year,total,Net income from continuing operations,4468000000,4995000000,4929000000,,,,,IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest
+income,year,line,Net income from discontinued operations,304000000,745000000,743000000,,,,,IncomeLossFromDiscontinuedOperationsNetOfTax
+income,year,total,Net income,4772000000,5740000000,5672000000,,,,,ProfitLoss
+income,year,line,Less: Net income attributable to noncontrolling interest,43000000,35000000,14000000,,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,year,total,Net income attributable to Honeywell,4729000000,5705000000,5658000000,,,,,NetIncomeLoss
+income,year,head,Earnings per share of common stock—basic:,,,,,,,,EarningsPerShareBasicAbstract
+income,year,line,Earnings per share of common stock from continuing operations - basic (in dollars per share),6.98,7.63,7.41,,,,,IncomeLossFromContinuingOperationsPerBasicShare
+income,year,line,Earnings per share of common stock from discontinued operations - basic (in dollars per share),0.42,1.13,1.12,,,,,IncomeLossFromDiscontinuedOperationsNetOfTaxPerBasicShare
+income,year,total,Total earnings per share of common stock—basic (in dollars per share),7.40,8.76,8.53,,,,,EarningsPerShareBasic
+income,year,head,Earnings per share of common stock—assuming dilution:,,,,,,,,EarningsPerShareDilutedAbstract
+income,year,line,Earnings per share of common stock from continuing operations - assuming dilution (in dollars per share),6.94,7.58,7.36,,,,,IncomeLossFromContinuingOperationsPerDilutedShare
+income,year,line,Earnings per share of common stock from discontinued operations - assuming dilution (in dollars per share),0.42,1.13,1.11,,,,,IncomeLossFromDiscontinuedOperationsNetOfTaxPerDilutedShare
+income,year,total,Total earnings per share of common stock—assuming dilution (in dollars per share),7.36,8.71,8.47,,,,,EarningsPerShareDiluted
+income,year,head,Product,,,,,,,,srt_ProductOrServiceAxis=us-gaap_ProductMember
+income,year,line,Net sales,24515000000,22841000000,22345000000,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,"Costs, expenses and other",,,,,,,,CostsAndExpensesAbstract
+income,year,line,Cost of products and services sold,16153000000,15017000000,14836000000,,,,,CostOfGoodsAndServicesSold
+income,year,head,Service,,,,,,,,srt_ProductOrServiceAxis=us-gaap_ServiceMember
+income,year,line,Net sales,12927000000,11876000000,10664000000,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,"Costs, expenses and other",,,,,,,,CostsAndExpensesAbstract
+income,year,line,Cost of products and services sold,7460000000,6343000000,5801000000,,,,,CostOfGoodsAndServicesSold
 balance,year,title,CONSOLIDATED BALANCE SHEET - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/773840/000077384026000013/R5.htm,,,,,,,
 balance,year,dates,,"at Dec. 31, 2025","at Dec. 31, 2024",,,,,,
-balance,year,head,Current assets,,,,,,,,
-balance,year,line,Cash and cash equivalents,12487,9906,,,,,,
-balance,year,line,Short-term investments,443,386,,,,,,
-balance,year,line,"Accounts receivable, less allowances of $202 and $307, respectively",7621,7247,,,,,,
-balance,year,line,Inventories,6162,5884,,,,,,
-balance,year,line,Assets held for sale,2492,1365,,,,,,
-balance,year,line,Other current assets,1182,1259,,,,,,
-balance,year,line,Current assets of discontinued operations,0,1861,,,,,,
-balance,year,total,Total current assets,30387,27908,,,,,,
-balance,year,line,Investments and long-term receivables,1404,1230,,,,,,
-balance,year,line,"Property, plant and equipment—net",4629,4457,,,,,,
-balance,year,line,Goodwill,21079,21019,,,,,,
-balance,year,line,Other intangible assets—net,6736,6621,,,,,,
-balance,year,line,Deferred income taxes,199,235,,,,,,
-balance,year,line,Other assets,9247,10556,,,,,,
-balance,year,line,Assets of discontinued operations,0,3170,,,,,,
-balance,year,total,Total assets,73681,75196,,,,,,
-balance,year,head,Current liabilities,,,,,,,,
-balance,year,line,Accounts payable,6315,6109,,,,,,
-balance,year,line,Commercial paper and other short-term borrowings,5893,4273,,,,,,
-balance,year,line,Current maturities of long-term debt,1546,1325,,,,,,
-balance,year,line,Accrued liabilities,8462,8055,,,,,,
-balance,year,total,Total current liabilities,23414,21256,,,,,,
-balance,year,line,Long-term debt,27141,25440,,,,,,
-balance,year,line,Deferred income taxes,1577,1581,,,,,,
-balance,year,line,Postretirement benefit obligations other than pensions,111,112,,,,,,
-balance,year,line,Asbestos-related liabilities,0,1325,,,,,,
-balance,year,line,Other liabilities,6408,5581,,,,,,
-balance,year,line,Liabilities of discontinued operations,0,740,,,,,,
-balance,year,line,Redeemable noncontrolling interest,0,7,,,,,,
-balance,year,head,SHAREOWNERS’ EQUITY,,,,,,,,
-balance,year,line,Capital—common stock issued,958,958,,,,,,
-balance,year,line,Capital - additional paid in capital,10157,9695,,,,,,
-balance,year,line,"Common stock held in treasury, at cost",-43029,-39378,,,,,,
-balance,year,line,Accumulated other comprehensive loss,-5146,-3491,,,,,,
-balance,year,line,Retained earnings,50964,50835,,,,,,
-balance,year,total,Total Honeywell shareowners’ equity,13904,18619,,,,,,
-balance,year,line,Noncontrolling interest,1126,535,,,,,,
-balance,year,total,Total shareowners’ equity,15030,19154,,,,,,
-balance,year,total,"Total liabilities, redeemable noncontrolling interest and shareowners’ equity",73681,75196,,,,,,
-balance,year,head,Discontinued Operations,,,,,,,,
-balance,year,head,Current liabilities,,,,,,,,
-balance,year,line,Current liabilities of discontinued operations/Liabilities held for sale,0,1086,,,,,,
-balance,year,head,"Disposal Group, Held-for-Sale, Not Discontinued Operations",,,,,,,,
-balance,year,head,Current liabilities,,,,,,,,
-balance,year,line,Current liabilities of discontinued operations/Liabilities held for sale,1198,408,,,,,,
+balance,year,head,Current assets,,,,,,,,AssetsCurrentAbstract
+balance,year,line,Cash and cash equivalents,12487,9906,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,year,line,Short-term investments,443,386,,,,,,ShortTermInvestments
+balance,year,line,"Accounts receivable, less allowances of $202 and $307, respectively",7621,7247,,,,,,AccountsReceivableNetCurrent
+balance,year,line,Inventories,6162,5884,,,,,,InventoryNet
+balance,year,line,Assets held for sale,2492,1365,,,,,,AssetsHeldForSaleNotPartOfDisposalGroupCurrent
+balance,year,line,Other current assets,1182,1259,,,,,,OtherAssetsCurrent
+balance,year,line,Current assets of discontinued operations,0,1861,,,,,,AssetsOfDisposalGroupIncludingDiscontinuedOperationCurrent
+balance,year,total,Total current assets,30387,27908,,,,,,AssetsCurrent
+balance,year,line,Investments and long-term receivables,1404,1230,,,,,,LongTermInvestmentsAndReceivablesNet
+balance,year,line,"Property, plant and equipment—net",4629,4457,,,,,,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization
+balance,year,line,Goodwill,21079,21019,,,,,,Goodwill
+balance,year,line,Other intangible assets—net,6736,6621,,,,,,IntangibleAssetsNetExcludingGoodwill
+balance,year,line,Deferred income taxes,199,235,,,,,,DeferredIncomeTaxAssetsNet
+balance,year,line,Other assets,9247,10556,,,,,,OtherAssetsNoncurrent
+balance,year,line,Assets of discontinued operations,0,3170,,,,,,DisposalGroupIncludingDiscontinuedOperationAssetsNoncurrent
+balance,year,total,Total assets,73681,75196,,,,,,Assets
+balance,year,head,Current liabilities,,,,,,,,LiabilitiesCurrentAbstract
+balance,year,line,Accounts payable,6315,6109,,,,,,AccountsPayableCurrent
+balance,year,line,Commercial paper and other short-term borrowings,5893,4273,,,,,,ShortTermBorrowings
+balance,year,line,Current maturities of long-term debt,1546,1325,,,,,,LongTermDebtAndCapitalLeaseObligationsCurrent
+balance,year,line,Accrued liabilities,8462,8055,,,,,,AccruedLiabilitiesCurrent
+balance,year,total,Total current liabilities,23414,21256,,,,,,LiabilitiesCurrent
+balance,year,line,Long-term debt,27141,25440,,,,,,LongTermDebtAndCapitalLeaseObligations
+balance,year,line,Deferred income taxes,1577,1581,,,,,,DeferredIncomeTaxLiabilitiesNet
+balance,year,line,Postretirement benefit obligations other than pensions,111,112,,,,,,OtherPostretirementDefinedBenefitPlanLiabilitiesNoncurrent
+balance,year,line,Asbestos-related liabilities,0,1325,,,,,,LossContingencyAccrualCarryingValueNoncurrent
+balance,year,line,Other liabilities,6408,5581,,,,,,OtherLiabilitiesNoncurrent
+balance,year,line,Liabilities of discontinued operations,0,740,,,,,,LiabilitiesOfDisposalGroupIncludingDiscontinuedOperationNoncurrent
+balance,year,line,Redeemable noncontrolling interest,0,7,,,,,,RedeemableNoncontrollingInterestEquityCommonCarryingAmount
+balance,year,head,SHAREOWNERS’ EQUITY,,,,,,,,StockholdersEquityAbstract
+balance,year,line,Capital—common stock issued,958,958,,,,,,CommonStockValueOutstanding
+balance,year,line,Capital - additional paid in capital,10157,9695,,,,,,AdditionalPaidInCapitalCommonStock
+balance,year,line,"Common stock held in treasury, at cost",-43029,-39378,,,,,,TreasuryStockValue
+balance,year,line,Accumulated other comprehensive loss,-5146,-3491,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,line,Retained earnings,50964,50835,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,total,Total Honeywell shareowners’ equity,13904,18619,,,,,,StockholdersEquity
+balance,year,line,Noncontrolling interest,1126,535,,,,,,MinorityInterest
+balance,year,total,Total shareowners’ equity,15030,19154,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,year,total,"Total liabilities, redeemable noncontrolling interest and shareowners’ equity",73681,75196,,,,,,LiabilitiesAndStockholdersEquity
+balance,year,head,Discontinued Operations,,,,,,,,DisposalGroupClassificationAxis=us-gaap_SegmentDiscontinuedOperationsMember
+balance,year,head,Current liabilities,,,,,,,,LiabilitiesCurrentAbstract
+balance,year,line,Current liabilities of discontinued operations/Liabilities held for sale,0,1086,,,,,,LiabilitiesOfDisposalGroupIncludingDiscontinuedOperationCurrent
+balance,year,head,"Disposal Group, Held-for-Sale, Not Discontinued Operations",,,,,,,,DisposalGroupClassificationAxis=us-gaap_DisposalGroupHeldforsaleNotDiscontinuedOperationsMember
+balance,year,head,Current liabilities,,,,,,,,LiabilitiesCurrentAbstract
+balance,year,line,Current liabilities of discontinued operations/Liabilities held for sale,1198,408,,,,,,LiabilitiesOfDisposalGroupIncludingDiscontinuedOperationCurrent
 cash,year,title,CONSOLIDATED STATEMENT OF CASH FLOWS - USD ($),https://www.sec.gov/Archives/edgar/data/773840/000077384026000013/R7.htm,,,,,,,
 cash,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-cash,year,head,Cash flows from operating activities,,,,,,,,
-cash,year,total,Net income,4772000000,5740000000,5672000000,,,,,
-cash,year,line,Net income from discontinued operations,304000000,745000000,743000000,,,,,
-cash,year,line,Net income from continuing operations,4468000000,4995000000,4929000000,,,,,
-cash,year,head,Adjustments to reconcile net income from continuing operations to net cash provided by operating activities,,,,,,,,
-cash,year,line,Depreciation,546000000,493000000,490000000,,,,,
-cash,year,line,Amortization,842000000,659000000,514000000,,,,,
-cash,year,line,Loss (gain) on sale of non-strategic businesses and assets,18000000,1000000,-5000000,,,,,
-cash,year,line,Impairment of goodwill,724000000,0,0,,,,,
-cash,year,line,Impairment of assets held for sale,270000000,219000000,0,,,,,
-cash,year,line,Repositioning and other (gains) charges,-167000000,239000000,844000000,,,,,
-cash,year,line,Net payments for repositioning and other charges,-378000000,-470000000,-445000000,,,,,
-cash,year,line,NARCO Buyout payment,0,0,-1325000000,,,,,
-cash,year,line,Resideo indemnification and reimbursement agreement termination payment,1590000000,0,0,,,,,
-cash,year,line,Asbestos liabilities divestiture payment,-1428000000,0,0,,,,,
-cash,year,line,Pension and other postretirement income,-396000000,-477000000,-408000000,,,,,
-cash,year,line,Pension and other postretirement benefit payments,-20000000,-32000000,-35000000,,,,,
-cash,year,line,Stock compensation expense,196000000,189000000,197000000,,,,,
-cash,year,line,Deferred income taxes,18000000,-229000000,189000000,,,,,
-cash,year,line,Other,144000000,-191000000,-534000000,,,,,
-cash,year,head,"Changes in assets and liabilities, net of the effects of acquisitions and divestitures",,,,,,,,
-cash,year,line,Accounts receivable,-825000000,-129000000,67000000,,,,,
-cash,year,line,Inventories,-636000000,-286000000,-549000000,,,,,
-cash,year,line,Other current assets,-233000000,-111000000,224000000,,,,,
-cash,year,line,Accounts payable,724000000,78000000,444000000,,,,,
-cash,year,line,Accrued liabilities,1325000000,233000000,270000000,,,,,
-cash,year,line,Income taxes,-707000000,-69000000,-408000000,,,,,
-cash,year,total,Net cash provided by operating activities from continuing operations,6075000000,5112000000,4459000000,,,,,
-cash,year,line,Net cash provided by operating activities from discontinued operations,333000000,985000000,881000000,,,,,
-cash,year,total,Net cash provided by operating activities,6408000000,6097000000,5340000000,,,,,
-cash,year,head,Cash flows from investing activities,,,,,,,,
-cash,year,line,Capital expenditures,-986000000,-871000000,-741000000,,,,,
-cash,year,line,"Proceeds from disposals of property, plant and equipment",31000000,0,43000000,,,,,
-cash,year,line,Increase in investments,-1503000000,-1077000000,-560000000,,,,,
-cash,year,line,Decrease in investments,1469000000,870000000,971000000,,,,,
-cash,year,line,(Payments) receipts from settlements of derivative contracts,-399000000,94000000,6000000,,,,,
-cash,year,line,"Cash paid for acquisitions, net of cash acquired",-2211000000,-8880000000,-718000000,,,,,
-cash,year,line,"Proceeds from sales of businesses, net of fees paid",1157000000,0,4000000,,,,,
-cash,year,total,Net cash used for investing activities from continuing operations,-2442000000,-9864000000,-995000000,,,,,
-cash,year,line,Net cash used for investing activities from discontinued operations,-269000000,-293000000,-298000000,,,,,
-cash,year,total,Net cash used for investing activities,-2711000000,-10157000000,-1293000000,,,,,
-cash,year,head,Cash flows from financing activities,,,,,,,,
-cash,year,line,Proceeds from issuance of commercial paper and other short-term borrowings,24297000000,13838000000,12991000000,,,,,
-cash,year,line,Payments of commercial paper and other short-term borrowings,-22815000000,-11578000000,-13663000000,,,,,
-cash,year,line,Proceeds from issuance of common stock,237000000,537000000,196000000,,,,,
-cash,year,line,Proceeds from issuance of long-term debt,4035000000,10408000000,2986000000,,,,,
-cash,year,line,Payments of long-term debt,-2909000000,-1812000000,-1731000000,,,,,
-cash,year,line,Repurchases of common stock,-3804000000,-1655000000,-3715000000,,,,,
-cash,year,line,Cash dividends paid,-2976000000,-2902000000,-2855000000,,,,,
-cash,year,line,Pre-separation funding,1962000000,0,0,,,,,
-cash,year,line,Spin-off cash,-449000000,0,0,,,,,
-cash,year,line,Other,469000000,3000000,28000000,,,,,
-cash,year,total,Net cash (used for) provided by financing activities,-1953000000,6839000000,-5763000000,,,,,
-cash,year,line,Effect of foreign exchange rate changes on cash and cash equivalents,176000000,-137000000,14000000,,,,,
-cash,year,total,Net increase (decrease) in cash and cash equivalents,1920000000,2642000000,-1702000000,,,,,
-cash,year,line,Cash and cash equivalents at beginning of period,10567000000,7925000000,9627000000,,,,,
-cash,year,line,Cash and cash equivalents at end of period,12487000000,10567000000,7925000000,,,,,
+cash,year,head,Cash flows from operating activities,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,total,Net income,4772000000,5740000000,5672000000,,,,,ProfitLoss
+cash,year,line,Net income from discontinued operations,304000000,745000000,743000000,,,,,IncomeLossFromDiscontinuedOperationsNetOfTax
+cash,year,line,Net income from continuing operations,4468000000,4995000000,4929000000,,,,,IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest
+cash,year,head,Adjustments to reconcile net income from continuing operations to net cash provided by operating activities,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Depreciation,546000000,493000000,490000000,,,,,Depreciation
+cash,year,line,Amortization,842000000,659000000,514000000,,,,,AdjustmentForAmortization
+cash,year,line,Loss (gain) on sale of non-strategic businesses and assets,18000000,1000000,-5000000,,,,,hon_GainLossOnSaleOfNonstrategicBusinessesAndAssetsAndOther
+cash,year,line,Impairment of goodwill,724000000,0,0,,,,,GoodwillImpairmentLoss
+cash,year,line,Impairment of assets held for sale,270000000,219000000,0,,,,,ImpairmentOfLongLivedAssetsToBeDisposedOf
+cash,year,line,Repositioning and other (gains) charges,-167000000,239000000,844000000,,,,,RestructuringCosts
+cash,year,line,Net payments for repositioning and other charges,-378000000,-470000000,-445000000,,,,,hon_NetPaymentsForRepositioningAndOtherCharges
+cash,year,line,NARCO Buyout payment,0,0,-1325000000,,,,,hon_LossContingencyAccrualBuyout
+cash,year,line,Resideo indemnification and reimbursement agreement termination payment,1590000000,0,0,,,,,hon_ProceedsFromIndemnificationAndReimbursementAgreementTermination
+cash,year,line,Asbestos liabilities divestiture payment,-1428000000,0,0,,,,,hon_PaymentForAsbestosLiabilitiesDivestiture
+cash,year,line,Pension and other postretirement income,-396000000,-477000000,-408000000,,,,,PensionAndOtherPostretirementBenefitsExpenseReversalOfExpenseNoncash
+cash,year,line,Pension and other postretirement benefit payments,-20000000,-32000000,-35000000,,,,,PensionAndOtherPostretirementBenefitContributions
+cash,year,line,Stock compensation expense,196000000,189000000,197000000,,,,,ShareBasedCompensation
+cash,year,line,Deferred income taxes,18000000,-229000000,189000000,,,,,DeferredIncomeTaxesAndTaxCredits
+cash,year,line,Other,144000000,-191000000,-534000000,,,,,OtherNoncashIncomeExpense
+cash,year,head,"Changes in assets and liabilities, net of the effects of acquisitions and divestitures",,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,Accounts receivable,-825000000,-129000000,67000000,,,,,IncreaseDecreaseInAccountsReceivable
+cash,year,line,Inventories,-636000000,-286000000,-549000000,,,,,IncreaseDecreaseInInventories
+cash,year,line,Other current assets,-233000000,-111000000,224000000,,,,,IncreaseDecreaseInOtherCurrentAssets
+cash,year,line,Accounts payable,724000000,78000000,444000000,,,,,IncreaseDecreaseInAccountsPayable
+cash,year,line,Accrued liabilities,1325000000,233000000,270000000,,,,,IncreaseDecreaseInAccruedLiabilities
+cash,year,line,Income taxes,-707000000,-69000000,-408000000,,,,,IncreaseDecreaseInIncomeTaxes
+cash,year,total,Net cash provided by operating activities from continuing operations,6075000000,5112000000,4459000000,,,,,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations
+cash,year,line,Net cash provided by operating activities from discontinued operations,333000000,985000000,881000000,,,,,CashProvidedByUsedInOperatingActivitiesDiscontinuedOperations
+cash,year,total,Net cash provided by operating activities,6408000000,6097000000,5340000000,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,Cash flows from investing activities,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,year,line,Capital expenditures,-986000000,-871000000,-741000000,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,year,line,"Proceeds from disposals of property, plant and equipment",31000000,0,43000000,,,,,ProceedsFromSaleOfPropertyPlantAndEquipment
+cash,year,line,Increase in investments,-1503000000,-1077000000,-560000000,,,,,PaymentsToAcquireInvestments
+cash,year,line,Decrease in investments,1469000000,870000000,971000000,,,,,ProceedsFromSaleMaturityAndCollectionsOfInvestments
+cash,year,line,(Payments) receipts from settlements of derivative contracts,-399000000,94000000,6000000,,,,,PaymentsForProceedsFromDerivativeInstrumentInvestingActivities
+cash,year,line,"Cash paid for acquisitions, net of cash acquired",-2211000000,-8880000000,-718000000,,,,,PaymentsToAcquireBusinessesNetOfCashAcquired
+cash,year,line,"Proceeds from sales of businesses, net of fees paid",1157000000,0,4000000,,,,,ProceedsFromDivestitureOfBusinesses
+cash,year,total,Net cash used for investing activities from continuing operations,-2442000000,-9864000000,-995000000,,,,,NetCashProvidedByUsedInInvestingActivitiesContinuingOperations
+cash,year,line,Net cash used for investing activities from discontinued operations,-269000000,-293000000,-298000000,,,,,CashProvidedByUsedInInvestingActivitiesDiscontinuedOperations
+cash,year,total,Net cash used for investing activities,-2711000000,-10157000000,-1293000000,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,Cash flows from financing activities,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,Proceeds from issuance of commercial paper and other short-term borrowings,24297000000,13838000000,12991000000,,,,,ProceedsFromShortTermDebt
+cash,year,line,Payments of commercial paper and other short-term borrowings,-22815000000,-11578000000,-13663000000,,,,,RepaymentsOfShortTermDebt
+cash,year,line,Proceeds from issuance of common stock,237000000,537000000,196000000,,,,,ProceedsFromIssuanceOrSaleOfEquity
+cash,year,line,Proceeds from issuance of long-term debt,4035000000,10408000000,2986000000,,,,,ProceedsFromIssuanceOfLongTermDebtAndCapitalSecuritiesNet
+cash,year,line,Payments of long-term debt,-2909000000,-1812000000,-1731000000,,,,,RepaymentsOfLongTermDebtAndCapitalSecurities
+cash,year,line,Repurchases of common stock,-3804000000,-1655000000,-3715000000,,,,,PaymentsForRepurchaseOfCommonStock
+cash,year,line,Cash dividends paid,-2976000000,-2902000000,-2855000000,,,,,PaymentsOfDividendsCommonStock
+cash,year,line,Pre-separation funding,1962000000,0,0,,,,,hon_PreSeparationFunding
+cash,year,line,Spin-off cash,-449000000,0,0,,,,,hon_SpinoffCash
+cash,year,line,Other,469000000,3000000,28000000,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,year,total,Net cash (used for) provided by financing activities,-1953000000,6839000000,-5763000000,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,line,Effect of foreign exchange rate changes on cash and cash equivalents,176000000,-137000000,14000000,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations
+cash,year,total,Net increase (decrease) in cash and cash equivalents,1920000000,2642000000,-1702000000,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,Cash and cash equivalents at beginning of period,10567000000,7925000000,9627000000,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,Cash and cash equivalents at end of period,12487000000,10567000000,7925000000,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
 report,quarter,10-Q,for the period to 2026-09-30,https://www.sec.gov/Archives/edgar/data/773840/000077384026000143/hon-20260930.htm,filed 2026-10-22,,,,,,
 income,quarter,title,Consolidated Statement of Operations - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/773840/000077384026000143/R2.htm,,,,,,,
 income,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-income,quarter,line,Net sales,4994,4929,15004,14703,,,,
-income,quarter,head,"Costs, expenses and other",,,,,,,,
-income,quarter,line,Total Cost of products and services sold,2976,3155,9014,8928,,,,
-income,quarter,line,Research and development expenses,239,268,825,774,,,,
-income,quarter,line,"Selling, general and administrative expenses",1039,1093,3078,3372,,,,
-income,quarter,line,Impairment of assets held for sale,0,0,311,15,,,,
-income,quarter,line,Loss on debt extinguishment,0,0,241,0,,,,
-income,quarter,line,Gain on deconsolidation of subsidiary,0,0,-6629,0,,,,
-income,quarter,line,Other (income) expense,-389,-957,-301,-1124,,,,
-income,quarter,line,Interest and other financial charges,143,263,579,715,,,,
-income,quarter,total,"Total costs, expenses and other",4008,3822,7118,12680,,,,
-income,quarter,total,Income from continuing operations before taxes and equity losses,986,1107,7886,2023,,,,
-income,quarter,line,Tax expense,60,153,1378,427,,,,
-income,quarter,line,Equity loss,147,0,412,0,,,,
-income,quarter,total,Net income from continuing operations,779,954,6096,1596,,,,
-income,quarter,line,Net (loss) income from discontinued operations,-103,905,1061,3299,,,,
-income,quarter,total,Net income,676,1859,7157,4895,,,,
-income,quarter,line,Less: Net income (loss) attributable to noncontrolling interest,12,34,-10,51,,,,
-income,quarter,total,Net income attributable to Honeywell Technologies,664,1825,7167,4844,,,,
-income,quarter,head,Earnings (loss) per share of common stock—basic:,,,,,,,,
-income,quarter,line,Earnings per share of common stock from continuing operations—basic (in dollars per share),2.42,3.01,19.30,5.02,,,,
-income,quarter,line,(Loss) earnings per share of common stock from discontinued operations—basic (in dollars per share),-0.33,2.73,3.29,10.11,,,,
-income,quarter,total,Total earnings per share of common stock—basic (in dollars per share),2.09,5.74,22.59,15.13,,,,
-income,quarter,head,Earnings (loss) per share of common stock—assuming dilution:,,,,,,,,
-income,quarter,line,Earnings per share of common stock from continuing operations—assuming dilution (in dollars per share),2.40,2.99,19.19,4.99,,,,
-income,quarter,line,Earnings per share of common stock from discontinued operations—assuming dilution (in dollars per share),-0.32,2.72,3.27,10.05,,,,
-income,quarter,total,Total earnings per share of common stock—assuming dilution (in dollars per share),2.08,5.71,22.46,15.04,,,,
-income,quarter,head,Product,,,,,,,,
-income,quarter,line,Net sales,3628,3573,10856,10724,,,,
-income,quarter,head,"Costs, expenses and other",,,,,,,,
-income,quarter,line,Total Cost of products and services sold,2127,2041,6421,6179,,,,
-income,quarter,head,Service,,,,,,,,
-income,quarter,line,Net sales,1366,1356,4148,3979,,,,
-income,quarter,head,"Costs, expenses and other",,,,,,,,
-income,quarter,line,Total Cost of products and services sold,849,1114,2593,2749,,,,
+income,quarter,line,Net sales,4994,4929,15004,14703,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,head,"Costs, expenses and other",,,,,,,,CostsAndExpensesAbstract
+income,quarter,line,Total Cost of products and services sold,2976,3155,9014,8928,,,,CostOfGoodsAndServicesSold
+income,quarter,line,Research and development expenses,239,268,825,774,,,,ResearchAndDevelopmentExpense
+income,quarter,line,"Selling, general and administrative expenses",1039,1093,3078,3372,,,,SellingGeneralAndAdministrativeExpense
+income,quarter,line,Impairment of assets held for sale,0,0,311,15,,,,ImpairmentOfLongLivedAssetsToBeDisposedOf
+income,quarter,line,Loss on debt extinguishment,0,0,241,0,,,,GainsLossesOnExtinguishmentOfDebt
+income,quarter,line,Gain on deconsolidation of subsidiary,0,0,-6629,0,,,,DeconsolidationGainOrLossAmount
+income,quarter,line,Other (income) expense,-389,-957,-301,-1124,,,,OtherNonoperatingIncomeExpense
+income,quarter,line,Interest and other financial charges,143,263,579,715,,,,InterestExpenseNonoperating
+income,quarter,total,"Total costs, expenses and other",4008,3822,7118,12680,,,,hon_CostsAndOperatingAndNonoperatingExpenses
+income,quarter,total,Income from continuing operations before taxes and equity losses,986,1107,7886,2023,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments
+income,quarter,line,Tax expense,60,153,1378,427,,,,IncomeTaxExpenseBenefit
+income,quarter,line,Equity loss,147,0,412,0,,,,IncomeLossFromEquityMethodInvestments
+income,quarter,total,Net income from continuing operations,779,954,6096,1596,,,,IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest
+income,quarter,line,Net (loss) income from discontinued operations,-103,905,1061,3299,,,,IncomeLossFromDiscontinuedOperationsNetOfTax
+income,quarter,total,Net income,676,1859,7157,4895,,,,ProfitLoss
+income,quarter,line,Less: Net income (loss) attributable to noncontrolling interest,12,34,-10,51,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,quarter,total,Net income attributable to Honeywell Technologies,664,1825,7167,4844,,,,NetIncomeLoss
+income,quarter,head,Earnings (loss) per share of common stock—basic:,,,,,,,,EarningsPerShareBasicAbstract
+income,quarter,line,Earnings per share of common stock from continuing operations—basic (in dollars per share),2.42,3.01,19.30,5.02,,,,IncomeLossFromContinuingOperationsPerBasicShare
+income,quarter,line,(Loss) earnings per share of common stock from discontinued operations—basic (in dollars per share),-0.33,2.73,3.29,10.11,,,,IncomeLossFromDiscontinuedOperationsNetOfTaxPerBasicShare
+income,quarter,total,Total earnings per share of common stock—basic (in dollars per share),2.09,5.74,22.59,15.13,,,,EarningsPerShareBasic
+income,quarter,head,Earnings (loss) per share of common stock—assuming dilution:,,,,,,,,EarningsPerShareDilutedAbstract
+income,quarter,line,Earnings per share of common stock from continuing operations—assuming dilution (in dollars per share),2.40,2.99,19.19,4.99,,,,IncomeLossFromContinuingOperationsPerDilutedShare
+income,quarter,line,Earnings per share of common stock from discontinued operations—assuming dilution (in dollars per share),-0.32,2.72,3.27,10.05,,,,IncomeLossFromDiscontinuedOperationsNetOfTaxPerDilutedShare
+income,quarter,total,Total earnings per share of common stock—assuming dilution (in dollars per share),2.08,5.71,22.46,15.04,,,,EarningsPerShareDiluted
+income,quarter,head,Product,,,,,,,,srt_ProductOrServiceAxis=us-gaap_ProductMember
+income,quarter,line,Net sales,3628,3573,10856,10724,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,head,"Costs, expenses and other",,,,,,,,CostsAndExpensesAbstract
+income,quarter,line,Total Cost of products and services sold,2127,2041,6421,6179,,,,CostOfGoodsAndServicesSold
+income,quarter,head,Service,,,,,,,,srt_ProductOrServiceAxis=us-gaap_ServiceMember
+income,quarter,line,Net sales,1366,1356,4148,3979,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,head,"Costs, expenses and other",,,,,,,,CostsAndExpensesAbstract
+income,quarter,line,Total Cost of products and services sold,849,1114,2593,2749,,,,CostOfGoodsAndServicesSold
 balance,quarter,title,Consolidated Balance Sheet - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/773840/000077384026000143/R4.htm,,,,,,,
 balance,quarter,dates,,"at Sep. 30, 2026","at Dec. 31, 2025",,,,,,
-balance,quarter,head,Current assets,,,,,,,,
-balance,quarter,line,Cash and cash equivalents,5694,12273,,,,,,
-balance,quarter,line,Short-term investments,492,443,,,,,,
-balance,quarter,line,"Accounts receivable, less allowances of $155 and $167, respectively",5086,4429,,,,,,
-balance,quarter,line,Inventories,2056,1677,,,,,,
-balance,quarter,line,Assets held for sale,0,2492,,,,,,
-balance,quarter,line,Other current assets,988,841,,,,,,
-balance,quarter,line,Current assets of discontinued operations,0,8232,,,,,,
-balance,quarter,total,Total current assets,14316,30387,,,,,,
-balance,quarter,line,Equity method investments,7273,195,,,,,,
-balance,quarter,line,Long-term receivables and other investments,1114,1113,,,,,,
-balance,quarter,line,"Property, plant and equipment—net",2706,2466,,,,,,
-balance,quarter,line,Goodwill,17561,18054,,,,,,
-balance,quarter,line,Other intangible assets—net,5442,5161,,,,,,
-balance,quarter,line,Deferred income taxes,199,156,,,,,,
-balance,quarter,line,Other assets,4487,4537,,,,,,
-balance,quarter,line,Assets of discontinued operations,0,11612,,,,,,
-balance,quarter,total,Total assets,53098,73681,,,,,,
-balance,quarter,head,Current liabilities,,,,,,,,
-balance,quarter,line,Accounts payable,3592,3434,,,,,,
-balance,quarter,line,Commercial paper and other short-term borrowings,2424,5893,,,,,,
-balance,quarter,line,Current maturities of long-term debt,3783,1541,,,,,,
-balance,quarter,line,Accrued liabilities,5112,5063,,,,,,
-balance,quarter,total,Total current liabilities,14911,23414,,,,,,
-balance,quarter,line,Long-term debt,10386,27137,,,,,,
-balance,quarter,line,Deferred income taxes,1561,815,,,,,,
-balance,quarter,line,Postretirement benefit obligations other than pensions,80,111,,,,,,
-balance,quarter,line,Other liabilities,3506,3986,,,,,,
-balance,quarter,line,Liabilities of discontinued operations,0,3188,,,,,,
-balance,quarter,head,SHAREOWNERS’ EQUITY,,,,,,,,
-balance,quarter,line,Capital—common stock issued,479,479,,,,,,
-balance,quarter,line,Capital - additional paid in capital,11133,10636,,,,,,
-balance,quarter,line,"Common stock held in treasury, at cost",-43854,-43029,,,,,,
-balance,quarter,line,Accumulated other comprehensive loss,-4099,-5146,,,,,,
-balance,quarter,line,Retained earnings,58758,50964,,,,,,
-balance,quarter,total,Total Honeywell Technologies shareowners’ equity,22417,13904,,,,,,
-balance,quarter,line,Noncontrolling interest,237,1126,,,,,,
-balance,quarter,total,Total shareowners’ equity,22654,15030,,,,,,
-balance,quarter,total,Total liabilities and shareowners’ equity,53098,73681,,,,,,
-balance,quarter,head,Discontinued Operations,,,,,,,,
-balance,quarter,head,Current liabilities,,,,,,,,
-balance,quarter,line,Current liabilities of discontinued operations and Liabilities held for sale,0,6285,,,,,,
-balance,quarter,head,"Disposal Group, Held-for-Sale, Not Discontinued Operations",,,,,,,,
-balance,quarter,head,Current liabilities,,,,,,,,
-balance,quarter,line,Current liabilities of discontinued operations and Liabilities held for sale,0,1198,,,,,,
+balance,quarter,head,Current assets,,,,,,,,AssetsCurrentAbstract
+balance,quarter,line,Cash and cash equivalents,5694,12273,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,quarter,line,Short-term investments,492,443,,,,,,ShortTermInvestments
+balance,quarter,line,"Accounts receivable, less allowances of $155 and $167, respectively",5086,4429,,,,,,AccountsReceivableNetCurrent
+balance,quarter,line,Inventories,2056,1677,,,,,,InventoryNet
+balance,quarter,line,Assets held for sale,0,2492,,,,,,AssetsHeldForSaleNotPartOfDisposalGroupCurrent
+balance,quarter,line,Other current assets,988,841,,,,,,OtherAssetsCurrent
+balance,quarter,line,Current assets of discontinued operations,0,8232,,,,,,AssetsOfDisposalGroupIncludingDiscontinuedOperationCurrent
+balance,quarter,total,Total current assets,14316,30387,,,,,,AssetsCurrent
+balance,quarter,line,Equity method investments,7273,195,,,,,,EquityMethodInvestments
+balance,quarter,line,Long-term receivables and other investments,1114,1113,,,,,,OtherLongTermInvestments
+balance,quarter,line,"Property, plant and equipment—net",2706,2466,,,,,,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization
+balance,quarter,line,Goodwill,17561,18054,,,,,,Goodwill
+balance,quarter,line,Other intangible assets—net,5442,5161,,,,,,IntangibleAssetsNetExcludingGoodwill
+balance,quarter,line,Deferred income taxes,199,156,,,,,,DeferredIncomeTaxAssetsNet
+balance,quarter,line,Other assets,4487,4537,,,,,,OtherAssetsNoncurrent
+balance,quarter,line,Assets of discontinued operations,0,11612,,,,,,DisposalGroupIncludingDiscontinuedOperationAssetsNoncurrent
+balance,quarter,total,Total assets,53098,73681,,,,,,Assets
+balance,quarter,head,Current liabilities,,,,,,,,LiabilitiesCurrentAbstract
+balance,quarter,line,Accounts payable,3592,3434,,,,,,AccountsPayableCurrent
+balance,quarter,line,Commercial paper and other short-term borrowings,2424,5893,,,,,,ShortTermBorrowings
+balance,quarter,line,Current maturities of long-term debt,3783,1541,,,,,,LongTermDebtAndCapitalLeaseObligationsCurrent
+balance,quarter,line,Accrued liabilities,5112,5063,,,,,,AccruedLiabilitiesCurrent
+balance,quarter,total,Total current liabilities,14911,23414,,,,,,LiabilitiesCurrent
+balance,quarter,line,Long-term debt,10386,27137,,,,,,LongTermDebtAndCapitalLeaseObligations
+balance,quarter,line,Deferred income taxes,1561,815,,,,,,DeferredIncomeTaxLiabilitiesNet
+balance,quarter,line,Postretirement benefit obligations other than pensions,80,111,,,,,,OtherPostretirementDefinedBenefitPlanLiabilitiesNoncurrent
+balance,quarter,line,Other liabilities,3506,3986,,,,,,OtherLiabilitiesNoncurrent
+balance,quarter,line,Liabilities of discontinued operations,0,3188,,,,,,LiabilitiesOfDisposalGroupIncludingDiscontinuedOperationNoncurrent
+balance,quarter,head,SHAREOWNERS’ EQUITY,,,,,,,,StockholdersEquityAbstract
+balance,quarter,line,Capital—common stock issued,479,479,,,,,,CommonStockValueOutstanding
+balance,quarter,line,Capital - additional paid in capital,11133,10636,,,,,,AdditionalPaidInCapitalCommonStock
+balance,quarter,line,"Common stock held in treasury, at cost",-43854,-43029,,,,,,TreasuryStockValue
+balance,quarter,line,Accumulated other comprehensive loss,-4099,-5146,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,quarter,line,Retained earnings,58758,50964,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,total,Total Honeywell Technologies shareowners’ equity,22417,13904,,,,,,StockholdersEquity
+balance,quarter,line,Noncontrolling interest,237,1126,,,,,,MinorityInterest
+balance,quarter,total,Total shareowners’ equity,22654,15030,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,quarter,total,Total liabilities and shareowners’ equity,53098,73681,,,,,,LiabilitiesAndStockholdersEquity
+balance,quarter,head,Discontinued Operations,,,,,,,,DisposalGroupClassificationAxis=us-gaap_SegmentDiscontinuedOperationsMember
+balance,quarter,head,Current liabilities,,,,,,,,LiabilitiesCurrentAbstract
+balance,quarter,line,Current liabilities of discontinued operations and Liabilities held for sale,0,6285,,,,,,LiabilitiesOfDisposalGroupIncludingDiscontinuedOperationCurrent
+balance,quarter,head,"Disposal Group, Held-for-Sale, Not Discontinued Operations",,,,,,,,DisposalGroupClassificationAxis=us-gaap_DisposalGroupHeldforsaleNotDiscontinuedOperationsMember
+balance,quarter,head,Current liabilities,,,,,,,,LiabilitiesCurrentAbstract
+balance,quarter,line,Current liabilities of discontinued operations and Liabilities held for sale,0,1198,,,,,,LiabilitiesOfDisposalGroupIncludingDiscontinuedOperationCurrent
 cash,quarter,title,Consolidated Statement of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/773840/000077384026000143/R6.htm,,,,,,,
 cash,quarter,dates,,"9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,,,
-cash,quarter,head,Cash flows from operating activities,,,,,,,,
-cash,quarter,total,Net income,7157,4895,,,,,,
-cash,quarter,line,Less: Net income from discontinued operations,1061,3299,,,,,,
-cash,quarter,line,Net income from continuing operations,6096,1596,,,,,,
-cash,quarter,head,Adjustments to reconcile net income from continuing operations to net cash provided by operating activities,,,,,,,,
-cash,quarter,line,Depreciation,215,206,,,,,,
-cash,quarter,line,Amortization,483,510,,,,,,
-cash,quarter,line,Gain on deconsolidation of subsidiary,-6629,0,,,,,,
-cash,quarter,line,Equity loss (income) of affiliated companies,397,-14,,,,,,
-cash,quarter,line,(Gain) loss on sale of non-strategic businesses and assets,-351,29,,,,,,
-cash,quarter,line,Impairment of assets held for sale,311,15,,,,,,
-cash,quarter,line,Loss on debt extinguishment,241,0,,,,,,
-cash,quarter,line,Repositioning and other charges,133,-516,,,,,,
-cash,quarter,line,Net payments for repositioning and other charges,-119,-307,,,,,,
-cash,quarter,line,Resideo indemnification and reimbursement agreement termination payment,0,1590,,,,,,
-cash,quarter,line,Pension and other postretirement income,-268,-164,,,,,,
-cash,quarter,line,Pension and other postretirement benefit payments,-6,-13,,,,,,
-cash,quarter,line,Stock compensation expense,182,115,,,,,,
-cash,quarter,line,Deferred income taxes,687,-248,,,,,,
-cash,quarter,line,Other,-2,-362,,,,,,
-cash,quarter,head,"Changes in assets and liabilities, net of the effects of acquisitions and divestitures:",,,,,,,,
-cash,quarter,line,Accounts receivable,-546,-344,,,,,,
-cash,quarter,line,Inventories,-50,-297,,,,,,
-cash,quarter,line,Other current assets,-206,-168,,,,,,
-cash,quarter,line,Accounts payable,44,376,,,,,,
-cash,quarter,line,Accrued liabilities,567,510,,,,,,
-cash,quarter,line,Income taxes,-247,96,,,,,,
-cash,quarter,total,Net cash provided by operating activities from continuing operations,932,2610,,,,,,
-cash,quarter,line,Net cash (used for) provided by operating activities - discontinued operations,-189,2594,,,,,,
-cash,quarter,total,Net cash provided by operating activities,743,5204,,,,,,
-cash,quarter,head,Cash flows from investing activities,,,,,,,,
-cash,quarter,line,Capital expenditures,-369,-375,,,,,,
-cash,quarter,line,Increase in investments,-771,-1064,,,,,,
-cash,quarter,line,Decrease in investments,728,1047,,,,,,
-cash,quarter,line,Receipts (payments) from settlements of derivative contracts,123,-403,,,,,,
-cash,quarter,line,Deconsolidation of subsidiary cash,-623,0,,,,,,
-cash,quarter,line,"Cash paid for acquisitions, net of cash acquired",-1763,-2201,,,,,,
-cash,quarter,line,"Proceeds from sale of business, net of cash transferred",1454,1157,,,,,,
-cash,quarter,total,Net cash used for investing activities from continuing operations,-1221,-1839,,,,,,
-cash,quarter,line,Net cash used for investing activities from discontinued operations,-252,-529,,,,,,
-cash,quarter,total,Net cash used for investing activities,-1473,-2368,,,,,,
-cash,quarter,head,Cash flows from financing activities,,,,,,,,
-cash,quarter,line,Proceeds from issuance of commercial paper and other short-term borrowings,12413,19171,,,,,,
-cash,quarter,line,Payments of commercial paper and other short-term borrowings,-15882,-16711,,,,,,
-cash,quarter,line,Proceeds from issuance of common stock,246,140,,,,,,
-cash,quarter,line,Proceeds from issuance of long-term debt,0,4035,,,,,,
-cash,quarter,line,Payments of long-term debt,-14688,-1555,,,,,,
-cash,quarter,line,Repurchases of common stock,-1000,-3704,,,,,,
-cash,quarter,line,Cash dividends paid,-1816,-2214,,,,,,
-cash,quarter,line,Pre-separation funding,15835,0,,,,,,
-cash,quarter,line,Spin-off cash,-1000,0,,,,,,
-cash,quarter,line,Other,-125,198,,,,,,
-cash,quarter,total,Net cash used for financing activities,-6017,-640,,,,,,
-cash,quarter,line,Effect of foreign exchange rate changes on cash and cash equivalents,-46,167,,,,,,
-cash,quarter,total,Net (decrease) increase in cash and cash equivalents,-6793,2363,,,,,,
-cash,quarter,line,Cash and cash equivalents at beginning of period,12487,10567,,,,,,
-cash,quarter,line,Cash and cash equivalents at end of period,5694,12930,,,,,,
+cash,quarter,head,Cash flows from operating activities,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,total,Net income,7157,4895,,,,,,ProfitLoss
+cash,quarter,line,Less: Net income from discontinued operations,1061,3299,,,,,,IncomeLossFromDiscontinuedOperationsNetOfTax
+cash,quarter,line,Net income from continuing operations,6096,1596,,,,,,IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest
+cash,quarter,head,Adjustments to reconcile net income from continuing operations to net cash provided by operating activities,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Depreciation,215,206,,,,,,Depreciation
+cash,quarter,line,Amortization,483,510,,,,,,AdjustmentForAmortization
+cash,quarter,line,Gain on deconsolidation of subsidiary,-6629,0,,,,,,DeconsolidationGainOrLossAmount
+cash,quarter,line,Equity loss (income) of affiliated companies,397,-14,,,,,,hon_EquityIncomeLossOfAffiliatedCompanies
+cash,quarter,line,(Gain) loss on sale of non-strategic businesses and assets,-351,29,,,,,,hon_GainLossOnSaleOfNonstrategicBusinessesAndAssetsAndOther
+cash,quarter,line,Impairment of assets held for sale,311,15,,,,,,ImpairmentOfLongLivedAssetsToBeDisposedOf
+cash,quarter,line,Loss on debt extinguishment,241,0,,,,,,GainsLossesOnExtinguishmentOfDebt
+cash,quarter,line,Repositioning and other charges,133,-516,,,,,,RestructuringCosts
+cash,quarter,line,Net payments for repositioning and other charges,-119,-307,,,,,,hon_NetPaymentsForRepositioningAndOtherCharges
+cash,quarter,line,Resideo indemnification and reimbursement agreement termination payment,0,1590,,,,,,hon_ProceedsFromIndemnificationAndReimbursementAgreementTermination
+cash,quarter,line,Pension and other postretirement income,-268,-164,,,,,,PensionAndOtherPostretirementBenefitsExpenseReversalOfExpenseNoncash
+cash,quarter,line,Pension and other postretirement benefit payments,-6,-13,,,,,,PensionAndOtherPostretirementBenefitContributions
+cash,quarter,line,Stock compensation expense,182,115,,,,,,ShareBasedCompensation
+cash,quarter,line,Deferred income taxes,687,-248,,,,,,DeferredIncomeTaxesAndTaxCredits
+cash,quarter,line,Other,-2,-362,,,,,,OtherNoncashIncomeExpense
+cash,quarter,head,"Changes in assets and liabilities, net of the effects of acquisitions and divestitures:",,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,quarter,line,Accounts receivable,-546,-344,,,,,,IncreaseDecreaseInAccountsReceivable
+cash,quarter,line,Inventories,-50,-297,,,,,,IncreaseDecreaseInInventories
+cash,quarter,line,Other current assets,-206,-168,,,,,,IncreaseDecreaseInOtherCurrentAssets
+cash,quarter,line,Accounts payable,44,376,,,,,,IncreaseDecreaseInAccountsPayable
+cash,quarter,line,Accrued liabilities,567,510,,,,,,IncreaseDecreaseInAccruedLiabilities
+cash,quarter,line,Income taxes,-247,96,,,,,,IncreaseDecreaseInIncomeTaxes
+cash,quarter,total,Net cash provided by operating activities from continuing operations,932,2610,,,,,,NetCashProvidedByUsedInOperatingActivitiesContinuingOperations
+cash,quarter,line,Net cash (used for) provided by operating activities - discontinued operations,-189,2594,,,,,,CashProvidedByUsedInOperatingActivitiesDiscontinuedOperations
+cash,quarter,total,Net cash provided by operating activities,743,5204,,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,Cash flows from investing activities,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,quarter,line,Capital expenditures,-369,-375,,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,quarter,line,Increase in investments,-771,-1064,,,,,,PaymentsToAcquireInvestments
+cash,quarter,line,Decrease in investments,728,1047,,,,,,ProceedsFromSaleMaturityAndCollectionsOfInvestments
+cash,quarter,line,Receipts (payments) from settlements of derivative contracts,123,-403,,,,,,PaymentsForProceedsFromDerivativeInstrumentInvestingActivities
+cash,quarter,line,Deconsolidation of subsidiary cash,-623,0,,,,,,CashDivestedFromDeconsolidation
+cash,quarter,line,"Cash paid for acquisitions, net of cash acquired",-1763,-2201,,,,,,PaymentsToAcquireBusinessesNetOfCashAcquired
+cash,quarter,line,"Proceeds from sale of business, net of cash transferred",1454,1157,,,,,,ProceedsFromDivestitureOfBusinesses
+cash,quarter,total,Net cash used for investing activities from continuing operations,-1221,-1839,,,,,,NetCashProvidedByUsedInInvestingActivitiesContinuingOperations
+cash,quarter,line,Net cash used for investing activities from discontinued operations,-252,-529,,,,,,CashProvidedByUsedInInvestingActivitiesDiscontinuedOperations
+cash,quarter,total,Net cash used for investing activities,-1473,-2368,,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,Cash flows from financing activities,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,Proceeds from issuance of commercial paper and other short-term borrowings,12413,19171,,,,,,ProceedsFromShortTermDebt
+cash,quarter,line,Payments of commercial paper and other short-term borrowings,-15882,-16711,,,,,,RepaymentsOfShortTermDebt
+cash,quarter,line,Proceeds from issuance of common stock,246,140,,,,,,ProceedsFromIssuanceOrSaleOfEquity
+cash,quarter,line,Proceeds from issuance of long-term debt,0,4035,,,,,,ProceedsFromIssuanceOfLongTermDebtAndCapitalSecuritiesNet
+cash,quarter,line,Payments of long-term debt,-14688,-1555,,,,,,RepaymentsOfLongTermDebtAndCapitalSecurities
+cash,quarter,line,Repurchases of common stock,-1000,-3704,,,,,,PaymentsForRepurchaseOfCommonStock
+cash,quarter,line,Cash dividends paid,-1816,-2214,,,,,,PaymentsOfDividendsCommonStock
+cash,quarter,line,Pre-separation funding,15835,0,,,,,,hon_PreSeparationFunding
+cash,quarter,line,Spin-off cash,-1000,0,,,,,,hon_ReclassificationFromAccumulatedOtherComprehensiveIncomeCurrentPeriodSpinOffNetOfTax
+cash,quarter,line,Other,-125,198,,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,quarter,total,Net cash used for financing activities,-6017,-640,,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,line,Effect of foreign exchange rate changes on cash and cash equivalents,-46,167,,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations
+cash,quarter,total,Net (decrease) increase in cash and cash equivalents,-6793,2363,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,Cash and cash equivalents at beginning of period,12487,10567,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,Cash and cash equivalents at end of period,5694,12930,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents

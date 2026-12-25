@@ -1,239 +1,239 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2025-12-31,https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm,filed 2026-02-06,,,,,,
 income,year,title,"Consolidated Statement of Operations - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/R3.htm,,,,,,,
 income,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-income,year,head,Net sales:,,,,,,,,
-income,year,line,Net Sales,88603,80738,68920,,,,,
-income,year,head,Costs and expenses:,,,,,,,,
-income,year,line,Research and development,2807,2934,2805,,,,,
-income,year,line,"Selling, general, and administrative",6095,5806,5809,,,,,
-income,year,total,Total costs and expenses,79716,74068,65445,,,,,
-income,year,line,"Other income (expense), net",413,-132,86,,,,,
-income,year,total,Operating profit (loss),9300,6538,3561,,,,,
-income,year,head,"Non-operating expense (income), net:",,,,,,,,
-income,year,line,Non-service pension income,-1182,-1518,-1780,,,,,
-income,year,line,"Interest expense, net",1749,1862,1505,,,,,
-income,year,total,"Total non-operating expense (income), net",567,344,-275,,,,,
-income,year,total,Income before income taxes,8733,6194,3836,,,,,
-income,year,line,Income tax expense,1664,1181,456,,,,,
-income,year,total,Net income,7069,5013,3380,,,,,
-income,year,line,Less: Noncontrolling interest in subsidiaries’ earnings,337,239,185,,,,,
-income,year,total,Net income attributable to common shareowners,6732,4774,3195,,,,,
-income,year,head,Earnings Per Share attributable to common shareowners:,,,,,,,,
-income,year,line,Basic (in dollars per share),5.02,3.58,2.24,,,,,
-income,year,line,Diluted (in dollars per share),4.96,3.55,2.23,,,,,
-income,year,head,Weighted average number of shares outstanding:,,,,,,,,
-income,year,line,Basic shares (in shares),1341.4,1332.1,1426.0,,,,,
-income,year,line,Diluted shares (in shares),1356.4,1343.6,1435.4,,,,,
-income,year,head,Products,,,,,,,,
-income,year,head,Net sales:,,,,,,,,
-income,year,line,Net Sales,64171,59612,49571,,,,,
-income,year,head,Costs and expenses:,,,,,,,,
-income,year,line,Cost of Sales,53780,50768,43425,,,,,
-income,year,head,Services,,,,,,,,
-income,year,head,Net sales:,,,,,,,,
-income,year,line,Net Sales,24432,21126,19349,,,,,
-income,year,head,Costs and expenses:,,,,,,,,
-income,year,line,Cost of Sales,17034,14560,13406,,,,,
+income,year,head,Net sales:,,,,,,,,RevenuesAbstract
+income,year,line,Net Sales,88603,80738,68920,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,Costs and expenses:,,,,,,,,CostsAndExpensesAbstract
+income,year,line,Research and development,2807,2934,2805,,,,,ResearchAndDevelopmentExpense
+income,year,line,"Selling, general, and administrative",6095,5806,5809,,,,,SellingGeneralAndAdministrativeExpense
+income,year,total,Total costs and expenses,79716,74068,65445,,,,,CostsAndExpenses
+income,year,line,"Other income (expense), net",413,-132,86,,,,,OtherOperatingIncomeExpenseNet
+income,year,total,Operating profit (loss),9300,6538,3561,,,,,OperatingIncomeLoss
+income,year,head,"Non-operating expense (income), net:",,,,,,,,NonoperatingIncomeExpenseAbstract
+income,year,line,Non-service pension income,-1182,-1518,-1780,,,,,NetPeriodicDefinedBenefitsExpenseReversalOfExpenseExcludingServiceCostComponent
+income,year,line,"Interest expense, net",1749,1862,1505,,,,,InterestIncomeExpenseNonoperatingNet
+income,year,total,"Total non-operating expense (income), net",567,344,-275,,,,,NonoperatingIncomeExpense
+income,year,total,Income before income taxes,8733,6194,3836,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,Income tax expense,1664,1181,456,,,,,IncomeTaxExpenseBenefit
+income,year,total,Net income,7069,5013,3380,,,,,ProfitLoss
+income,year,line,Less: Noncontrolling interest in subsidiaries’ earnings,337,239,185,,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,year,total,Net income attributable to common shareowners,6732,4774,3195,,,,,NetIncomeLoss
+income,year,head,Earnings Per Share attributable to common shareowners:,,,,,,,,rtx_EarningsPerShareBasicAndDilutedEPSAbstract
+income,year,line,Basic (in dollars per share),5.02,3.58,2.24,,,,,EarningsPerShareBasic
+income,year,line,Diluted (in dollars per share),4.96,3.55,2.23,,,,,EarningsPerShareDiluted
+income,year,head,Weighted average number of shares outstanding:,,,,,,,,WeightedAverageNumberOfSharesOutstandingDilutedDisclosureItemsAbstract
+income,year,line,Basic shares (in shares),1341.4,1332.1,1426.0,,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,year,line,Diluted shares (in shares),1356.4,1343.6,1435.4,,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,year,head,Products,,,,,,,,srt_ProductOrServiceAxis=us-gaap_ProductMember
+income,year,head,Net sales:,,,,,,,,RevenuesAbstract
+income,year,line,Net Sales,64171,59612,49571,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,Costs and expenses:,,,,,,,,CostsAndExpensesAbstract
+income,year,line,Cost of Sales,53780,50768,43425,,,,,CostOfGoodsAndServicesSold
+income,year,head,Services,,,,,,,,srt_ProductOrServiceAxis=us-gaap_ServiceMember
+income,year,head,Net sales:,,,,,,,,RevenuesAbstract
+income,year,line,Net Sales,24432,21126,19349,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,Costs and expenses:,,,,,,,,CostsAndExpensesAbstract
+income,year,line,Cost of Sales,17034,14560,13406,,,,,CostOfGoodsAndServicesSold
 balance,year,title,Consolidated Balance Sheet - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/R5.htm,,,,,,,
 balance,year,dates,,"at Dec. 31, 2025","at Dec. 31, 2024",,,,,,
-balance,year,head,Current assets,,,,,,,,
-balance,year,line,Cash and cash equivalents,7435,5578,,,,,,
-balance,year,line,"Accounts receivable, net",14701,10976,,,,,,
-balance,year,line,"Contract assets, net",17092,14570,,,,,,
-balance,year,line,"Inventory, net",13364,12768,,,,,,
-balance,year,line,"Other assets, current",7740,7241,,,,,,
-balance,year,total,Total current assets,60332,51133,,,,,,
-balance,year,line,Customer financing assets,2132,2246,,,,,,
-balance,year,line,"Fixed assets, net",16868,16089,,,,,,
-balance,year,line,Operating lease right-of-use assets,1887,1864,,,,,,
-balance,year,line,Goodwill,53343,52789,,,,,,
-balance,year,line,"Intangible assets, net",31845,33443,,,,,,
-balance,year,line,Other assets,4672,5297,,,,,,
-balance,year,total,Total assets,171079,162861,,,,,,
-balance,year,head,Current liabilities,,,,,,,,
-balance,year,line,Short-term borrowings,204,183,,,,,,
-balance,year,line,Accounts payable,15895,12897,,,,,,
-balance,year,line,Accrued employee compensation,3308,2620,,,,,,
-balance,year,line,Other accrued liabilities,14350,14831,,,,,,
-balance,year,line,Contract liabilities,21615,18616,,,,,,
-balance,year,line,Long-term debt currently due,3412,2352,,,,,,
-balance,year,total,Total current liabilities,58784,51499,,,,,,
-balance,year,line,Long-term debt,34288,38726,,,,,,
-balance,year,line,"Operating lease liabilities, non-current",1602,1632,,,,,,
-balance,year,line,Future pension and postretirement benefit obligations,2067,2104,,,,,,
-balance,year,line,Other long-term liabilities,7200,6942,,,,,,
-balance,year,total,Total liabilities,103941,100903,,,,,,
-balance,year,head,Commitments and contingencies (Note 17),,,,,,,,
-balance,year,line,Redeemable noncontrolling interest,36,35,,,,,,
-balance,year,head,Capital stock:,,,,,,,,
-balance,year,line,"Preferred stock, $1 par value; 250,000 shares authorized; None issued or outstanding",0,0,,,,,,
-balance,year,line,"Common stock, $1 par value; 4,000,000 shares authorized; 1,725,312 and 1,718,756 shares issued",38126,37434,,,,,,
-balance,year,line,"Treasury stock, 383,025 and 386,633 common shares at average cost",-26881,-27112,,,,,,
-balance,year,line,Retained earnings,56718,53589,,,,,,
-balance,year,line,Accumulated other comprehensive loss,-2718,-3755,,,,,,
-balance,year,total,Total shareowners’ equity,65245,60156,,,,,,
-balance,year,line,Noncontrolling interest,1857,1767,,,,,,
-balance,year,total,Total equity,67102,61923,,,,,,
-balance,year,total,"Total liabilities, redeemable noncontrolling interest, and equity",171079,162861,,,,,,
+balance,year,head,Current assets,,,,,,,,AssetsCurrentAbstract
+balance,year,line,Cash and cash equivalents,7435,5578,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,year,line,"Accounts receivable, net",14701,10976,,,,,,ReceivablesNetCurrent
+balance,year,line,"Contract assets, net",17092,14570,,,,,,ContractWithCustomerAssetNetCurrent
+balance,year,line,"Inventory, net",13364,12768,,,,,,InventoryNet
+balance,year,line,"Other assets, current",7740,7241,,,,,,OtherAssetsCurrent
+balance,year,total,Total current assets,60332,51133,,,,,,AssetsCurrent
+balance,year,line,Customer financing assets,2132,2246,,,,,,NotesAndLoansReceivableNetNoncurrent
+balance,year,line,"Fixed assets, net",16868,16089,,,,,,PropertyPlantAndEquipmentNet
+balance,year,line,Operating lease right-of-use assets,1887,1864,,,,,,OperatingLeaseRightOfUseAsset
+balance,year,line,Goodwill,53343,52789,,,,,,Goodwill
+balance,year,line,"Intangible assets, net",31845,33443,,,,,,IntangibleAssetsNetExcludingGoodwill
+balance,year,line,Other assets,4672,5297,,,,,,OtherAssetsNoncurrent
+balance,year,total,Total assets,171079,162861,,,,,,Assets
+balance,year,head,Current liabilities,,,,,,,,LiabilitiesCurrentAbstract
+balance,year,line,Short-term borrowings,204,183,,,,,,ShortTermBorrowings
+balance,year,line,Accounts payable,15895,12897,,,,,,AccountsPayableCurrent
+balance,year,line,Accrued employee compensation,3308,2620,,,,,,EmployeeRelatedLiabilitiesCurrent
+balance,year,line,Other accrued liabilities,14350,14831,,,,,,OtherAccruedLiabilitiesCurrent
+balance,year,line,Contract liabilities,21615,18616,,,,,,ContractWithCustomerLiabilityCurrent
+balance,year,line,Long-term debt currently due,3412,2352,,,,,,LongTermDebtAndCapitalLeaseObligationsCurrent
+balance,year,total,Total current liabilities,58784,51499,,,,,,LiabilitiesCurrent
+balance,year,line,Long-term debt,34288,38726,,,,,,LongTermDebtAndCapitalLeaseObligations
+balance,year,line,"Operating lease liabilities, non-current",1602,1632,,,,,,OperatingLeaseLiabilityNoncurrent
+balance,year,line,Future pension and postretirement benefit obligations,2067,2104,,,,,,PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent
+balance,year,line,Other long-term liabilities,7200,6942,,,,,,OtherLiabilitiesNoncurrent
+balance,year,total,Total liabilities,103941,100903,,,,,,Liabilities
+balance,year,head,Commitments and contingencies (Note 17),,,,,,,,CommitmentsAndContingencies
+balance,year,line,Redeemable noncontrolling interest,36,35,,,,,,TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests
+balance,year,head,Capital stock:,,,,,,,,rtx_CapitalStockAbstract
+balance,year,line,"Preferred stock, $1 par value; 250,000 shares authorized; None issued or outstanding",0,0,,,,,,PreferredStockValue
+balance,year,line,"Common stock, $1 par value; 4,000,000 shares authorized; 1,725,312 and 1,718,756 shares issued",38126,37434,,,,,,CommonStocksIncludingAdditionalPaidInCapital
+balance,year,line,"Treasury stock, 383,025 and 386,633 common shares at average cost",-26881,-27112,,,,,,TreasuryStockValue
+balance,year,line,Retained earnings,56718,53589,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,line,Accumulated other comprehensive loss,-2718,-3755,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,total,Total shareowners’ equity,65245,60156,,,,,,StockholdersEquity
+balance,year,line,Noncontrolling interest,1857,1767,,,,,,MinorityInterest
+balance,year,total,Total equity,67102,61923,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,year,total,"Total liabilities, redeemable noncontrolling interest, and equity",171079,162861,,,,,,LiabilitiesAndStockholdersEquity
 cash,year,title,Consolidated Statement of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/R7.htm,,,,,,,
 cash,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-cash,year,head,Operating Activities:,,,,,,,,
-cash,year,line,Net income attributable to common shareholders,7069,5013,3380,,,,,
-cash,year,head,Adjustments to reconcile net income to net cash flows provided by operating activities:,,,,,,,,
-cash,year,line,Depreciation and amortization,4378,4364,4211,,,,,
-cash,year,line,Deferred income tax provision (benefit),789,-47,-402,,,,,
-cash,year,line,Stock compensation cost,519,437,425,,,,,
-cash,year,line,Net periodic pension and other postretirement income,-1011,-1326,-1555,,,,,
-cash,year,line,Share-based 401(k) matching contributions,573,353,261,,,,,
-cash,year,line,"Gain on sale of Cybersecurity, Intelligence and Services (CIS) business, net of transaction costs (Note 2)",0,-415,0,,,,,
-cash,year,head,Change in:,,,,,,,,
-cash,year,line,Accounts receivable,-3235,-175,-1805,,,,,
-cash,year,line,Contract assets,-2643,-2414,-753,,,,,
-cash,year,line,Inventory,-532,-1474,-1104,,,,,
-cash,year,line,Other current assets,-1055,-402,-1161,,,,,
-cash,year,line,Accounts payable and accrued liabilities,3418,1508,4016,,,,,
-cash,year,line,Contract liabilities,2773,1872,2322,,,,,
-cash,year,line,"Other operating activities, net",-476,-135,48,,,,,
-cash,year,total,Net cash flows provided by operating activities,10567,7159,7883,,,,,
-cash,year,head,Investing Activities:,,,,,,,,
-cash,year,line,Capital expenditures,-2627,-2625,-2415,,,,,
-cash,year,line,Payments on customer financing assets,-233,-218,-117,,,,,
-cash,year,line,Receipts from customer financing assets,161,202,212,,,,,
-cash,year,line,"Dispositions of businesses, net of cash transferred",1931,1795,6,,,,,
-cash,year,line,Increase in other intangible assets,-492,-611,-751,,,,,
-cash,year,line,"Receipts (payments) from settlements of derivative contracts, net",118,-142,14,,,,,
-cash,year,line,"Other investing activities, net",-123,65,12,,,,,
-cash,year,total,Net cash flows used in investing activities,-1265,-1534,-3039,,,,,
-cash,year,head,Financing Activities:,,,,,,,,
-cash,year,line,Proceeds from long-term debt,0,0,12914,,,,,
-cash,year,line,Repayment of long-term debt,-3429,-2500,-578,,,,,
-cash,year,line,Proceeds from bridge loan,0,0,10000,,,,,
-cash,year,line,Repayment of bridge loan,0,0,-10000,,,,,
-cash,year,line,"Change in commercial paper, net (Note 9)",0,0,-524,,,,,
-cash,year,line,Dividends paid,-3574,-3217,-3239,,,,,
-cash,year,line,Repurchase of common stock,-50,-444,-12870,,,,,
-cash,year,line,"Other financing activities, net",-433,-456,-230,,,,,
-cash,year,total,Net cash flows used in financing activities,-7486,-6617,-4527,,,,,
-cash,year,line,Effect of foreign exchange rate changes on cash and cash equivalents,48,-28,18,,,,,
-cash,year,total,"Net increase (decrease) in cash, cash equivalents and restricted cash",1864,-1020,335,,,,,
-cash,year,line,"Cash, cash equivalents and restricted cash, beginning of year",5606,6626,6291,,,,,
-cash,year,line,"Cash, cash equivalents and restricted cash, end of year",7470,5606,6626,,,,,
-cash,year,line,"Less: Restricted cash, included in Other assets, current and Other assets",35,28,39,,,,,
-cash,year,line,"Cash and cash equivalents, end of year",7435,5578,6587,,,,,
-cash,year,head,Supplemental Disclosure of Cash Flow Information:,,,,,,,,
-cash,year,line,"Interest paid, net of amounts capitalized",1858,1942,1464,,,,,
-cash,year,line,"Income taxes paid, net of refunds",1607,1176,1527,,,,,
+cash,year,head,Operating Activities:,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Net income attributable to common shareholders,7069,5013,3380,,,,,ProfitLoss
+cash,year,head,Adjustments to reconcile net income to net cash flows provided by operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Depreciation and amortization,4378,4364,4211,,,,,DepreciationAmortizationAndAccretionNet
+cash,year,line,Deferred income tax provision (benefit),789,-47,-402,,,,,DeferredIncomeTaxExpenseBenefit
+cash,year,line,Stock compensation cost,519,437,425,,,,,ShareBasedCompensation
+cash,year,line,Net periodic pension and other postretirement income,-1011,-1326,-1555,,,,,PensionAndOtherPostretirementBenefitsExpenseReversalOfExpenseNoncash
+cash,year,line,Share-based 401(k) matching contributions,573,353,261,,,,,rtx_DefinedContributionPlanCostNoncash
+cash,year,line,"Gain on sale of Cybersecurity, Intelligence and Services (CIS) business, net of transaction costs (Note 2)",0,-415,0,,,,,DisposalGroupNotDiscontinuedOperationGainLossOnDisposal
+cash,year,head,Change in:,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,Accounts receivable,-3235,-175,-1805,,,,,IncreaseDecreaseInReceivables
+cash,year,line,Contract assets,-2643,-2414,-753,,,,,IncreaseDecreaseInContractWithCustomerAsset
+cash,year,line,Inventory,-532,-1474,-1104,,,,,IncreaseDecreaseInInventories
+cash,year,line,Other current assets,-1055,-402,-1161,,,,,IncreaseDecreaseInOtherOperatingAssets
+cash,year,line,Accounts payable and accrued liabilities,3418,1508,4016,,,,,IncreaseDecreaseInAccountsPayableAndAccruedLiabilities
+cash,year,line,Contract liabilities,2773,1872,2322,,,,,IncreaseDecreaseInContractWithCustomerLiability
+cash,year,line,"Other operating activities, net",-476,-135,48,,,,,OtherOperatingActivitiesCashFlowStatement
+cash,year,total,Net cash flows provided by operating activities,10567,7159,7883,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,Investing Activities:,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,year,line,Capital expenditures,-2627,-2625,-2415,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,year,line,Payments on customer financing assets,-233,-218,-117,,,,,PaymentsToAcquireFinanceReceivables
+cash,year,line,Receipts from customer financing assets,161,202,212,,,,,ProceedsFromCollectionOfFinanceReceivables
+cash,year,line,"Dispositions of businesses, net of cash transferred",1931,1795,6,,,,,ProceedsFromDivestitureOfBusinessesAndInterestsInAffiliates
+cash,year,line,Increase in other intangible assets,-492,-611,-751,,,,,PaymentsToAcquireIntangibleAssets
+cash,year,line,"Receipts (payments) from settlements of derivative contracts, net",118,-142,14,,,,,PaymentsForProceedsFromDerivativeInstrumentInvestingActivities
+cash,year,line,"Other investing activities, net",-123,65,12,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,year,total,Net cash flows used in investing activities,-1265,-1534,-3039,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,Financing Activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,Proceeds from long-term debt,0,0,12914,,,,,ProceedsFromIssuanceOfLongTermDebt
+cash,year,line,Repayment of long-term debt,-3429,-2500,-578,,,,,RepaymentsOfLongTermDebt
+cash,year,line,Proceeds from bridge loan,0,0,10000,,,,,rtx_ProceedsFromBridgeLoan
+cash,year,line,Repayment of bridge loan,0,0,-10000,,,,,rtx_RepaymentsOfBridgeLoan
+cash,year,line,"Change in commercial paper, net (Note 9)",0,0,-524,,,,,ProceedsFromRepaymentsOfCommercialPaper
+cash,year,line,Dividends paid,-3574,-3217,-3239,,,,,PaymentsOfDividendsCommonStock
+cash,year,line,Repurchase of common stock,-50,-444,-12870,,,,,PaymentsForRepurchaseOfCommonStock
+cash,year,line,"Other financing activities, net",-433,-456,-230,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,year,total,Net cash flows used in financing activities,-7486,-6617,-4527,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,line,Effect of foreign exchange rate changes on cash and cash equivalents,48,-28,18,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,total,"Net increase (decrease) in cash, cash equivalents and restricted cash",1864,-1020,335,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,"Cash, cash equivalents and restricted cash, beginning of year",5606,6626,6291,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,"Cash, cash equivalents and restricted cash, end of year",7470,5606,6626,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,"Less: Restricted cash, included in Other assets, current and Other assets",35,28,39,,,,,RestrictedCash
+cash,year,line,"Cash and cash equivalents, end of year",7435,5578,6587,,,,,CashAndCashEquivalentsAtCarryingValue
+cash,year,head,Supplemental Disclosure of Cash Flow Information:,,,,,,,,SupplementalCashFlowInformationAbstract
+cash,year,line,"Interest paid, net of amounts capitalized",1858,1942,1464,,,,,InterestPaidNet
+cash,year,line,"Income taxes paid, net of refunds",1607,1176,1527,,,,,IncomeTaxesPaidNet
 report,quarter,10-Q,for the period to 2026-09-30,https://www.sec.gov/Archives/edgar/data/101829/000010182926000031/rtx-20260930.htm,filed 2026-10-20,,,,,,
 income,quarter,title,Condensed Consolidated Statement of Operations - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/101829/000010182926000031/R2.htm,,,,,,,
 income,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-income,quarter,head,Net Sales:,,,,,,,,
-income,quarter,line,Total net sales,24965,22478,71749,64365,,,,
-income,quarter,head,Costs and Expenses:,,,,,,,,
-income,quarter,line,Research and development,711,684,2064,2018,,,,
-income,quarter,line,"Selling, general, and administrative",1918,1436,5052,4457,,,,
-income,quarter,total,Total costs and expenses,21789,20018,63333,57768,,,,
-income,quarter,line,"Other income, net",161,63,287,107,,,,
-income,quarter,total,Operating profit,3337,2523,8703,6704,,,,
-income,quarter,head,"Non-operating expense (income), net:",,,,,,,,
-income,quarter,line,Non-service pension income,-345,-364,-1048,-1081,,,,
-income,quarter,line,"Interest expense, net",381,449,1188,1349,,,,
-income,quarter,total,"Total non-operating expense, net",36,85,140,268,,,,
-income,quarter,total,Income before income taxes,3301,2438,8563,6436,,,,
-income,quarter,line,Income tax expense,593,432,1449,1080,,,,
-income,quarter,total,Net income,2708,2006,7114,5356,,,,
-income,quarter,line,Less: Noncontrolling interest in subsidiaries’ earnings,125,88,333,246,,,,
-income,quarter,total,Net income attributable to common shareowners,2583,1918,6781,5110,,,,
-income,quarter,head,Earnings Per Share attributable to common shareowners:,,,,,,,,
-income,quarter,line,Basic (in dollars per share),1.91,1.43,5.02,3.81,,,,
-income,quarter,line,Diluted (in dollars per share),1.89,1.41,4.96,3.77,,,,
-income,quarter,head,Products,,,,,,,,
-income,quarter,head,Net Sales:,,,,,,,,
-income,quarter,line,Total net sales,18258,16264,51967,46406,,,,
-income,quarter,head,Costs and Expenses:,,,,,,,,
-income,quarter,line,Cost of sales,14484,13593,42286,38865,,,,
-income,quarter,head,Services,,,,,,,,
-income,quarter,head,Net Sales:,,,,,,,,
-income,quarter,line,Total net sales,6707,6214,19782,17959,,,,
-income,quarter,head,Costs and Expenses:,,,,,,,,
-income,quarter,line,Cost of sales,4676,4305,13931,12428,,,,
+income,quarter,head,Net Sales:,,,,,,,,RevenuesAbstract
+income,quarter,line,Total net sales,24965,22478,71749,64365,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,head,Costs and Expenses:,,,,,,,,CostsAndExpensesAbstract
+income,quarter,line,Research and development,711,684,2064,2018,,,,ResearchAndDevelopmentExpense
+income,quarter,line,"Selling, general, and administrative",1918,1436,5052,4457,,,,SellingGeneralAndAdministrativeExpense
+income,quarter,total,Total costs and expenses,21789,20018,63333,57768,,,,CostsAndExpenses
+income,quarter,line,"Other income, net",161,63,287,107,,,,OtherOperatingIncomeExpenseNet
+income,quarter,total,Operating profit,3337,2523,8703,6704,,,,OperatingIncomeLoss
+income,quarter,head,"Non-operating expense (income), net:",,,,,,,,NonoperatingIncomeExpenseAbstract
+income,quarter,line,Non-service pension income,-345,-364,-1048,-1081,,,,NetPeriodicDefinedBenefitsExpenseReversalOfExpenseExcludingServiceCostComponent
+income,quarter,line,"Interest expense, net",381,449,1188,1349,,,,InterestIncomeExpenseNonoperatingNet
+income,quarter,total,"Total non-operating expense, net",36,85,140,268,,,,NonoperatingIncomeExpense
+income,quarter,total,Income before income taxes,3301,2438,8563,6436,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,quarter,line,Income tax expense,593,432,1449,1080,,,,IncomeTaxExpenseBenefit
+income,quarter,total,Net income,2708,2006,7114,5356,,,,ProfitLoss
+income,quarter,line,Less: Noncontrolling interest in subsidiaries’ earnings,125,88,333,246,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,quarter,total,Net income attributable to common shareowners,2583,1918,6781,5110,,,,NetIncomeLoss
+income,quarter,head,Earnings Per Share attributable to common shareowners:,,,,,,,,rtx_EarningsPerShareBasicAndDilutedEPSAbstract
+income,quarter,line,Basic (in dollars per share),1.91,1.43,5.02,3.81,,,,EarningsPerShareBasic
+income,quarter,line,Diluted (in dollars per share),1.89,1.41,4.96,3.77,,,,EarningsPerShareDiluted
+income,quarter,head,Products,,,,,,,,srt_ProductOrServiceAxis=us-gaap_ProductMember
+income,quarter,head,Net Sales:,,,,,,,,RevenuesAbstract
+income,quarter,line,Total net sales,18258,16264,51967,46406,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,head,Costs and Expenses:,,,,,,,,CostsAndExpensesAbstract
+income,quarter,line,Cost of sales,14484,13593,42286,38865,,,,CostOfGoodsAndServicesSold
+income,quarter,head,Services,,,,,,,,srt_ProductOrServiceAxis=us-gaap_ServiceMember
+income,quarter,head,Net Sales:,,,,,,,,RevenuesAbstract
+income,quarter,line,Total net sales,6707,6214,19782,17959,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,head,Costs and Expenses:,,,,,,,,CostsAndExpensesAbstract
+income,quarter,line,Cost of sales,4676,4305,13931,12428,,,,CostOfGoodsAndServicesSold
 balance,quarter,title,Condensed Consolidated Balance Sheet - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/101829/000010182926000031/R4.htm,,,,,,,
 balance,quarter,dates,,"at Sep. 30, 2026","at Dec. 31, 2025",,,,,,
-balance,quarter,head,Current Assets,,,,,,,,
-balance,quarter,line,Cash and cash equivalents,9173,7435,,,,,,
-balance,quarter,line,"Accounts receivable, net",14681,14701,,,,,,
-balance,quarter,line,"Contract assets, net",18701,17092,,,,,,
-balance,quarter,line,"Inventory, net",14953,13364,,,,,,
-balance,quarter,line,"Other assets, current",8561,7740,,,,,,
-balance,quarter,total,Total current assets,66069,60332,,,,,,
-balance,quarter,line,Customer financing assets,1880,2132,,,,,,
-balance,quarter,line,Fixed assets,36725,35335,,,,,,
-balance,quarter,line,Accumulated depreciation,-19490,-18467,,,,,,
-balance,quarter,total,"Fixed assets, net",17235,16868,,,,,,
-balance,quarter,line,Operating lease right-of-use assets,1770,1887,,,,,,
-balance,quarter,line,Goodwill,52969,53343,,,,,,
-balance,quarter,line,"Intangible assets, net",30652,31845,,,,,,
-balance,quarter,line,Other assets,6021,4672,,,,,,
-balance,quarter,total,Total assets,176596,171079,,,,,,
-balance,quarter,head,Current Liabilities,,,,,,,,
-balance,quarter,line,Short-term borrowings,210,204,,,,,,
-balance,quarter,line,Accounts payable,17803,15895,,,,,,
-balance,quarter,line,Accrued employee compensation,3155,3308,,,,,,
-balance,quarter,line,Other accrued liabilities,14801,14350,,,,,,
-balance,quarter,line,Contract liabilities,21550,21615,,,,,,
-balance,quarter,line,Long-term debt currently due,5679,3412,,,,,,
-balance,quarter,total,Total current liabilities,63198,58784,,,,,,
-balance,quarter,line,Long-term debt,31490,34288,,,,,,
-balance,quarter,line,"Operating lease liabilities, non-current",1495,1602,,,,,,
-balance,quarter,line,Future pension and postretirement benefit obligations,1913,2067,,,,,,
-balance,quarter,line,Other long-term liabilities,7508,7200,,,,,,
-balance,quarter,total,Total liabilities,105604,103941,,,,,,
-balance,quarter,head,Commitments and contingencies (Note 16),,,,,,,,
-balance,quarter,line,Redeemable noncontrolling interest,28,36,,,,,,
-balance,quarter,head,Shareowners’ Equity:,,,,,,,,
-balance,quarter,line,Common stock,38673,38126,,,,,,
-balance,quarter,line,Treasury stock,-26712,-26881,,,,,,
-balance,quarter,line,Retained earnings,60597,56718,,,,,,
-balance,quarter,line,Accumulated other comprehensive loss,-3308,-2718,,,,,,
-balance,quarter,total,Total shareowners’ equity,69250,65245,,,,,,
-balance,quarter,line,Noncontrolling interest,1714,1857,,,,,,
-balance,quarter,total,Total equity,70964,67102,,,,,,
-balance,quarter,total,"Total liabilities, redeemable noncontrolling interest, and equity",176596,171079,,,,,,
+balance,quarter,head,Current Assets,,,,,,,,AssetsCurrentAbstract
+balance,quarter,line,Cash and cash equivalents,9173,7435,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,quarter,line,"Accounts receivable, net",14681,14701,,,,,,ReceivablesNetCurrent
+balance,quarter,line,"Contract assets, net",18701,17092,,,,,,ContractWithCustomerAssetNetCurrent
+balance,quarter,line,"Inventory, net",14953,13364,,,,,,InventoryNet
+balance,quarter,line,"Other assets, current",8561,7740,,,,,,OtherAssetsCurrent
+balance,quarter,total,Total current assets,66069,60332,,,,,,AssetsCurrent
+balance,quarter,line,Customer financing assets,1880,2132,,,,,,NotesAndLoansReceivableNetNoncurrent
+balance,quarter,line,Fixed assets,36725,35335,,,,,,PropertyPlantAndEquipmentGross
+balance,quarter,line,Accumulated depreciation,-19490,-18467,,,,,,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment
+balance,quarter,total,"Fixed assets, net",17235,16868,,,,,,PropertyPlantAndEquipmentNet
+balance,quarter,line,Operating lease right-of-use assets,1770,1887,,,,,,OperatingLeaseRightOfUseAsset
+balance,quarter,line,Goodwill,52969,53343,,,,,,Goodwill
+balance,quarter,line,"Intangible assets, net",30652,31845,,,,,,IntangibleAssetsNetExcludingGoodwill
+balance,quarter,line,Other assets,6021,4672,,,,,,OtherAssetsNoncurrent
+balance,quarter,total,Total assets,176596,171079,,,,,,Assets
+balance,quarter,head,Current Liabilities,,,,,,,,LiabilitiesCurrentAbstract
+balance,quarter,line,Short-term borrowings,210,204,,,,,,ShortTermBorrowings
+balance,quarter,line,Accounts payable,17803,15895,,,,,,AccountsPayableCurrent
+balance,quarter,line,Accrued employee compensation,3155,3308,,,,,,EmployeeRelatedLiabilitiesCurrent
+balance,quarter,line,Other accrued liabilities,14801,14350,,,,,,OtherAccruedLiabilitiesCurrent
+balance,quarter,line,Contract liabilities,21550,21615,,,,,,ContractWithCustomerLiabilityCurrent
+balance,quarter,line,Long-term debt currently due,5679,3412,,,,,,LongTermDebtAndCapitalLeaseObligationsCurrent
+balance,quarter,total,Total current liabilities,63198,58784,,,,,,LiabilitiesCurrent
+balance,quarter,line,Long-term debt,31490,34288,,,,,,LongTermDebtAndCapitalLeaseObligations
+balance,quarter,line,"Operating lease liabilities, non-current",1495,1602,,,,,,OperatingLeaseLiabilityNoncurrent
+balance,quarter,line,Future pension and postretirement benefit obligations,1913,2067,,,,,,PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent
+balance,quarter,line,Other long-term liabilities,7508,7200,,,,,,OtherLiabilitiesNoncurrent
+balance,quarter,total,Total liabilities,105604,103941,,,,,,Liabilities
+balance,quarter,head,Commitments and contingencies (Note 16),,,,,,,,CommitmentsAndContingencies
+balance,quarter,line,Redeemable noncontrolling interest,28,36,,,,,,TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests
+balance,quarter,head,Shareowners’ Equity:,,,,,,,,StockholdersEquityAbstract
+balance,quarter,line,Common stock,38673,38126,,,,,,CommonStocksIncludingAdditionalPaidInCapital
+balance,quarter,line,Treasury stock,-26712,-26881,,,,,,TreasuryStockValue
+balance,quarter,line,Retained earnings,60597,56718,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,line,Accumulated other comprehensive loss,-3308,-2718,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,quarter,total,Total shareowners’ equity,69250,65245,,,,,,StockholdersEquity
+balance,quarter,line,Noncontrolling interest,1714,1857,,,,,,MinorityInterest
+balance,quarter,total,Total equity,70964,67102,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,quarter,total,"Total liabilities, redeemable noncontrolling interest, and equity",176596,171079,,,,,,LiabilitiesAndStockholdersEquity
 cash,quarter,title,Condensed Consolidated Statement of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/101829/000010182926000031/R5.htm,,,,,,,
 cash,quarter,dates,,"9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,,,
-cash,quarter,head,Operating Activities:,,,,,,,,
-cash,quarter,line,Net income,7114,5356,,,,,,
-cash,quarter,head,Adjustments to reconcile net income to net cash flows provided by operating activities:,,,,,,,,
-cash,quarter,line,Depreciation and amortization,3218,3219,,,,,,
-cash,quarter,line,Deferred income tax provision,60,598,,,,,,
-cash,quarter,line,Stock compensation cost,455,337,,,,,,
-cash,quarter,line,Net periodic pension and other postretirement income,-920,-956,,,,,,
-cash,quarter,line,Share-based 401(k) matching contributions,474,435,,,,,,
-cash,quarter,head,Change in:,,,,,,,,
-cash,quarter,line,Accounts receivable,377,-1488,,,,,,
-cash,quarter,line,Contract assets,-2184,-2124,,,,,,
-cash,quarter,line,Inventory,-1686,-1015,,,,,,
-cash,quarter,line,Other current assets,-974,-979,,,,,,
-cash,quarter,line,Accounts payable and accrued liabilities,2753,2096,,,,,,
-cash,quarter,line,Contract liabilities,-688,1329,,,,,,
-cash,quarter,line,"Other operating activities, net",271,-406,,,,,,
-cash,quarter,total,Net cash flows provided by operating activities,8270,6402,,,,,,
-cash,quarter,head,Investing Activities:,,,,,,,,
-cash,quarter,line,Capital expenditures,-1964,-1657,,,,,,
-cash,quarter,line,"Dispositions of businesses, net of cash transferred",0,1188,,,,,,
-cash,quarter,line,Increase in other intangible assets,-229,-347,,,,,,
-cash,quarter,line,"Receipts from settlements of derivative contracts, net",8,187,,,,,,
-cash,quarter,line,"Other investing activities, net",-224,-87,,,,,,
-cash,quarter,total,Net cash flows used in investing activities,-2409,-716,,,,,,
-cash,quarter,head,Financing Activities:,,,,,,,,
-cash,quarter,line,Repayment of long-term debt,-526,-2289,,,,,,
-cash,quarter,line,Dividends paid,-2882,-2660,,,,,,
-cash,quarter,line,Repurchase of common stock,0,-50,,,,,,
-cash,quarter,line,"Other financing activities, net",-677,-333,,,,,,
-cash,quarter,total,Net cash flows used in financing activities,-4085,-5332,,,,,,
-cash,quarter,line,Effect of foreign exchange rate changes on cash and cash equivalents,-16,44,,,,,,
-cash,quarter,total,"Net increase in cash, cash equivalents, and restricted cash",1760,398,,,,,,
-cash,quarter,line,"Cash, cash equivalents, and restricted cash, beginning of period",7470,5606,,,,,,
-cash,quarter,line,"Cash, cash equivalents, and restricted cash, end of period",9230,6004,,,,,,
-cash,quarter,line,"Less: Restricted cash, included in Other assets, current and Other assets",57,38,,,,,,
-cash,quarter,line,"Cash and cash equivalents, end of period",9173,5966,,,,,,
+cash,quarter,head,Operating Activities:,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Net income,7114,5356,,,,,,ProfitLoss
+cash,quarter,head,Adjustments to reconcile net income to net cash flows provided by operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Depreciation and amortization,3218,3219,,,,,,DepreciationAmortizationAndAccretionNet
+cash,quarter,line,Deferred income tax provision,60,598,,,,,,DeferredIncomeTaxExpenseBenefit
+cash,quarter,line,Stock compensation cost,455,337,,,,,,ShareBasedCompensation
+cash,quarter,line,Net periodic pension and other postretirement income,-920,-956,,,,,,PensionAndOtherPostretirementBenefitsExpenseReversalOfExpenseNoncash
+cash,quarter,line,Share-based 401(k) matching contributions,474,435,,,,,,rtx_DefinedContributionPlanCostNoncash
+cash,quarter,head,Change in:,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,quarter,line,Accounts receivable,377,-1488,,,,,,IncreaseDecreaseInReceivables
+cash,quarter,line,Contract assets,-2184,-2124,,,,,,IncreaseDecreaseInContractWithCustomerAsset
+cash,quarter,line,Inventory,-1686,-1015,,,,,,IncreaseDecreaseInInventories
+cash,quarter,line,Other current assets,-974,-979,,,,,,IncreaseDecreaseInOtherOperatingAssets
+cash,quarter,line,Accounts payable and accrued liabilities,2753,2096,,,,,,IncreaseDecreaseInAccountsPayableAndAccruedLiabilities
+cash,quarter,line,Contract liabilities,-688,1329,,,,,,IncreaseDecreaseInContractWithCustomerLiability
+cash,quarter,line,"Other operating activities, net",271,-406,,,,,,OtherOperatingActivitiesCashFlowStatement
+cash,quarter,total,Net cash flows provided by operating activities,8270,6402,,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,Investing Activities:,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,quarter,line,Capital expenditures,-1964,-1657,,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,quarter,line,"Dispositions of businesses, net of cash transferred",0,1188,,,,,,ProceedsFromDivestitureOfBusinessesAndInterestsInAffiliates
+cash,quarter,line,Increase in other intangible assets,-229,-347,,,,,,PaymentsToAcquireIntangibleAssets
+cash,quarter,line,"Receipts from settlements of derivative contracts, net",8,187,,,,,,PaymentsForProceedsFromDerivativeInstrumentInvestingActivities
+cash,quarter,line,"Other investing activities, net",-224,-87,,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,quarter,total,Net cash flows used in investing activities,-2409,-716,,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,Financing Activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,Repayment of long-term debt,-526,-2289,,,,,,RepaymentsOfLongTermDebt
+cash,quarter,line,Dividends paid,-2882,-2660,,,,,,PaymentsOfDividendsCommonStock
+cash,quarter,line,Repurchase of common stock,0,-50,,,,,,PaymentsForRepurchaseOfCommonStock
+cash,quarter,line,"Other financing activities, net",-677,-333,,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,quarter,total,Net cash flows used in financing activities,-4085,-5332,,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,line,Effect of foreign exchange rate changes on cash and cash equivalents,-16,44,,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,total,"Net increase in cash, cash equivalents, and restricted cash",1760,398,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,"Cash, cash equivalents, and restricted cash, beginning of period",7470,5606,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,"Cash, cash equivalents, and restricted cash, end of period",9230,6004,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,"Less: Restricted cash, included in Other assets, current and Other assets",57,38,,,,,,RestrictedCash
+cash,quarter,line,"Cash and cash equivalents, end of period",9173,5966,,,,,,CashAndCashEquivalentsAtCarryingValue

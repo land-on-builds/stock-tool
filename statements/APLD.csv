@@ -1,361 +1,361 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2026-05-31,https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm,filed 2026-07-29,,,,,,
 income,year,title,Consolidated Statements of Operations - USD ($) $ in Thousands,https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/R5.htm,,,,,,,
 income,year,dates,,"12 months to May 31, 2026","12 months to May 31, 2025","12 months to May 31, 2024",,,,,
-income,year,head,Revenue:,,,,,,,,
-income,year,line,Data center rental and other revenue,114702,0,0,,,,,
-income,year,total,Total revenue,611311,228569,165575,,,,,
-income,year,head,Costs and expenses:,,,,,,,,
-income,year,line,Services cost of revenue,396858,216759,148340,,,,,
-income,year,line,Data center rental and other cost of revenue,56771,0,0,,,,,
-income,year,line,"Selling, general and administrative",332096,107877,97776,,,,,
-income,year,line,Loss (gain) on classification as held for sale,-59650,24616,-15417,,,,,
-income,year,line,Loss on abandonment of assets,2398,724,0,,,,,
-income,year,line,Loss from legal settlement,0,0,2380,,,,,
-income,year,total,Total costs and expenses,847773,300744,263913,,,,,
-income,year,total,Segment profit,-236462,-72175,-98338,,,,,
-income,year,line,"Interest expense, net",29516,32139,27517,,,,,
-income,year,line,Gain on change in fair value of derivatives,-75818,0,0,,,,,
-income,year,line,Gain on change in fair value of investments,-10840,0,0,,,,,
-income,year,line,Loss on conversion of debt,0,33612,0,,,,,
-income,year,line,Loss on change in fair value of debt,0,85439,7401,,,,,
-income,year,line,Loss on change in fair value of related party debt,0,0,8116,,,,,
-income,year,line,Loss on change in fair value of warrants,2212,6421,0,,,,,
-income,year,total,Net loss from continuing operations before income tax expenses,-181532,-230963,-149575,,,,,
-income,year,line,Income tax expense,-1787,-102,-96,,,,,
-income,year,total,Net loss from continuing operations,-183319,-231065,-149671,,,,,
-income,year,line,Net loss from discontinued operations,-1020,0,0,,,,,
-income,year,total,Net loss,-184339,-231065,-149671,,,,,
-income,year,line,Net loss attributable to noncontrolling interest and redeemable noncontrolling interest,-59665,0,-397,,,,,
-income,year,line,Preferred dividends,-6259,-2615,0,,,,,
-income,year,total,Net loss attributable to common stockholders,-250263,-233680,-149274,,,,,
-income,year,head,Net loss attributable to common stockholders,,,,,,,,
-income,year,line,Continuing operations,-249243,-233680,-149274,,,,,
-income,year,line,Discontinued operations,-1020,0,0,,,,,
-income,year,total,Net loss attributable to common stockholders,-250263,-233680,-149274,,,,,
-income,year,head,Basic and diluted net loss per share attributable to common stockholders,,,,,,,,
-income,year,line,"Continuing operations, basic (in dollars per share)",-0.91,-1.16,-1.31,,,,,
-income,year,line,"Continuing operations, diluted (in dollars per share)",-0.91,-1.16,-1.31,,,,,
-income,year,line,"Discontinued operations, basic (in dollars per share)",0,0,0,,,,,
-income,year,line,"Discontinued operations, diluted (in dollars per share)",0,0,0,,,,,
-income,year,total,Basic net loss per share attributable to common stockholders (in dollars per share),-0.91,-1.16,-1.31,,,,,
-income,year,total,Diluted net loss per share attributable to common stockholders (in dollars per share),-0.91,-1.16,-1.31,,,,,
-income,year,line,Basic weighted average number of shares outstanding (in shares),275194755,201194451,114061414,,,,,
-income,year,line,Diluted weighted average number of shares outstanding (in shares),275194755,201194451,114061414,,,,,
-income,year,head,Nonrelated Party,,,,,,,,
-income,year,head,Revenue:,,,,,,,,
-income,year,line,Services revenue,496609,226643,150814,,,,,
-income,year,head,Costs and expenses:,,,,,,,,
-income,year,line,Loss on extinguishment of debt,0,1177,0,,,,,
-income,year,line,Loss on change in fair value of warrants,2212,6421,0,,,,,
-income,year,head,Related Party,,,,,,,,
-income,year,head,Revenue:,,,,,,,,
-income,year,line,Services revenue,0,1926,14761,,,,,
-income,year,head,Costs and expenses:,,,,,,,,
-income,year,line,"Selling, general and administrative",300,300,600,,,,,
-income,year,line,"Interest expense, net",,,5700,,,,,
-income,year,line,Loss on extinguishment of debt,0,0,2507,,,,,
-income,year,line,Loss on change in fair value of warrants,0,0,5696,,,,,
+income,year,head,Revenue:,,,,,,,,RevenuesAbstract
+income,year,line,Data center rental and other revenue,114702,0,0,,,,,OperatingLeaseLeaseIncome
+income,year,total,Total revenue,611311,228569,165575,,,,,Revenues
+income,year,head,Costs and expenses:,,,,,,,,CostsAndExpensesAbstract
+income,year,line,Services cost of revenue,396858,216759,148340,,,,,CostOfRevenue
+income,year,line,Data center rental and other cost of revenue,56771,0,0,,,,,apld_DepreciationLessorAssetUnderOperatingLeaseAndOtherCostOfRevenue
+income,year,line,"Selling, general and administrative",332096,107877,97776,,,,,SellingGeneralAndAdministrativeExpense
+income,year,line,Loss (gain) on classification as held for sale,-59650,24616,-15417,,,,,DisposalGroupNotDiscontinuedOperationGainLossOnDisposal
+income,year,line,Loss on abandonment of assets,2398,724,0,,,,,GainLossOnDispositionOfAssets1
+income,year,line,Loss from legal settlement,0,0,2380,,,,,GainLossRelatedToLitigationSettlement
+income,year,total,Total costs and expenses,847773,300744,263913,,,,,CostsAndExpenses
+income,year,total,Segment profit,-236462,-72175,-98338,,,,,OperatingIncomeLoss
+income,year,line,"Interest expense, net",29516,32139,27517,,,,,InterestExpenseNonoperating
+income,year,line,Gain on change in fair value of derivatives,-75818,0,0,,,,,GainLossOnDerivativeInstrumentsNetPretax
+income,year,line,Gain on change in fair value of investments,-10840,0,0,,,,,GainLossOnInvestments
+income,year,line,Loss on conversion of debt,0,33612,0,,,,,apld_GainLossOnConversionOfDebt
+income,year,line,Loss on change in fair value of debt,0,85439,7401,,,,,apld_DebtFairValueAdjustment
+income,year,line,Loss on change in fair value of related party debt,0,0,8116,,,,,apld_RelatedPartyDebtFairValueAdjustment
+income,year,line,Loss on change in fair value of warrants,2212,6421,0,,,,,FairValueAdjustmentOfWarrants
+income,year,total,Net loss from continuing operations before income tax expenses,-181532,-230963,-149575,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,Income tax expense,-1787,-102,-96,,,,,IncomeTaxExpenseBenefit
+income,year,total,Net loss from continuing operations,-183319,-231065,-149671,,,,,IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest
+income,year,line,Net loss from discontinued operations,-1020,0,0,,,,,IncomeLossFromDiscontinuedOperationsNetOfTax
+income,year,total,Net loss,-184339,-231065,-149671,,,,,ProfitLoss
+income,year,line,Net loss attributable to noncontrolling interest and redeemable noncontrolling interest,-59665,0,-397,,,,,TemporaryEquityDividendsAdjustment
+income,year,line,Preferred dividends,-6259,-2615,0,,,,,PreferredStockDividendsIncomeStatementImpact
+income,year,total,Net loss attributable to common stockholders,-250263,-233680,-149274,,,,,NetIncomeLossAvailableToCommonStockholdersBasic
+income,year,head,Net loss attributable to common stockholders,,,,,,,,NetIncomeLossAbstract
+income,year,line,Continuing operations,-249243,-233680,-149274,,,,,IncomeLossFromContinuingOperations
+income,year,line,Discontinued operations,-1020,0,0,,,,,IncomeLossFromDiscontinuedOperationsNetOfTaxAttributableToReportingEntity
+income,year,total,Net loss attributable to common stockholders,-250263,-233680,-149274,,,,,NetIncomeLossAvailableToCommonStockholdersBasic
+income,year,head,Basic and diluted net loss per share attributable to common stockholders,,,,,,,,apld_EarningsPerShareBasicAndDilutedAbstract
+income,year,line,"Continuing operations, basic (in dollars per share)",-0.91,-1.16,-1.31,,,,,IncomeLossFromContinuingOperationsPerBasicShare
+income,year,line,"Continuing operations, diluted (in dollars per share)",-0.91,-1.16,-1.31,,,,,IncomeLossFromContinuingOperationsPerDilutedShare
+income,year,line,"Discontinued operations, basic (in dollars per share)",0,0,0,,,,,IncomeLossFromDiscontinuedOperationsNetOfTaxPerBasicShare
+income,year,line,"Discontinued operations, diluted (in dollars per share)",0,0,0,,,,,IncomeLossFromDiscontinuedOperationsNetOfTaxPerDilutedShare
+income,year,total,Basic net loss per share attributable to common stockholders (in dollars per share),-0.91,-1.16,-1.31,,,,,EarningsPerShareBasic
+income,year,total,Diluted net loss per share attributable to common stockholders (in dollars per share),-0.91,-1.16,-1.31,,,,,EarningsPerShareDiluted
+income,year,line,Basic weighted average number of shares outstanding (in shares),275194755,201194451,114061414,,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,year,line,Diluted weighted average number of shares outstanding (in shares),275194755,201194451,114061414,,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,year,head,Nonrelated Party,,,,,,,,RelatedPartyTransactionsByRelatedPartyAxis=us-gaap_NonrelatedPartyMember
+income,year,head,Revenue:,,,,,,,,RevenuesAbstract
+income,year,line,Services revenue,496609,226643,150814,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,Costs and expenses:,,,,,,,,CostsAndExpensesAbstract
+income,year,line,Loss on extinguishment of debt,0,1177,0,,,,,GainsLossesOnExtinguishmentOfDebt
+income,year,line,Loss on change in fair value of warrants,2212,6421,0,,,,,FairValueAdjustmentOfWarrants
+income,year,head,Related Party,,,,,,,,RelatedPartyTransactionsByRelatedPartyAxis=us-gaap_RelatedPartyMember
+income,year,head,Revenue:,,,,,,,,RevenuesAbstract
+income,year,line,Services revenue,0,1926,14761,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,Costs and expenses:,,,,,,,,CostsAndExpensesAbstract
+income,year,line,"Selling, general and administrative",300,300,600,,,,,SellingGeneralAndAdministrativeExpense
+income,year,line,"Interest expense, net",,,5700,,,,,InterestExpenseNonoperating
+income,year,line,Loss on extinguishment of debt,0,0,2507,,,,,GainsLossesOnExtinguishmentOfDebt
+income,year,line,Loss on change in fair value of warrants,0,0,5696,,,,,FairValueAdjustmentOfWarrants
 balance,year,title,Consolidated Balance Sheets - USD ($) $ in Thousands,https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/R3.htm,,,,,,,
 balance,year,dates,,"at May 31, 2026","at May 31, 2025",,,,,,
-balance,year,head,Current assets:,,,,,,,,
-balance,year,line,Cash and cash equivalents,1591988,43950,,,,,,
-balance,year,line,Restricted cash,2381027,72368,,,,,,
-balance,year,line,Accounts receivable,56309,6830,,,,,,
-balance,year,line,Prepaid expenses and other current assets,613692,9652,,,,,,
-balance,year,line,Current assets held for sale,19841,0,,,,,,
-balance,year,total,Total current assets,4662857,132800,,,,,,
-balance,year,line,"Property and equipment, net",4236300,1252287,,,,,,
-balance,year,line,"Operating lease right of use assets, net",76922,92335,,,,,,
-balance,year,line,"Finance lease right of use assets, net",122523,213315,,,,,,
-balance,year,line,Other assets,830710,179353,,,,,,
-balance,year,total,TOTAL ASSETS,9929312,1870090,,,,,,
-balance,year,head,Current liabilities:,,,,,,,,
-balance,year,line,Accounts payable,395474,251491,,,,,,
-balance,year,line,Accrued liabilities,548493,30121,,,,,,
-balance,year,line,Current portion of operating lease liability,18484,16785,,,,,,
-balance,year,line,Current portion of finance lease liability,47585,147040,,,,,,
-balance,year,line,Current portion of debt,16422,10331,,,,,,
-balance,year,line,Customer deposits,16752,16125,,,,,,
-balance,year,line,Deferred revenue,4666,3594,,,,,,
-balance,year,line,Current liabilities held for sale,7426,0,,,,,,
-balance,year,line,Due to customer,10065,4807,,,,,,
-balance,year,line,Other current liabilities,97489,19431,,,,,,
-balance,year,total,Total current liabilities,1162856,499725,,,,,,
-balance,year,line,Long-term portion of operating lease liability,47178,58800,,,,,,
-balance,year,line,Long-term portion of finance lease liability,10731,15,,,,,,
-balance,year,line,Long-term debt,4959516,677825,,,,,,
-balance,year,line,Other long-term liabilities,5454,0,,,,,,
-balance,year,total,Total liabilities,6185735,1236365,,,,,,
-balance,year,head,Commitments and contingencies (Note 18),,,,,,,,
-balance,year,line,Redeemable noncontrolling interest,1956303,0,,,,,,
-balance,year,head,Stockholders' equity:,,,,,,,,
-balance,year,line,"Common stock, $0.001 par value, 600,000,000 shares authorized, 295,048,903 shares issued and 287,883,603 shares outstanding at May 31, 2026, and 234,200,868 shares issued and 224,909,669 shares outstanding at May 31, 2025",296,230,,,,,,
-balance,year,line,"Treasury stock, 7,165,300 shares at May 31, 2026 and 9,291,199 shares at May 31, 2025, at cost",-52737,-31400,,,,,,
-balance,year,line,Additional paid in capital,2432250,1009913,,,,,,
-balance,year,line,Accumulated deficit,-662333,-481055,,,,,,
-balance,year,total,Total stockholders’ equity attributable to Applied Digital Corporation,1717476,497688,,,,,,
-balance,year,line,Noncontrolling interest,7032,0,,,,,,
-balance,year,total,Total stockholders' equity including noncontrolling interest,1724508,497688,,,,,,
-balance,year,total,"TOTAL LIABILITIES, TEMPORARY EQUITY AND STOCKHOLDERS' EQUITY",9929312,1870090,,,,,,
-balance,year,head,Series E Redeemable Preferred Stock,,,,,,,,
-balance,year,head,Current liabilities:,,,,,,,,
-balance,year,line,Preferred stock,6306,6932,,,,,,
-balance,year,head,Series E-1 Redeemable Preferred Stock,,,,,,,,
-balance,year,head,Current liabilities:,,,,,,,,
-balance,year,line,Preferred stock,56460,57011,,,,,,
-balance,year,head,Series G preferred stock,,,,,,,,
-balance,year,head,Current liabilities:,,,,,,,,
-balance,year,line,Preferred stock,0,72094,,,,,,
+balance,year,head,Current assets:,,,,,,,,AssetsCurrentAbstract
+balance,year,line,Cash and cash equivalents,1591988,43950,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,year,line,Restricted cash,2381027,72368,,,,,,RestrictedCashCurrent
+balance,year,line,Accounts receivable,56309,6830,,,,,,AccountsReceivableNetCurrent
+balance,year,line,Prepaid expenses and other current assets,613692,9652,,,,,,PrepaidExpenseAndOtherAssetsCurrent
+balance,year,line,Current assets held for sale,19841,0,,,,,,AssetsOfDisposalGroupIncludingDiscontinuedOperationCurrent
+balance,year,total,Total current assets,4662857,132800,,,,,,AssetsCurrent
+balance,year,line,"Property and equipment, net",4236300,1252287,,,,,,PropertyPlantAndEquipmentNet
+balance,year,line,"Operating lease right of use assets, net",76922,92335,,,,,,OperatingLeaseRightOfUseAsset
+balance,year,line,"Finance lease right of use assets, net",122523,213315,,,,,,FinanceLeaseRightOfUseAsset
+balance,year,line,Other assets,830710,179353,,,,,,OtherAssets
+balance,year,total,TOTAL ASSETS,9929312,1870090,,,,,,Assets
+balance,year,head,Current liabilities:,,,,,,,,LiabilitiesCurrentAbstract
+balance,year,line,Accounts payable,395474,251491,,,,,,AccountsPayableCurrent
+balance,year,line,Accrued liabilities,548493,30121,,,,,,AccruedLiabilitiesCurrent
+balance,year,line,Current portion of operating lease liability,18484,16785,,,,,,OperatingLeaseLiabilityCurrent
+balance,year,line,Current portion of finance lease liability,47585,147040,,,,,,FinanceLeaseLiabilityCurrent
+balance,year,line,Current portion of debt,16422,10331,,,,,,NotesPayableCurrent
+balance,year,line,Customer deposits,16752,16125,,,,,,apld_CustomerDepositsCurrent1
+balance,year,line,Deferred revenue,4666,3594,,,,,,ContractWithCustomerLiabilityCurrent
+balance,year,line,Current liabilities held for sale,7426,0,,,,,,LiabilitiesOfDisposalGroupIncludingDiscontinuedOperationCurrent
+balance,year,line,Due to customer,10065,4807,,,,,,apld_ContractWithCustomerPayableCurrent
+balance,year,line,Other current liabilities,97489,19431,,,,,,OtherLiabilitiesCurrent
+balance,year,total,Total current liabilities,1162856,499725,,,,,,LiabilitiesCurrent
+balance,year,line,Long-term portion of operating lease liability,47178,58800,,,,,,OperatingLeaseLiabilityNoncurrent
+balance,year,line,Long-term portion of finance lease liability,10731,15,,,,,,FinanceLeaseLiabilityNoncurrent
+balance,year,line,Long-term debt,4959516,677825,,,,,,LongTermNotesPayable
+balance,year,line,Other long-term liabilities,5454,0,,,,,,OtherLiabilitiesNoncurrent
+balance,year,total,Total liabilities,6185735,1236365,,,,,,Liabilities
+balance,year,head,Commitments and contingencies (Note 18),,,,,,,,CommitmentsAndContingencies
+balance,year,line,Redeemable noncontrolling interest,1956303,0,,,,,,RedeemableNoncontrollingInterestEquityCarryingAmount
+balance,year,head,Stockholders' equity:,,,,,,,,StockholdersEquityAbstract
+balance,year,line,"Common stock, $0.001 par value, 600,000,000 shares authorized, 295,048,903 shares issued and 287,883,603 shares outstanding at May 31, 2026, and 234,200,868 shares issued and 224,909,669 shares outstanding at May 31, 2025",296,230,,,,,,CommonStockValue
+balance,year,line,"Treasury stock, 7,165,300 shares at May 31, 2026 and 9,291,199 shares at May 31, 2025, at cost",-52737,-31400,,,,,,TreasuryStockCommonValue
+balance,year,line,Additional paid in capital,2432250,1009913,,,,,,AdditionalPaidInCapital
+balance,year,line,Accumulated deficit,-662333,-481055,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,total,Total stockholders’ equity attributable to Applied Digital Corporation,1717476,497688,,,,,,StockholdersEquity
+balance,year,line,Noncontrolling interest,7032,0,,,,,,MinorityInterest
+balance,year,total,Total stockholders' equity including noncontrolling interest,1724508,497688,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,year,total,"TOTAL LIABILITIES, TEMPORARY EQUITY AND STOCKHOLDERS' EQUITY",9929312,1870090,,,,,,LiabilitiesAndStockholdersEquity
+balance,year,head,Series E Redeemable Preferred Stock,,,,,,,,StatementClassOfStockAxis=us-gaap_SeriesEPreferredStockMember
+balance,year,head,Current liabilities:,,,,,,,,LiabilitiesCurrentAbstract
+balance,year,line,Preferred stock,6306,6932,,,,,,TemporaryEquityCarryingAmountAttributableToParent
+balance,year,head,Series E-1 Redeemable Preferred Stock,,,,,,,,StatementClassOfStockAxis=apld_SeriesE1PreferredStockMember
+balance,year,head,Current liabilities:,,,,,,,,LiabilitiesCurrentAbstract
+balance,year,line,Preferred stock,56460,57011,,,,,,TemporaryEquityCarryingAmountAttributableToParent
+balance,year,head,Series G preferred stock,,,,,,,,StatementClassOfStockAxis=us-gaap_SeriesGPreferredStockMember
+balance,year,head,Current liabilities:,,,,,,,,LiabilitiesCurrentAbstract
+balance,year,line,Preferred stock,0,72094,,,,,,TemporaryEquityCarryingAmountAttributableToParent
 cash,year,title,Consolidated Statements of Cash Flows - USD ($) $ in Thousands,https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/R8.htm,,,,,,,
 cash,year,dates,,"12 months to May 31, 2026","12 months to May 31, 2025","12 months to May 31, 2024",,,,,
-cash,year,head,CASH FLOW FROM OPERATING ACTIVITIES,,,,,,,,
-cash,year,line,Net loss,-184339,-231065,-149671,,,,,
-cash,year,head,Adjustments to reconcile net loss to net cash provided by (used in) operating activities:,,,,,,,,
-cash,year,line,Depreciation and amortization,67387,97945,79360,,,,,
-cash,year,line,Stock-based compensation,220135,22704,17362,,,,,
-cash,year,line,Lease expense,10106,31661,13944,,,,,
-cash,year,line,Gain on change in fair value of derivatives,-75818,0,0,,,,,
-cash,year,line,Gain on change in fair value of investments,-10840,0,0,,,,,
-cash,year,line,Loss on legal settlement,0,0,2380,,,,,
-cash,year,line,Amortization of debt issuance costs,6323,9563,5214,,,,,
-cash,year,line,Loss (gain) on classification of held for sale,59650,-24616,15417,,,,,
-cash,year,line,Loss on conversion of debt,0,33612,0,,,,,
-cash,year,line,Loss on change in fair value of debt,0,85439,7401,,,,,
-cash,year,line,Loss on change in fair value of related party debt,0,0,13812,,,,,
-cash,year,line,Loss on change in fair value of warrants,2212,6421,0,,,,,
-cash,year,line,Loss on abandonment of assets,2398,1138,0,,,,,
-cash,year,head,Changes in operating assets and liabilities:,,,,,,,,
-cash,year,line,Accounts receivable,-49268,-2934,-3765,,,,,
-cash,year,line,Prepaid expenses and other current assets,-36164,-8309,899,,,,,
-cash,year,line,Other assets,-51483,2979,327,,,,,
-cash,year,line,Accounts payable,-1182,-78256,41840,,,,,
-cash,year,line,Accrued liabilities,106223,-12127,21601,,,,,
-cash,year,line,Due to customer,5258,-8195,13002,,,,,
-cash,year,line,Lease assets and liabilities,17513,-7524,-47479,,,,,
-cash,year,total,CASH FLOW PROVIDED BY (USED IN) OPERATING ACTIVITIES,89685,-115402,13794,,,,,
-cash,year,head,CASH FLOW USED IN INVESTING ACTIVITIES,,,,,,,,
-cash,year,line,Purchases of property and equipment and other assets,-2865765,-681603,-141809,,,,,
-cash,year,line,Proceeds from sale of investments,5000,0,0,,,,,
-cash,year,line,Proceeds from sale of assets,0,25000,19852,,,,,
-cash,year,line,Finance lease prepayments,0,-6178,-50089,,,,,
-cash,year,line,Loans to related parties,-58632,0,0,,,,,
-cash,year,line,Purchases of investments,-17000,-4873,-391,,,,,
-cash,year,total,CASH FLOW USED IN INVESTING ACTIVITIES,-2936397,-667654,-172437,,,,,
-cash,year,head,CASH FLOW PROVIDED BY FINANCING ACTIVITIES,,,,,,,,
-cash,year,line,Repayment of finance leases,-99455,-125073,-59967,,,,,
-cash,year,line,Borrowings of long-term debt,4955327,650083,116554,,,,,
-cash,year,line,Borrowings of related party debt,0,0,28000,,,,,
-cash,year,line,Repayment of long-term debt,-521512,-293045,-21714,,,,,
-cash,year,line,Repayment of related party debt,0,0,-45500,,,,,
-cash,year,line,Tax payments for restricted stock upon vesting,-36282,-4116,-861,,,,,
-cash,year,line,Proceeds from issuance of common stock,196366,191590,130849,,,,,
-cash,year,line,Common stock issuance costs,-5950,-10305,-284,,,,,
-cash,year,line,Proceeds from issuance of preferred stock,814998,198205,0,,,,,
-cash,year,line,Preferred stock issuance costs,-11897,-13812,0,,,,,
-cash,year,line,Redemption of preferred stock,-1187,-2615,0,,,,,
-cash,year,line,Dividends issued on preferred stock,-6259,0,0,,,,,
-cash,year,line,"Issuance of warrants, at fair value",-8250,0,0,,,,,
-cash,year,line,Exercise of warrants,6265,0,0,,,,,
-cash,year,line,Issuance of warrants by subsidiary,4451,0,0,,,,,
-cash,year,line,Proceeds from issuance of SAFE agreement included in long-term debt,0,12000,0,,,,,
-cash,year,line,Repurchase of shares,0,-31342,0,,,,,
-cash,year,line,Proceeds from convertible notes,0,450000,0,,,,,
-cash,year,line,Purchase of capped call options,0,-51750,0,,,,,
-cash,year,line,Purchase of prepaid forward contract,0,-52736,0,,,,,
-cash,year,line,Redeemable noncontrolling interest contributions,1825000,0,0,,,,,
-cash,year,line,Redeemable noncontrolling interest issuance costs,-62904,0,0,,,,,
-cash,year,total,CASH FLOW PROVIDED BY FINANCING ACTIVITIES,6876826,874686,146757,,,,,
-cash,year,total,"NET INCREASE (DECREASE) IN CASH, CASH EQUIVALENTS, AND RESTRICTED CASH",4030114,91630,-11886,,,,,
-cash,year,line,"CASH, CASH EQUIVALENTS, AND RESTRICTED CASH, BEGINNING OF PERIOD, INCLUDING CASH FROM DISCONTINUED OPERATIONS",123318,31688,43574,,,,,
-cash,year,line,"CASH, CASH EQUIVALENTS, AND RESTRICTED CASH, END OF PERIOD, INCLUDING CASH FROM DISCONTINUED OPERATIONS",4153432,123318,31688,,,,,
-cash,year,line,"Less: CASH, CASH EQUIVALENTS, AND RESTRICTED CASH FROM DISCONTINUED OPERATIONS",2,0,0,,,,,
-cash,year,line,"CASH, CASH EQUIVALENTS, AND RESTRICTED CASH FROM CONTINUED OPERATIONS",4153430,123318,31688,,,,,
-cash,year,head,SUPPLEMENTAL DISCLOSURE OF CASH FLOW INFORMATION,,,,,,,,
-cash,year,line,Interest paid,263402,62712,17782,,,,,
-cash,year,line,Income taxes paid,241,105,5,,,,,
-cash,year,head,SUPPLEMENTAL DISCLOSURE OF NON-CASH ACTIVITIES,,,,,,,,
-cash,year,line,Operating right-of-use assets obtained by lease obligation,0,20280,159153,,,,,
-cash,year,line,Finance right-of-use assets obtained by lease obligation,25214,113674,227047,,,,,
-cash,year,line,Property and equipment in accounts payable and accrued liabilities,556446,246472,85019,,,,,
-cash,year,line,Extinguishment of non-controlling interest,0,0,9765,,,,,
-cash,year,line,Conversion of debt to common stock,0,104945,52060,,,,,
-cash,year,line,Conversion of preferred stock to common stock,875185,48350,0,,,,,
-cash,year,line,Consideration for guarantee of an affiliate's obligations,2000,0,0,,,,,
-cash,year,line,Loss on legal settlement,0,0,2380,,,,,
-cash,year,line,"Issuance of warrants, at fair value",104705,136292,5696,,,,,
-cash,year,line,Cashless exercise of warrants,1,5,0,,,,,
-cash,year,line,Non-cash dividends paid in-kind,62726,0,0,,,,,
-cash,year,line,Acquisition of ChronoScale,18110,0,0,,,,,
-cash,year,head,Nonrelated Party,,,,,,,,
-cash,year,head,Adjustments to reconcile net loss to net cash provided by (used in) operating activities:,,,,,,,,
-cash,year,line,Loss on extinguishment of debt,0,1177,0,,,,,
-cash,year,line,Loss on change in fair value of warrants,2212,6421,0,,,,,
-cash,year,head,Changes in operating assets and liabilities:,,,,,,,,
-cash,year,line,Customer deposits,627,2306,-8770,,,,,
-cash,year,line,Deferred revenue,947,-34080,-9494,,,,,
-cash,year,head,CASH FLOW PROVIDED BY FINANCING ACTIVITIES,,,,,,,,
-cash,year,line,Payment of deferred financing costs,-171885,-42398,-320,,,,,
-cash,year,head,Related Party,,,,,,,,
-cash,year,head,Adjustments to reconcile net loss to net cash provided by (used in) operating activities:,,,,,,,,
-cash,year,line,Loss on extinguishment of debt,0,0,2507,,,,,
-cash,year,line,Loss on change in fair value of warrants,0,0,5696,,,,,
-cash,year,head,Changes in operating assets and liabilities:,,,,,,,,
-cash,year,line,Customer deposits,0,-1549,-2261,,,,,
-cash,year,line,Deferred revenue,0,-1692,168,,,,,
+cash,year,head,CASH FLOW FROM OPERATING ACTIVITIES,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Net loss,-184339,-231065,-149671,,,,,ProfitLoss
+cash,year,head,Adjustments to reconcile net loss to net cash provided by (used in) operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Depreciation and amortization,67387,97945,79360,,,,,apld_DepreciationDepletionAndAmortizationExcludingLeaseAmortization
+cash,year,line,Stock-based compensation,220135,22704,17362,,,,,ShareBasedCompensation
+cash,year,line,Lease expense,10106,31661,13944,,,,,OperatingLeaseExpense
+cash,year,line,Gain on change in fair value of derivatives,-75818,0,0,,,,,GainLossOnDerivativeInstrumentsNetPretax
+cash,year,line,Gain on change in fair value of investments,-10840,0,0,,,,,GainLossOnInvestments
+cash,year,line,Loss on legal settlement,0,0,2380,,,,,GainLossRelatedToLitigationSettlement
+cash,year,line,Amortization of debt issuance costs,6323,9563,5214,,,,,AmortizationOfFinancingCosts
+cash,year,line,Loss (gain) on classification of held for sale,59650,-24616,15417,,,,,DiscontinuedOperationGainLossFromDisposalOfDiscontinuedOperationBeforeIncomeTax
+cash,year,line,Loss on conversion of debt,0,33612,0,,,,,apld_GainLossOnConversionOfDebt
+cash,year,line,Loss on change in fair value of debt,0,85439,7401,,,,,apld_DebtFairValueAdjustment
+cash,year,line,Loss on change in fair value of related party debt,0,0,13812,,,,,apld_RelatedPartyDebtAndWarrantsFairValueAdjustment
+cash,year,line,Loss on change in fair value of warrants,2212,6421,0,,,,,FairValueAdjustmentOfWarrants
+cash,year,line,Loss on abandonment of assets,2398,1138,0,,,,,AssetsDisposedOfByMethodOtherThanSaleInPeriodOfDispositionGainLossOnDisposition1
+cash,year,head,Changes in operating assets and liabilities:,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,Accounts receivable,-49268,-2934,-3765,,,,,IncreaseDecreaseInAccountsReceivable
+cash,year,line,Prepaid expenses and other current assets,-36164,-8309,899,,,,,IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets
+cash,year,line,Other assets,-51483,2979,327,,,,,IncreaseDecreaseInOtherOperatingAssets
+cash,year,line,Accounts payable,-1182,-78256,41840,,,,,IncreaseDecreaseInAccountsPayable
+cash,year,line,Accrued liabilities,106223,-12127,21601,,,,,IncreaseDecreaseInAccruedLiabilities
+cash,year,line,Due to customer,5258,-8195,13002,,,,,apld_IncreaseDecreaseInContractWithCustomerPayable
+cash,year,line,Lease assets and liabilities,17513,-7524,-47479,,,,,apld_IncreaseDecreaseInLeaseAssetsAndLiabilitiesNet
+cash,year,total,CASH FLOW PROVIDED BY (USED IN) OPERATING ACTIVITIES,89685,-115402,13794,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,CASH FLOW USED IN INVESTING ACTIVITIES,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,year,line,Purchases of property and equipment and other assets,-2865765,-681603,-141809,,,,,PaymentsToAcquireProductiveAssets
+cash,year,line,Proceeds from sale of investments,5000,0,0,,,,,ProceedsFromSaleMaturityAndCollectionsOfInvestments
+cash,year,line,Proceeds from sale of assets,0,25000,19852,,,,,ProceedsFromSaleOfProductiveAssets
+cash,year,line,Finance lease prepayments,0,-6178,-50089,,,,,apld_PrepaymentsForFinanceLease
+cash,year,line,Loans to related parties,-58632,0,0,,,,,PaymentsToFundLongtermLoansToRelatedParties
+cash,year,line,Purchases of investments,-17000,-4873,-391,,,,,PaymentsToAcquireInvestments
+cash,year,total,CASH FLOW USED IN INVESTING ACTIVITIES,-2936397,-667654,-172437,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,CASH FLOW PROVIDED BY FINANCING ACTIVITIES,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,Repayment of finance leases,-99455,-125073,-59967,,,,,FinanceLeasePrincipalPayments
+cash,year,line,Borrowings of long-term debt,4955327,650083,116554,,,,,ProceedsFromIssuanceOfMediumTermNotes
+cash,year,line,Borrowings of related party debt,0,0,28000,,,,,ProceedsFromRelatedPartyDebt
+cash,year,line,Repayment of long-term debt,-521512,-293045,-21714,,,,,RepaymentsOfMediumTermNotes
+cash,year,line,Repayment of related party debt,0,0,-45500,,,,,RepaymentsOfRelatedPartyDebt
+cash,year,line,Tax payments for restricted stock upon vesting,-36282,-4116,-861,,,,,PaymentsRelatedToTaxWithholdingForShareBasedCompensation
+cash,year,line,Proceeds from issuance of common stock,196366,191590,130849,,,,,ProceedsFromIssuanceOfCommonStock
+cash,year,line,Common stock issuance costs,-5950,-10305,-284,,,,,PaymentsOfStockIssuanceCosts
+cash,year,line,Proceeds from issuance of preferred stock,814998,198205,0,,,,,ProceedsFromIssuanceOfPreferredStockAndPreferenceStock
+cash,year,line,Preferred stock issuance costs,-11897,-13812,0,,,,,apld_PaymentsOfStockIssuanceCostsPreferredStock
+cash,year,line,Redemption of preferred stock,-1187,-2615,0,,,,,PaymentsForRepurchaseOfPreferredStockAndPreferenceStock
+cash,year,line,Dividends issued on preferred stock,-6259,0,0,,,,,PaymentsOfDividendsPreferredStockAndPreferenceStock
+cash,year,line,"Issuance of warrants, at fair value",-8250,0,0,,,,,apld_PaymentsOfWarrantIssuanceCosts
+cash,year,line,Exercise of warrants,6265,0,0,,,,,ProceedsFromWarrantExercises
+cash,year,line,Issuance of warrants by subsidiary,4451,0,0,,,,,ProceedsFromIssuanceOfWarrants
+cash,year,line,Proceeds from issuance of SAFE agreement included in long-term debt,0,12000,0,,,,,apld_ProceedsFromEquityMethodInvestmentFinancingActivities
+cash,year,line,Repurchase of shares,0,-31342,0,,,,,PaymentsForRepurchaseOfCommonStock
+cash,year,line,Proceeds from convertible notes,0,450000,0,,,,,ProceedsFromConvertibleDebt
+cash,year,line,Purchase of capped call options,0,-51750,0,,,,,apld_PaymentsForCappedCall
+cash,year,line,Purchase of prepaid forward contract,0,-52736,0,,,,,PaymentsForDerivativeInstrumentFinancingActivities
+cash,year,line,Redeemable noncontrolling interest contributions,1825000,0,0,,,,,ProceedsFromMinorityShareholders
+cash,year,line,Redeemable noncontrolling interest issuance costs,-62904,0,0,,,,,PaymentsToMinorityShareholders
+cash,year,total,CASH FLOW PROVIDED BY FINANCING ACTIVITIES,6876826,874686,146757,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,total,"NET INCREASE (DECREASE) IN CASH, CASH EQUIVALENTS, AND RESTRICTED CASH",4030114,91630,-11886,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,"CASH, CASH EQUIVALENTS, AND RESTRICTED CASH, BEGINNING OF PERIOD, INCLUDING CASH FROM DISCONTINUED OPERATIONS",123318,31688,43574,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations
+cash,year,line,"CASH, CASH EQUIVALENTS, AND RESTRICTED CASH, END OF PERIOD, INCLUDING CASH FROM DISCONTINUED OPERATIONS",4153432,123318,31688,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations
+cash,year,line,"Less: CASH, CASH EQUIVALENTS, AND RESTRICTED CASH FROM DISCONTINUED OPERATIONS",2,0,0,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsDisposalGroupIncludingDiscontinuedOperations
+cash,year,line,"CASH, CASH EQUIVALENTS, AND RESTRICTED CASH FROM CONTINUED OPERATIONS",4153430,123318,31688,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,head,SUPPLEMENTAL DISCLOSURE OF CASH FLOW INFORMATION,,,,,,,,SupplementalCashFlowElementsAbstract
+cash,year,line,Interest paid,263402,62712,17782,,,,,InterestPaidNet
+cash,year,line,Income taxes paid,241,105,5,,,,,IncomeTaxesPaid
+cash,year,head,SUPPLEMENTAL DISCLOSURE OF NON-CASH ACTIVITIES,,,,,,,,CashFlowNoncashInvestingAndFinancingActivitiesDisclosureAbstract
+cash,year,line,Operating right-of-use assets obtained by lease obligation,0,20280,159153,,,,,RightOfUseAssetObtainedInExchangeForOperatingLeaseLiability
+cash,year,line,Finance right-of-use assets obtained by lease obligation,25214,113674,227047,,,,,RightOfUseAssetObtainedInExchangeForFinanceLeaseLiability
+cash,year,line,Property and equipment in accounts payable and accrued liabilities,556446,246472,85019,,,,,apld_CapitalExpendituresIncurredButNotYetPaidNetOfAdjustments
+cash,year,line,Extinguishment of non-controlling interest,0,0,9765,,,,,apld_ExtinguishmentOfNonControllingInterest
+cash,year,line,Conversion of debt to common stock,0,104945,52060,,,,,DebtConversionConvertedInstrumentAmount1
+cash,year,line,Conversion of preferred stock to common stock,875185,48350,0,,,,,ConversionOfStockAmountConverted1
+cash,year,line,Consideration for guarantee of an affiliate's obligations,2000,0,0,,,,,apld_ConsiderationForGuaranteeOfAnAffiliatesObligations
+cash,year,line,Loss on legal settlement,0,0,2380,,,,,LitigationSettlementLoss
+cash,year,line,"Issuance of warrants, at fair value",104705,136292,5696,,,,,AdjustmentsToAdditionalPaidInCapitalWarrantIssued
+cash,year,line,Cashless exercise of warrants,1,5,0,,,,,apld_CashlessExerciseOfWarrants
+cash,year,line,Non-cash dividends paid in-kind,62726,0,0,,,,,apld_DividendsPaidInKindNetOfAdjustments
+cash,year,line,Acquisition of ChronoScale,18110,0,0,,,,,apld_NoncashOrPartNoncashAcquisition
+cash,year,head,Nonrelated Party,,,,,,,,RelatedPartyTransactionsByRelatedPartyAxis=us-gaap_NonrelatedPartyMember
+cash,year,head,Adjustments to reconcile net loss to net cash provided by (used in) operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Loss on extinguishment of debt,0,1177,0,,,,,GainsLossesOnExtinguishmentOfDebt
+cash,year,line,Loss on change in fair value of warrants,2212,6421,0,,,,,FairValueAdjustmentOfWarrants
+cash,year,head,Changes in operating assets and liabilities:,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,Customer deposits,627,2306,-8770,,,,,apld_IncreaseDecreaseInContractWithCustomerLiabilityCustomerDeposits
+cash,year,line,Deferred revenue,947,-34080,-9494,,,,,IncreaseDecreaseInContractWithCustomerLiability
+cash,year,head,CASH FLOW PROVIDED BY FINANCING ACTIVITIES,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,Payment of deferred financing costs,-171885,-42398,-320,,,,,PaymentsOfFinancingCosts
+cash,year,head,Related Party,,,,,,,,RelatedPartyTransactionsByRelatedPartyAxis=us-gaap_RelatedPartyMember
+cash,year,head,Adjustments to reconcile net loss to net cash provided by (used in) operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Loss on extinguishment of debt,0,0,2507,,,,,GainsLossesOnExtinguishmentOfDebt
+cash,year,line,Loss on change in fair value of warrants,0,0,5696,,,,,FairValueAdjustmentOfWarrants
+cash,year,head,Changes in operating assets and liabilities:,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,Customer deposits,0,-1549,-2261,,,,,apld_IncreaseDecreaseInContractWithCustomerLiabilityCustomerDeposits
+cash,year,line,Deferred revenue,0,-1692,168,,,,,IncreaseDecreaseInContractWithCustomerLiability
 report,quarter,10-Q,for the period to 2026-08-31,https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm,filed 2026-10-07,,,,,,
 income,quarter,title,Condensed Consolidated Statements of Operations (Unaudited) - USD ($) $ in Thousands,https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/R4.htm,,,,,,,
 income,quarter,dates,,"3 months to Aug. 31, 2026","3 months to Aug. 31, 2025",,,,,,
-income,quarter,head,Revenue:,,,,,,,,
-income,quarter,line,Services and other revenue,262755,80934,,,,,,
-income,quarter,line,Data center rental and other revenue,79120,0,,,,,,
-income,quarter,total,Total revenue,341875,80934,,,,,,
-income,quarter,head,Costs and expenses:,,,,,,,,
-income,quarter,line,Services and other cost of revenue,245709,58831,,,,,,
-income,quarter,line,Data center rental and other cost of revenue,43862,140,,,,,,
-income,quarter,line,"Selling, general and administrative",114683,29482,,,,,,
-income,quarter,line,Loss on abandonment of assets,0,2243,,,,,,
-income,quarter,total,Total costs and expenses,404254,90696,,,,,,
-income,quarter,total,Operating loss,-62379,-9762,,,,,,
-income,quarter,line,Interest expense,77383,8013,,,,,,
-income,quarter,line,Interest income,-35821,-857,,,,,,
-income,quarter,line,Loss on change in fair value of derivatives,49511,0,,,,,,
-income,quarter,line,Loss on change in fair value of investment,11352,0,,,,,,
-income,quarter,line,"Other expense, net",1311,0,,,,,,
-income,quarter,total,Net loss before income tax expense,-166115,-16918,,,,,,
-income,quarter,line,Income tax expense,1886,8,,,,,,
-income,quarter,total,Net loss from continuing operations,-168001,-16926,,,,,,
-income,quarter,line,Net loss from discontinued operations,-16054,0,,,,,,
-income,quarter,total,Net loss,-184055,-16926,,,,,,
-income,quarter,line,Net loss attributable to noncontrolling interest and redeemable noncontrolling interest,-51484,0,,,,,,
-income,quarter,line,Preferred dividends,-1543,-1576,,,,,,
-income,quarter,total,Net loss attributable to common stockholders,-237082,-18502,,,,,,
-income,quarter,head,Net loss attributable to common stockholders,,,,,,,,
-income,quarter,line,"Continuing operations, basic",-221028,-18502,,,,,,
-income,quarter,line,"Discontinued operations, basic",-16054,0,,,,,,
-income,quarter,line,"Continuing operations, diluted",-221028,-18502,,,,,,
-income,quarter,line,"Discontinued operations, diluted",-16054,0,,,,,,
-income,quarter,total,Net loss attributable to common stockholders,-237082,-18502,,,,,,
-income,quarter,head,Basic and diluted net loss per share attributable to common stockholders,,,,,,,,
-income,quarter,line,"Continuing operations, basic (in dollars per share)",-0.76,-0.07,,,,,,
-income,quarter,line,"Continuing operations, diluted (in dollars per share)",-0.76,-0.07,,,,,,
-income,quarter,line,"Discontinued operations, basic (in dollars per share)",-0.06,0,,,,,,
-income,quarter,line,"Discontinued operations, diluted (in dollars per share)",-0.06,0,,,,,,
-income,quarter,total,Basic net loss per share attributable to common stockholders (in dollars per share),-0.82,-0.07,,,,,,
-income,quarter,total,Diluted net loss per share attributable to common stockholders (in dollars per share),-0.82,-0.07,,,,,,
-income,quarter,line,Basic weighted average number of shares outstanding (in shares),291557618,255892902,,,,,,
-income,quarter,line,Diluted weighted average number of shares outstanding (in shares),291557618,255892902,,,,,,
+income,quarter,head,Revenue:,,,,,,,,RevenuesAbstract
+income,quarter,line,Services and other revenue,262755,80934,,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,line,Data center rental and other revenue,79120,0,,,,,,OperatingLeaseLeaseIncome
+income,quarter,total,Total revenue,341875,80934,,,,,,Revenues
+income,quarter,head,Costs and expenses:,,,,,,,,CostsAndExpensesAbstract
+income,quarter,line,Services and other cost of revenue,245709,58831,,,,,,CostOfRevenue
+income,quarter,line,Data center rental and other cost of revenue,43862,140,,,,,,apld_DepreciationLessorAssetUnderOperatingLeaseAndOtherCostOfRevenue
+income,quarter,line,"Selling, general and administrative",114683,29482,,,,,,SellingGeneralAndAdministrativeExpense
+income,quarter,line,Loss on abandonment of assets,0,2243,,,,,,GainLossOnDispositionOfAssets1
+income,quarter,total,Total costs and expenses,404254,90696,,,,,,CostsAndExpenses
+income,quarter,total,Operating loss,-62379,-9762,,,,,,OperatingIncomeLoss
+income,quarter,line,Interest expense,77383,8013,,,,,,InterestExpenseNonoperating
+income,quarter,line,Interest income,-35821,-857,,,,,,InvestmentIncomeInterest
+income,quarter,line,Loss on change in fair value of derivatives,49511,0,,,,,,GainLossOnDerivativeInstrumentsNetPretax
+income,quarter,line,Loss on change in fair value of investment,11352,0,,,,,,GainLossOnInvestments
+income,quarter,line,"Other expense, net",1311,0,,,,,,OtherNonoperatingExpense
+income,quarter,total,Net loss before income tax expense,-166115,-16918,,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,quarter,line,Income tax expense,1886,8,,,,,,IncomeTaxExpenseBenefit
+income,quarter,total,Net loss from continuing operations,-168001,-16926,,,,,,IncomeLossFromContinuingOperations
+income,quarter,line,Net loss from discontinued operations,-16054,0,,,,,,IncomeLossFromDiscontinuedOperationsNetOfTaxAttributableToReportingEntity
+income,quarter,total,Net loss,-184055,-16926,,,,,,NetIncomeLoss
+income,quarter,line,Net loss attributable to noncontrolling interest and redeemable noncontrolling interest,-51484,0,,,,,,TemporaryEquityDividendsAdjustment
+income,quarter,line,Preferred dividends,-1543,-1576,,,,,,PreferredStockDividendsIncomeStatementImpact
+income,quarter,total,Net loss attributable to common stockholders,-237082,-18502,,,,,,NetIncomeLossAvailableToCommonStockholdersBasic
+income,quarter,head,Net loss attributable to common stockholders,,,,,,,,NetIncomeLossAbstract
+income,quarter,line,"Continuing operations, basic",-221028,-18502,,,,,,NetIncomeLossFromContinuingOperationsAvailableToCommonShareholdersBasic
+income,quarter,line,"Discontinued operations, basic",-16054,0,,,,,,NetIncomeLossFromDiscontinuedOperationsAvailableToCommonShareholdersBasic
+income,quarter,line,"Continuing operations, diluted",-221028,-18502,,,,,,NetIncomeLossFromContinuingOperationsAvailableToCommonShareholdersDiluted
+income,quarter,line,"Discontinued operations, diluted",-16054,0,,,,,,NetIncomeLossFromDiscontinuedOperationsAvailableToCommonShareholdersDiluted
+income,quarter,total,Net loss attributable to common stockholders,-237082,-18502,,,,,,NetIncomeLossAvailableToCommonStockholdersDiluted
+income,quarter,head,Basic and diluted net loss per share attributable to common stockholders,,,,,,,,apld_EarningsPerShareBasicAndDilutedAbstract
+income,quarter,line,"Continuing operations, basic (in dollars per share)",-0.76,-0.07,,,,,,IncomeLossFromContinuingOperationsPerBasicShare
+income,quarter,line,"Continuing operations, diluted (in dollars per share)",-0.76,-0.07,,,,,,IncomeLossFromContinuingOperationsPerDilutedShare
+income,quarter,line,"Discontinued operations, basic (in dollars per share)",-0.06,0,,,,,,IncomeLossFromDiscontinuedOperationsNetOfTaxPerBasicShare
+income,quarter,line,"Discontinued operations, diluted (in dollars per share)",-0.06,0,,,,,,IncomeLossFromDiscontinuedOperationsNetOfTaxPerDilutedShare
+income,quarter,total,Basic net loss per share attributable to common stockholders (in dollars per share),-0.82,-0.07,,,,,,EarningsPerShareBasic
+income,quarter,total,Diluted net loss per share attributable to common stockholders (in dollars per share),-0.82,-0.07,,,,,,EarningsPerShareDiluted
+income,quarter,line,Basic weighted average number of shares outstanding (in shares),291557618,255892902,,,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,quarter,line,Diluted weighted average number of shares outstanding (in shares),291557618,255892902,,,,,,WeightedAverageNumberOfDilutedSharesOutstanding
 balance,quarter,title,Condensed Consolidated Balance Sheets (Unaudited) - USD ($) $ in Thousands,https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/R2.htm,,,,,,,
 balance,quarter,dates,,"at Aug. 31, 2026","at May 31, 2026",,,,,,
-balance,quarter,head,Current assets:,,,,,,,,
-balance,quarter,line,Cash and cash equivalents,2949909,1591988,,,,,,
-balance,quarter,line,Restricted cash,313385,2381027,,,,,,
-balance,quarter,line,Accounts receivable,114110,56309,,,,,,
-balance,quarter,line,Prepaid expenses and other current assets,685638,613692,,,,,,
-balance,quarter,line,Current assets held for sale,19366,19841,,,,,,
-balance,quarter,total,Total current assets,4082408,4662857,,,,,,
-balance,quarter,line,"Property and equipment, net",6330411,4236300,,,,,,
-balance,quarter,line,"Operating lease right of use assets, net",72250,76922,,,,,,
-balance,quarter,line,"Finance lease right of use assets, net",109887,122523,,,,,,
-balance,quarter,line,Other assets,1112220,830710,,,,,,
-balance,quarter,total,TOTAL ASSETS,11707176,9929312,,,,,,
-balance,quarter,head,Current liabilities:,,,,,,,,
-balance,quarter,line,Accounts payable,336865,395474,,,,,,
-balance,quarter,line,Accrued liabilities,850355,548493,,,,,,
-balance,quarter,line,Current portion of operating lease liability,19199,18484,,,,,,
-balance,quarter,line,Current portion of finance lease liability,43490,47585,,,,,,
-balance,quarter,line,Current portion of debt,112645,16422,,,,,,
-balance,quarter,line,Customer deposits,16752,16752,,,,,,
-balance,quarter,line,Deferred revenue,39217,4666,,,,,,
-balance,quarter,line,Due to customer,11448,10065,,,,,,
-balance,quarter,line,Current liabilities held-for-sale,4988,7426,,,,,,
-balance,quarter,line,Other current liabilities,158273,97489,,,,,,
-balance,quarter,total,Total current liabilities,1593232,1162856,,,,,,
-balance,quarter,line,Long-term deferred revenue,107,0,,,,,,
-balance,quarter,line,Long-term portion of operating lease liability,41670,47178,,,,,,
-balance,quarter,line,Long-term portion of finance lease liability,2457,10731,,,,,,
-balance,quarter,line,Long-term debt,6263947,4959516,,,,,,
-balance,quarter,line,Other long-term liabilities,5432,5454,,,,,,
-balance,quarter,total,Total liabilities,7906845,6185735,,,,,,
-balance,quarter,head,Commitments and contingencies (Note 18),,,,,,,,
-balance,quarter,head,Temporary equity,,,,,,,,
-balance,quarter,line,Redeemable noncontrolling interest,2010873,1956303,,,,,,
-balance,quarter,head,Stockholders' equity:,,,,,,,,
-balance,quarter,line,"Common stock, $0.001 par value, 600,000,000 shares authorized, 304,232,295 shares issued and 297,066,995 shares outstanding at August 31, 2026, and 295,048,903 shares issued and 287,883,603 shares outstanding at May 31, 2026",305,296,,,,,,
-balance,quarter,line,"Treasury stock, 7,165,300 shares at August 31, 2026 and 7,165,300 shares at May 31, 2026, at cost",-52737,-52737,,,,,,
-balance,quarter,line,Additional paid in capital,2492725,2432250,,,,,,
-balance,quarter,line,Accumulated deficit,-837821,-662333,,,,,,
-balance,quarter,total,Total stockholders’ equity attributable to Applied Digital Corporation,1602472,1717476,,,,,,
-balance,quarter,line,Noncontrolling interest,5684,7032,,,,,,
-balance,quarter,total,Total stockholders’ equity including noncontrolling interest,1608156,1724508,,,,,,
-balance,quarter,total,"TOTAL LIABILITIES, TEMPORARY EQUITY AND STOCKHOLDERS' EQUITY",11707176,9929312,,,,,,
-balance,quarter,head,Series E Redeemable Preferred Stock,,,,,,,,
-balance,quarter,head,Temporary equity,,,,,,,,
-balance,quarter,line,Temporary equity,0,6306,,,,,,
-balance,quarter,head,Series E-1 Redeemable Preferred Stock,,,,,,,,
-balance,quarter,head,Temporary equity,,,,,,,,
-balance,quarter,line,Temporary equity,56373,56460,,,,,,
-balance,quarter,head,Series G Convertible Preferred Stock,,,,,,,,
-balance,quarter,head,Temporary equity,,,,,,,,
-balance,quarter,line,Temporary equity,124929,0,,,,,,
+balance,quarter,head,Current assets:,,,,,,,,AssetsCurrentAbstract
+balance,quarter,line,Cash and cash equivalents,2949909,1591988,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,quarter,line,Restricted cash,313385,2381027,,,,,,RestrictedCashCurrent
+balance,quarter,line,Accounts receivable,114110,56309,,,,,,AccountsReceivableNetCurrent
+balance,quarter,line,Prepaid expenses and other current assets,685638,613692,,,,,,PrepaidExpenseAndOtherAssetsCurrent
+balance,quarter,line,Current assets held for sale,19366,19841,,,,,,AssetsOfDisposalGroupIncludingDiscontinuedOperationCurrent
+balance,quarter,total,Total current assets,4082408,4662857,,,,,,AssetsCurrent
+balance,quarter,line,"Property and equipment, net",6330411,4236300,,,,,,PropertyPlantAndEquipmentNet
+balance,quarter,line,"Operating lease right of use assets, net",72250,76922,,,,,,OperatingLeaseRightOfUseAsset
+balance,quarter,line,"Finance lease right of use assets, net",109887,122523,,,,,,FinanceLeaseRightOfUseAsset
+balance,quarter,line,Other assets,1112220,830710,,,,,,OtherAssets
+balance,quarter,total,TOTAL ASSETS,11707176,9929312,,,,,,Assets
+balance,quarter,head,Current liabilities:,,,,,,,,LiabilitiesCurrentAbstract
+balance,quarter,line,Accounts payable,336865,395474,,,,,,AccountsPayableCurrent
+balance,quarter,line,Accrued liabilities,850355,548493,,,,,,AccruedLiabilitiesCurrent
+balance,quarter,line,Current portion of operating lease liability,19199,18484,,,,,,OperatingLeaseLiabilityCurrent
+balance,quarter,line,Current portion of finance lease liability,43490,47585,,,,,,FinanceLeaseLiabilityCurrent
+balance,quarter,line,Current portion of debt,112645,16422,,,,,,NotesPayableCurrent
+balance,quarter,line,Customer deposits,16752,16752,,,,,,apld_CustomerDepositsCurrent1
+balance,quarter,line,Deferred revenue,39217,4666,,,,,,ContractWithCustomerLiabilityCurrent
+balance,quarter,line,Due to customer,11448,10065,,,,,,apld_ContractWithCustomerPayableCurrent
+balance,quarter,line,Current liabilities held-for-sale,4988,7426,,,,,,LiabilitiesOfDisposalGroupIncludingDiscontinuedOperationCurrent
+balance,quarter,line,Other current liabilities,158273,97489,,,,,,OtherLiabilitiesCurrent
+balance,quarter,total,Total current liabilities,1593232,1162856,,,,,,LiabilitiesCurrent
+balance,quarter,line,Long-term deferred revenue,107,0,,,,,,ContractWithCustomerLiabilityNoncurrent
+balance,quarter,line,Long-term portion of operating lease liability,41670,47178,,,,,,OperatingLeaseLiabilityNoncurrent
+balance,quarter,line,Long-term portion of finance lease liability,2457,10731,,,,,,FinanceLeaseLiabilityNoncurrent
+balance,quarter,line,Long-term debt,6263947,4959516,,,,,,LongTermNotesPayable
+balance,quarter,line,Other long-term liabilities,5432,5454,,,,,,OtherLiabilitiesNoncurrent
+balance,quarter,total,Total liabilities,7906845,6185735,,,,,,Liabilities
+balance,quarter,head,Commitments and contingencies (Note 18),,,,,,,,CommitmentsAndContingencies
+balance,quarter,head,Temporary equity,,,,,,,,TemporaryEquityAbstract
+balance,quarter,line,Redeemable noncontrolling interest,2010873,1956303,,,,,,RedeemableNoncontrollingInterestEquityCarryingAmount
+balance,quarter,head,Stockholders' equity:,,,,,,,,StockholdersEquityAbstract
+balance,quarter,line,"Common stock, $0.001 par value, 600,000,000 shares authorized, 304,232,295 shares issued and 297,066,995 shares outstanding at August 31, 2026, and 295,048,903 shares issued and 287,883,603 shares outstanding at May 31, 2026",305,296,,,,,,CommonStockValue
+balance,quarter,line,"Treasury stock, 7,165,300 shares at August 31, 2026 and 7,165,300 shares at May 31, 2026, at cost",-52737,-52737,,,,,,TreasuryStockCommonValue
+balance,quarter,line,Additional paid in capital,2492725,2432250,,,,,,AdditionalPaidInCapital
+balance,quarter,line,Accumulated deficit,-837821,-662333,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,total,Total stockholders’ equity attributable to Applied Digital Corporation,1602472,1717476,,,,,,StockholdersEquity
+balance,quarter,line,Noncontrolling interest,5684,7032,,,,,,MinorityInterest
+balance,quarter,total,Total stockholders’ equity including noncontrolling interest,1608156,1724508,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,quarter,total,"TOTAL LIABILITIES, TEMPORARY EQUITY AND STOCKHOLDERS' EQUITY",11707176,9929312,,,,,,LiabilitiesAndStockholdersEquity
+balance,quarter,head,Series E Redeemable Preferred Stock,,,,,,,,StatementClassOfStockAxis=us-gaap_SeriesEPreferredStockMember
+balance,quarter,head,Temporary equity,,,,,,,,TemporaryEquityAbstract
+balance,quarter,line,Temporary equity,0,6306,,,,,,TemporaryEquityCarryingAmountAttributableToParent
+balance,quarter,head,Series E-1 Redeemable Preferred Stock,,,,,,,,StatementClassOfStockAxis=apld_SeriesE1PreferredStockMember
+balance,quarter,head,Temporary equity,,,,,,,,TemporaryEquityAbstract
+balance,quarter,line,Temporary equity,56373,56460,,,,,,TemporaryEquityCarryingAmountAttributableToParent
+balance,quarter,head,Series G Convertible Preferred Stock,,,,,,,,StatementClassOfStockAxis=us-gaap_SeriesGPreferredStockMember
+balance,quarter,head,Temporary equity,,,,,,,,TemporaryEquityAbstract
+balance,quarter,line,Temporary equity,124929,0,,,,,,TemporaryEquityCarryingAmountAttributableToParent
 cash,quarter,title,Condensed Consolidated Statements of Cash Flows (Unaudited) - USD ($) $ in Thousands,https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/R7.htm,,,,,,,
 cash,quarter,dates,,"3 months to Aug. 31, 2026","3 months to Aug. 31, 2025",,,,,,
-cash,quarter,head,CASH FLOW FROM OPERATING ACTIVITIES,,,,,,,,
-cash,quarter,line,Net loss,-184055,-16926,,,,,,
-cash,quarter,head,Adjustments to reconcile net loss to net cash provided by (used in) operating activities:,,,,,,,,
-cash,quarter,line,Depreciation and amortization,41912,4152,,,,,,
-cash,quarter,line,Stock-based compensation,66499,15465,,,,,,
-cash,quarter,line,Lease expense,6517,5381,,,,,,
-cash,quarter,line,Loss on change in fair value of derivatives,49511,0,,,,,,
-cash,quarter,line,Loss on change in fair value of investment,11352,0,,,,,,
-cash,quarter,line,Amortization of debt issuance costs,5896,4851,,,,,,
-cash,quarter,line,Loss on classification of held for sale,14126,0,,,,,,
-cash,quarter,line,Loss on abandonment of assets,0,2243,,,,,,
-cash,quarter,line,Gain on change in fair value of warrants,-22,0,,,,,,
-cash,quarter,head,Changes in operating assets and liabilities:,,,,,,,,
-cash,quarter,line,Accounts receivable,-56977,-29525,,,,,,
-cash,quarter,line,Prepaid expenses and other current assets,-47786,-6962,,,,,,
-cash,quarter,line,Customer deposits,107,627,,,,,,
-cash,quarter,line,Deferred revenue,34480,-2316,,,,,,
-cash,quarter,line,Accounts payable,-7981,-77784,,,,,,
-cash,quarter,line,Accrued liabilities,106701,28684,,,,,,
-cash,quarter,line,Due to customer,1383,-1753,,,,,,
-cash,quarter,line,Lease assets and liabilities,5856,-9598,,,,,,
-cash,quarter,line,Other current liabilities,1886,0,,,,,,
-cash,quarter,line,Other assets,14516,1930,,,,,,
-cash,quarter,total,CASH FLOW PROVIDED BY (USED IN) OPERATING ACTIVITIES,63921,-81531,,,,,,
-cash,quarter,head,CASH FLOW FROM INVESTING ACTIVITIES,,,,,,,,
-cash,quarter,line,Purchases of property and equipment and other assets,-2074698,-249914,,,,,,
-cash,quarter,line,Investment in companies,-8181,0,,,,,,
-cash,quarter,total,CASH FLOW USED IN INVESTING ACTIVITIES,-2082879,-249914,,,,,,
-cash,quarter,head,CASH FLOW FROM FINANCING ACTIVITIES,,,,,,,,
-cash,quarter,line,Repayment of finance leases,-14252,-29932,,,,,,
-cash,quarter,line,Borrowings of long-term debt,1648500,65,,,,,,
-cash,quarter,line,Draw on revolver,82390,0,,,,,,
-cash,quarter,line,Repayments of long-term debt,-315932,-2416,,,,,,
-cash,quarter,line,Payment of deferred financing costs,-28879,-1,,,,,,
-cash,quarter,line,Tax payments for restricted stock upon vesting,-99413,-4497,,,,,,
-cash,quarter,line,Noncontrolling interest issuance contributions,1349,0,,,,,,
-cash,quarter,line,Proceeds from issuance of common stock,0,196366,,,,,,
-cash,quarter,line,Common stock issuance costs,0,-5945,,,,,,
-cash,quarter,line,Proceeds from issuance of preferred stock,274999,175000,,,,,,
-cash,quarter,line,Preferred stock issuance costs,-149,-4604,,,,,,
-cash,quarter,line,Redemption of preferred stock,-6996,-225,,,,,,
-cash,quarter,line,Dividends issued on preferred stock,-1543,-1576,,,,,,
-cash,quarter,line,Exercise of warrants,0,1,,,,,,
-cash,quarter,line,"Issuance of equity by subsidiary, net of costs",3398,0,,,,,,
-cash,quarter,total,CASH FLOW PROVIDED BY FINANCING ACTIVITIES,1543472,322236,,,,,,
-cash,quarter,total,"NET DECREASE IN CASH, CASH EQUIVALENTS, AND RESTRICTED CASH",-475486,-9209,,,,,,
-cash,quarter,line,"CASH, CASH EQUIVALENTS, AND RESTRICTED CASH, BEGINNING OF PERIOD, INCLUDING CASH FROM DISCONTINUED OPERATIONS",4153431,123318,,,,,,
-cash,quarter,line,"CASH, CASH EQUIVALENTS, AND RESTRICTED CASH, END OF PERIOD, INCLUDING CASH FROM DISCONTINUED OPERATIONS",3677945,114109,,,,,,
-cash,quarter,line,"Less: CASH, CASH EQUIVALENTS, AND RESTRICTED CASH FROM DISCONTINUED OPERATIONS",2,0,,,,,,
-cash,quarter,line,"CASH, CASH EQUIVALENTS, AND RESTRICTED CASH FROM CONTINUED OPERATIONS",3677943,114109,,,,,,
-cash,quarter,head,SUPPLEMENTAL DISCLOSURE OF CASH FLOW INFORMATION,,,,,,,,
-cash,quarter,line,Interest paid,242852,9039,,,,,,
-cash,quarter,head,SUPPLEMENTAL DISCLOSURE OF NON-CASH ACTIVITIES,,,,,,,,
-cash,quarter,line,Operating right-of-use assets obtained by lease obligation,5497,0,,,,,,
-cash,quarter,line,Finance right-of-use assets obtained by lease obligation,0,3966,,,,,,
-cash,quarter,line,Property and equipment in accounts payable and accrued liabilities,142284,132113,,,,,,
-cash,quarter,line,Conversion of preferred stock to common stock,149921,242480,,,,,,
-cash,quarter,line,"Issuance of warrants, at fair value",0,121204,,,,,,
-cash,quarter,line,Non-cash dividends paid in-kind,60051,0,,,,,,
+cash,quarter,head,CASH FLOW FROM OPERATING ACTIVITIES,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Net loss,-184055,-16926,,,,,,NetIncomeLoss
+cash,quarter,head,Adjustments to reconcile net loss to net cash provided by (used in) operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Depreciation and amortization,41912,4152,,,,,,apld_DepreciationDepletionAndAmortizationExcludingLeaseAmortization
+cash,quarter,line,Stock-based compensation,66499,15465,,,,,,ShareBasedCompensation
+cash,quarter,line,Lease expense,6517,5381,,,,,,OperatingLeaseExpense
+cash,quarter,line,Loss on change in fair value of derivatives,49511,0,,,,,,GainLossOnDerivativeInstrumentsNetPretax
+cash,quarter,line,Loss on change in fair value of investment,11352,0,,,,,,GainLossOnInvestments
+cash,quarter,line,Amortization of debt issuance costs,5896,4851,,,,,,AmortizationOfFinancingCosts
+cash,quarter,line,Loss on classification of held for sale,14126,0,,,,,,DiscontinuedOperationGainLossFromDisposalOfDiscontinuedOperationBeforeIncomeTax
+cash,quarter,line,Loss on abandonment of assets,0,2243,,,,,,AssetsDisposedOfByMethodOtherThanSaleInPeriodOfDispositionGainLossOnDisposition1
+cash,quarter,line,Gain on change in fair value of warrants,-22,0,,,,,,FairValueAdjustmentOfWarrants
+cash,quarter,head,Changes in operating assets and liabilities:,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,quarter,line,Accounts receivable,-56977,-29525,,,,,,IncreaseDecreaseInAccountsReceivable
+cash,quarter,line,Prepaid expenses and other current assets,-47786,-6962,,,,,,IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets
+cash,quarter,line,Customer deposits,107,627,,,,,,apld_IncreaseDecreaseInContractWithCustomerLiabilityCustomerDeposits
+cash,quarter,line,Deferred revenue,34480,-2316,,,,,,IncreaseDecreaseInContractWithCustomerLiability
+cash,quarter,line,Accounts payable,-7981,-77784,,,,,,IncreaseDecreaseInAccountsPayable
+cash,quarter,line,Accrued liabilities,106701,28684,,,,,,IncreaseDecreaseInAccruedLiabilities
+cash,quarter,line,Due to customer,1383,-1753,,,,,,apld_IncreaseDecreaseInContractWithCustomerPayable
+cash,quarter,line,Lease assets and liabilities,5856,-9598,,,,,,apld_IncreaseDecreaseInLeaseAssetsAndLiabilitiesNet
+cash,quarter,line,Other current liabilities,1886,0,,,,,,IncreaseDecreaseInOtherCurrentLiabilities
+cash,quarter,line,Other assets,14516,1930,,,,,,IncreaseDecreaseInOtherOperatingAssets
+cash,quarter,total,CASH FLOW PROVIDED BY (USED IN) OPERATING ACTIVITIES,63921,-81531,,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,CASH FLOW FROM INVESTING ACTIVITIES,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,quarter,line,Purchases of property and equipment and other assets,-2074698,-249914,,,,,,PaymentsToAcquireProductiveAssets
+cash,quarter,line,Investment in companies,-8181,0,,,,,,PaymentsToAcquireInvestments
+cash,quarter,total,CASH FLOW USED IN INVESTING ACTIVITIES,-2082879,-249914,,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,CASH FLOW FROM FINANCING ACTIVITIES,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,Repayment of finance leases,-14252,-29932,,,,,,FinanceLeasePrincipalPayments
+cash,quarter,line,Borrowings of long-term debt,1648500,65,,,,,,ProceedsFromIssuanceOfMediumTermNotes
+cash,quarter,line,Draw on revolver,82390,0,,,,,,ProceedsFromLinesOfCredit
+cash,quarter,line,Repayments of long-term debt,-315932,-2416,,,,,,RepaymentsOfMediumTermNotes
+cash,quarter,line,Payment of deferred financing costs,-28879,-1,,,,,,PaymentsOfFinancingCosts
+cash,quarter,line,Tax payments for restricted stock upon vesting,-99413,-4497,,,,,,PaymentsRelatedToTaxWithholdingForShareBasedCompensation
+cash,quarter,line,Noncontrolling interest issuance contributions,1349,0,,,,,,ProceedsFromMinorityShareholders
+cash,quarter,line,Proceeds from issuance of common stock,0,196366,,,,,,ProceedsFromIssuanceOfCommonStock
+cash,quarter,line,Common stock issuance costs,0,-5945,,,,,,PaymentsOfStockIssuanceCosts
+cash,quarter,line,Proceeds from issuance of preferred stock,274999,175000,,,,,,ProceedsFromIssuanceOfPreferredStockAndPreferenceStock
+cash,quarter,line,Preferred stock issuance costs,-149,-4604,,,,,,apld_PaymentsOfStockIssuanceCostsPreferredStock
+cash,quarter,line,Redemption of preferred stock,-6996,-225,,,,,,PaymentsForRepurchaseOfPreferredStockAndPreferenceStock
+cash,quarter,line,Dividends issued on preferred stock,-1543,-1576,,,,,,PaymentsOfDividendsPreferredStockAndPreferenceStock
+cash,quarter,line,Exercise of warrants,0,1,,,,,,ProceedsFromWarrantExercises
+cash,quarter,line,"Issuance of equity by subsidiary, net of costs",3398,0,,,,,,ProceedsFromOtherEquity
+cash,quarter,total,CASH FLOW PROVIDED BY FINANCING ACTIVITIES,1543472,322236,,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,total,"NET DECREASE IN CASH, CASH EQUIVALENTS, AND RESTRICTED CASH",-475486,-9209,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,"CASH, CASH EQUIVALENTS, AND RESTRICTED CASH, BEGINNING OF PERIOD, INCLUDING CASH FROM DISCONTINUED OPERATIONS",4153431,123318,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations
+cash,quarter,line,"CASH, CASH EQUIVALENTS, AND RESTRICTED CASH, END OF PERIOD, INCLUDING CASH FROM DISCONTINUED OPERATIONS",3677945,114109,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations
+cash,quarter,line,"Less: CASH, CASH EQUIVALENTS, AND RESTRICTED CASH FROM DISCONTINUED OPERATIONS",2,0,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsDisposalGroupIncludingDiscontinuedOperations
+cash,quarter,line,"CASH, CASH EQUIVALENTS, AND RESTRICTED CASH FROM CONTINUED OPERATIONS",3677943,114109,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,head,SUPPLEMENTAL DISCLOSURE OF CASH FLOW INFORMATION,,,,,,,,SupplementalCashFlowElementsAbstract
+cash,quarter,line,Interest paid,242852,9039,,,,,,InterestPaidNet
+cash,quarter,head,SUPPLEMENTAL DISCLOSURE OF NON-CASH ACTIVITIES,,,,,,,,CashFlowNoncashInvestingAndFinancingActivitiesDisclosureAbstract
+cash,quarter,line,Operating right-of-use assets obtained by lease obligation,5497,0,,,,,,RightOfUseAssetObtainedInExchangeForOperatingLeaseLiability
+cash,quarter,line,Finance right-of-use assets obtained by lease obligation,0,3966,,,,,,RightOfUseAssetObtainedInExchangeForFinanceLeaseLiability
+cash,quarter,line,Property and equipment in accounts payable and accrued liabilities,142284,132113,,,,,,apld_CapitalExpendituresIncurredButNotYetPaidNetOfAdjustments
+cash,quarter,line,Conversion of preferred stock to common stock,149921,242480,,,,,,ConversionOfStockAmountConverted1
+cash,quarter,line,"Issuance of warrants, at fair value",0,121204,,,,,,AdjustmentsToAdditionalPaidInCapitalWarrantIssued
+cash,quarter,line,Non-cash dividends paid in-kind,60051,0,,,,,,apld_DividendsPaidInKindNetOfAdjustments

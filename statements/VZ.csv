@@ -1,228 +1,228 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2025-12-31,https://www.sec.gov/Archives/edgar/data/732712/000073271226000007/vz-20251231.htm,filed 2026-02-17,,,,,,
 income,year,title,"Consolidated Statements of Income - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/732712/000073271226000007/R3.htm,,,,,,,
 income,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-income,year,head,Operating Revenues,,,,,,,,
-income,year,line,Operating Revenues,138191,134788,133974,,,,,
-income,year,head,Operating Expenses,,,,,,,,
-income,year,line,"Selling, general and administrative expense",33818,34113,32745,,,,,
-income,year,line,Depreciation and amortization expense,18349,17892,17624,,,,,
-income,year,line,Verizon Business Group goodwill impairment,0,0,5841,,,,,
-income,year,total,Total Operating Expenses,108932,106102,111097,,,,,
-income,year,total,Operating Income,29259,28686,22877,,,,,
-income,year,line,Equity in earnings (losses) of unconsolidated businesses,0,-53,-53,,,,,
-income,year,line,"Other income (expense), net",107,995,-313,,,,,
-income,year,line,Interest expense,-6694,-6649,-5524,,,,,
-income,year,total,Income Before Provision For Income Taxes,22672,22979,16987,,,,,
-income,year,line,Provision for income taxes,-5064,-5030,-4892,,,,,
-income,year,total,Net Income,17608,17949,12095,,,,,
-income,year,line,Net income attributable to noncontrolling interests,434,443,481,,,,,
-income,year,total,Net income attributable to Verizon,17174,17506,11614,,,,,
-income,year,line,Net Income,17608,17949,12095,,,,,
-income,year,head,Basic Earnings Per Common Share,,,,,,,,
-income,year,line,Net income attributable to Verizon (in USD per share),4.06,4.15,2.76,,,,,
-income,year,line,Weighted-average shares outstanding (in shares),4226,4218,4211,,,,,
-income,year,head,Diluted Earnings Per Common Share,,,,,,,,
-income,year,line,Net income attributable to Verizon (in USD per share),4.06,4.14,2.75,,,,,
-income,year,line,Weighted-average shares outstanding (in shares),4231,4223,4215,,,,,
-income,year,head,Service revenues and other,,,,,,,,
-income,year,head,Operating Revenues,,,,,,,,
-income,year,line,Operating Revenues,112721,111571,109652,,,,,
-income,year,head,Wireless equipment,,,,,,,,
-income,year,head,Operating Revenues,,,,,,,,
-income,year,line,Operating Revenues,25470,23217,24322,,,,,
-income,year,head,Operating Expenses,,,,,,,,
-income,year,line,Cost of services and wireless equipment,28976,26100,26787,,,,,
-income,year,head,Service,,,,,,,,
-income,year,head,Operating Expenses,,,,,,,,
-income,year,line,Cost of services and wireless equipment,27789,27997,28100,,,,,
+income,year,head,Operating Revenues,,,,,,,,RevenuesAbstract
+income,year,line,Operating Revenues,138191,134788,133974,,,,,Revenues
+income,year,head,Operating Expenses,,,,,,,,CostsAndExpensesAbstract
+income,year,line,"Selling, general and administrative expense",33818,34113,32745,,,,,SellingGeneralAndAdministrativeExpense
+income,year,line,Depreciation and amortization expense,18349,17892,17624,,,,,DepreciationAndAmortization
+income,year,line,Verizon Business Group goodwill impairment,0,0,5841,,,,,GoodwillImpairmentLoss
+income,year,total,Total Operating Expenses,108932,106102,111097,,,,,CostsAndExpenses
+income,year,total,Operating Income,29259,28686,22877,,,,,OperatingIncomeLoss
+income,year,line,Equity in earnings (losses) of unconsolidated businesses,0,-53,-53,,,,,IncomeLossFromEquityMethodInvestments
+income,year,line,"Other income (expense), net",107,995,-313,,,,,OtherNonoperatingIncomeExpense
+income,year,line,Interest expense,-6694,-6649,-5524,,,,,InterestExpenseNonoperating
+income,year,total,Income Before Provision For Income Taxes,22672,22979,16987,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,Provision for income taxes,-5064,-5030,-4892,,,,,IncomeTaxExpenseBenefit
+income,year,total,Net Income,17608,17949,12095,,,,,ProfitLoss
+income,year,line,Net income attributable to noncontrolling interests,434,443,481,,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,year,total,Net income attributable to Verizon,17174,17506,11614,,,,,NetIncomeLoss
+income,year,line,Net Income,17608,17949,12095,,,,,ProfitLoss
+income,year,head,Basic Earnings Per Common Share,,,,,,,,EarningsPerShareBasicAbstract
+income,year,line,Net income attributable to Verizon (in USD per share),4.06,4.15,2.76,,,,,EarningsPerShareBasic
+income,year,line,Weighted-average shares outstanding (in shares),4226,4218,4211,,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,year,head,Diluted Earnings Per Common Share,,,,,,,,EarningsPerShareDilutedAbstract
+income,year,line,Net income attributable to Verizon (in USD per share),4.06,4.14,2.75,,,,,EarningsPerShareDiluted
+income,year,line,Weighted-average shares outstanding (in shares),4231,4223,4215,,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,year,head,Service revenues and other,,,,,,,,srt_ProductOrServiceAxis=vz_ServiceAndOtherMember
+income,year,head,Operating Revenues,,,,,,,,RevenuesAbstract
+income,year,line,Operating Revenues,112721,111571,109652,,,,,Revenues
+income,year,head,Wireless equipment,,,,,,,,srt_ProductOrServiceAxis=us-gaap_ProductMember
+income,year,head,Operating Revenues,,,,,,,,RevenuesAbstract
+income,year,line,Operating Revenues,25470,23217,24322,,,,,Revenues
+income,year,head,Operating Expenses,,,,,,,,CostsAndExpensesAbstract
+income,year,line,Cost of services and wireless equipment,28976,26100,26787,,,,,CostOfGoodsAndServicesSold
+income,year,head,Service,,,,,,,,srt_ProductOrServiceAxis=us-gaap_ServiceMember
+income,year,head,Operating Expenses,,,,,,,,CostsAndExpensesAbstract
+income,year,line,Cost of services and wireless equipment,27789,27997,28100,,,,,CostOfGoodsAndServicesSold
 balance,year,title,Consolidated Balance Sheets - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/732712/000073271226000007/R6.htm,,,,,,,
 balance,year,dates,,"at Dec. 31, 2025","at Dec. 31, 2024",,,,,,
-balance,year,head,Current assets,,,,,,,,
-balance,year,line,Cash and cash equivalents,19048,4194,,,,,,
-balance,year,line,Accounts receivable,28347,27261,,,,,,
-balance,year,line,Less Allowance for credit losses,1250,1152,,,,,,
-balance,year,total,"Accounts receivable, net",27097,26109,,,,,,
-balance,year,line,Inventories,2441,2247,,,,,,
-balance,year,line,Prepaid expenses and other,8336,7973,,,,,,
-balance,year,total,Total current assets,56922,40523,,,,,,
-balance,year,line,"Property, plant and equipment",337991,331406,,,,,,
-balance,year,line,Less Accumulated depreciation,228524,222884,,,,,,
-balance,year,total,"Property, plant and equipment, net",109467,108522,,,,,,
-balance,year,line,Investments in unconsolidated businesses,785,842,,,,,,
-balance,year,line,Wireless licenses,157039,156613,,,,,,
-balance,year,line,Goodwill,22841,22841,,,,,,
-balance,year,line,"Other intangible assets, net",10458,11129,,,,,,
-balance,year,line,Operating lease right-of-use assets,23498,24472,,,,,,
-balance,year,line,Other assets,23248,19769,,,,,,
-balance,year,total,Total assets,404258,384711,,,,,,
-balance,year,head,Current liabilities,,,,,,,,
-balance,year,line,Debt maturing within one year,18618,22633,,,,,,
-balance,year,line,Accounts payable and accrued liabilities,24981,23374,,,,,,
-balance,year,line,Current operating lease liabilities,4542,4415,,,,,,
-balance,year,line,Other current liabilities,14229,14349,,,,,,
-balance,year,total,Total current liabilities,62370,64771,,,,,,
-balance,year,line,Long-term debt,139532,121381,,,,,,
-balance,year,line,Employee benefit obligations,11099,11997,,,,,,
-balance,year,line,Deferred income taxes,48717,46732,,,,,,
-balance,year,line,Non-current operating lease liabilities,18951,19928,,,,,,
-balance,year,line,Other liabilities,17848,19327,,,,,,
-balance,year,total,Total long-term liabilities,236147,219365,,,,,,
-balance,year,head,Commitments and Contingencies,,,,,,,,
-balance,year,head,Equity,,,,,,,,
-balance,year,line,"Series preferred stock ($0.10 par value; 250,000,000 shares authorized; none issued)",0,0,,,,,,
-balance,year,line,"Common stock ($0.10 par value; 6,250,000,000 shares authorized in each period; 4,291,433,646 shares issued in each period)",429,429,,,,,,
-balance,year,line,Additional paid in capital,13372,13466,,,,,,
-balance,year,line,Retained earnings,94744,89110,,,,,,
-balance,year,line,Accumulated other comprehensive loss,-1727,-923,,,,,,
-balance,year,line,"Common stock in treasury, at cost (74,258,296 and 81,753,488 shares outstanding)",-3255,-3583,,,,,,
-balance,year,line,Deferred compensation – employee stock ownership plans (ESOPs) and other,897,738,,,,,,
-balance,year,line,Noncontrolling interests,1281,1338,,,,,,
-balance,year,total,Total equity,105741,100575,,,,,,
-balance,year,total,Total liabilities and equity,404258,384711,,,,,,
+balance,year,head,Current assets,,,,,,,,AssetsCurrentAbstract
+balance,year,line,Cash and cash equivalents,19048,4194,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,year,line,Accounts receivable,28347,27261,,,,,,vz_AccountsAndFinancingReceivableBeforeAllowanceForCreditLossCurrent
+balance,year,line,Less Allowance for credit losses,1250,1152,,,,,,vz_AccountsAndFinancingReceivableAllowanceForCreditLossCurrent
+balance,year,total,"Accounts receivable, net",27097,26109,,,,,,AccountsNotesAndLoansReceivableNetCurrent
+balance,year,line,Inventories,2441,2247,,,,,,InventoryNet
+balance,year,line,Prepaid expenses and other,8336,7973,,,,,,PrepaidExpenseAndOtherAssetsCurrent
+balance,year,total,Total current assets,56922,40523,,,,,,AssetsCurrent
+balance,year,line,"Property, plant and equipment",337991,331406,,,,,,PropertyPlantAndEquipmentGross
+balance,year,line,Less Accumulated depreciation,228524,222884,,,,,,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment
+balance,year,total,"Property, plant and equipment, net",109467,108522,,,,,,PropertyPlantAndEquipmentNet
+balance,year,line,Investments in unconsolidated businesses,785,842,,,,,,InvestmentsInAffiliatesSubsidiariesAssociatesAndJointVentures
+balance,year,line,Wireless licenses,157039,156613,,,,,,IndefiniteLivedLicenseAgreements
+balance,year,line,Goodwill,22841,22841,,,,,,Goodwill
+balance,year,line,"Other intangible assets, net",10458,11129,,,,,,FiniteLivedIntangibleAssetsNet
+balance,year,line,Operating lease right-of-use assets,23498,24472,,,,,,OperatingLeaseRightOfUseAsset
+balance,year,line,Other assets,23248,19769,,,,,,OtherAssetsNoncurrent
+balance,year,total,Total assets,404258,384711,,,,,,Assets
+balance,year,head,Current liabilities,,,,,,,,LiabilitiesCurrentAbstract
+balance,year,line,Debt maturing within one year,18618,22633,,,,,,LongTermDebtCurrent
+balance,year,line,Accounts payable and accrued liabilities,24981,23374,,,,,,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,year,line,Current operating lease liabilities,4542,4415,,,,,,OperatingLeaseLiabilityCurrent
+balance,year,line,Other current liabilities,14229,14349,,,,,,OtherLiabilitiesCurrent
+balance,year,total,Total current liabilities,62370,64771,,,,,,LiabilitiesCurrent
+balance,year,line,Long-term debt,139532,121381,,,,,,LongTermDebtAndCapitalLeaseObligations
+balance,year,line,Employee benefit obligations,11099,11997,,,,,,PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent
+balance,year,line,Deferred income taxes,48717,46732,,,,,,DeferredIncomeTaxLiabilitiesNet
+balance,year,line,Non-current operating lease liabilities,18951,19928,,,,,,OperatingLeaseLiabilityNoncurrent
+balance,year,line,Other liabilities,17848,19327,,,,,,OtherLiabilitiesNoncurrent
+balance,year,total,Total long-term liabilities,236147,219365,,,,,,LiabilitiesNoncurrent
+balance,year,head,Commitments and Contingencies,,,,,,,,CommitmentsAndContingencies
+balance,year,head,Equity,,,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterestAbstract
+balance,year,line,"Series preferred stock ($0.10 par value; 250,000,000 shares authorized; none issued)",0,0,,,,,,PreferredStockValue
+balance,year,line,"Common stock ($0.10 par value; 6,250,000,000 shares authorized in each period; 4,291,433,646 shares issued in each period)",429,429,,,,,,CommonStockValueOutstanding
+balance,year,line,Additional paid in capital,13372,13466,,,,,,AdditionalPaidInCapital
+balance,year,line,Retained earnings,94744,89110,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,line,Accumulated other comprehensive loss,-1727,-923,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,line,"Common stock in treasury, at cost (74,258,296 and 81,753,488 shares outstanding)",-3255,-3583,,,,,,TreasuryStockCommonValue
+balance,year,line,Deferred compensation – employee stock ownership plans (ESOPs) and other,897,738,,,,,,vz_DeferredCompensationEmployeeStockOwnershipPlansAndOther
+balance,year,line,Noncontrolling interests,1281,1338,,,,,,MinorityInterest
+balance,year,total,Total equity,105741,100575,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,year,total,Total liabilities and equity,404258,384711,,,,,,LiabilitiesAndStockholdersEquity
 cash,year,title,Consolidated Statements of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/732712/000073271226000007/R8.htm,,,,,,,
 cash,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-cash,year,head,Cash Flows from Operating Activities,,,,,,,,
-cash,year,line,Net Income,17608,17949,12095,,,,,
-cash,year,head,Adjustments to reconcile net income to net cash provided by operating activities:,,,,,,,,
-cash,year,line,Depreciation and amortization expense,18349,17892,17624,,,,,
-cash,year,line,Employee retirement benefits,1025,-52,1206,,,,,
-cash,year,line,Deferred income taxes,2340,815,2388,,,,,
-cash,year,line,Provision for expected credit losses,2349,2338,2214,,,,,
-cash,year,line,"Equity in losses of unconsolidated businesses, inclusive of dividends received",42,75,84,,,,,
-cash,year,line,Verizon Business Group goodwill impairment,0,0,5841,,,,,
-cash,year,head,"Changes in current assets and liabilities, net of effects from acquisition/disposition of businesses:",,,,,,,,
-cash,year,line,Accounts receivable,-2513,-2565,-2198,,,,,
-cash,year,line,Inventories,-232,-196,287,,,,,
-cash,year,line,Prepaid expenses and other,-1394,-626,-435,,,,,
-cash,year,line,Accounts payable and accrued liabilities and Other current liabilities,1819,1109,2079,,,,,
-cash,year,line,"Other, net",-2256,173,-3710,,,,,
-cash,year,total,Net cash provided by operating activities,37137,36912,37475,,,,,
-cash,year,head,Cash Flows from Investing Activities,,,,,,,,
-cash,year,line,Capital expenditures (including capitalized software),-17011,-17090,-18767,,,,,
-cash,year,line,"Cash paid related to acquisitions of businesses, net of cash acquired",0,0,-30,,,,,
-cash,year,line,Acquisitions of wireless licenses,-450,-900,-5796,,,,,
-cash,year,line,"Other, net",801,-684,1161,,,,,
-cash,year,total,Net cash used in investing activities,-16660,-18674,-23432,,,,,
-cash,year,head,Cash Flows from Financing Activities,,,,,,,,
-cash,year,line,Proceeds from long-term borrowings,18268,3146,2018,,,,,
-cash,year,line,Proceeds from asset-backed long-term borrowings,9338,12422,6594,,,,,
-cash,year,line,Repayments of long-term borrowings and finance lease obligations,-11352,-11854,-6181,,,,,
-cash,year,line,Repayments of asset-backed long-term borrowings,-8437,-8490,-4443,,,,,
-cash,year,line,Dividends paid,-11481,-11249,-11025,,,,,
-cash,year,line,"Other, net",-1949,-1075,-1620,,,,,
-cash,year,total,Net cash used in financing activities,-5613,-17100,-14657,,,,,
-cash,year,total,"Increase (decrease) in cash, cash equivalents and restricted cash",14864,1138,-614,,,,,
-cash,year,line,"Cash, cash equivalents and restricted cash, beginning of period",4635,3497,4111,,,,,
-cash,year,line,"Cash, cash equivalents and restricted cash, end of period",19499,4635,3497,,,,,
+cash,year,head,Cash Flows from Operating Activities,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Net Income,17608,17949,12095,,,,,ProfitLoss
+cash,year,head,Adjustments to reconcile net income to net cash provided by operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Depreciation and amortization expense,18349,17892,17624,,,,,DepreciationAndAmortization
+cash,year,line,Employee retirement benefits,1025,-52,1206,,,,,EmployeeBenefitsAndShareBasedCompensationNoncash
+cash,year,line,Deferred income taxes,2340,815,2388,,,,,DeferredIncomeTaxExpenseBenefit
+cash,year,line,Provision for expected credit losses,2349,2338,2214,,,,,ProvisionForDoubtfulAccounts
+cash,year,line,"Equity in losses of unconsolidated businesses, inclusive of dividends received",42,75,84,,,,,IncomeLossFromEquityMethodInvestmentsNetOfDividendsOrDistributions
+cash,year,line,Verizon Business Group goodwill impairment,0,0,5841,,,,,GoodwillImpairmentLoss
+cash,year,head,"Changes in current assets and liabilities, net of effects from acquisition/disposition of businesses:",,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,Accounts receivable,-2513,-2565,-2198,,,,,IncreaseDecreaseInAccountsReceivable
+cash,year,line,Inventories,-232,-196,287,,,,,IncreaseDecreaseInInventories
+cash,year,line,Prepaid expenses and other,-1394,-626,-435,,,,,IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets
+cash,year,line,Accounts payable and accrued liabilities and Other current liabilities,1819,1109,2079,,,,,IncreaseDecreaseInAccountsPayableAndAccruedLiabilities
+cash,year,line,"Other, net",-2256,173,-3710,,,,,OtherOperatingActivitiesCashFlowStatement
+cash,year,total,Net cash provided by operating activities,37137,36912,37475,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,Cash Flows from Investing Activities,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,year,line,Capital expenditures (including capitalized software),-17011,-17090,-18767,,,,,PaymentsToAcquireOtherProductiveAssets
+cash,year,line,"Cash paid related to acquisitions of businesses, net of cash acquired",0,0,-30,,,,,PaymentsToAcquireBusinessesNetOfCashAcquired
+cash,year,line,Acquisitions of wireless licenses,-450,-900,-5796,,,,,PaymentsToAcquireIntangibleAssets
+cash,year,line,"Other, net",801,-684,1161,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,year,total,Net cash used in investing activities,-16660,-18674,-23432,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,Cash Flows from Financing Activities,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,Proceeds from long-term borrowings,18268,3146,2018,,,,,vz_ProceedsFromIssuanceOfLongtermDebtExcludingAssetbackedDebt
+cash,year,line,Proceeds from asset-backed long-term borrowings,9338,12422,6594,,,,,ProceedsFromIssuanceOfSecuredDebt
+cash,year,line,Repayments of long-term borrowings and finance lease obligations,-11352,-11854,-6181,,,,,vz_RepaymentsOfLongTermBorrowingsAndFinanceLeaseObligations
+cash,year,line,Repayments of asset-backed long-term borrowings,-8437,-8490,-4443,,,,,RepaymentsOfSecuredDebt
+cash,year,line,Dividends paid,-11481,-11249,-11025,,,,,PaymentsOfDividends
+cash,year,line,"Other, net",-1949,-1075,-1620,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,year,total,Net cash used in financing activities,-5613,-17100,-14657,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,total,"Increase (decrease) in cash, cash equivalents and restricted cash",14864,1138,-614,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,"Cash, cash equivalents and restricted cash, beginning of period",4635,3497,4111,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,"Cash, cash equivalents and restricted cash, end of period",19499,4635,3497,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
 report,quarter,10-Q,for the period to 2026-09-30,https://www.sec.gov/Archives/edgar/data/732712/000073271226000052/vz-20260930.htm,filed 2026-10-29,,,,,,
 income,quarter,title,"Condensed Consolidated Statements of Income - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/732712/000073271226000052/R2.htm,,,,,,,
 income,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-income,quarter,head,Operating Revenues,,,,,,,,
-income,quarter,line,Operating Revenues,34313,33821,103006,101810,,,,
-income,quarter,head,Operating Expenses,,,,,,,,
-income,quarter,line,"Selling, general and administrative expense",7480,7752,24095,23438,,,,
-income,quarter,line,Depreciation and amortization expense,5095,4618,14995,13830,,,,
-income,quarter,total,Total Operating Expenses,25663,25716,78935,77555,,,,
-income,quarter,total,Operating Income,8650,8105,24071,24255,,,,
-income,quarter,line,Equity in earnings (losses) of unconsolidated businesses,-3,-6,46,-3,,,,
-income,quarter,line,"Other income, net",120,92,633,292,,,,
-income,quarter,line,Interest expense,-1950,-1664,-5875,-4935,,,,
-income,quarter,total,Income Before Provision For Income Taxes,6817,6527,18875,19609,,,,
-income,quarter,line,Provision for income taxes,-1497,-1471,-4460,-4449,,,,
-income,quarter,total,Net Income,5320,5056,14415,15160,,,,
-income,quarter,line,Net income attributable to noncontrolling interests,122,106,337,328,,,,
-income,quarter,total,Net income attributable to Verizon,5198,4950,14078,14832,,,,
-income,quarter,line,Net Income,5320,5056,14415,15160,,,,
-income,quarter,head,Basic Earnings Per Common Share,,,,,,,,
-income,quarter,line,Net income attributable to Verizon (USD per share),1.25,1.17,3.37,3.51,,,,
-income,quarter,line,Weighted-average shares outstanding (in shares),4157,4228,4176,4225,,,,
-income,quarter,head,Diluted Earnings Per Common Share,,,,,,,,
-income,quarter,line,Net income attributable to Verizon (USD per share),1.25,1.17,3.37,3.51,,,,
-income,quarter,line,Weighted-average shares outstanding (in shares),4161,4233,4180,4229,,,,
-income,quarter,head,Service revenues and other,,,,,,,,
-income,quarter,head,Operating Revenues,,,,,,,,
-income,quarter,line,Operating Revenues,29197,28202,87185,84538,,,,
-income,quarter,head,Wireless equipment,,,,,,,,
-income,quarter,head,Operating Revenues,,,,,,,,
-income,quarter,line,Operating Revenues,5116,5619,15821,17272,,,,
-income,quarter,head,Operating Expenses,,,,,,,,
-income,quarter,line,Cost of services and equipment,5823,6483,18188,19596,,,,
-income,quarter,head,Service,,,,,,,,
-income,quarter,head,Operating Expenses,,,,,,,,
-income,quarter,line,Cost of services and equipment,7265,6863,21657,20691,,,,
+income,quarter,head,Operating Revenues,,,,,,,,RevenuesAbstract
+income,quarter,line,Operating Revenues,34313,33821,103006,101810,,,,Revenues
+income,quarter,head,Operating Expenses,,,,,,,,CostsAndExpensesAbstract
+income,quarter,line,"Selling, general and administrative expense",7480,7752,24095,23438,,,,SellingGeneralAndAdministrativeExpense
+income,quarter,line,Depreciation and amortization expense,5095,4618,14995,13830,,,,DepreciationAndAmortization
+income,quarter,total,Total Operating Expenses,25663,25716,78935,77555,,,,CostsAndExpenses
+income,quarter,total,Operating Income,8650,8105,24071,24255,,,,OperatingIncomeLoss
+income,quarter,line,Equity in earnings (losses) of unconsolidated businesses,-3,-6,46,-3,,,,IncomeLossFromEquityMethodInvestments
+income,quarter,line,"Other income, net",120,92,633,292,,,,OtherNonoperatingIncomeExpense
+income,quarter,line,Interest expense,-1950,-1664,-5875,-4935,,,,InterestExpenseNonoperating
+income,quarter,total,Income Before Provision For Income Taxes,6817,6527,18875,19609,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,quarter,line,Provision for income taxes,-1497,-1471,-4460,-4449,,,,IncomeTaxExpenseBenefit
+income,quarter,total,Net Income,5320,5056,14415,15160,,,,ProfitLoss
+income,quarter,line,Net income attributable to noncontrolling interests,122,106,337,328,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,quarter,total,Net income attributable to Verizon,5198,4950,14078,14832,,,,NetIncomeLoss
+income,quarter,line,Net Income,5320,5056,14415,15160,,,,ProfitLoss
+income,quarter,head,Basic Earnings Per Common Share,,,,,,,,EarningsPerShareBasicAbstract
+income,quarter,line,Net income attributable to Verizon (USD per share),1.25,1.17,3.37,3.51,,,,EarningsPerShareBasic
+income,quarter,line,Weighted-average shares outstanding (in shares),4157,4228,4176,4225,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,quarter,head,Diluted Earnings Per Common Share,,,,,,,,EarningsPerShareDilutedAbstract
+income,quarter,line,Net income attributable to Verizon (USD per share),1.25,1.17,3.37,3.51,,,,EarningsPerShareDiluted
+income,quarter,line,Weighted-average shares outstanding (in shares),4161,4233,4180,4229,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,quarter,head,Service revenues and other,,,,,,,,srt_ProductOrServiceAxis=vz_ServiceAndOtherMember
+income,quarter,head,Operating Revenues,,,,,,,,RevenuesAbstract
+income,quarter,line,Operating Revenues,29197,28202,87185,84538,,,,Revenues
+income,quarter,head,Wireless equipment,,,,,,,,srt_ProductOrServiceAxis=us-gaap_ProductMember
+income,quarter,head,Operating Revenues,,,,,,,,RevenuesAbstract
+income,quarter,line,Operating Revenues,5116,5619,15821,17272,,,,Revenues
+income,quarter,head,Operating Expenses,,,,,,,,CostsAndExpensesAbstract
+income,quarter,line,Cost of services and equipment,5823,6483,18188,19596,,,,CostOfGoodsAndServicesSold
+income,quarter,head,Service,,,,,,,,srt_ProductOrServiceAxis=us-gaap_ServiceMember
+income,quarter,head,Operating Expenses,,,,,,,,CostsAndExpensesAbstract
+income,quarter,line,Cost of services and equipment,7265,6863,21657,20691,,,,CostOfGoodsAndServicesSold
 balance,quarter,title,Condensed Consolidated Balance Sheets - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/732712/000073271226000052/R5.htm,,,,,,,
 balance,quarter,dates,,"at Sep. 30, 2026","at Dec. 31, 2025",,,,,,
-balance,quarter,head,Current assets,,,,,,,,
-balance,quarter,line,Cash and cash equivalents,4495,19048,,,,,,
-balance,quarter,line,Accounts receivable,27564,28347,,,,,,
-balance,quarter,line,Less Allowance for credit losses,1199,1250,,,,,,
-balance,quarter,total,"Accounts receivable, net",26365,27097,,,,,,
-balance,quarter,line,Inventories,2775,2441,,,,,,
-balance,quarter,line,Prepaid expenses and other,7876,8336,,,,,,
-balance,quarter,total,Total current assets,41511,56922,,,,,,
-balance,quarter,line,"Property, plant and equipment",359427,337991,,,,,,
-balance,quarter,line,Less Accumulated depreciation,234293,228524,,,,,,
-balance,quarter,total,"Property, plant and equipment, net",125134,109467,,,,,,
-balance,quarter,line,Investments in unconsolidated businesses,796,785,,,,,,
-balance,quarter,line,Wireless licenses,161417,157039,,,,,,
-balance,quarter,line,Goodwill,30729,22841,,,,,,
-balance,quarter,line,"Other intangible assets, net",12002,10458,,,,,,
-balance,quarter,line,Operating lease right-of-use assets,22680,23498,,,,,,
-balance,quarter,line,Other assets,21253,23248,,,,,,
-balance,quarter,total,Total assets,415522,404258,,,,,,
-balance,quarter,head,Current liabilities,,,,,,,,
-balance,quarter,line,Debt maturing within one year,23889,18618,,,,,,
-balance,quarter,line,Accounts payable and accrued liabilities,22018,24981,,,,,,
-balance,quarter,line,Current operating lease liabilities,4772,4542,,,,,,
-balance,quarter,line,Other current liabilities,15592,14229,,,,,,
-balance,quarter,total,Total current liabilities,66271,62370,,,,,,
-balance,quarter,line,Long-term debt,142344,139532,,,,,,
-balance,quarter,line,Employee benefit obligations,11533,11099,,,,,,
-balance,quarter,line,Deferred income taxes,50976,48717,,,,,,
-balance,quarter,line,Non-current operating lease liabilities,17963,18951,,,,,,
-balance,quarter,line,Other liabilities,19143,17848,,,,,,
-balance,quarter,total,Total long-term liabilities,241959,236147,,,,,,
-balance,quarter,head,Commitments and Contingencies,,,,,,,,
-balance,quarter,head,Equity,,,,,,,,
-balance,quarter,line,"Series preferred stock ($0.10 par value; 250,000,000 shares authorized; none issued)",0,0,,,,,,
-balance,quarter,line,"Common stock ($0.10 par value; 6,250,000,000 shares authorized in each period; 4,291,433,646 shares issued in each period)",429,429,,,,,,
-balance,quarter,line,Additional paid in capital,13250,13372,,,,,,
-balance,quarter,line,Retained earnings,99995,94744,,,,,,
-balance,quarter,line,Accumulated other comprehensive loss,-1624,-1727,,,,,,
-balance,quarter,line,"Common stock in treasury, at cost (146,835,310 and 74,258,296 shares outstanding)",-6802,-3255,,,,,,
-balance,quarter,line,Deferred compensation – employee stock ownership plans (ESOPs) and other,738,897,,,,,,
-balance,quarter,line,Noncontrolling interests,1306,1281,,,,,,
-balance,quarter,total,Total equity,107292,105741,,,,,,
-balance,quarter,total,Total liabilities and equity,415522,404258,,,,,,
+balance,quarter,head,Current assets,,,,,,,,AssetsCurrentAbstract
+balance,quarter,line,Cash and cash equivalents,4495,19048,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,quarter,line,Accounts receivable,27564,28347,,,,,,vz_AccountsAndFinancingReceivableBeforeAllowanceForCreditLossCurrent
+balance,quarter,line,Less Allowance for credit losses,1199,1250,,,,,,vz_AccountsAndFinancingReceivableAllowanceForCreditLossCurrent
+balance,quarter,total,"Accounts receivable, net",26365,27097,,,,,,AccountsNotesAndLoansReceivableNetCurrent
+balance,quarter,line,Inventories,2775,2441,,,,,,InventoryNet
+balance,quarter,line,Prepaid expenses and other,7876,8336,,,,,,PrepaidExpenseAndOtherAssetsCurrent
+balance,quarter,total,Total current assets,41511,56922,,,,,,AssetsCurrent
+balance,quarter,line,"Property, plant and equipment",359427,337991,,,,,,PropertyPlantAndEquipmentGross
+balance,quarter,line,Less Accumulated depreciation,234293,228524,,,,,,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment
+balance,quarter,total,"Property, plant and equipment, net",125134,109467,,,,,,PropertyPlantAndEquipmentNet
+balance,quarter,line,Investments in unconsolidated businesses,796,785,,,,,,InvestmentsInAffiliatesSubsidiariesAssociatesAndJointVentures
+balance,quarter,line,Wireless licenses,161417,157039,,,,,,IndefiniteLivedLicenseAgreements
+balance,quarter,line,Goodwill,30729,22841,,,,,,Goodwill
+balance,quarter,line,"Other intangible assets, net",12002,10458,,,,,,FiniteLivedIntangibleAssetsNet
+balance,quarter,line,Operating lease right-of-use assets,22680,23498,,,,,,OperatingLeaseRightOfUseAsset
+balance,quarter,line,Other assets,21253,23248,,,,,,OtherAssetsNoncurrent
+balance,quarter,total,Total assets,415522,404258,,,,,,Assets
+balance,quarter,head,Current liabilities,,,,,,,,LiabilitiesCurrentAbstract
+balance,quarter,line,Debt maturing within one year,23889,18618,,,,,,LongTermDebtCurrent
+balance,quarter,line,Accounts payable and accrued liabilities,22018,24981,,,,,,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,quarter,line,Current operating lease liabilities,4772,4542,,,,,,OperatingLeaseLiabilityCurrent
+balance,quarter,line,Other current liabilities,15592,14229,,,,,,OtherLiabilitiesCurrent
+balance,quarter,total,Total current liabilities,66271,62370,,,,,,LiabilitiesCurrent
+balance,quarter,line,Long-term debt,142344,139532,,,,,,LongTermDebtAndCapitalLeaseObligations
+balance,quarter,line,Employee benefit obligations,11533,11099,,,,,,PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent
+balance,quarter,line,Deferred income taxes,50976,48717,,,,,,DeferredIncomeTaxLiabilitiesNet
+balance,quarter,line,Non-current operating lease liabilities,17963,18951,,,,,,OperatingLeaseLiabilityNoncurrent
+balance,quarter,line,Other liabilities,19143,17848,,,,,,OtherLiabilitiesNoncurrent
+balance,quarter,total,Total long-term liabilities,241959,236147,,,,,,LiabilitiesNoncurrent
+balance,quarter,head,Commitments and Contingencies,,,,,,,,CommitmentsAndContingencies
+balance,quarter,head,Equity,,,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterestAbstract
+balance,quarter,line,"Series preferred stock ($0.10 par value; 250,000,000 shares authorized; none issued)",0,0,,,,,,PreferredStockValue
+balance,quarter,line,"Common stock ($0.10 par value; 6,250,000,000 shares authorized in each period; 4,291,433,646 shares issued in each period)",429,429,,,,,,CommonStockValueOutstanding
+balance,quarter,line,Additional paid in capital,13250,13372,,,,,,AdditionalPaidInCapital
+balance,quarter,line,Retained earnings,99995,94744,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,line,Accumulated other comprehensive loss,-1624,-1727,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,quarter,line,"Common stock in treasury, at cost (146,835,310 and 74,258,296 shares outstanding)",-6802,-3255,,,,,,TreasuryStockCommonValue
+balance,quarter,line,Deferred compensation – employee stock ownership plans (ESOPs) and other,738,897,,,,,,vz_DeferredCompensationEmployeeStockOwnershipPlansAndOther
+balance,quarter,line,Noncontrolling interests,1306,1281,,,,,,MinorityInterest
+balance,quarter,total,Total equity,107292,105741,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,quarter,total,Total liabilities and equity,415522,404258,,,,,,LiabilitiesAndStockholdersEquity
 cash,quarter,title,Condensed Consolidated Statements of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/732712/000073271226000052/R7.htm,,,,,,,
 cash,quarter,dates,,"9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,,,
-cash,quarter,head,Cash Flows from Operating Activities,,,,,,,,
-cash,quarter,line,Net Income,14415,15160,,,,,,
-cash,quarter,head,Adjustments to reconcile net income to net cash provided by operating activities:,,,,,,,,
-cash,quarter,line,Depreciation and amortization expense,14995,13830,,,,,,
-cash,quarter,line,Employee retirement benefits,187,444,,,,,,
-cash,quarter,line,Deferred income taxes,2113,1809,,,,,,
-cash,quarter,line,Provision for expected credit losses,1503,1613,,,,,,
-cash,quarter,line,"Equity in (earnings) losses of unconsolidated businesses, net of dividends received",-27,41,,,,,,
-cash,quarter,line,"Changes in current assets and liabilities, net of effects from acquisition/disposition of businesses",-3438,-4054,,,,,,
-cash,quarter,line,"Other, net",188,-820,,,,,,
-cash,quarter,total,Net cash provided by operating activities,29936,28023,,,,,,
-cash,quarter,head,Cash Flows from Investing Activities,,,,,,,,
-cash,quarter,line,Capital expenditures (including capitalized software),-11926,-12263,,,,,,
-cash,quarter,line,"Cash paid related to acquisitions of businesses, net of cash acquired",-9480,0,,,,,,
-cash,quarter,line,Acquisitions of wireless licenses,-4384,-340,,,,,,
-cash,quarter,line,"Other, net",319,923,,,,,,
-cash,quarter,total,Net cash used in investing activities,-25471,-11680,,,,,,
-cash,quarter,head,Cash Flows from Financing Activities,,,,,,,,
-cash,quarter,line,Proceeds from long-term borrowings,13658,3952,,,,,,
-cash,quarter,line,Proceeds from asset-backed long-term borrowings,13773,7340,,,,,,
-cash,quarter,line,Repayments of long-term borrowings and finance lease obligations,-17349,-7529,,,,,,
-cash,quarter,line,Repayments of asset-backed long-term borrowings,-14285,-6437,,,,,,
-cash,quarter,line,Dividends paid,-8804,-8569,,,,,,
-cash,quarter,line,Purchase of common stock for treasury,-4000,0,,,,,,
-cash,quarter,line,"Other, net",-1893,-1579,,,,,,
-cash,quarter,total,Net cash used in financing activities,-18900,-12822,,,,,,
-cash,quarter,total,"Increase (decrease) in cash, cash equivalents and restricted cash",-14435,3521,,,,,,
-cash,quarter,line,"Cash, cash equivalents and restricted cash, beginning of period",19499,4635,,,,,,
-cash,quarter,line,"Cash, cash equivalents and restricted cash, end of period",5064,8156,,,,,,
+cash,quarter,head,Cash Flows from Operating Activities,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Net Income,14415,15160,,,,,,ProfitLoss
+cash,quarter,head,Adjustments to reconcile net income to net cash provided by operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Depreciation and amortization expense,14995,13830,,,,,,DepreciationAndAmortization
+cash,quarter,line,Employee retirement benefits,187,444,,,,,,EmployeeBenefitsAndShareBasedCompensationNoncash
+cash,quarter,line,Deferred income taxes,2113,1809,,,,,,DeferredIncomeTaxExpenseBenefit
+cash,quarter,line,Provision for expected credit losses,1503,1613,,,,,,ProvisionForDoubtfulAccounts
+cash,quarter,line,"Equity in (earnings) losses of unconsolidated businesses, net of dividends received",-27,41,,,,,,IncomeLossFromEquityMethodInvestmentsNetOfDividendsOrDistributions
+cash,quarter,line,"Changes in current assets and liabilities, net of effects from acquisition/disposition of businesses",-3438,-4054,,,,,,IncreaseDecreaseInOperatingCapital
+cash,quarter,line,"Other, net",188,-820,,,,,,OtherOperatingActivitiesCashFlowStatement
+cash,quarter,total,Net cash provided by operating activities,29936,28023,,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,Cash Flows from Investing Activities,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,quarter,line,Capital expenditures (including capitalized software),-11926,-12263,,,,,,PaymentsToAcquireOtherProductiveAssets
+cash,quarter,line,"Cash paid related to acquisitions of businesses, net of cash acquired",-9480,0,,,,,,PaymentsToAcquireBusinessesNetOfCashAcquired
+cash,quarter,line,Acquisitions of wireless licenses,-4384,-340,,,,,,PaymentsToAcquireIntangibleAssets
+cash,quarter,line,"Other, net",319,923,,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,quarter,total,Net cash used in investing activities,-25471,-11680,,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,Cash Flows from Financing Activities,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,Proceeds from long-term borrowings,13658,3952,,,,,,vz_ProceedsFromIssuanceOfLongtermDebtExcludingAssetbackedDebt
+cash,quarter,line,Proceeds from asset-backed long-term borrowings,13773,7340,,,,,,ProceedsFromIssuanceOfSecuredDebt
+cash,quarter,line,Repayments of long-term borrowings and finance lease obligations,-17349,-7529,,,,,,vz_RepaymentsOfLongTermBorrowingsAndFinanceLeaseObligations
+cash,quarter,line,Repayments of asset-backed long-term borrowings,-14285,-6437,,,,,,RepaymentsOfSecuredDebt
+cash,quarter,line,Dividends paid,-8804,-8569,,,,,,PaymentsOfDividends
+cash,quarter,line,Purchase of common stock for treasury,-4000,0,,,,,,PaymentsForRepurchaseOfCommonStock
+cash,quarter,line,"Other, net",-1893,-1579,,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,quarter,total,Net cash used in financing activities,-18900,-12822,,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,total,"Increase (decrease) in cash, cash equivalents and restricted cash",-14435,3521,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,"Cash, cash equivalents and restricted cash, beginning of period",19499,4635,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,"Cash, cash equivalents and restricted cash, end of period",5064,8156,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents

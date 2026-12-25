@@ -1,267 +1,267 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2025-12-31,https://www.sec.gov/Archives/edgar/data/1539838/000153983826000010/fang-20251231.htm,filed 2026-02-25,,,,,,
 income,year,title,"Consolidated Statements of Operations and Comprehensive Income - USD ($) shares in Thousands, $ in Millions",https://www.sec.gov/Archives/edgar/data/1539838/000153983826000010/R3.htm,,,,,,,
 income,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-income,year,head,Revenues:,,,,,,,,
-income,year,line,Other operating income,97,43,73,,,,,
-income,year,total,Total revenues,15026,11066,8412,,,,,
-income,year,head,Costs and expenses:,,,,,,,,
-income,year,line,Lease operating expenses,1865,1286,872,,,,,
-income,year,line,Production and ad valorem taxes,851,638,525,,,,,
-income,year,line,"Gathering, processing and transportation",515,356,287,,,,,
-income,year,line,Purchased oil expense,1474,921,111,,,,,
-income,year,line,"Depreciation, depletion, amortization and accretion",5038,2850,1746,,,,,
-income,year,line,Impairment of oil and natural gas properties,3652,0,0,,,,,
-income,year,line,General and administrative expenses,288,213,150,,,,,
-income,year,line,"Other operating expenses, net",77,406,151,,,,,
-income,year,total,Total costs and expenses,13760,6670,3842,,,,,
-income,year,total,Income (loss) from operations,1266,4396,4570,,,,,
-income,year,head,Other income (expense):,,,,,,,,
-income,year,line,"Interest expense, net",-244,-135,-159,,,,,
-income,year,line,"Other income (expense), net",455,101,100,,,,,
-income,year,line,"Derivative Instruments Not Designated as Hedging Instruments, Gain (Loss), Net",341,137,-259,,,,,
-income,year,line,"Gain (loss) on extinguishment of debt, net",56,2,-4,,,,,
-income,year,total,"Total other income (expense), net",608,105,-322,,,,,
-income,year,total,Income (loss) before income taxes,1874,4501,4248,,,,,
-income,year,line,Provision for (benefit from) income taxes,327,800,912,,,,,
-income,year,total,Net income (loss),1547,3701,3336,,,,,
-income,year,line,Net income (loss) attributable to non-controlling interest,-117,363,193,,,,,
-income,year,total,"Net income (loss) attributable to Diamondback Energy, Inc.",1664,3338,3143,,,,,
-income,year,head,Earnings (loss) per common share:,,,,,,,,
-income,year,line,Basic (in dollars per share),5.73,15.53,17.34,,,,,
-income,year,line,Diluted (in dollars per share),5.73,15.53,17.34,,,,,
-income,year,head,Weighted average common shares outstanding:,,,,,,,,
-income,year,line,Basic (in shares),289079,213545,179999,,,,,
-income,year,line,Diluted (in shares),289079,213545,179999,,,,,
-income,year,head,Comprehensive income (loss):,,,,,,,,
-income,year,line,"Net income (loss) attributable to Diamondback Energy, Inc.",1664,3338,3143,,,,,
-income,year,head,"Other comprehensive income (loss), net of tax:",,,,,,,,
-income,year,line,Pension and postretirement benefit plans,-1,2,-1,,,,,
-income,year,total,"Comprehensive income (loss) attributable to Diamondback Energy, Inc",1663,3340,3142,,,,,
-income,year,head,Oil sales,,,,,,,,
-income,year,head,Revenues:,,,,,,,,
-income,year,line,Revenues,11621,9067,7279,,,,,
-income,year,head,Natural gas sales,,,,,,,,
-income,year,head,Revenues:,,,,,,,,
-income,year,line,Revenues,400,89,262,,,,,
-income,year,head,Natural gas liquid sales,,,,,,,,
-income,year,head,Revenues:,,,,,,,,
-income,year,line,Revenues,1432,944,687,,,,,
-income,year,head,Sales of purchased oil,,,,,,,,
-income,year,head,Revenues:,,,,,,,,
-income,year,line,Revenues,1476,923,111,,,,,
+income,year,head,Revenues:,,,,,,,,RevenuesAbstract
+income,year,line,Other operating income,97,43,73,,,,,OtherOperatingIncome
+income,year,total,Total revenues,15026,11066,8412,,,,,Revenues
+income,year,head,Costs and expenses:,,,,,,,,CostsAndExpensesAbstract
+income,year,line,Lease operating expenses,1865,1286,872,,,,,OperatingLeaseExpense
+income,year,line,Production and ad valorem taxes,851,638,525,,,,,ProductionTaxExpense
+income,year,line,"Gathering, processing and transportation",515,356,287,,,,,fang_GatheringProcessingAndTransportation
+income,year,line,Purchased oil expense,1474,921,111,,,,,fang_PurchasedOilExpense
+income,year,line,"Depreciation, depletion, amortization and accretion",5038,2850,1746,,,,,DepreciationDepletionAndAmortization
+income,year,line,Impairment of oil and natural gas properties,3652,0,0,,,,,ImpairmentOfOilAndGasProperties
+income,year,line,General and administrative expenses,288,213,150,,,,,SellingGeneralAndAdministrativeExpense
+income,year,line,"Other operating expenses, net",77,406,151,,,,,OtherCostAndExpenseOperating
+income,year,total,Total costs and expenses,13760,6670,3842,,,,,CostsAndExpenses
+income,year,total,Income (loss) from operations,1266,4396,4570,,,,,OperatingIncomeLoss
+income,year,head,Other income (expense):,,,,,,,,OtherIncomeAndExpensesAbstract
+income,year,line,"Interest expense, net",-244,-135,-159,,,,,InterestIncomeExpenseNonoperatingNet
+income,year,line,"Other income (expense), net",455,101,100,,,,,OtherNonoperatingIncomeExpense
+income,year,line,"Derivative Instruments Not Designated as Hedging Instruments, Gain (Loss), Net",341,137,-259,,,,,DerivativeInstrumentsNotDesignatedAsHedgingInstrumentsGainLossNet
+income,year,line,"Gain (loss) on extinguishment of debt, net",56,2,-4,,,,,GainsLossesOnExtinguishmentOfDebt
+income,year,total,"Total other income (expense), net",608,105,-322,,,,,NonoperatingIncomeExpense
+income,year,total,Income (loss) before income taxes,1874,4501,4248,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,Provision for (benefit from) income taxes,327,800,912,,,,,IncomeTaxExpenseBenefit
+income,year,total,Net income (loss),1547,3701,3336,,,,,ProfitLoss
+income,year,line,Net income (loss) attributable to non-controlling interest,-117,363,193,,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,year,total,"Net income (loss) attributable to Diamondback Energy, Inc.",1664,3338,3143,,,,,NetIncomeLoss
+income,year,head,Earnings (loss) per common share:,,,,,,,,EarningsPerShareAbstract
+income,year,line,Basic (in dollars per share),5.73,15.53,17.34,,,,,EarningsPerShareBasic
+income,year,line,Diluted (in dollars per share),5.73,15.53,17.34,,,,,EarningsPerShareDiluted
+income,year,head,Weighted average common shares outstanding:,,,,,,,,WeightedAverageNumberOfSharesOutstandingAbstract
+income,year,line,Basic (in shares),289079,213545,179999,,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,year,line,Diluted (in shares),289079,213545,179999,,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,year,head,Comprehensive income (loss):,,,,,,,,ComprehensiveIncomeNetOfTaxAbstract
+income,year,line,"Net income (loss) attributable to Diamondback Energy, Inc.",1664,3338,3143,,,,,NetIncomeLoss
+income,year,head,"Other comprehensive income (loss), net of tax:",,,,,,,,OtherComprehensiveIncomeLossNetOfTaxPortionAttributableToParentAbstract
+income,year,line,Pension and postretirement benefit plans,-1,2,-1,,,,,OtherComprehensiveIncomeDefinedBenefitPlansAdjustmentNetOfTaxPortionAttributableToParent
+income,year,total,"Comprehensive income (loss) attributable to Diamondback Energy, Inc",1663,3340,3142,,,,,ComprehensiveIncomeNetOfTax
+income,year,head,Oil sales,,,,,,,,srt_ProductOrServiceAxis=fang_OilExplorationandProductionMember
+income,year,head,Revenues:,,,,,,,,RevenuesAbstract
+income,year,line,Revenues,11621,9067,7279,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,Natural gas sales,,,,,,,,srt_ProductOrServiceAxis=us-gaap_NaturalGasProductionMember
+income,year,head,Revenues:,,,,,,,,RevenuesAbstract
+income,year,line,Revenues,400,89,262,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,Natural gas liquid sales,,,,,,,,srt_ProductOrServiceAxis=fang_NaturalGasLiquidsProductionMember
+income,year,head,Revenues:,,,,,,,,RevenuesAbstract
+income,year,line,Revenues,1432,944,687,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,Sales of purchased oil,,,,,,,,srt_ProductOrServiceAxis=fang_OilPurchasedMember
+income,year,head,Revenues:,,,,,,,,RevenuesAbstract
+income,year,line,Revenues,1476,923,111,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
 balance,year,title,Consolidated Balance Sheets - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1539838/000153983826000010/R4.htm,,,,,,,
 balance,year,dates,,"at Dec. 31, 2025","at Dec. 31, 2024",,,,,,
-balance,year,head,Current assets:,,,,,,,,
-balance,year,line,Cash and cash equivalents ($13 million and $27 million related to Viper),104,161,,,,,,
-balance,year,line,Restricted cash,2,3,,,,,,
-balance,year,head,Accounts receivable:,,,,,,,,
-balance,year,line,"Joint interest and other, net",258,198,,,,,,
-balance,year,line,"Oil and natural gas sales, net ($262 million and $149 million related to Viper)",1128,1387,,,,,,
-balance,year,line,Inventories,86,116,,,,,,
-balance,year,line,Prepaid expenses and other current assets ($50 million and $31 million related to Viper),337,245,,,,,,
-balance,year,total,Total current assets,1915,2110,,,,,,
-balance,year,head,Oil and natural gas properties:,,,,,,,,
-balance,year,line,"Proved properties ($9,746 million and $3,533 million related to Viper)",71588,59574,,,,,,
-balance,year,line,"Unproved properties ($4,910 million and $2,180 million related to Viper)",23941,22666,,,,,,
-balance,year,line,"Other property, equipment and land",874,1440,,,,,,
-balance,year,line,"Accumulated depletion, depreciation, amortization and impairment ($2,455 million and $1,081 million related to Viper)",-27782,-19208,,,,,,
-balance,year,total,"Property and equipment, net",68621,64472,,,,,,
-balance,year,line,Other assets,523,710,,,,,,
-balance,year,total,Total assets,71059,67292,,,,,,
-balance,year,head,Current liabilities:,,,,,,,,
-balance,year,line,Accounts payable and accrued capital expenditures,1168,943,,,,,,
-balance,year,line,Current maturities of debt,763,900,,,,,,
-balance,year,line,Other accrued liabilities,1108,1020,,,,,,
-balance,year,line,Revenues and royalties payable,1397,1491,,,,,,
-balance,year,line,Derivative instruments,15,43,,,,,,
-balance,year,line,Income taxes payable,149,414,,,,,,
-balance,year,total,Total current liabilities,4600,4811,,,,,,
-balance,year,line,"Long-term debt ($2,186 million and $1,083 million related to Viper)",13726,12075,,,,,,
-balance,year,line,Deferred income taxes,9141,9826,,,,,,
-balance,year,line,Other long-term liabilities,625,718,,,,,,
-balance,year,total,Total liabilities,28092,27430,,,,,,
-balance,year,head,Commitments and contingencies (Note 15),,,,,,,,
-balance,year,head,Stockholders’ equity:,,,,,,,,
-balance,year,line,"Common stock, $0.01 par value; 800,000,000 shares authorized; 284,594,908 and 290,984,373 shares issued and outstanding at December 31, 2025 and December 31, 2024, respectively",3,3,,,,,,
-balance,year,line,Additional paid-in capital,32236,33501,,,,,,
-balance,year,line,Retained earnings (accumulated deficit),4740,4238,,,,,,
-balance,year,line,Accumulated other comprehensive income (loss),-7,-6,,,,,,
-balance,year,total,"Total Diamondback Energy, Inc. stockholders’ equity",36972,37736,,,,,,
-balance,year,line,Non-controlling interest,5995,2126,,,,,,
-balance,year,total,Total equity,42967,39862,,,,,,
-balance,year,total,Total liabilities and stockholders’ equity,71059,67292,,,,,,
+balance,year,head,Current assets:,,,,,,,,AssetsCurrentAbstract
+balance,year,line,Cash and cash equivalents ($13 million and $27 million related to Viper),104,161,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,year,line,Restricted cash,2,3,,,,,,RestrictedCashAndCashEquivalentsAtCarryingValue
+balance,year,head,Accounts receivable:,,,,,,,,AccountsReceivableNetCurrentAbstract
+balance,year,line,"Joint interest and other, net",258,198,,,,,,OilAndGasJointInterestBillingReceivablesCurrent
+balance,year,line,"Oil and natural gas sales, net ($262 million and $149 million related to Viper)",1128,1387,,,,,,AccountsReceivableNetCurrent
+balance,year,line,Inventories,86,116,,,,,,InventoryNet
+balance,year,line,Prepaid expenses and other current assets ($50 million and $31 million related to Viper),337,245,,,,,,PrepaidExpenseAndOtherAssetsCurrent
+balance,year,total,Total current assets,1915,2110,,,,,,AssetsCurrent
+balance,year,head,Oil and natural gas properties:,,,,,,,,CapitalizedCostsOilAndGasProducingActivitiesGrossAbstract
+balance,year,line,"Proved properties ($9,746 million and $3,533 million related to Viper)",71588,59574,,,,,,CapitalizedCostsProvedProperties
+balance,year,line,"Unproved properties ($4,910 million and $2,180 million related to Viper)",23941,22666,,,,,,CapitalizedCostsOfUnprovedPropertiesExcludedFromAmortizationCumulative
+balance,year,line,"Other property, equipment and land",874,1440,,,,,,PropertyPlantAndEquipmentOther
+balance,year,line,"Accumulated depletion, depreciation, amortization and impairment ($2,455 million and $1,081 million related to Viper)",-27782,-19208,,,,,,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment
+balance,year,total,"Property and equipment, net",68621,64472,,,,,,PropertyPlantAndEquipmentNet
+balance,year,line,Other assets,523,710,,,,,,OtherAssetsNoncurrent
+balance,year,total,Total assets,71059,67292,,,,,,Assets
+balance,year,head,Current liabilities:,,,,,,,,LiabilitiesCurrentAbstract
+balance,year,line,Accounts payable and accrued capital expenditures,1168,943,,,,,,fang_AccountsPayableAndAccruedCapitalExpenditures
+balance,year,line,Current maturities of debt,763,900,,,,,,LongTermDebtCurrent
+balance,year,line,Other accrued liabilities,1108,1020,,,,,,OtherAccruedLiabilitiesCurrent
+balance,year,line,Revenues and royalties payable,1397,1491,,,,,,ContractWithCustomerLiabilityCurrent
+balance,year,line,Derivative instruments,15,43,,,,,,DerivativeLiabilitiesCurrent
+balance,year,line,Income taxes payable,149,414,,,,,,TaxesPayableCurrent
+balance,year,total,Total current liabilities,4600,4811,,,,,,LiabilitiesCurrent
+balance,year,line,"Long-term debt ($2,186 million and $1,083 million related to Viper)",13726,12075,,,,,,LongTermDebtNoncurrent
+balance,year,line,Deferred income taxes,9141,9826,,,,,,DeferredIncomeTaxLiabilitiesNet
+balance,year,line,Other long-term liabilities,625,718,,,,,,OtherLiabilitiesNoncurrent
+balance,year,total,Total liabilities,28092,27430,,,,,,Liabilities
+balance,year,head,Commitments and contingencies (Note 15),,,,,,,,CommitmentsAndContingencies
+balance,year,head,Stockholders’ equity:,,,,,,,,StockholdersEquityAbstract
+balance,year,line,"Common stock, $0.01 par value; 800,000,000 shares authorized; 284,594,908 and 290,984,373 shares issued and outstanding at December 31, 2025 and December 31, 2024, respectively",3,3,,,,,,CommonStockValueOutstanding
+balance,year,line,Additional paid-in capital,32236,33501,,,,,,AdditionalPaidInCapitalCommonStock
+balance,year,line,Retained earnings (accumulated deficit),4740,4238,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,line,Accumulated other comprehensive income (loss),-7,-6,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,total,"Total Diamondback Energy, Inc. stockholders’ equity",36972,37736,,,,,,StockholdersEquity
+balance,year,line,Non-controlling interest,5995,2126,,,,,,MinorityInterest
+balance,year,total,Total equity,42967,39862,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,year,total,Total liabilities and stockholders’ equity,71059,67292,,,,,,LiabilitiesAndStockholdersEquity
 cash,year,title,Consolidated Statements of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1539838/000153983826000010/R6.htm,,,,,,,
 cash,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-cash,year,head,Cash flows from operating activities:,,,,,,,,
-cash,year,line,Net income (loss),1547,3701,3336,,,,,
-cash,year,head,Adjustments to reconcile net income (loss) to net cash provided by (used in) operating activities:,,,,,,,,
-cash,year,line,Provision for (benefit from) deferred income taxes,-519,15,378,,,,,
-cash,year,line,"Depreciation, depletion, amortization and accretion",5038,2850,1746,,,,,
-cash,year,line,Impairment of oil and natural gas properties,3652,0,0,,,,,
-cash,year,line,(Gain) loss on extinguishment of debt,-56,-2,4,,,,,
-cash,year,line,"(Gain) loss on derivative instruments, net",-341,-137,259,,,,,
-cash,year,line,Cash received (paid) on settlement of derivative instruments,181,-51,-110,,,,,
-cash,year,line,Other,-430,133,11,,,,,
-cash,year,head,Changes in operating assets and liabilities:,,,,,,,,
-cash,year,line,Accounts receivable,386,-42,-71,,,,,
-cash,year,line,Accounts payable and accrued liabilities,-343,-376,57,,,,,
-cash,year,line,Income taxes payable,-399,87,-5,,,,,
-cash,year,line,Revenues and royalties payable,15,168,123,,,,,
-cash,year,line,Other,27,67,192,,,,,
-cash,year,total,Net cash provided by (used in) operating activities,8758,6413,5920,,,,,
-cash,year,head,Cash flows from investing activities:,,,,,,,,
-cash,year,line,Additions to oil and natural gas properties,-3523,-2867,-2701,,,,,
-cash,year,line,Property acquisitions,-5938,-8920,-2013,,,,,
-cash,year,line,Proceeds from sale of assets,1670,467,1407,,,,,
-cash,year,line,Other,-18,99,-16,,,,,
-cash,year,total,Net cash provided by (used in) investing activities,-7809,-11221,-3323,,,,,
-cash,year,head,Cash flows from financing activities:,,,,,,,,
-cash,year,line,Proceeds from debt,15042,9875,5179,,,,,
-cash,year,line,Repayment of debt,-13467,-3502,-4802,,,,,
-cash,year,line,Proceeds from partial sale of investment in Viper,0,451,0,,,,,
-cash,year,line,Net proceeds from Viper’s issuance of common stock,1232,476,0,,,,,
-cash,year,line,Dividends paid to stockholders,-1156,-1578,-1444,,,,,
-cash,year,line,Dividends/distributions to non-controlling interest,-382,-227,-129,,,,,
-cash,year,line,Other,-266,-149,-140,,,,,
-cash,year,total,Net cash provided by (used in) financing activities,-1007,4387,-2176,,,,,
-cash,year,total,"Net increase (decrease) in cash, cash equivalents and restricted cash",-58,-421,421,,,,,
-cash,year,line,"Cash, cash equivalents and restricted cash at beginning of period",164,585,164,,,,,
-cash,year,line,"Cash, cash equivalents and restricted cash at end of period",106,164,585,,,,,
-cash,year,head,Related Party,,,,,,,,
-cash,year,head,Cash flows from financing activities:,,,,,,,,
-cash,year,line,Repurchased shares,-305,0,0,,,,,
-cash,year,head,Nonrelated Party,,,,,,,,
-cash,year,head,Cash flows from financing activities:,,,,,,,,
-cash,year,line,Repurchased shares,-1705,-959,-840,,,,,
+cash,year,head,Cash flows from operating activities:,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Net income (loss),1547,3701,3336,,,,,ProfitLoss
+cash,year,head,Adjustments to reconcile net income (loss) to net cash provided by (used in) operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Provision for (benefit from) deferred income taxes,-519,15,378,,,,,DeferredIncomeTaxExpenseBenefit
+cash,year,line,"Depreciation, depletion, amortization and accretion",5038,2850,1746,,,,,fang_DepreciationDepletionAndAmortizationExcludingAmortizationOfFinancingCosts
+cash,year,line,Impairment of oil and natural gas properties,3652,0,0,,,,,ImpairmentOfOilAndGasProperties
+cash,year,line,(Gain) loss on extinguishment of debt,-56,-2,4,,,,,GainsLossesOnExtinguishmentOfDebt
+cash,year,line,"(Gain) loss on derivative instruments, net",-341,-137,259,,,,,DerivativeGainLossOnDerivativeNet
+cash,year,line,Cash received (paid) on settlement of derivative instruments,181,-51,-110,,,,,fang_DerivativeCashReceivedPaidOnSettlementOfHedge
+cash,year,line,Other,-430,133,11,,,,,OtherOperatingActivitiesCashFlowStatement
+cash,year,head,Changes in operating assets and liabilities:,,,,,,,,IncreaseDecreaseInOtherOperatingAssetsAndLiabilitiesNetAbstract
+cash,year,line,Accounts receivable,386,-42,-71,,,,,IncreaseDecreaseInAccountsReceivable
+cash,year,line,Accounts payable and accrued liabilities,-343,-376,57,,,,,IncreaseDecreaseInAccountsPayableAndAccruedLiabilities
+cash,year,line,Income taxes payable,-399,87,-5,,,,,IncreaseDecreaseInAccruedIncomeTaxesPayable
+cash,year,line,Revenues and royalties payable,15,168,123,,,,,IncreaseDecreaseInDeferredRevenue
+cash,year,line,Other,27,67,192,,,,,IncreaseDecreaseInOtherOperatingCapitalNet
+cash,year,total,Net cash provided by (used in) operating activities,8758,6413,5920,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,Cash flows from investing activities:,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,year,line,Additions to oil and natural gas properties,-3523,-2867,-2701,,,,,PaymentsToExploreAndDevelopOilAndGasProperties
+cash,year,line,Property acquisitions,-5938,-8920,-2013,,,,,PaymentsToAcquireOilAndGasProperty
+cash,year,line,Proceeds from sale of assets,1670,467,1407,,,,,ProceedsFromSalesOfBusinessAffiliateAndProductiveAssets
+cash,year,line,Other,-18,99,-16,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,year,total,Net cash provided by (used in) investing activities,-7809,-11221,-3323,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,Cash flows from financing activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,Proceeds from debt,15042,9875,5179,,,,,ProceedsFromIssuanceOfDebt
+cash,year,line,Repayment of debt,-13467,-3502,-4802,,,,,RepaymentsOfDebt
+cash,year,line,Proceeds from partial sale of investment in Viper,0,451,0,,,,,fang_ProceedsFromPartialSaleOfInvestmentInSubsidiary
+cash,year,line,Net proceeds from Viper’s issuance of common stock,1232,476,0,,,,,ProceedsFromIssuanceOfCommonStock
+cash,year,line,Dividends paid to stockholders,-1156,-1578,-1444,,,,,PaymentsOfDividendsCommonStock
+cash,year,line,Dividends/distributions to non-controlling interest,-382,-227,-129,,,,,PaymentsToMinorityShareholders
+cash,year,line,Other,-266,-149,-140,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,year,total,Net cash provided by (used in) financing activities,-1007,4387,-2176,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,total,"Net increase (decrease) in cash, cash equivalents and restricted cash",-58,-421,421,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,"Cash, cash equivalents and restricted cash at beginning of period",164,585,164,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,"Cash, cash equivalents and restricted cash at end of period",106,164,585,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,head,Related Party,,,,,,,,RelatedPartyTransactionsByRelatedPartyAxis=us-gaap_RelatedPartyMember
+cash,year,head,Cash flows from financing activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,Repurchased shares,-305,0,0,,,,,PaymentsForRepurchaseOfCommonStock
+cash,year,head,Nonrelated Party,,,,,,,,RelatedPartyTransactionsByRelatedPartyAxis=us-gaap_NonrelatedPartyMember
+cash,year,head,Cash flows from financing activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,Repurchased shares,-1705,-959,-840,,,,,PaymentsForRepurchaseOfCommonStock
 report,quarter,10-Q,for the period to 2026-09-30,https://www.sec.gov/Archives/edgar/data/1539838/000153983826000183/fang-20260930.htm,filed 2026-11-04,,,,,,
 income,quarter,title,"Condensed Consolidated Statements of Operations (Unaudited) - USD ($) shares in Thousands, $ in Millions",https://www.sec.gov/Archives/edgar/data/1539838/000153983826000183/R2.htm,,,,,,,
 income,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-income,quarter,head,Revenues:,,,,,,,,
-income,quarter,line,Other operating income,41,18,108,62,,,,
-income,quarter,total,Total revenues,5431,3924,15233,11650,,,,
-income,quarter,head,Costs and expenses:,,,,,,,,
-income,quarter,line,Lease operating expenses,568,490,1667,1338,,,,
-income,quarter,line,Production and ad valorem taxes,287,212,857,654,,,,
-income,quarter,line,"Gathering, processing and transportation",126,122,359,378,,,,
-income,quarter,line,Purchased oil expense,540,455,1663,1168,,,,
-income,quarter,line,"Depreciation, depletion, amortization and accretion",1320,1286,3885,3649,,,,
-income,quarter,line,Impairment of oil and natural gas properties,0,0,1400,0,,,,
-income,quarter,line,General and administrative expenses,83,70,234,210,,,,
-income,quarter,line,"Other operating expenses, net",7,53,40,205,,,,
-income,quarter,total,Total costs and expenses,2931,2688,10105,7602,,,,
-income,quarter,total,Income (loss) from operations,2500,1236,5128,4048,,,,
-income,quarter,head,Other income (expense):,,,,,,,,
-income,quarter,line,"Interest expense, net",-55,-70,-174,-166,,,,
-income,quarter,line,"Other income (expense), net",5,116,8,153,,,,
-income,quarter,line,"Gain (loss) on derivative instruments, net",-182,120,-16,149,,,,
-income,quarter,line,"Gain (loss) on extinguishment of debt, net",4,-32,137,23,,,,
-income,quarter,total,"Total other income (expense), net",-228,134,-45,159,,,,
-income,quarter,total,Income (loss) before income taxes,2272,1370,5083,4207,,,,
-income,quarter,line,Provision for (benefit from) income taxes,501,287,1113,894,,,,
-income,quarter,total,Net income (loss),1771,1083,3970,3313,,,,
-income,quarter,line,Net income (loss) attributable to non-controlling interest,168,65,460,191,,,,
-income,quarter,total,"Net income (loss) attributable to Diamondback Energy, Inc.",1603,1018,3510,3122,,,,
-income,quarter,head,Earnings (loss) per common share:,,,,,,,,
-income,quarter,line,Basic (in usd per share),5.69,3.51,12.41,10.71,,,,
-income,quarter,line,Diluted (in usd per share),5.69,3.51,12.41,10.71,,,,
-income,quarter,head,Weighted average common shares outstanding:,,,,,,,,
-income,quarter,line,Basic (in shares),279959,288826,281307,290188,,,,
-income,quarter,line,Diluted (in shares),279959,288826,281307,290188,,,,
-income,quarter,head,Oil sales,,,,,,,,
-income,quarter,head,Revenues:,,,,,,,,
-income,quarter,line,Revenue,4216,2994,12288,8885,,,,
-income,quarter,head,Natural gas sales,,,,,,,,
-income,quarter,head,Revenues:,,,,,,,,
-income,quarter,line,Revenue,151,87,-104,396,,,,
-income,quarter,head,Natural gas liquid sales,,,,,,,,
-income,quarter,head,Revenues:,,,,,,,,
-income,quarter,line,Revenue,487,366,1281,1139,,,,
-income,quarter,head,Sales of purchased oil,,,,,,,,
-income,quarter,head,Revenues:,,,,,,,,
-income,quarter,line,Revenue,536,459,1660,1168,,,,
+income,quarter,head,Revenues:,,,,,,,,RevenuesAbstract
+income,quarter,line,Other operating income,41,18,108,62,,,,OtherOperatingIncome
+income,quarter,total,Total revenues,5431,3924,15233,11650,,,,Revenues
+income,quarter,head,Costs and expenses:,,,,,,,,CostsAndExpensesAbstract
+income,quarter,line,Lease operating expenses,568,490,1667,1338,,,,ResultsOfOperationsProductionOrLiftingCosts
+income,quarter,line,Production and ad valorem taxes,287,212,857,654,,,,ProductionTaxExpense
+income,quarter,line,"Gathering, processing and transportation",126,122,359,378,,,,fang_GatheringProcessingAndTransportation
+income,quarter,line,Purchased oil expense,540,455,1663,1168,,,,fang_PurchasedOilExpense
+income,quarter,line,"Depreciation, depletion, amortization and accretion",1320,1286,3885,3649,,,,DepreciationDepletionAndAmortization
+income,quarter,line,Impairment of oil and natural gas properties,0,0,1400,0,,,,ImpairmentOfOilAndGasProperties
+income,quarter,line,General and administrative expenses,83,70,234,210,,,,SellingGeneralAndAdministrativeExpense
+income,quarter,line,"Other operating expenses, net",7,53,40,205,,,,OtherCostAndExpenseOperating
+income,quarter,total,Total costs and expenses,2931,2688,10105,7602,,,,CostsAndExpenses
+income,quarter,total,Income (loss) from operations,2500,1236,5128,4048,,,,OperatingIncomeLoss
+income,quarter,head,Other income (expense):,,,,,,,,OtherIncomeAndExpensesAbstract
+income,quarter,line,"Interest expense, net",-55,-70,-174,-166,,,,InterestIncomeExpenseNonoperatingNet
+income,quarter,line,"Other income (expense), net",5,116,8,153,,,,OtherNonoperatingIncomeExpense
+income,quarter,line,"Gain (loss) on derivative instruments, net",-182,120,-16,149,,,,DerivativeInstrumentsNotDesignatedAsHedgingInstrumentsGainLossNet
+income,quarter,line,"Gain (loss) on extinguishment of debt, net",4,-32,137,23,,,,GainsLossesOnExtinguishmentOfDebt
+income,quarter,total,"Total other income (expense), net",-228,134,-45,159,,,,NonoperatingIncomeExpense
+income,quarter,total,Income (loss) before income taxes,2272,1370,5083,4207,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,quarter,line,Provision for (benefit from) income taxes,501,287,1113,894,,,,IncomeTaxExpenseBenefit
+income,quarter,total,Net income (loss),1771,1083,3970,3313,,,,ProfitLoss
+income,quarter,line,Net income (loss) attributable to non-controlling interest,168,65,460,191,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,quarter,total,"Net income (loss) attributable to Diamondback Energy, Inc.",1603,1018,3510,3122,,,,NetIncomeLoss
+income,quarter,head,Earnings (loss) per common share:,,,,,,,,EarningsPerShareAbstract
+income,quarter,line,Basic (in usd per share),5.69,3.51,12.41,10.71,,,,EarningsPerShareBasic
+income,quarter,line,Diluted (in usd per share),5.69,3.51,12.41,10.71,,,,EarningsPerShareDiluted
+income,quarter,head,Weighted average common shares outstanding:,,,,,,,,WeightedAverageNumberOfSharesOutstandingAbstract
+income,quarter,line,Basic (in shares),279959,288826,281307,290188,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,quarter,line,Diluted (in shares),279959,288826,281307,290188,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,quarter,head,Oil sales,,,,,,,,srt_ProductOrServiceAxis=fang_OilExplorationandProductionMember
+income,quarter,head,Revenues:,,,,,,,,RevenuesAbstract
+income,quarter,line,Revenue,4216,2994,12288,8885,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,head,Natural gas sales,,,,,,,,srt_ProductOrServiceAxis=us-gaap_NaturalGasProductionMember
+income,quarter,head,Revenues:,,,,,,,,RevenuesAbstract
+income,quarter,line,Revenue,151,87,-104,396,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,head,Natural gas liquid sales,,,,,,,,srt_ProductOrServiceAxis=fang_NaturalGasLiquidsProductionMember
+income,quarter,head,Revenues:,,,,,,,,RevenuesAbstract
+income,quarter,line,Revenue,487,366,1281,1139,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,head,Sales of purchased oil,,,,,,,,srt_ProductOrServiceAxis=fang_OilPurchasedMember
+income,quarter,head,Revenues:,,,,,,,,RevenuesAbstract
+income,quarter,line,Revenue,536,459,1660,1168,,,,RevenueFromContractWithCustomerExcludingAssessedTax
 balance,quarter,title,Condensed Consolidated Balance Sheets (Unaudited) - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1539838/000153983826000183/R3.htm,,,,,,,
 balance,quarter,dates,,"at Sep. 30, 2026","at Dec. 31, 2025",,,,,,
-balance,quarter,head,Current assets:,,,,,,,,
-balance,quarter,line,Cash and cash equivalents ($10 million and $13 million related to Viper),558,104,,,,,,
-balance,quarter,line,Restricted cash,2,2,,,,,,
-balance,quarter,head,Accounts receivable:,,,,,,,,
-balance,quarter,line,"Joint interest and other, net",247,258,,,,,,
-balance,quarter,line,"Oil and natural gas sales, net ($496 million and $262 million related to Viper)",2118,1128,,,,,,
-balance,quarter,line,Inventories,64,86,,,,,,
-balance,quarter,line,Prepaid expenses and other current assets,158,337,,,,,,
-balance,quarter,total,Total current assets,3147,1915,,,,,,
-balance,quarter,head,Oil and natural gas properties:,,,,,,,,
-balance,quarter,line,"Proved properties ($10,102 million and $9,746 million related to Viper)",77090,71588,,,,,,
-balance,quarter,line,"Unproved properties ($5,213 million and $4,910 million related to Viper)",22990,23941,,,,,,
-balance,quarter,line,"Other property, equipment and land",932,874,,,,,,
-balance,quarter,line,"Accumulated depletion, depreciation, amortization and impairment ($3,062 million and $2,455 million related to Viper)",-33000,-27782,,,,,,
-balance,quarter,total,"Property and equipment, net",68012,68621,,,,,,
-balance,quarter,line,Other assets,951,523,,,,,,
-balance,quarter,total,Total assets,72110,71059,,,,,,
-balance,quarter,head,Current liabilities:,,,,,,,,
-balance,quarter,line,Accounts payable and accrued capital expenditures,1374,1168,,,,,,
-balance,quarter,line,Current maturities of debt,1548,763,,,,,,
-balance,quarter,line,Other accrued liabilities,1033,1108,,,,,,
-balance,quarter,line,Revenues and royalties payable,1645,1397,,,,,,
-balance,quarter,line,Derivative instruments,47,15,,,,,,
-balance,quarter,line,Income taxes payable,92,149,,,,,,
-balance,quarter,total,Total current liabilities,5739,4600,,,,,,
-balance,quarter,line,"Long-term debt ($2,394 million and $2,186 million related to Viper)",11682,13726,,,,,,
-balance,quarter,line,Deferred income taxes,8936,9141,,,,,,
-balance,quarter,line,Other long-term liabilities,620,625,,,,,,
-balance,quarter,total,Total liabilities,26977,28092,,,,,,
-balance,quarter,head,Commitments and contingencies (Note 15),,,,,,,,
-balance,quarter,head,Stockholders’ equity:,,,,,,,,
-balance,quarter,line,"Common stock, $0.01 par value; 800,000,000 shares authorized; 279,241,756 and 284,594,908 shares issued and outstanding at September 30, 2026, and December 31, 2025, respectively",3,3,,,,,,
-balance,quarter,line,Additional paid-in capital,31638,32236,,,,,,
-balance,quarter,line,Retained earnings (accumulated deficit),7332,4740,,,,,,
-balance,quarter,line,Accumulated other comprehensive income (loss),-7,-7,,,,,,
-balance,quarter,total,"Total Diamondback Energy, Inc. stockholders’ equity",38966,36972,,,,,,
-balance,quarter,line,Non-controlling interest,6167,5995,,,,,,
-balance,quarter,total,Total equity,45133,42967,,,,,,
-balance,quarter,total,Total liabilities and stockholders’ equity,72110,71059,,,,,,
+balance,quarter,head,Current assets:,,,,,,,,AssetsCurrentAbstract
+balance,quarter,line,Cash and cash equivalents ($10 million and $13 million related to Viper),558,104,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,quarter,line,Restricted cash,2,2,,,,,,RestrictedCashAndCashEquivalentsAtCarryingValue
+balance,quarter,head,Accounts receivable:,,,,,,,,AccountsReceivableNetCurrentAbstract
+balance,quarter,line,"Joint interest and other, net",247,258,,,,,,OilAndGasJointInterestBillingReceivablesCurrent
+balance,quarter,line,"Oil and natural gas sales, net ($496 million and $262 million related to Viper)",2118,1128,,,,,,AccountsReceivableNetCurrent
+balance,quarter,line,Inventories,64,86,,,,,,InventoryNet
+balance,quarter,line,Prepaid expenses and other current assets,158,337,,,,,,PrepaidExpenseAndOtherAssetsCurrent
+balance,quarter,total,Total current assets,3147,1915,,,,,,AssetsCurrent
+balance,quarter,head,Oil and natural gas properties:,,,,,,,,CapitalizedCostsOilAndGasProducingActivitiesGrossAbstract
+balance,quarter,line,"Proved properties ($10,102 million and $9,746 million related to Viper)",77090,71588,,,,,,CapitalizedCostsProvedProperties
+balance,quarter,line,"Unproved properties ($5,213 million and $4,910 million related to Viper)",22990,23941,,,,,,CapitalizedCostsOfUnprovedPropertiesExcludedFromAmortizationCumulative
+balance,quarter,line,"Other property, equipment and land",932,874,,,,,,PropertyPlantAndEquipmentOther
+balance,quarter,line,"Accumulated depletion, depreciation, amortization and impairment ($3,062 million and $2,455 million related to Viper)",-33000,-27782,,,,,,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment
+balance,quarter,total,"Property and equipment, net",68012,68621,,,,,,PropertyPlantAndEquipmentNet
+balance,quarter,line,Other assets,951,523,,,,,,OtherAssetsNoncurrent
+balance,quarter,total,Total assets,72110,71059,,,,,,Assets
+balance,quarter,head,Current liabilities:,,,,,,,,LiabilitiesCurrentAbstract
+balance,quarter,line,Accounts payable and accrued capital expenditures,1374,1168,,,,,,fang_AccountsPayableAndAccruedCapitalExpenditures
+balance,quarter,line,Current maturities of debt,1548,763,,,,,,LongTermDebtCurrent
+balance,quarter,line,Other accrued liabilities,1033,1108,,,,,,OtherAccruedLiabilitiesCurrent
+balance,quarter,line,Revenues and royalties payable,1645,1397,,,,,,ContractWithCustomerLiabilityCurrent
+balance,quarter,line,Derivative instruments,47,15,,,,,,DerivativeLiabilitiesCurrent
+balance,quarter,line,Income taxes payable,92,149,,,,,,TaxesPayableCurrent
+balance,quarter,total,Total current liabilities,5739,4600,,,,,,LiabilitiesCurrent
+balance,quarter,line,"Long-term debt ($2,394 million and $2,186 million related to Viper)",11682,13726,,,,,,LongTermDebtNoncurrent
+balance,quarter,line,Deferred income taxes,8936,9141,,,,,,DeferredIncomeTaxLiabilitiesNet
+balance,quarter,line,Other long-term liabilities,620,625,,,,,,OtherLiabilitiesNoncurrent
+balance,quarter,total,Total liabilities,26977,28092,,,,,,Liabilities
+balance,quarter,head,Commitments and contingencies (Note 15),,,,,,,,CommitmentsAndContingencies
+balance,quarter,head,Stockholders’ equity:,,,,,,,,StockholdersEquityAbstract
+balance,quarter,line,"Common stock, $0.01 par value; 800,000,000 shares authorized; 279,241,756 and 284,594,908 shares issued and outstanding at September 30, 2026, and December 31, 2025, respectively",3,3,,,,,,CommonStockValueOutstanding
+balance,quarter,line,Additional paid-in capital,31638,32236,,,,,,AdditionalPaidInCapitalCommonStock
+balance,quarter,line,Retained earnings (accumulated deficit),7332,4740,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,line,Accumulated other comprehensive income (loss),-7,-7,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,quarter,total,"Total Diamondback Energy, Inc. stockholders’ equity",38966,36972,,,,,,StockholdersEquity
+balance,quarter,line,Non-controlling interest,6167,5995,,,,,,MinorityInterest
+balance,quarter,total,Total equity,45133,42967,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,quarter,total,Total liabilities and stockholders’ equity,72110,71059,,,,,,LiabilitiesAndStockholdersEquity
 cash,quarter,title,Condensed Consolidated Statements of Cash Flows (Unaudited) - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1539838/000153983826000183/R5.htm,,,,,,,
 cash,quarter,dates,,"9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,,,
-cash,quarter,head,Cash flows from operating activities:,,,,,,,,
-cash,quarter,line,Net income (loss),3970,3313,,,,,,
-cash,quarter,head,Adjustments to reconcile net income (loss) to net cash provided by (used in) operating activities:,,,,,,,,
-cash,quarter,line,Provision for (benefit from) deferred income taxes,-213,235,,,,,,
-cash,quarter,line,"Depreciation, depletion, amortization and accretion",3885,3649,,,,,,
-cash,quarter,line,Impairment of oil and natural gas properties,1400,0,,,,,,
-cash,quarter,line,"(Gain) loss on extinguishment of debt, net",-137,-23,,,,,,
-cash,quarter,line,"(Gain) loss on derivative instruments, net",16,-149,,,,,,
-cash,quarter,line,Cash received (paid) on settlement of derivative instruments,149,108,,,,,,
-cash,quarter,line,Other,68,-6,,,,,,
-cash,quarter,head,Changes in operating assets and liabilities:,,,,,,,,
-cash,quarter,line,Accounts receivable,-1039,138,,,,,,
-cash,quarter,line,Accounts payable and accrued liabilities,-133,-355,,,,,,
-cash,quarter,line,Income taxes payable,-138,-515,,,,,,
-cash,quarter,line,Revenues and royalties payable,270,28,,,,,,
-cash,quarter,line,Other,-82,-8,,,,,,
-cash,quarter,total,Net cash provided by (used in) operating activities,8016,6415,,,,,,
-cash,quarter,head,Cash flows from investing activities:,,,,,,,,
-cash,quarter,line,Additions to oil and natural gas properties,-2955,-2580,,,,,,
-cash,quarter,line,Property acquisitions,-1909,-5411,,,,,,
-cash,quarter,line,Proceeds from sale of assets,723,314,,,,,,
-cash,quarter,line,Other,-222,-14,,,,,,
-cash,quarter,total,Net cash provided by (used in) investing activities,-4363,-7691,,,,,,
-cash,quarter,head,Cash flows from financing activities:,,,,,,,,
-cash,quarter,line,Proceeds from debt,9405,13022,,,,,,
-cash,quarter,line,Repayment of debt,-10547,-9720,,,,,,
-cash,quarter,line,Repurchased shares/units under Viper’s repurchase program,-318,-100,,,,,,
-cash,quarter,line,Net proceeds from Viper’s issuance of common stock,0,1232,,,,,,
-cash,quarter,line,Proceeds from sale of Viper's common stock,589,0,,,,,,
-cash,quarter,line,Payments for dividends and dividend equivalents,-918,-874,,,,,,
-cash,quarter,line,Dividends to non-controlling interest,-437,-256,,,,,,
-cash,quarter,line,Other,-33,-64,,,,,,
-cash,quarter,total,Net cash provided by (used in) financing activities,-3199,1664,,,,,,
-cash,quarter,total,"Net increase (decrease) in cash, cash equivalents and restricted cash",454,388,,,,,,
-cash,quarter,line,"Cash, cash equivalents and restricted cash at beginning of period",106,164,,,,,,
-cash,quarter,line,"Cash, cash equivalents and restricted cash at end of period",560,552,,,,,,
-cash,quarter,head,Nonrelated Party,,,,,,,,
-cash,quarter,head,Cash flows from financing activities:,,,,,,,,
-cash,quarter,line,Repurchased shares,-431,-1576,,,,,,
-cash,quarter,head,Related Party,,,,,,,,
-cash,quarter,head,Cash flows from financing activities:,,,,,,,,
-cash,quarter,line,Repurchased shares,-509,0,,,,,,
+cash,quarter,head,Cash flows from operating activities:,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Net income (loss),3970,3313,,,,,,ProfitLoss
+cash,quarter,head,Adjustments to reconcile net income (loss) to net cash provided by (used in) operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Provision for (benefit from) deferred income taxes,-213,235,,,,,,DeferredIncomeTaxExpenseBenefit
+cash,quarter,line,"Depreciation, depletion, amortization and accretion",3885,3649,,,,,,fang_DepreciationDepletionAndAmortizationExcludingAmortizationOfFinancingCosts
+cash,quarter,line,Impairment of oil and natural gas properties,1400,0,,,,,,ImpairmentOfOilAndGasProperties
+cash,quarter,line,"(Gain) loss on extinguishment of debt, net",-137,-23,,,,,,GainsLossesOnExtinguishmentOfDebt
+cash,quarter,line,"(Gain) loss on derivative instruments, net",16,-149,,,,,,DerivativeGainLossOnDerivativeNet
+cash,quarter,line,Cash received (paid) on settlement of derivative instruments,149,108,,,,,,fang_DerivativeCashReceivedPaidOnSettlementOfHedge
+cash,quarter,line,Other,68,-6,,,,,,OtherOperatingActivitiesCashFlowStatement
+cash,quarter,head,Changes in operating assets and liabilities:,,,,,,,,IncreaseDecreaseInOtherOperatingAssetsAndLiabilitiesNetAbstract
+cash,quarter,line,Accounts receivable,-1039,138,,,,,,IncreaseDecreaseInAccountsReceivable
+cash,quarter,line,Accounts payable and accrued liabilities,-133,-355,,,,,,IncreaseDecreaseInAccountsPayableAndAccruedLiabilities
+cash,quarter,line,Income taxes payable,-138,-515,,,,,,IncreaseDecreaseInAccruedIncomeTaxesPayable
+cash,quarter,line,Revenues and royalties payable,270,28,,,,,,IncreaseDecreaseInDeferredRevenue
+cash,quarter,line,Other,-82,-8,,,,,,IncreaseDecreaseInOtherOperatingCapitalNet
+cash,quarter,total,Net cash provided by (used in) operating activities,8016,6415,,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,Cash flows from investing activities:,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,quarter,line,Additions to oil and natural gas properties,-2955,-2580,,,,,,PaymentsToExploreAndDevelopOilAndGasProperties
+cash,quarter,line,Property acquisitions,-1909,-5411,,,,,,PaymentsToAcquireOilAndGasProperty
+cash,quarter,line,Proceeds from sale of assets,723,314,,,,,,ProceedsFromSalesOfBusinessAffiliateAndProductiveAssets
+cash,quarter,line,Other,-222,-14,,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,quarter,total,Net cash provided by (used in) investing activities,-4363,-7691,,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,Cash flows from financing activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,Proceeds from debt,9405,13022,,,,,,ProceedsFromIssuanceOfDebt
+cash,quarter,line,Repayment of debt,-10547,-9720,,,,,,RepaymentsOfDebt
+cash,quarter,line,Repurchased shares/units under Viper’s repurchase program,-318,-100,,,,,,fang_PaymentsForRepurchaseOfCommonStockUnits
+cash,quarter,line,Net proceeds from Viper’s issuance of common stock,0,1232,,,,,,ProceedsFromIssuanceOfCommonStock
+cash,quarter,line,Proceeds from sale of Viper's common stock,589,0,,,,,,fang_ProceedsFromSaleOfSubsidiaryCommonStock
+cash,quarter,line,Payments for dividends and dividend equivalents,-918,-874,,,,,,fang_PaymentsForDividendsAndDividendEquivalents
+cash,quarter,line,Dividends to non-controlling interest,-437,-256,,,,,,PaymentsOfDividendsMinorityInterest
+cash,quarter,line,Other,-33,-64,,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,quarter,total,Net cash provided by (used in) financing activities,-3199,1664,,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,total,"Net increase (decrease) in cash, cash equivalents and restricted cash",454,388,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,"Cash, cash equivalents and restricted cash at beginning of period",106,164,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,"Cash, cash equivalents and restricted cash at end of period",560,552,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,head,Nonrelated Party,,,,,,,,RelatedPartyTransactionsByRelatedPartyAxis=us-gaap_NonrelatedPartyMember
+cash,quarter,head,Cash flows from financing activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,Repurchased shares,-431,-1576,,,,,,PaymentsForRepurchaseOfCommonStock
+cash,quarter,head,Related Party,,,,,,,,RelatedPartyTransactionsByRelatedPartyAxis=us-gaap_RelatedPartyMember
+cash,quarter,head,Cash flows from financing activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,Repurchased shares,-509,0,,,,,,PaymentsForRepurchaseOfCommonStock

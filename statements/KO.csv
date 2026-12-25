@@ -1,205 +1,205 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2025-12-31,https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm,filed 2026-02-20,,,,,,
 income,year,title,"CONSOLIDATED STATEMENTS OF INCOME - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/R3.htm,,,,,,,
 income,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-income,year,line,Net Operating Revenues,47941,47061,45754,,,,,
-income,year,line,Cost of goods sold,18397,18324,18520,,,,,
-income,year,total,Gross Profit,29544,28737,27234,,,,,
-income,year,line,"Selling, general and administrative expenses",14521,14582,13972,,,,,
-income,year,line,Other operating charges,1261,4163,1951,,,,,
-income,year,total,Operating Income,13762,9992,11311,,,,,
-income,year,line,Interest income,786,988,907,,,,,
-income,year,line,Interest expense,1654,1656,1527,,,,,
-income,year,line,Equity income (loss) — net,2031,1770,1691,,,,,
-income,year,line,Other income (loss) — net,1073,1992,570,,,,,
-income,year,total,Income Before Income Taxes,15998,13086,12952,,,,,
-income,year,line,Income taxes,2861,2437,2249,,,,,
-income,year,total,Consolidated Net Income,13137,10649,10703,,,,,
-income,year,line,Net Income (Loss) Attributable to Noncontrolling Interest,30,18,-11,,,,,
-income,year,total,Net Income Attributable to Shareowners of The Coca-Cola Company,13107,10631,10714,,,,,
-income,year,line,Basic Net Income Per Share1,3.05,2.47,2.48,,,,,
-income,year,line,Diluted Net Income Per Share1,3.04,2.46,2.47,,,,,
-income,year,line,Average Shares Outstanding — Basic,4303,4309,4323,,,,,
-income,year,line,Effect of dilutive securities,10,11,16,,,,,
-income,year,total,Average Shares Outstanding — Diluted,4313,4320,4339,,,,,
+income,year,line,Net Operating Revenues,47941,47061,45754,,,,,Revenues
+income,year,line,Cost of goods sold,18397,18324,18520,,,,,CostOfGoodsAndServicesSold
+income,year,total,Gross Profit,29544,28737,27234,,,,,GrossProfit
+income,year,line,"Selling, general and administrative expenses",14521,14582,13972,,,,,SellingGeneralAndAdministrativeExpense
+income,year,line,Other operating charges,1261,4163,1951,,,,,OtherSellingGeneralAndAdministrativeExpense
+income,year,total,Operating Income,13762,9992,11311,,,,,OperatingIncomeLoss
+income,year,line,Interest income,786,988,907,,,,,InvestmentIncomeInterest
+income,year,line,Interest expense,1654,1656,1527,,,,,InterestExpenseNonoperating
+income,year,line,Equity income (loss) — net,2031,1770,1691,,,,,IncomeLossFromEquityMethodInvestments
+income,year,line,Other income (loss) — net,1073,1992,570,,,,,OtherNonoperatingIncomeExpense
+income,year,total,Income Before Income Taxes,15998,13086,12952,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,Income taxes,2861,2437,2249,,,,,IncomeTaxExpenseBenefit
+income,year,total,Consolidated Net Income,13137,10649,10703,,,,,ProfitLoss
+income,year,line,Net Income (Loss) Attributable to Noncontrolling Interest,30,18,-11,,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,year,total,Net Income Attributable to Shareowners of The Coca-Cola Company,13107,10631,10714,,,,,NetIncomeLoss
+income,year,line,Basic Net Income Per Share1,3.05,2.47,2.48,,,,,EarningsPerShareBasic
+income,year,line,Diluted Net Income Per Share1,3.04,2.46,2.47,,,,,EarningsPerShareDiluted
+income,year,line,Average Shares Outstanding — Basic,4303,4309,4323,,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,year,line,Effect of dilutive securities,10,11,16,,,,,WeightedAverageNumberDilutedSharesOutstandingAdjustment
+income,year,total,Average Shares Outstanding — Diluted,4313,4320,4339,,,,,WeightedAverageNumberOfDilutedSharesOutstanding
 balance,year,title,CONSOLIDATED BALANCE SHEETS - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/R5.htm,,,,,,,
 balance,year,dates,,"at Dec. 31, 2025","at Dec. 31, 2024",,,,,,
-balance,year,head,CURRENT ASSETS,,,,,,,,
-balance,year,line,Cash and cash equivalents,10270,10828,,,,,,
-balance,year,line,Short-term investments,3602,2020,,,,,,
-balance,year,total,"Total Cash, Cash Equivalents and Short-Term Investments",13872,12848,,,,,,
-balance,year,line,Marketable securities,1934,1723,,,,,,
-balance,year,line,"Trade accounts receivable, less allowances of $495 and $506, respectively",3038,3569,,,,,,
-balance,year,line,Inventories,4425,4728,,,,,,
-balance,year,line,Prepaid expenses and other current assets,2433,2998,,,,,,
-balance,year,line,Assets held for sale,5342,131,,,,,,
-balance,year,total,Total Current Assets,31044,25997,,,,,,
-balance,year,line,Equity method investments,20235,18087,,,,,,
-balance,year,line,Deferred income tax assets,1206,1319,,,,,,
-balance,year,line,"Property, plant and equipment — net",9613,10303,,,,,,
-balance,year,line,Trademarks with indefinite lives,12531,13301,,,,,,
-balance,year,line,Goodwill,15491,18139,,,,,,
-balance,year,line,Other noncurrent assets,14696,13403,,,,,,
-balance,year,total,Total Assets,104816,100549,,,,,,
-balance,year,head,CURRENT LIABILITIES,,,,,,,,
-balance,year,line,Accounts payable and accrued expenses,14813,21712,,,,,,
-balance,year,line,Loans and notes payable,1551,1499,,,,,,
-balance,year,line,Current maturities of long-term debt,1822,648,,,,,,
-balance,year,line,Accrued income taxes,525,1387,,,,,,
-balance,year,line,Liabilities held for sale,2570,3,,,,,,
-balance,year,total,Total Current Liabilities,21281,25249,,,,,,
-balance,year,line,Long-term debt,42119,42375,,,,,,
-balance,year,line,Other noncurrent liabilities,4735,4084,,,,,,
-balance,year,line,Deferred income tax liabilities,2406,2469,,,,,,
-balance,year,head,THE COCA-COLA COMPANY SHAREOWNERS' EQUITY,,,,,,,,
-balance,year,line,"Common stock, $0.25 par value; authorized — 11,200 shares; issued — 7,040 shares",1760,1760,,,,,,
-balance,year,line,Capital surplus,20581,19801,,,,,,
-balance,year,line,Reinvested earnings,80382,76054,,,,,,
-balance,year,line,Accumulated other comprehensive income (loss),-14131,-16843,,,,,,
-balance,year,line,"Treasury stock, at cost — 2,738 and 2,738 shares, respectively",-56423,-55916,,,,,,
-balance,year,total,Equity Attributable to Shareowners of The Coca-Cola Company,32169,24856,,,,,,
-balance,year,line,Equity Attributable to Noncontrolling Interests,2106,1516,,,,,,
-balance,year,total,Total Equity,34275,26372,,,,,,
-balance,year,total,Total Liabilities and Equity,104816,100549,,,,,,
+balance,year,head,CURRENT ASSETS,,,,,,,,AssetsCurrentAbstract
+balance,year,line,Cash and cash equivalents,10270,10828,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,year,line,Short-term investments,3602,2020,,,,,,OtherShortTermInvestments
+balance,year,total,"Total Cash, Cash Equivalents and Short-Term Investments",13872,12848,,,,,,CashCashEquivalentsAndShortTermInvestments
+balance,year,line,Marketable securities,1934,1723,,,,,,MarketableSecurities
+balance,year,line,"Trade accounts receivable, less allowances of $495 and $506, respectively",3038,3569,,,,,,AccountsReceivableNetCurrent
+balance,year,line,Inventories,4425,4728,,,,,,InventoryNet
+balance,year,line,Prepaid expenses and other current assets,2433,2998,,,,,,PrepaidExpenseAndOtherAssetsCurrent
+balance,year,line,Assets held for sale,5342,131,,,,,,AssetsOfDisposalGroupIncludingDiscontinuedOperation
+balance,year,total,Total Current Assets,31044,25997,,,,,,AssetsCurrent
+balance,year,line,Equity method investments,20235,18087,,,,,,EquityMethodInvestments
+balance,year,line,Deferred income tax assets,1206,1319,,,,,,DeferredIncomeTaxAssetsNet
+balance,year,line,"Property, plant and equipment — net",9613,10303,,,,,,PropertyPlantAndEquipmentNet
+balance,year,line,Trademarks with indefinite lives,12531,13301,,,,,,IndefiniteLivedTrademarks
+balance,year,line,Goodwill,15491,18139,,,,,,Goodwill
+balance,year,line,Other noncurrent assets,14696,13403,,,,,,OtherAssetsNoncurrent
+balance,year,total,Total Assets,104816,100549,,,,,,Assets
+balance,year,head,CURRENT LIABILITIES,,,,,,,,LiabilitiesCurrentAbstract
+balance,year,line,Accounts payable and accrued expenses,14813,21712,,,,,,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,year,line,Loans and notes payable,1551,1499,,,,,,NotesAndLoansPayable
+balance,year,line,Current maturities of long-term debt,1822,648,,,,,,LongTermDebtAndCapitalLeaseObligationsCurrent
+balance,year,line,Accrued income taxes,525,1387,,,,,,AccruedIncomeTaxesCurrent
+balance,year,line,Liabilities held for sale,2570,3,,,,,,LiabilitiesOfDisposalGroupIncludingDiscontinuedOperation
+balance,year,total,Total Current Liabilities,21281,25249,,,,,,LiabilitiesCurrent
+balance,year,line,Long-term debt,42119,42375,,,,,,LongTermDebtAndCapitalLeaseObligations
+balance,year,line,Other noncurrent liabilities,4735,4084,,,,,,OtherLiabilitiesNoncurrent
+balance,year,line,Deferred income tax liabilities,2406,2469,,,,,,DeferredIncomeTaxLiabilitiesNet
+balance,year,head,THE COCA-COLA COMPANY SHAREOWNERS' EQUITY,,,,,,,,StockholdersEquityAbstract
+balance,year,line,"Common stock, $0.25 par value; authorized — 11,200 shares; issued — 7,040 shares",1760,1760,,,,,,CommonStockValue
+balance,year,line,Capital surplus,20581,19801,,,,,,AdditionalPaidInCapitalCommonStock
+balance,year,line,Reinvested earnings,80382,76054,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,line,Accumulated other comprehensive income (loss),-14131,-16843,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,line,"Treasury stock, at cost — 2,738 and 2,738 shares, respectively",-56423,-55916,,,,,,TreasuryStockValue
+balance,year,total,Equity Attributable to Shareowners of The Coca-Cola Company,32169,24856,,,,,,StockholdersEquity
+balance,year,line,Equity Attributable to Noncontrolling Interests,2106,1516,,,,,,MinorityInterest
+balance,year,total,Total Equity,34275,26372,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,year,total,Total Liabilities and Equity,104816,100549,,,,,,LiabilitiesAndStockholdersEquity
 cash,year,title,CONSOLIDATED STATEMENTS OF CASH FLOWS - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/R7.htm,,,,,,,
 cash,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-cash,year,head,OPERATING ACTIVITIES,,,,,,,,
-cash,year,line,Consolidated Net Income,13137,10649,10703,,,,,
-cash,year,line,Depreciation and amortization,1050,1075,1128,,,,,
-cash,year,line,Stock-based compensation expense,279,286,254,,,,,
-cash,year,line,Deferred income taxes,517,-11,-2,,,,,
-cash,year,line,Equity (income) loss — net of dividends,-1038,-802,-1019,,,,,
-cash,year,line,Foreign currency adjustments,191,-110,175,,,,,
-cash,year,line,Significant (gains) losses — net,-713,-1737,-492,,,,,
-cash,year,line,Other operating charges,1052,4000,1741,,,,,
-cash,year,line,Other items,141,-311,-43,,,,,
-cash,year,line,Net change in operating assets and liabilities,-7208,-6234,-846,,,,,
-cash,year,total,Net Cash Provided by Operating Activities,7408,6805,11599,,,,,
-cash,year,head,INVESTING ACTIVITIES,,,,,,,,
-cash,year,line,Purchases of investments,-6160,-5640,-6698,,,,,
-cash,year,line,Proceeds from disposals of investments,4665,6589,4354,,,,,
-cash,year,line,"Acquisitions of businesses, equity method investments and nonmarketable securities",-461,-315,-62,,,,,
-cash,year,line,"Proceeds from disposals of businesses, equity method investments and nonmarketable securities",3567,3485,430,,,,,
-cash,year,line,"Purchases of property, plant and equipment",-2112,-2064,-1852,,,,,
-cash,year,line,"Proceeds from disposals of property, plant and equipment",13,40,74,,,,,
-cash,year,line,Collateral (paid) received associated with hedging activities — net,330,235,366,,,,,
-cash,year,line,Other investing activities,91,194,39,,,,,
-cash,year,total,Net Cash Provided by (Used in) Investing Activities,-67,2524,-3349,,,,,
-cash,year,head,FINANCING ACTIVITIES,,,,,,,,
-cash,year,line,"Issuances of loans, notes payable and long-term debt",4980,12061,6891,,,,,
-cash,year,line,"Payments of loans, notes payable and long-term debt",-4967,-9533,-5034,,,,,
-cash,year,line,Issuances of stock,313,747,539,,,,,
-cash,year,line,Purchases of stock for treasury,-746,-1795,-2289,,,,,
-cash,year,line,Dividends,-8779,-8359,-7952,,,,,
-cash,year,line,Proceeds from Noncontrolling Interests,1338,0,0,,,,,
-cash,year,line,Other financing activities,-279,-31,-465,,,,,
-cash,year,total,Net Cash Provided by (Used in) Financing Activities,-8140,-6910,-8310,,,,,
-cash,year,head,CASH AND CASH EQUIVALENTS,,,,,,,,
-cash,year,line,"Effect of Exchange Rate Changes on Cash, Cash Equivalents, Restricted Cash, and Restricted Cash Equivalents",321,-623,-73,,,,,
-cash,year,total,"Net increase (decrease) in cash, cash equivalents, restricted cash and restricted cash equivalents during the year",-478,1796,-133,,,,,
-cash,year,line,"Cash, cash equivalents, restricted cash and restricted cash equivalents at beginning of year",11488,9692,9825,,,,,
-cash,year,line,"Cash, Cash Equivalents, Restricted Cash and Restricted Cash Equivalents at End of Year",11010,11488,9692,,,,,
-cash,year,line,Restricted Cash and Restricted Cash Equivalents,740,660,326,,,,,
-cash,year,line,Cash and cash equivalents,10270,10828,9366,,,,,
+cash,year,head,OPERATING ACTIVITIES,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Consolidated Net Income,13137,10649,10703,,,,,ProfitLoss
+cash,year,line,Depreciation and amortization,1050,1075,1128,,,,,DepreciationDepletionAndAmortization
+cash,year,line,Stock-based compensation expense,279,286,254,,,,,ShareBasedCompensation
+cash,year,line,Deferred income taxes,517,-11,-2,,,,,DeferredIncomeTaxExpenseBenefit
+cash,year,line,Equity (income) loss — net of dividends,-1038,-802,-1019,,,,,IncomeLossFromEquityMethodInvestmentsNetOfDividendsOrDistributions
+cash,year,line,Foreign currency adjustments,191,-110,175,,,,,ForeignCurrencyTransactionGainLossBeforeTax
+cash,year,line,Significant (gains) losses — net,-713,-1737,-492,,,,,GainLossOnSaleOfOtherAssets
+cash,year,line,Other operating charges,1052,4000,1741,,,,,OtherOperatingActivitiesCashFlowStatement
+cash,year,line,Other items,141,-311,-43,,,,,OtherNoncashIncomeExpense
+cash,year,line,Net change in operating assets and liabilities,-7208,-6234,-846,,,,,IncreaseDecreaseInOperatingCapital
+cash,year,total,Net Cash Provided by Operating Activities,7408,6805,11599,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,INVESTING ACTIVITIES,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,year,line,Purchases of investments,-6160,-5640,-6698,,,,,ko_PurchasesofInvestments
+cash,year,line,Proceeds from disposals of investments,4665,6589,4354,,,,,ko_ProceedsFromDisposalsOfInvestments
+cash,year,line,"Acquisitions of businesses, equity method investments and nonmarketable securities",-461,-315,-62,,,,,ko_AcquisitionsOfBusinessesEquityMethodInvestmentsAndNonmarketableSecurities
+cash,year,line,"Proceeds from disposals of businesses, equity method investments and nonmarketable securities",3567,3485,430,,,,,ko_ProceedsFromDisposalsOfBusinessesEquityMethodInvestmentsAndNonmarketableSecurities
+cash,year,line,"Purchases of property, plant and equipment",-2112,-2064,-1852,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,year,line,"Proceeds from disposals of property, plant and equipment",13,40,74,,,,,ProceedsFromSaleOfPropertyPlantAndEquipment
+cash,year,line,Collateral (paid) received associated with hedging activities — net,330,235,366,,,,,ko_CollateralPaidReceivedAssociatedWithHedgingActivitiesNet
+cash,year,line,Other investing activities,91,194,39,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,year,total,Net Cash Provided by (Used in) Investing Activities,-67,2524,-3349,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,FINANCING ACTIVITIES,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,"Issuances of loans, notes payable and long-term debt",4980,12061,6891,,,,,ProceedsFromIssuanceOfDebt
+cash,year,line,"Payments of loans, notes payable and long-term debt",-4967,-9533,-5034,,,,,RepaymentsOfDebtAndCapitalLeaseObligations
+cash,year,line,Issuances of stock,313,747,539,,,,,ProceedsFromIssuanceOfCommonStock
+cash,year,line,Purchases of stock for treasury,-746,-1795,-2289,,,,,PaymentsForRepurchaseOfCommonStock
+cash,year,line,Dividends,-8779,-8359,-7952,,,,,PaymentsOfDividends
+cash,year,line,Proceeds from Noncontrolling Interests,1338,0,0,,,,,ProceedsFromMinorityShareholders
+cash,year,line,Other financing activities,-279,-31,-465,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,year,total,Net Cash Provided by (Used in) Financing Activities,-8140,-6910,-8310,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,head,CASH AND CASH EQUIVALENTS,,,,,,,,CashAndCashEquivalentsAbstract
+cash,year,line,"Effect of Exchange Rate Changes on Cash, Cash Equivalents, Restricted Cash, and Restricted Cash Equivalents",321,-623,-73,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,total,"Net increase (decrease) in cash, cash equivalents, restricted cash and restricted cash equivalents during the year",-478,1796,-133,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,"Cash, cash equivalents, restricted cash and restricted cash equivalents at beginning of year",11488,9692,9825,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,"Cash, Cash Equivalents, Restricted Cash and Restricted Cash Equivalents at End of Year",11010,11488,9692,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,Restricted Cash and Restricted Cash Equivalents,740,660,326,,,,,RestrictedCashAndCashEquivalents
+cash,year,line,Cash and cash equivalents,10270,10828,9366,,,,,CashAndCashEquivalentsAtCarryingValue
 report,quarter,10-Q,for the period to 2026-10-02,https://www.sec.gov/Archives/edgar/data/21344/000162828026067844/ko-20261002.htm,filed 2026-10-28,,,,,,
 income,quarter,title,"CONDENSED CONSOLIDATED STATEMENTS OF INCOME - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/21344/000162828026067844/R2.htm,,,,,,,
 income,quarter,dates,,"3 months to Oct. 02, 2026","3 months to Sep. 26, 2025","9 months to Oct. 02, 2026","9 months to Sep. 26, 2025",,,,
-income,quarter,line,Net Operating Revenues,13380,12455,39232,36119,,,,
-income,quarter,line,Cost of goods sold,4930,4797,14515,13674,,,,
-income,quarter,total,Gross Profit,8450,7658,24717,22445,,,,
-income,quarter,line,"Selling, general and administrative expenses",3975,3618,11167,10322,,,,
-income,quarter,line,Other operating charges,10,58,54,202,,,,
-income,quarter,total,Operating Income,4465,3982,13496,11921,,,,
-income,quarter,line,Interest income,224,185,644,553,,,,
-income,quarter,line,Interest expense,354,391,1098,1223,,,,
-income,quarter,line,Equity income (loss) — net,653,644,1641,1556,,,,
-income,quarter,line,Other income (loss) — net,-155,-237,236,229,,,,
-income,quarter,total,Income Before Income Taxes,4833,4183,14919,13036,,,,
-income,quarter,line,Income taxes,777,500,2459,2215,,,,
-income,quarter,total,Consolidated Net Income,4056,3683,12460,10821,,,,
-income,quarter,line,Net Income (Loss) Attributable to Noncontrolling Interest,47,-13,102,-15,,,,
-income,quarter,total,Net Income Attributable to Shareowners of The Coca-Cola Company,4009,3696,12358,10836,,,,
-income,quarter,line,Basic Net Income Per Share1,0.93,0.86,2.87,2.52,,,,
-income,quarter,line,Diluted Net Income Per Share1,0.93,0.86,2.86,2.51,,,,
-income,quarter,line,Average Shares Outstanding — Basic,4303,4303,4302,4303,,,,
-income,quarter,line,Effect of dilutive securities,11,10,11,11,,,,
-income,quarter,total,Average Shares Outstanding — Diluted,4314,4313,4313,4314,,,,
+income,quarter,line,Net Operating Revenues,13380,12455,39232,36119,,,,Revenues
+income,quarter,line,Cost of goods sold,4930,4797,14515,13674,,,,CostOfGoodsAndServicesSold
+income,quarter,total,Gross Profit,8450,7658,24717,22445,,,,GrossProfit
+income,quarter,line,"Selling, general and administrative expenses",3975,3618,11167,10322,,,,SellingGeneralAndAdministrativeExpense
+income,quarter,line,Other operating charges,10,58,54,202,,,,OtherCostAndExpenseOperating
+income,quarter,total,Operating Income,4465,3982,13496,11921,,,,OperatingIncomeLoss
+income,quarter,line,Interest income,224,185,644,553,,,,InvestmentIncomeInterest
+income,quarter,line,Interest expense,354,391,1098,1223,,,,InterestExpenseNonoperating
+income,quarter,line,Equity income (loss) — net,653,644,1641,1556,,,,IncomeLossFromEquityMethodInvestments
+income,quarter,line,Other income (loss) — net,-155,-237,236,229,,,,OtherNonoperatingIncomeExpense
+income,quarter,total,Income Before Income Taxes,4833,4183,14919,13036,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,quarter,line,Income taxes,777,500,2459,2215,,,,IncomeTaxExpenseBenefit
+income,quarter,total,Consolidated Net Income,4056,3683,12460,10821,,,,ProfitLoss
+income,quarter,line,Net Income (Loss) Attributable to Noncontrolling Interest,47,-13,102,-15,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,quarter,total,Net Income Attributable to Shareowners of The Coca-Cola Company,4009,3696,12358,10836,,,,NetIncomeLoss
+income,quarter,line,Basic Net Income Per Share1,0.93,0.86,2.87,2.52,,,,EarningsPerShareBasic
+income,quarter,line,Diluted Net Income Per Share1,0.93,0.86,2.86,2.51,,,,EarningsPerShareDiluted
+income,quarter,line,Average Shares Outstanding — Basic,4303,4303,4302,4303,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,quarter,line,Effect of dilutive securities,11,10,11,11,,,,WeightedAverageNumberDilutedSharesOutstandingAdjustment
+income,quarter,total,Average Shares Outstanding — Diluted,4314,4313,4313,4314,,,,WeightedAverageNumberOfDilutedSharesOutstanding
 balance,quarter,title,CONDENSED CONSOLIDATED BALANCE SHEETS - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/21344/000162828026067844/R4.htm,,,,,,,
 balance,quarter,dates,,"at Oct. 02, 2026","at Dec. 31, 2025",,,,,,
-balance,quarter,head,CURRENT ASSETS,,,,,,,,
-balance,quarter,line,Cash and cash equivalents,13454,10270,,,,,,
-balance,quarter,line,Short-term investments,231,3602,,,,,,
-balance,quarter,total,"Total Cash, Cash Equivalents and Short-Term Investments",13685,13872,,,,,,
-balance,quarter,line,Marketable securities,2910,1934,,,,,,
-balance,quarter,line,"Trade accounts receivable, less allowances of $514 and $495, respectively",3571,3038,,,,,,
-balance,quarter,line,Inventories,4410,4425,,,,,,
-balance,quarter,line,Prepaid expenses and other current assets,2475,2433,,,,,,
-balance,quarter,line,Assets held for sale,6275,5342,,,,,,
-balance,quarter,total,Total Current Assets,33326,31044,,,,,,
-balance,quarter,line,Equity method investments,20710,20235,,,,,,
-balance,quarter,line,Deferred income tax assets,1086,1206,,,,,,
-balance,quarter,line,"Property, plant and equipment, less accumulated depreciation of $9,019 and $9,119, respectively",9485,9613,,,,,,
-balance,quarter,line,Trademarks with indefinite lives,12459,12531,,,,,,
-balance,quarter,line,Goodwill,15408,15491,,,,,,
-balance,quarter,line,Other noncurrent assets,15476,14696,,,,,,
-balance,quarter,total,Total Assets,107950,104816,,,,,,
-balance,quarter,head,CURRENT LIABILITIES,,,,,,,,
-balance,quarter,line,Accounts payable and accrued expenses,15633,14813,,,,,,
-balance,quarter,line,Loans and notes payable,73,1551,,,,,,
-balance,quarter,line,Current maturities of long-term debt,4923,1822,,,,,,
-balance,quarter,line,Accrued income taxes,577,525,,,,,,
-balance,quarter,line,Liabilities held for sale,3003,2570,,,,,,
-balance,quarter,total,Total Current Liabilities,24209,21281,,,,,,
-balance,quarter,line,Long-term debt,36623,42119,,,,,,
-balance,quarter,line,Other noncurrent liabilities,4678,4735,,,,,,
-balance,quarter,line,Deferred income tax liabilities,2907,2406,,,,,,
-balance,quarter,head,THE COCA-COLA COMPANY SHAREOWNERS' EQUITY,,,,,,,,
-balance,quarter,line,"Common stock, $0.25 par value; authorized — 11,200 shares; issued — 7,040 shares",1760,1760,,,,,,
-balance,quarter,line,Capital surplus,20894,20581,,,,,,
-balance,quarter,line,Reinvested earnings,85898,80382,,,,,,
-balance,quarter,line,Accumulated other comprehensive income (loss),-14090,-14131,,,,,,
-balance,quarter,line,"Treasury stock, at cost — 2,738 and 2,738 shares, respectively",-57090,-56423,,,,,,
-balance,quarter,total,Equity Attributable to Shareowners of The Coca-Cola Company,37372,32169,,,,,,
-balance,quarter,line,Equity attributable to noncontrolling interests,2161,2106,,,,,,
-balance,quarter,total,Total Equity,39533,34275,,,,,,
-balance,quarter,total,Total Liabilities and Equity,107950,104816,,,,,,
+balance,quarter,head,CURRENT ASSETS,,,,,,,,AssetsCurrentAbstract
+balance,quarter,line,Cash and cash equivalents,13454,10270,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,quarter,line,Short-term investments,231,3602,,,,,,OtherShortTermInvestments
+balance,quarter,total,"Total Cash, Cash Equivalents and Short-Term Investments",13685,13872,,,,,,CashCashEquivalentsAndShortTermInvestments
+balance,quarter,line,Marketable securities,2910,1934,,,,,,MarketableSecurities
+balance,quarter,line,"Trade accounts receivable, less allowances of $514 and $495, respectively",3571,3038,,,,,,AccountsReceivableNetCurrent
+balance,quarter,line,Inventories,4410,4425,,,,,,InventoryNet
+balance,quarter,line,Prepaid expenses and other current assets,2475,2433,,,,,,PrepaidExpenseAndOtherAssetsCurrent
+balance,quarter,line,Assets held for sale,6275,5342,,,,,,AssetsOfDisposalGroupIncludingDiscontinuedOperation
+balance,quarter,total,Total Current Assets,33326,31044,,,,,,AssetsCurrent
+balance,quarter,line,Equity method investments,20710,20235,,,,,,EquityMethodInvestments
+balance,quarter,line,Deferred income tax assets,1086,1206,,,,,,DeferredIncomeTaxAssetsNet
+balance,quarter,line,"Property, plant and equipment, less accumulated depreciation of $9,019 and $9,119, respectively",9485,9613,,,,,,PropertyPlantAndEquipmentNet
+balance,quarter,line,Trademarks with indefinite lives,12459,12531,,,,,,IndefiniteLivedTrademarks
+balance,quarter,line,Goodwill,15408,15491,,,,,,Goodwill
+balance,quarter,line,Other noncurrent assets,15476,14696,,,,,,OtherAssetsNoncurrent
+balance,quarter,total,Total Assets,107950,104816,,,,,,Assets
+balance,quarter,head,CURRENT LIABILITIES,,,,,,,,LiabilitiesCurrentAbstract
+balance,quarter,line,Accounts payable and accrued expenses,15633,14813,,,,,,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,quarter,line,Loans and notes payable,73,1551,,,,,,NotesAndLoansPayable
+balance,quarter,line,Current maturities of long-term debt,4923,1822,,,,,,LongTermDebtAndCapitalLeaseObligationsCurrent
+balance,quarter,line,Accrued income taxes,577,525,,,,,,AccruedIncomeTaxesCurrent
+balance,quarter,line,Liabilities held for sale,3003,2570,,,,,,LiabilitiesOfDisposalGroupIncludingDiscontinuedOperation
+balance,quarter,total,Total Current Liabilities,24209,21281,,,,,,LiabilitiesCurrent
+balance,quarter,line,Long-term debt,36623,42119,,,,,,LongTermDebtAndCapitalLeaseObligations
+balance,quarter,line,Other noncurrent liabilities,4678,4735,,,,,,OtherLiabilitiesNoncurrent
+balance,quarter,line,Deferred income tax liabilities,2907,2406,,,,,,DeferredIncomeTaxLiabilitiesNet
+balance,quarter,head,THE COCA-COLA COMPANY SHAREOWNERS' EQUITY,,,,,,,,StockholdersEquityAbstract
+balance,quarter,line,"Common stock, $0.25 par value; authorized — 11,200 shares; issued — 7,040 shares",1760,1760,,,,,,CommonStockValue
+balance,quarter,line,Capital surplus,20894,20581,,,,,,AdditionalPaidInCapitalCommonStock
+balance,quarter,line,Reinvested earnings,85898,80382,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,line,Accumulated other comprehensive income (loss),-14090,-14131,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,quarter,line,"Treasury stock, at cost — 2,738 and 2,738 shares, respectively",-57090,-56423,,,,,,TreasuryStockValue
+balance,quarter,total,Equity Attributable to Shareowners of The Coca-Cola Company,37372,32169,,,,,,StockholdersEquity
+balance,quarter,line,Equity attributable to noncontrolling interests,2161,2106,,,,,,MinorityInterest
+balance,quarter,total,Total Equity,39533,34275,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,quarter,total,Total Liabilities and Equity,107950,104816,,,,,,LiabilitiesAndStockholdersEquity
 cash,quarter,title,CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/21344/000162828026067844/R6.htm,,,,,,,
 cash,quarter,dates,,"9 months to Oct. 02, 2026","9 months to Sep. 26, 2025",,,,,,
-cash,quarter,head,OPERATING ACTIVITIES,,,,,,,,
-cash,quarter,line,Consolidated Net Income,12460,10821,,,,,,
-cash,quarter,line,Depreciation and amortization,783,814,,,,,,
-cash,quarter,line,Stock-based compensation expense,194,204,,,,,,
-cash,quarter,line,Deferred income taxes,457,496,,,,,,
-cash,quarter,line,Equity (income) loss — net of dividends,-1013,-859,,,,,,
-cash,quarter,line,Foreign currency adjustments,106,127,,,,,,
-cash,quarter,line,Significant (gains) losses — net,-61,-396,,,,,,
-cash,quarter,line,Other operating charges,0,38,,,,,,
-cash,quarter,line,Other items,43,447,,,,,,
-cash,quarter,line,Net change in operating assets and liabilities,-498,-8040,,,,,,
-cash,quarter,total,Net Cash Provided by (Used in) Operating Activities,12471,3652,,,,,,
-cash,quarter,head,INVESTING ACTIVITIES,,,,,,,,
-cash,quarter,line,Purchases of investments,-3706,-3292,,,,,,
-cash,quarter,line,Proceeds from disposals of investments,5952,4300,,,,,,
-cash,quarter,line,"Acquisitions of businesses, equity method investments and nonmarketable securities",-204,-356,,,,,,
-cash,quarter,line,"Proceeds from disposals of businesses, equity method investments and nonmarketable securities",1,1020,,,,,,
-cash,quarter,line,"Purchases of property, plant and equipment",-1063,-1230,,,,,,
-cash,quarter,line,"Proceeds from disposals of property, plant and equipment",43,21,,,,,,
-cash,quarter,line,Collateral (paid) received associated with hedging activities — net,-133,300,,,,,,
-cash,quarter,line,Other investing activities,271,214,,,,,,
-cash,quarter,total,Net Cash Provided by (Used in) Investing Activities,1161,977,,,,,,
-cash,quarter,head,FINANCING ACTIVITIES,,,,,,,,
-cash,quarter,line,"Issuances of loans, notes payable and long-term debt",19,4854,,,,,,
-cash,quarter,line,"Payments of loans, notes payable and long-term debt",-3165,-4166,,,,,,
-cash,quarter,line,Issuances of stock,355,243,,,,,,
-cash,quarter,line,Purchases of stock for treasury,-900,-644,,,,,,
-cash,quarter,line,Dividends,-6842,-4391,,,,,,
-cash,quarter,line,Proceeds from sale of a noncontrolling interest,0,1277,,,,,,
-cash,quarter,line,Other financing activities,-13,-261,,,,,,
-cash,quarter,total,Net Cash Provided by (Used in) Financing Activities,-10546,-3088,,,,,,
-cash,quarter,head,CASH AND CASH EQUIVALENTS,,,,,,,,
-cash,quarter,line,"Effect of Exchange Rate Changes on Cash, Cash Equivalents, Restricted Cash and Restricted Cash Equivalents",35,335,,,,,,
-cash,quarter,total,"Net increase (decrease) in cash, cash equivalents, restricted cash and restricted cash equivalents during the period",3121,1876,,,,,,
-cash,quarter,line,"Cash, cash equivalents, restricted cash and restricted cash equivalents at beginning of period",11010,11488,,,,,,
-cash,quarter,line,"Cash, Cash Equivalents, Restricted Cash and Restricted Cash Equivalents at End of Period",14131,13364,,,,,,
-cash,quarter,line,Restricted Cash and Restricted Cash Equivalents,677,632,,,,,,
-cash,quarter,line,Cash and cash equivalents,13454,12732,,,,,,
+cash,quarter,head,OPERATING ACTIVITIES,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Consolidated Net Income,12460,10821,,,,,,ProfitLoss
+cash,quarter,line,Depreciation and amortization,783,814,,,,,,DepreciationDepletionAndAmortization
+cash,quarter,line,Stock-based compensation expense,194,204,,,,,,ShareBasedCompensation
+cash,quarter,line,Deferred income taxes,457,496,,,,,,DeferredIncomeTaxExpenseBenefit
+cash,quarter,line,Equity (income) loss — net of dividends,-1013,-859,,,,,,IncomeLossFromEquityMethodInvestmentsNetOfDividendsOrDistributions
+cash,quarter,line,Foreign currency adjustments,106,127,,,,,,ForeignCurrencyTransactionGainLossBeforeTax
+cash,quarter,line,Significant (gains) losses — net,-61,-396,,,,,,GainLossOnSaleOfOtherAssets
+cash,quarter,line,Other operating charges,0,38,,,,,,OtherOperatingActivitiesCashFlowStatement
+cash,quarter,line,Other items,43,447,,,,,,OtherNoncashIncomeExpense
+cash,quarter,line,Net change in operating assets and liabilities,-498,-8040,,,,,,IncreaseDecreaseInOperatingCapital
+cash,quarter,total,Net Cash Provided by (Used in) Operating Activities,12471,3652,,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,INVESTING ACTIVITIES,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,quarter,line,Purchases of investments,-3706,-3292,,,,,,ko_PurchasesofInvestments
+cash,quarter,line,Proceeds from disposals of investments,5952,4300,,,,,,ko_ProceedsFromDisposalsOfInvestments
+cash,quarter,line,"Acquisitions of businesses, equity method investments and nonmarketable securities",-204,-356,,,,,,ko_Acquisitionsofbusinessesequitymethodinvestmentsandnonmarketablesecurities
+cash,quarter,line,"Proceeds from disposals of businesses, equity method investments and nonmarketable securities",1,1020,,,,,,ko_ProceedsfromDisposalsofbusinessesequitymethodinvestmentsandnonmarketablesecurities
+cash,quarter,line,"Purchases of property, plant and equipment",-1063,-1230,,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,quarter,line,"Proceeds from disposals of property, plant and equipment",43,21,,,,,,ProceedsFromSaleOfPropertyPlantAndEquipment
+cash,quarter,line,Collateral (paid) received associated with hedging activities — net,-133,300,,,,,,ko_CollateralPaidReceivedAssociatedWithHedgingActivitiesNet
+cash,quarter,line,Other investing activities,271,214,,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,quarter,total,Net Cash Provided by (Used in) Investing Activities,1161,977,,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,FINANCING ACTIVITIES,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,"Issuances of loans, notes payable and long-term debt",19,4854,,,,,,ProceedsFromIssuanceOfDebt
+cash,quarter,line,"Payments of loans, notes payable and long-term debt",-3165,-4166,,,,,,RepaymentsOfDebtAndCapitalLeaseObligations
+cash,quarter,line,Issuances of stock,355,243,,,,,,ProceedsFromIssuanceOfCommonStock
+cash,quarter,line,Purchases of stock for treasury,-900,-644,,,,,,PaymentsForRepurchaseOfCommonStock
+cash,quarter,line,Dividends,-6842,-4391,,,,,,PaymentsOfDividends
+cash,quarter,line,Proceeds from sale of a noncontrolling interest,0,1277,,,,,,ProceedsFromMinorityShareholders
+cash,quarter,line,Other financing activities,-13,-261,,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,quarter,total,Net Cash Provided by (Used in) Financing Activities,-10546,-3088,,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,head,CASH AND CASH EQUIVALENTS,,,,,,,,CashAndCashEquivalentsAbstract
+cash,quarter,line,"Effect of Exchange Rate Changes on Cash, Cash Equivalents, Restricted Cash and Restricted Cash Equivalents",35,335,,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,total,"Net increase (decrease) in cash, cash equivalents, restricted cash and restricted cash equivalents during the period",3121,1876,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,"Cash, cash equivalents, restricted cash and restricted cash equivalents at beginning of period",11010,11488,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,"Cash, Cash Equivalents, Restricted Cash and Restricted Cash Equivalents at End of Period",14131,13364,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,Restricted Cash and Restricted Cash Equivalents,677,632,,,,,,RestrictedCashAndCashEquivalents
+cash,quarter,line,Cash and cash equivalents,13454,12732,,,,,,CashAndCashEquivalentsAtCarryingValue

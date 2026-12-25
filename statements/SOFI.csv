@@ -1,301 +1,301 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2025-12-31,https://www.sec.gov/Archives/edgar/data/1818874/000181887426000013/sofi-20251231.htm,filed 2026-02-17,,,,,,
 income,year,title,Consolidated Statements of Operations and Comprehensive Income (Loss) - USD ($) $ in Thousands,https://www.sec.gov/Archives/edgar/data/1818874/000181887426000013/R5.htm,,,,,,,
 income,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-income,year,head,Interest income,,,,,,,,
-income,year,line,Loans and securitizations,3146296,2601988,1944128,,,,,
-income,year,line,Other,228903,205829,106939,,,,,
-income,year,total,Total interest income,3375199,2807817,2051067,,,,,
-income,year,head,Interest expense,,,,,,,,
-income,year,line,Securitizations and warehouses,95824,112398,244220,,,,,
-income,year,line,Deposits,1014043,930154,507820,,,,,
-income,year,line,Corporate borrowings,45723,48346,36833,,,,,
-income,year,line,Other,653,438,454,,,,,
-income,year,total,Total interest expense,1156243,1091336,789327,,,,,
-income,year,total,Net interest income,2218956,1716481,1261740,,,,,
-income,year,head,Noninterest income,,,,,,,,
-income,year,line,"Loan origination, sales, securitizations and servicing",242947,278114,409140,,,,,
-income,year,line,Technology products and solutions,360903,350810,323972,,,,,
-income,year,line,Loan platform fees,575911,141608,33602,,,,,
-income,year,line,Other,214637,187846,94335,,,,,
-income,year,total,Total noninterest income,1394398,958378,861049,,,,,
-income,year,total,Total net revenue,3613354,2674859,2122789,,,,,
-income,year,line,Provision for credit losses,30319,31712,54945,,,,,
-income,year,head,Noninterest expense,,,,,,,,
-income,year,line,Technology and product development,648332,551787,511419,,,,,
-income,year,line,Sales and marketing,1095412,796293,719400,,,,,
-income,year,line,Cost of operations,608998,461633,379998,,,,,
-income,year,line,General and administrative,704436,600089,511011,,,,,
-income,year,line,Goodwill impairment,0,0,247174,,,,,
-income,year,total,Total noninterest expense,3057178,2409802,2369002,,,,,
-income,year,total,Income (loss) before income taxes,525857,233345,-301158,,,,,
-income,year,line,Income tax (expense) benefit,-44537,265320,416,,,,,
-income,year,total,Net income (loss),481320,498665,-300742,,,,,
-income,year,head,Other comprehensive income (loss),,,,,,,,
-income,year,line,"Unrealized gains (losses) on available-for-sale securities, net",19699,-7158,6410,,,,,
-income,year,line,"Foreign currency translation adjustments, net",-355,2,677,,,,,
-income,year,total,Total other comprehensive income (loss),19344,-7156,7087,,,,,
-income,year,total,Comprehensive income (loss),500664,491509,-293655,,,,,
-income,year,head,Earnings (loss) per share (Note 19),,,,,,,,
-income,year,line,Earnings (loss) per share - basic (in dollars per share),0.42,0.46,-0.36,,,,,
-income,year,line,Earnings (loss) per share - diluted (in dollars per share),0.39,0.39,-0.36,,,,,
-income,year,line,Weighted average common stock outstanding - basic (in shares),1150140000,1050219000,945024000,,,,,
-income,year,line,Weighted average common stock outstanding - diluted (in shares),1251767000,1101390000,945024000,,,,,
+income,year,head,Interest income,,,,,,,,InterestAndOtherIncomeAbstract
+income,year,line,Loans and securitizations,3146296,2601988,1944128,,,,,InterestAndFeeIncomeLoansAndLeases
+income,year,line,Other,228903,205829,106939,,,,,InterestIncomeOther
+income,year,total,Total interest income,3375199,2807817,2051067,,,,,InterestIncomeOperating
+income,year,head,Interest expense,,,,,,,,InterestExpenseAbstract
+income,year,line,Securitizations and warehouses,95824,112398,244220,,,,,sofi_InterestExpenseSecuritizationsAndWarehouses
+income,year,line,Deposits,1014043,930154,507820,,,,,InterestExpenseDeposits
+income,year,line,Corporate borrowings,45723,48346,36833,,,,,sofi_InterestExpenseCorporateBorrowings
+income,year,line,Other,653,438,454,,,,,InterestExpenseOther
+income,year,total,Total interest expense,1156243,1091336,789327,,,,,InterestExpenseOperating
+income,year,total,Net interest income,2218956,1716481,1261740,,,,,InterestIncomeExpenseNet
+income,year,head,Noninterest income,,,,,,,,NoninterestIncomeAbstract
+income,year,line,"Loan origination, sales, securitizations and servicing",242947,278114,409140,,,,,sofi_NoninterestIncomeLoanOriginationSalesSecuritizationsAndServicing
+income,year,line,Technology products and solutions,360903,350810,323972,,,,,sofi_RevenueFromContractWithCustomerExcludingAssessedTaxTechnologyProductsAndSolutions
+income,year,line,Loan platform fees,575911,141608,33602,,,,,sofi_NoninterestIncomeLoanPlatformFees
+income,year,line,Other,214637,187846,94335,,,,,NoninterestIncomeOther
+income,year,total,Total noninterest income,1394398,958378,861049,,,,,NoninterestIncome
+income,year,total,Total net revenue,3613354,2674859,2122789,,,,,RevenuesNetOfInterestExpense
+income,year,line,Provision for credit losses,30319,31712,54945,,,,,FinancingReceivableExcludingAccruedInterestCreditLossExpenseReversal
+income,year,head,Noninterest expense,,,,,,,,NoninterestExpenseAbstract
+income,year,line,Technology and product development,648332,551787,511419,,,,,ResearchAndDevelopmentExpense
+income,year,line,Sales and marketing,1095412,796293,719400,,,,,SellingAndMarketingExpense
+income,year,line,Cost of operations,608998,461633,379998,,,,,CostOfRevenue
+income,year,line,General and administrative,704436,600089,511011,,,,,GeneralAndAdministrativeExpense
+income,year,line,Goodwill impairment,0,0,247174,,,,,GoodwillImpairmentLoss
+income,year,total,Total noninterest expense,3057178,2409802,2369002,,,,,NoninterestExpense
+income,year,total,Income (loss) before income taxes,525857,233345,-301158,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,Income tax (expense) benefit,-44537,265320,416,,,,,IncomeTaxExpenseBenefit
+income,year,total,Net income (loss),481320,498665,-300742,,,,,NetIncomeLoss
+income,year,head,Other comprehensive income (loss),,,,,,,,OtherComprehensiveIncomeLossNetOfTaxPeriodIncreaseDecreaseAbstract
+income,year,line,"Unrealized gains (losses) on available-for-sale securities, net",19699,-7158,6410,,,,,OtherComprehensiveIncomeAvailableforsaleSecuritiesAdjustmentNetOfTaxPortionAttributableToParent
+income,year,line,"Foreign currency translation adjustments, net",-355,2,677,,,,,OtherComprehensiveIncomeForeignCurrencyTransactionAndTranslationAdjustmentNetOfTaxPortionAttributableToParent
+income,year,total,Total other comprehensive income (loss),19344,-7156,7087,,,,,OtherComprehensiveIncomeLossNetOfTaxPortionAttributableToParent
+income,year,total,Comprehensive income (loss),500664,491509,-293655,,,,,ComprehensiveIncomeNetOfTax
+income,year,head,Earnings (loss) per share (Note 19),,,,,,,,EarningsPerShareAbstract
+income,year,line,Earnings (loss) per share - basic (in dollars per share),0.42,0.46,-0.36,,,,,EarningsPerShareBasic
+income,year,line,Earnings (loss) per share - diluted (in dollars per share),0.39,0.39,-0.36,,,,,EarningsPerShareDiluted
+income,year,line,Weighted average common stock outstanding - basic (in shares),1150140000,1050219000,945024000,,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,year,line,Weighted average common stock outstanding - diluted (in shares),1251767000,1101390000,945024000,,,,,WeightedAverageNumberOfDilutedSharesOutstanding
 balance,year,title,Consolidated Balance Sheets - USD ($) $ in Thousands,https://www.sec.gov/Archives/edgar/data/1818874/000181887426000013/R3.htm,,,,,,,
 balance,year,dates,,"at Dec. 31, 2025","at Dec. 31, 2024",,,,,,
-balance,year,head,Assets,,,,,,,,
-balance,year,line,Cash and cash equivalents,4929452,2538293,,,,,,
-balance,year,line,Restricted cash and restricted cash equivalents,427321,171067,,,,,,
-balance,year,line,"Investment securities (includes available-for-sale securities of $2,454,453 and $1,804,043 at fair value with associated amortized cost of $2,434,627 and $1,807,686, as of December 31, 2025 and 2024, respectively)",2575607,1895689,,,,,,
-balance,year,line,"Loans held for sale (includes $22.7 billion and $17.7 billion at fair value, as of December 31, 2025 and 2024, respectively)",22862749,17684892,,,,,,
-balance,year,line,"Loans held for investment, at fair value",13657578,8597368,,,,,,
-balance,year,line,"Loans held for investment, at amortized cost (less allowance for credit losses of $50,934 and $46,684 as of December 31, 2025 and 2024, respectively)",1516736,1246458,,,,,,
-balance,year,line,Servicing rights,378178,342128,,,,,,
-balance,year,line,"Property, equipment and software",416448,287869,,,,,,
-balance,year,line,Goodwill,1393505,1393505,,,,,,
-balance,year,line,Intangible assets,231919,297794,,,,,,
-balance,year,line,Operating lease right-of-use assets,93941,81219,,,,,,
-balance,year,line,"Other assets (less allowance for credit losses of $2,998 and $2,444 as of December 31, 2025 and 2024, respectively)",2177044,1714669,,,,,,
-balance,year,total,Total assets,50660478,36250951,,,,,,
-balance,year,head,Deposits:,,,,,,,,
-balance,year,line,Interest-bearing deposits,37387350,25861400,,,,,,
-balance,year,line,Noninterest-bearing deposits,118045,116804,,,,,,
-balance,year,total,Total deposits,37505395,25978204,,,,,,
-balance,year,line,"Accounts payable, accruals and other liabilities",743716,556923,,,,,,
-balance,year,line,Operating lease liabilities,106190,97389,,,,,,
-balance,year,line,Debt,1815162,3092692,,,,,,
-balance,year,line,Residual interests classified as debt,520,609,,,,,,
-balance,year,total,Total liabilities,40170983,29725817,,,,,,
-balance,year,head,"Commitments, guarantees, concentrations and contingencies (Note 18)",,,,,,,,
-balance,year,head,Permanent equity:,,,,,,,,
-balance,year,line,"Common stock, $0.00 par value: 3,100,000,000 and 3,100,000,000 shares authorized; 1,270,568,878 and 1,095,357,781 shares issued and outstanding as of December 31, 2025 and 2024, respectively",126,109,,,,,,
-balance,year,line,Additional paid-in capital,11302668,7838988,,,,,,
-balance,year,line,Accumulated other comprehensive income (loss),10979,-8365,,,,,,
-balance,year,line,Accumulated deficit,-824278,-1305598,,,,,,
-balance,year,total,Total permanent equity,10489495,6525134,,,,,,
-balance,year,total,Total liabilities and permanent equity,50660478,36250951,,,,,,
-balance,year,head,"Variable Interest Entity, Primary Beneficiary",,,,,,,,
-balance,year,head,Assets,,,,,,,,
-balance,year,line,Restricted cash and restricted cash equivalents,2099,20719,,,,,,
-balance,year,line,"Loans held for sale (includes $22.7 billion and $17.7 billion at fair value, as of December 31, 2025 and 2024, respectively)",0,171421,,,,,,
-balance,year,line,"Loans held for investment, at fair value",65796,80812,,,,,,
-balance,year,total,Total assets,67895,272952,,,,,,
-balance,year,head,Deposits:,,,,,,,,
-balance,year,line,"Accounts payable, accruals and other liabilities",95,117,,,,,,
-balance,year,line,Debt,54107,80878,,,,,,
-balance,year,line,Residual interests classified as debt,520,609,,,,,,
-balance,year,total,Total liabilities,54722,81604,,,,,,
+balance,year,head,Assets,,,,,,,,AssetsAbstract
+balance,year,line,Cash and cash equivalents,4929452,2538293,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,year,line,Restricted cash and restricted cash equivalents,427321,171067,,,,,,RestrictedCashAndCashEquivalents
+balance,year,line,"Investment securities (includes available-for-sale securities of $2,454,453 and $1,804,043 at fair value with associated amortized cost of $2,434,627 and $1,807,686, as of December 31, 2025 and 2024, respectively)",2575607,1895689,,,,,,OtherInvestments
+balance,year,line,"Loans held for sale (includes $22.7 billion and $17.7 billion at fair value, as of December 31, 2025 and 2024, respectively)",22862749,17684892,,,,,,LoansReceivableHeldForSaleAmount
+balance,year,line,"Loans held for investment, at fair value",13657578,8597368,,,,,,sofi_FinancingReceivableHeldForInvestmentAtFairValue
+balance,year,line,"Loans held for investment, at amortized cost (less allowance for credit losses of $50,934 and $46,684 as of December 31, 2025 and 2024, respectively)",1516736,1246458,,,,,,FinancingReceivableExcludingAccruedInterestAfterAllowanceForCreditLoss
+balance,year,line,Servicing rights,378178,342128,,,,,,ServicingAssetAtFairValueAmount
+balance,year,line,"Property, equipment and software",416448,287869,,,,,,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization
+balance,year,line,Goodwill,1393505,1393505,,,,,,Goodwill
+balance,year,line,Intangible assets,231919,297794,,,,,,IntangibleAssetsNetExcludingGoodwill
+balance,year,line,Operating lease right-of-use assets,93941,81219,,,,,,OperatingLeaseRightOfUseAsset
+balance,year,line,"Other assets (less allowance for credit losses of $2,998 and $2,444 as of December 31, 2025 and 2024, respectively)",2177044,1714669,,,,,,OtherAssets
+balance,year,total,Total assets,50660478,36250951,,,,,,Assets
+balance,year,head,Deposits:,,,,,,,,DepositsAbstract
+balance,year,line,Interest-bearing deposits,37387350,25861400,,,,,,InterestBearingDepositLiabilities
+balance,year,line,Noninterest-bearing deposits,118045,116804,,,,,,NoninterestBearingDepositLiabilities
+balance,year,total,Total deposits,37505395,25978204,,,,,,Deposits
+balance,year,line,"Accounts payable, accruals and other liabilities",743716,556923,,,,,,AccountsPayableAndAccruedLiabilitiesCurrentAndNoncurrent
+balance,year,line,Operating lease liabilities,106190,97389,,,,,,OperatingLeaseLiability
+balance,year,line,Debt,1815162,3092692,,,,,,DebtLongtermAndShorttermCombinedAmount
+balance,year,line,Residual interests classified as debt,520,609,,,,,,BeneficialInterest
+balance,year,total,Total liabilities,40170983,29725817,,,,,,Liabilities
+balance,year,head,"Commitments, guarantees, concentrations and contingencies (Note 18)",,,,,,,,CommitmentsAndContingencies
+balance,year,head,Permanent equity:,,,,,,,,EquityAbstract
+balance,year,line,"Common stock, $0.00 par value: 3,100,000,000 and 3,100,000,000 shares authorized; 1,270,568,878 and 1,095,357,781 shares issued and outstanding as of December 31, 2025 and 2024, respectively",126,109,,,,,,CommonStockValue
+balance,year,line,Additional paid-in capital,11302668,7838988,,,,,,AdditionalPaidInCapital
+balance,year,line,Accumulated other comprehensive income (loss),10979,-8365,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,line,Accumulated deficit,-824278,-1305598,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,total,Total permanent equity,10489495,6525134,,,,,,StockholdersEquity
+balance,year,total,Total liabilities and permanent equity,50660478,36250951,,,,,,LiabilitiesAndStockholdersEquity
+balance,year,head,"Variable Interest Entity, Primary Beneficiary",,,,,,,,srt_ConsolidatedEntitiesAxis=us-gaap_VariableInterestEntityPrimaryBeneficiaryMember
+balance,year,head,Assets,,,,,,,,AssetsAbstract
+balance,year,line,Restricted cash and restricted cash equivalents,2099,20719,,,,,,RestrictedCashAndCashEquivalents
+balance,year,line,"Loans held for sale (includes $22.7 billion and $17.7 billion at fair value, as of December 31, 2025 and 2024, respectively)",0,171421,,,,,,LoansReceivableHeldForSaleAmount
+balance,year,line,"Loans held for investment, at fair value",65796,80812,,,,,,sofi_FinancingReceivableHeldForInvestmentAtFairValue
+balance,year,total,Total assets,67895,272952,,,,,,Assets
+balance,year,head,Deposits:,,,,,,,,DepositsAbstract
+balance,year,line,"Accounts payable, accruals and other liabilities",95,117,,,,,,AccountsPayableAndAccruedLiabilitiesCurrentAndNoncurrent
+balance,year,line,Debt,54107,80878,,,,,,DebtLongtermAndShorttermCombinedAmount
+balance,year,line,Residual interests classified as debt,520,609,,,,,,BeneficialInterest
+balance,year,total,Total liabilities,54722,81604,,,,,,Liabilities
 cash,year,title,Consolidated Statement of Cash Flows - USD ($),https://www.sec.gov/Archives/edgar/data/1818874/000181887426000013/R7.htm,,,,,,,
 cash,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-cash,year,head,Operating activities,,,,,,,,
-cash,year,line,Net income (loss),481320000,498665000,-300742000,,,,,
-cash,year,head,Adjustments to reconcile net income (loss) to net cash used in operating activities:,,,,,,,,
-cash,year,line,Share-based compensation expense,262058000,246152000,271216000,,,,,
-cash,year,line,Depreciation and amortization,234151000,203498000,201416000,,,,,
-cash,year,line,Goodwill impairment,0,0,247174000,,,,,
-cash,year,line,Deferred debt issuance and discount expense,11335000,13478000,20104000,,,,,
-cash,year,line,Gain on extinguishment of convertible debt,0,-62517000,-14574000,,,,,
-cash,year,line,Provision for credit losses,30319000,31712000,54945000,,,,,
-cash,year,line,Deferred income taxes,16188000,-286917000,-15828000,,,,,
-cash,year,line,Fair value changes in loans held for investment,-351191000,-158215000,-44007000,,,,,
-cash,year,line,Fair value changes in securitization investments,-1963000,-2842000,-48000,,,,,
-cash,year,line,Other,13759000,9907000,-9348000,,,,,
-cash,year,line,"Changes in loans held for sale, net",-5270873000,-2342980000,-7708935000,,,,,
-cash,year,line,Changes in accrued interest on loans,-45312000,-24474000,-74346000,,,,,
-cash,year,line,"Changes in loans previously classified as held for sale, net",874011000,1351283000,140856000,,,,,
-cash,year,line,Changes in servicing assets,-36050000,-161659000,-31604000,,,,,
-cash,year,line,Changes in other assets,-100666000,-458450000,-5506000,,,,,
-cash,year,line,Changes in other liabilities,140456000,23552000,42088000,,,,,
-cash,year,total,Net cash used in operating activities,-3742458000,-1119807000,-7227139000,,,,,
-cash,year,head,Investing activities,,,,,,,,
-cash,year,line,"Purchases of property, equipment and software",-242444000,-154265000,-111409000,,,,,
-cash,year,line,Capitalized software development costs,-8673000,-9352000,-9783000,,,,,
-cash,year,line,Purchases of available-for-sale investments,-1668262000,-2190545000,-800507000,,,,,
-cash,year,line,Proceeds from sales of available-for-sale investments,521982000,185537000,265634000,,,,,
-cash,year,line,Proceeds from maturities and paydowns of available-for-sale investments,549555000,807804000,153828000,,,,,
-cash,year,line,Purchases of loans held for investment,-2082827000,0,0,,,,,
-cash,year,line,Proceeds from sales of loans held for investment,392607000,677587000,0,,,,,
-cash,year,line,"Other changes in loans held for investment, net",-4199268000,-4183379000,-1362418000,,,,,
-cash,year,line,Proceeds from securitization investments,78074000,79799000,108291000,,,,,
-cash,year,line,Proceeds from non-securitization investments,41897000,3576000,5354000,,,,,
-cash,year,line,Purchases of non-securitization investments,-101748000,-37752000,-66553000,,,,,
-cash,year,line,"Acquisition of businesses, net of cash acquired",0,0,-72301000,,,,,
-cash,year,total,Net cash used in investing activities,-6719107000,-4820990000,-1889864000,,,,,
-cash,year,head,Financing activities,,,,,,,,
-cash,year,line,Net change in deposits,11248505000,6954484000,11231904000,,,,,
-cash,year,line,Proceeds from issuance of common stock,3185618000,0,0,,,,,
-cash,year,line,Payment of common stock issuance costs,-3278000,0,0,,,,,
-cash,year,line,Net change in debt facilities,-1256883000,-1982644000,180554000,,,,,
-cash,year,line,Proceeds from other debt issuances,0,845250000,339995000,,,,,
-cash,year,line,Repayment of other debt,-29064000,-352797000,-799859000,,,,,
-cash,year,line,Payment of debt issuance costs,-2981000,-7620000,-11903000,,,,,
-cash,year,line,Purchase of capped calls,0,-90649000,0,,,,,
-cash,year,line,Unwind of capped calls,0,10180000,0,,,,,
-cash,year,line,Taxes paid related to net share settlement of share-based awards,-64986000,-22601000,-15300000,,,,,
-cash,year,line,Proceeds from stock option exercises,6935000,21407000,1145000,,,,,
-cash,year,line,Proceeds from issuance of common stock under the ESPP,26233000,0,0,,,,,
-cash,year,line,Payment of redeemable preferred stock dividends,0,-16503000,-40425000,,,,,
-cash,year,line,Redemption of Series 1 preferred stock,0,-323400000,0,,,,,
-cash,year,line,Finance lease principal payments,-766000,-530000,-509000,,,,,
-cash,year,total,Net cash provided by financing activities,13109333000,5034577000,10885602000,,,,,
-cash,year,line,Effect of exchange rates on cash and cash equivalents,-355000,2000,677000,,,,,
-cash,year,total,"Net increase (decrease) in cash, cash equivalents, restricted cash and restricted cash equivalents",2647413000,-906218000,1769276000,,,,,
-cash,year,line,"Cash, cash equivalents, restricted cash and restricted cash equivalents at beginning of period",2709360000,3615578000,1846302000,,,,,
-cash,year,line,"Cash, cash equivalents, restricted cash and restricted cash equivalents at end of period",5356773000,2709360000,3615578000,,,,,
-cash,year,head,Reconciliation to amounts on consolidated balance sheets (as of period end),,,,,,,,
-cash,year,line,Cash and cash equivalents,4929452000,2538293000,3085020000,,,,,
-cash,year,line,Restricted cash and restricted cash equivalents,427321000,171067000,530558000,,,,,
-cash,year,total,"Total cash, cash equivalents, restricted cash and restricted cash equivalents",5356773000,2709360000,3615578000,,,,,
-cash,year,head,Supplemental cash flow information,,,,,,,,
-cash,year,line,Interest paid,1146248000,1118032000,720163000,,,,,
-cash,year,line,"Income taxes paid, net",28912000,26910000,14326000,,,,,
-cash,year,head,Supplemental non-cash investing and financing activities,,,,,,,,
-cash,year,line,Deposits credited but not yet received in cash,749000000,403056000,67257000,,,,,
-cash,year,line,Deconsolidation of securitization and residual debt,0,0,92914000,,,,,
-cash,year,line,Extinguishment of convertible notes by issuance of common stock,0,677147000,87047000,,,,,
-cash,year,line,Derecognition of securitization investments,0,0,5325000,,,,,
+cash,year,head,Operating activities,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Net income (loss),481320000,498665000,-300742000,,,,,NetIncomeLoss
+cash,year,head,Adjustments to reconcile net income (loss) to net cash used in operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Share-based compensation expense,262058000,246152000,271216000,,,,,ShareBasedCompensation
+cash,year,line,Depreciation and amortization,234151000,203498000,201416000,,,,,DepreciationDepletionAndAmortization
+cash,year,line,Goodwill impairment,0,0,247174000,,,,,GoodwillImpairmentLoss
+cash,year,line,Deferred debt issuance and discount expense,11335000,13478000,20104000,,,,,AmortizationOfFinancingCostsAndDiscounts
+cash,year,line,Gain on extinguishment of convertible debt,0,-62517000,-14574000,,,,,GainsLossesOnExtinguishmentOfDebt
+cash,year,line,Provision for credit losses,30319000,31712000,54945000,,,,,FinancingReceivableExcludingAccruedInterestCreditLossExpenseReversal
+cash,year,line,Deferred income taxes,16188000,-286917000,-15828000,,,,,DeferredIncomeTaxExpenseBenefit
+cash,year,line,Fair value changes in loans held for investment,-351191000,-158215000,-44007000,,,,,sofi_FairValueAdjustmentOfFinancingReceivableHeldForInvestmentAtFairValue
+cash,year,line,Fair value changes in securitization investments,-1963000,-2842000,-48000,,,,,sofi_FairValueAdjustmentOfSecuritizationOfLoans
+cash,year,line,Other,13759000,9907000,-9348000,,,,,OtherNoncashIncomeExpense
+cash,year,line,"Changes in loans held for sale, net",-5270873000,-2342980000,-7708935000,,,,,IncreaseDecreaseInLoansHeldForSale
+cash,year,line,Changes in accrued interest on loans,-45312000,-24474000,-74346000,,,,,sofi_IncreaseDecreaseAccruedInterestOnLoans
+cash,year,line,"Changes in loans previously classified as held for sale, net",874011000,1351283000,140856000,,,,,sofi_IncreaseDecreaseInFinancingReceivableHeldForSalePreviously
+cash,year,line,Changes in servicing assets,-36050000,-161659000,-31604000,,,,,sofi_IncreaseDecreaseInServicingAssetsFromSecuritization
+cash,year,line,Changes in other assets,-100666000,-458450000,-5506000,,,,,IncreaseDecreaseInOtherOperatingAssets
+cash,year,line,Changes in other liabilities,140456000,23552000,42088000,,,,,IncreaseDecreaseInOtherOperatingLiabilities
+cash,year,total,Net cash used in operating activities,-3742458000,-1119807000,-7227139000,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,Investing activities,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,year,line,"Purchases of property, equipment and software",-242444000,-154265000,-111409000,,,,,PaymentsToAcquireProductiveAssets
+cash,year,line,Capitalized software development costs,-8673000,-9352000,-9783000,,,,,CapitalizedComputerSoftwarePeriodIncreaseDecrease
+cash,year,line,Purchases of available-for-sale investments,-1668262000,-2190545000,-800507000,,,,,PaymentsToAcquireAvailableForSaleSecuritiesDebt
+cash,year,line,Proceeds from sales of available-for-sale investments,521982000,185537000,265634000,,,,,ProceedsFromSaleOfAvailableForSaleSecuritiesDebt
+cash,year,line,Proceeds from maturities and paydowns of available-for-sale investments,549555000,807804000,153828000,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities
+cash,year,line,Purchases of loans held for investment,-2082827000,0,0,,,,,PaymentsToAcquireLoansHeldForInvestment
+cash,year,line,Proceeds from sales of loans held for investment,392607000,677587000,0,,,,,sofi_ProceedsFromSaleFinancingReceivableHeldForInvestment
+cash,year,line,"Other changes in loans held for investment, net",-4199268000,-4183379000,-1362418000,,,,,sofi_IncreaseDecreaseInFinancingReceivablesAfterAllowanceForCreditLoss
+cash,year,line,Proceeds from securitization investments,78074000,79799000,108291000,,,,,sofi_ProceedsFromReceiptsFromSecuritizationInvestments
+cash,year,line,Proceeds from non-securitization investments,41897000,3576000,5354000,,,,,ProceedsFromSaleAndMaturityOfOtherInvestments
+cash,year,line,Purchases of non-securitization investments,-101748000,-37752000,-66553000,,,,,PaymentsToAcquireOtherInvestments
+cash,year,line,"Acquisition of businesses, net of cash acquired",0,0,-72301000,,,,,PaymentsToAcquireBusinessesNetOfCashAcquired
+cash,year,total,Net cash used in investing activities,-6719107000,-4820990000,-1889864000,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,Financing activities,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,Net change in deposits,11248505000,6954484000,11231904000,,,,,IncreaseDecreaseInDeposits
+cash,year,line,Proceeds from issuance of common stock,3185618000,0,0,,,,,ProceedsFromIssuanceOfCommonStock
+cash,year,line,Payment of common stock issuance costs,-3278000,0,0,,,,,PaymentsOfStockIssuanceCosts
+cash,year,line,Net change in debt facilities,-1256883000,-1982644000,180554000,,,,,ProceedsFromIssuanceOfSecuredDebt
+cash,year,line,Proceeds from other debt issuances,0,845250000,339995000,,,,,ProceedsFromIssuanceOfOtherLongTermDebt
+cash,year,line,Repayment of other debt,-29064000,-352797000,-799859000,,,,,RepaymentsOfOtherLongTermDebt
+cash,year,line,Payment of debt issuance costs,-2981000,-7620000,-11903000,,,,,PaymentsOfDebtIssuanceCosts
+cash,year,line,Purchase of capped calls,0,-90649000,0,,,,,PaymentsForDerivativeInstrumentFinancingActivities
+cash,year,line,Unwind of capped calls,0,10180000,0,,,,,sofi_UnwindOfDerivativeInstrumentFinancingActivities
+cash,year,line,Taxes paid related to net share settlement of share-based awards,-64986000,-22601000,-15300000,,,,,PaymentsRelatedToTaxWithholdingForShareBasedCompensation
+cash,year,line,Proceeds from stock option exercises,6935000,21407000,1145000,,,,,ProceedsFromStockOptionsExercised
+cash,year,line,Proceeds from issuance of common stock under the ESPP,26233000,0,0,,,,,ProceedsFromIssuanceOfSharesUnderIncentiveAndShareBasedCompensationPlans
+cash,year,line,Payment of redeemable preferred stock dividends,0,-16503000,-40425000,,,,,PaymentsOfDividendsPreferredStockAndPreferenceStock
+cash,year,line,Redemption of Series 1 preferred stock,0,-323400000,0,,,,,PaymentsForRepurchaseOfRedeemablePreferredStock
+cash,year,line,Finance lease principal payments,-766000,-530000,-509000,,,,,FinanceLeasePrincipalPayments
+cash,year,total,Net cash provided by financing activities,13109333000,5034577000,10885602000,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,line,Effect of exchange rates on cash and cash equivalents,-355000,2000,677000,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,total,"Net increase (decrease) in cash, cash equivalents, restricted cash and restricted cash equivalents",2647413000,-906218000,1769276000,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,"Cash, cash equivalents, restricted cash and restricted cash equivalents at beginning of period",2709360000,3615578000,1846302000,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,"Cash, cash equivalents, restricted cash and restricted cash equivalents at end of period",5356773000,2709360000,3615578000,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,head,Reconciliation to amounts on consolidated balance sheets (as of period end),,,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsAbstract
+cash,year,line,Cash and cash equivalents,4929452000,2538293000,3085020000,,,,,CashAndCashEquivalentsAtCarryingValue
+cash,year,line,Restricted cash and restricted cash equivalents,427321000,171067000,530558000,,,,,RestrictedCashAndCashEquivalents
+cash,year,total,"Total cash, cash equivalents, restricted cash and restricted cash equivalents",5356773000,2709360000,3615578000,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,head,Supplemental cash flow information,,,,,,,,SupplementalCashFlowInformationAbstract
+cash,year,line,Interest paid,1146248000,1118032000,720163000,,,,,InterestPaidNet
+cash,year,line,"Income taxes paid, net",28912000,26910000,14326000,,,,,IncomeTaxesPaidNet
+cash,year,head,Supplemental non-cash investing and financing activities,,,,,,,,CashFlowNoncashInvestingAndFinancingActivitiesDisclosureAbstract
+cash,year,line,Deposits credited but not yet received in cash,749000000,403056000,67257000,,,,,sofi_DepositsCreditedButNotYetObtainedInCash
+cash,year,line,Deconsolidation of securitization and residual debt,0,0,92914000,,,,,sofi_DeconsolidationOfSecuritizedDebt
+cash,year,line,Extinguishment of convertible notes by issuance of common stock,0,677147000,87047000,,,,,DebtConversionConvertedInstrumentAmount1
+cash,year,line,Derecognition of securitization investments,0,0,5325000,,,,,sofi_DerecognitionOfSecuritizationInvestments
 report,quarter,10-Q,for the period to 2026-09-30,https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm,filed 2026-11-05,,,,,,
 income,quarter,title,Condensed Consolidated Statements of Operations and Comprehensive Income (Unaudited) - USD ($) $ in Thousands,https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/R4.htm,,,,,,,
 income,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-income,quarter,head,Interest income,,,,,,,,
-income,quarter,line,Loans and securitizations,1260897,830156,3260975,2281894,,,,
-income,quarter,line,Other,82266,61405,223712,165884,,,,
-income,quarter,total,Total interest income,1343163,891561,3484687,2447778,,,,
-income,quarter,head,Interest expense,,,,,,,,
-income,quarter,line,Securitizations and warehouses,21631,29849,50461,87643,,,,
-income,quarter,line,Deposits,376338,264901,984030,723532,,,,
-income,quarter,line,Corporate borrowings,10800,11595,32126,34527,,,,
-income,quarter,line,Other,4942,102,7435,399,,,,
-income,quarter,total,Total interest expense,413711,306447,1074052,846101,,,,
-income,quarter,total,Net interest income,929452,585114,2410635,1601677,,,,
-income,quarter,head,Noninterest income,,,,,,,,
-income,quarter,line,"Loan origination, sales, securitizations and servicing",152305,65431,444921,189091,,,,
-income,quarter,line,Technology products and solutions,55679,89707,157489,266940,,,,
-income,quarter,line,Loan platform fees,151164,164897,430349,385052,,,,
-income,quarter,line,Crypto transaction revenue,161606,0,417466,0,,,,
-income,quarter,line,Cost of crypto transaction revenue,-159973,0,-413798,0,,,,
-income,quarter,total,Net crypto transaction revenue,1633,0,3668,0,,,,
-income,quarter,line,Other,94866,56451,257081,145543,,,,
-income,quarter,total,Total noninterest income,455647,376486,1293508,986626,,,,
-income,quarter,total,Total net revenue,1385099,961600,3704143,2588303,,,,
-income,quarter,line,Provision for credit losses,14738,9199,37388,24912,,,,
-income,quarter,head,Noninterest expense,,,,,,,,
-income,quarter,line,Technology and product development,197656,167144,576607,475496,,,,
-income,quarter,line,Sales and marketing,444015,286878,1171951,789798,,,,
-income,quarter,line,Cost of operations,209740,161423,581002,447380,,,,
-income,quarter,line,General and administrative,201118,188405,615502,510192,,,,
-income,quarter,total,Total noninterest expense,1052529,803850,2945062,2222866,,,,
-income,quarter,total,Income before income taxes,317832,148551,721693,340525,,,,
-income,quarter,line,Income tax expense,-76843,-9159,-157381,-32754,,,,
-income,quarter,total,Net income,240989,139392,564312,307771,,,,
-income,quarter,head,Other comprehensive income,,,,,,,,
-income,quarter,line,"Unrealized gains (losses) on available-for-sale securities, net",-112525,6183,-134779,18973,,,,
-income,quarter,line,"Foreign currency translation adjustments, net",-256,-228,-962,-1060,,,,
-income,quarter,total,Total other comprehensive income (loss),-112781,5955,-135741,17913,,,,
-income,quarter,total,Comprehensive income,128208,145347,428571,325684,,,,
-income,quarter,head,Earnings per share (Note 16),,,,,,,,
-income,quarter,line,Earnings per share - basic (in dollars per share),0.19,0.12,0.44,0.27,,,,
-income,quarter,line,Earnings per share - diluted (in dollars per share),0.18,0.11,0.41,0.25,,,,
-income,quarter,line,Weighted average common stock outstanding - basic (in shares),1292541000,1171205000,1284450000,1125670000,,,,
-income,quarter,line,Weighted average common stock outstanding - diluted (in shares),1357811000,1291011000,1362593000,1220053000,,,,
+income,quarter,head,Interest income,,,,,,,,InterestAndOtherIncomeAbstract
+income,quarter,line,Loans and securitizations,1260897,830156,3260975,2281894,,,,InterestAndFeeIncomeLoansAndLeases
+income,quarter,line,Other,82266,61405,223712,165884,,,,InterestIncomeOther
+income,quarter,total,Total interest income,1343163,891561,3484687,2447778,,,,InterestIncomeOperating
+income,quarter,head,Interest expense,,,,,,,,InterestExpenseAbstract
+income,quarter,line,Securitizations and warehouses,21631,29849,50461,87643,,,,sofi_InterestExpenseSecuritizationsAndWarehouses
+income,quarter,line,Deposits,376338,264901,984030,723532,,,,InterestExpenseDeposits
+income,quarter,line,Corporate borrowings,10800,11595,32126,34527,,,,sofi_InterestExpenseCorporateBorrowings
+income,quarter,line,Other,4942,102,7435,399,,,,InterestExpenseOther
+income,quarter,total,Total interest expense,413711,306447,1074052,846101,,,,InterestExpenseOperating
+income,quarter,total,Net interest income,929452,585114,2410635,1601677,,,,InterestIncomeExpenseNet
+income,quarter,head,Noninterest income,,,,,,,,NoninterestIncomeAbstract
+income,quarter,line,"Loan origination, sales, securitizations and servicing",152305,65431,444921,189091,,,,sofi_NoninterestIncomeLoanOriginationSalesSecuritizationsAndServicing
+income,quarter,line,Technology products and solutions,55679,89707,157489,266940,,,,sofi_RevenueFromContractWithCustomerExcludingAssessedTaxTechnologyProductsAndSolutions
+income,quarter,line,Loan platform fees,151164,164897,430349,385052,,,,sofi_NoninterestIncomeLoanPlatformFees
+income,quarter,line,Crypto transaction revenue,161606,0,417466,0,,,,sofi_CryptoTransactionsRevenueGross
+income,quarter,line,Cost of crypto transaction revenue,-159973,0,-413798,0,,,,sofi_CryptoTransactionsRevenueCostOfRevenue
+income,quarter,total,Net crypto transaction revenue,1633,0,3668,0,,,,sofi_CryptoTransactionRevenueNet
+income,quarter,line,Other,94866,56451,257081,145543,,,,NoninterestIncomeOther
+income,quarter,total,Total noninterest income,455647,376486,1293508,986626,,,,NoninterestIncome
+income,quarter,total,Total net revenue,1385099,961600,3704143,2588303,,,,RevenuesNetOfInterestExpense
+income,quarter,line,Provision for credit losses,14738,9199,37388,24912,,,,FinancingReceivableExcludingAccruedInterestCreditLossExpenseReversal
+income,quarter,head,Noninterest expense,,,,,,,,NoninterestExpenseAbstract
+income,quarter,line,Technology and product development,197656,167144,576607,475496,,,,ResearchAndDevelopmentExpense
+income,quarter,line,Sales and marketing,444015,286878,1171951,789798,,,,SellingAndMarketingExpense
+income,quarter,line,Cost of operations,209740,161423,581002,447380,,,,CostOfRevenue
+income,quarter,line,General and administrative,201118,188405,615502,510192,,,,GeneralAndAdministrativeExpense
+income,quarter,total,Total noninterest expense,1052529,803850,2945062,2222866,,,,NoninterestExpense
+income,quarter,total,Income before income taxes,317832,148551,721693,340525,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,quarter,line,Income tax expense,-76843,-9159,-157381,-32754,,,,IncomeTaxExpenseBenefit
+income,quarter,total,Net income,240989,139392,564312,307771,,,,NetIncomeLoss
+income,quarter,head,Other comprehensive income,,,,,,,,OtherComprehensiveIncomeLossNetOfTaxPeriodIncreaseDecreaseAbstract
+income,quarter,line,"Unrealized gains (losses) on available-for-sale securities, net",-112525,6183,-134779,18973,,,,OtherComprehensiveIncomeAvailableforsaleSecuritiesAdjustmentNetOfTaxPortionAttributableToParent
+income,quarter,line,"Foreign currency translation adjustments, net",-256,-228,-962,-1060,,,,OtherComprehensiveIncomeForeignCurrencyTransactionAndTranslationAdjustmentNetOfTaxPortionAttributableToParent
+income,quarter,total,Total other comprehensive income (loss),-112781,5955,-135741,17913,,,,OtherComprehensiveIncomeLossNetOfTaxPortionAttributableToParent
+income,quarter,total,Comprehensive income,128208,145347,428571,325684,,,,ComprehensiveIncomeNetOfTax
+income,quarter,head,Earnings per share (Note 16),,,,,,,,EarningsPerShareAbstract
+income,quarter,line,Earnings per share - basic (in dollars per share),0.19,0.12,0.44,0.27,,,,EarningsPerShareBasic
+income,quarter,line,Earnings per share - diluted (in dollars per share),0.18,0.11,0.41,0.25,,,,EarningsPerShareDiluted
+income,quarter,line,Weighted average common stock outstanding - basic (in shares),1292541000,1171205000,1284450000,1125670000,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,quarter,line,Weighted average common stock outstanding - diluted (in shares),1357811000,1291011000,1362593000,1220053000,,,,WeightedAverageNumberOfDilutedSharesOutstanding
 balance,quarter,title,Condensed Consolidated Balance Sheets (Unaudited) - USD ($) $ in Thousands,https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/R2.htm,,,,,,,
 balance,quarter,dates,,"at Sep. 30, 2026","at Dec. 31, 2025",,,,,,
-balance,quarter,head,Assets,,,,,,,,
-balance,quarter,line,Cash and cash equivalents,2809582,4929452,,,,,,
-balance,quarter,line,Restricted cash and restricted cash equivalents,789194,427321,,,,,,
-balance,quarter,line,"Investment securities (includes available-for-sale securities of $4,745,323 and $2,454,453 at fair value with associated amortized cost of $4,897,251 and $2,434,627, as of September 30, 2026 and December 31, 2025, respectively)",4992659,2575607,,,,,,
-balance,quarter,line,"Loans held for sale (includes $33,964,793 and $22,745,783 at fair value, as of September 30, 2026 and December 31, 2025, respectively)",34014991,22862749,,,,,,
-balance,quarter,line,"Loans held for investment, at fair value",18518655,13657578,,,,,,
-balance,quarter,line,"Loans held for investment, at amortized cost (less allowance for credit losses of $61,114 and $50,934, as of September 30, 2026 and December 31, 2025, respectively)",1208597,1516736,,,,,,
-balance,quarter,line,Servicing rights,364617,378178,,,,,,
-balance,quarter,line,"Property, equipment and software",558355,416448,,,,,,
-balance,quarter,line,Goodwill,1425159,1393505,,,,,,
-balance,quarter,line,Intangible assets,208093,231919,,,,,,
-balance,quarter,line,Operating lease right-of-use assets,103117,93941,,,,,,
-balance,quarter,line,"Other assets (less allowance for credit losses of $1,007 and $2,998, as of September 30, 2026 and December 31, 2025, respectively)",2773757,2177044,,,,,,
-balance,quarter,total,Total assets,67766776,50660478,,,,,,
-balance,quarter,head,Deposits:,,,,,,,,
-balance,quarter,line,Interest-bearing deposits,51188033,37387350,,,,,,
-balance,quarter,line,Noninterest-bearing deposits,136989,118045,,,,,,
-balance,quarter,total,Total deposits,51325022,37505395,,,,,,
-balance,quarter,line,"Accounts payable, accruals and other liabilities",1167208,743716,,,,,,
-balance,quarter,line,Operating lease liabilities,116010,106190,,,,,,
-balance,quarter,line,Debt,3862925,1815162,,,,,,
-balance,quarter,line,Residual interests classified as debt,474,520,,,,,,
-balance,quarter,total,Total liabilities,56471639,40170983,,,,,,
-balance,quarter,head,"Commitments, guarantees, concentrations and contingencies (Note 15)",,,,,,,,
-balance,quarter,head,Equity:,,,,,,,,
-balance,quarter,line,"Common stock, $0.00 par value: 3,100,000,000 and 3,100,000,000 shares authorized; 1,296,617,325 and 1,270,568,878 shares issued and outstanding, as of September 30, 2026 and December 31, 2025, respectively",129,126,,,,,,
-balance,quarter,line,Additional paid-in capital,11679736,11302668,,,,,,
-balance,quarter,line,Accumulated other comprehensive income (loss),-124762,10979,,,,,,
-balance,quarter,line,Accumulated deficit,-259966,-824278,,,,,,
-balance,quarter,total,Total equity,11295137,10489495,,,,,,
-balance,quarter,total,Total liabilities and equity,67766776,50660478,,,,,,
-balance,quarter,head,"Variable Interest Entity, Primary Beneficiary",,,,,,,,
-balance,quarter,head,Assets,,,,,,,,
-balance,quarter,line,Restricted cash and restricted cash equivalents,2125,2099,,,,,,
-balance,quarter,line,"Loans held for investment, at fair value",52938,65796,,,,,,
-balance,quarter,total,Total assets,55063,67895,,,,,,
-balance,quarter,head,Deposits:,,,,,,,,
-balance,quarter,line,"Accounts payable, accruals and other liabilities",130,95,,,,,,
-balance,quarter,line,Debt,43937,54107,,,,,,
-balance,quarter,line,Residual interests classified as debt,474,520,,,,,,
-balance,quarter,total,Total liabilities,44541,54722,,,,,,
+balance,quarter,head,Assets,,,,,,,,AssetsAbstract
+balance,quarter,line,Cash and cash equivalents,2809582,4929452,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,quarter,line,Restricted cash and restricted cash equivalents,789194,427321,,,,,,RestrictedCashAndCashEquivalents
+balance,quarter,line,"Investment securities (includes available-for-sale securities of $4,745,323 and $2,454,453 at fair value with associated amortized cost of $4,897,251 and $2,434,627, as of September 30, 2026 and December 31, 2025, respectively)",4992659,2575607,,,,,,OtherInvestments
+balance,quarter,line,"Loans held for sale (includes $33,964,793 and $22,745,783 at fair value, as of September 30, 2026 and December 31, 2025, respectively)",34014991,22862749,,,,,,LoansReceivableHeldForSaleAmount
+balance,quarter,line,"Loans held for investment, at fair value",18518655,13657578,,,,,,sofi_FinancingReceivableHeldForInvestmentAtFairValue
+balance,quarter,line,"Loans held for investment, at amortized cost (less allowance for credit losses of $61,114 and $50,934, as of September 30, 2026 and December 31, 2025, respectively)",1208597,1516736,,,,,,FinancingReceivableExcludingAccruedInterestAfterAllowanceForCreditLoss
+balance,quarter,line,Servicing rights,364617,378178,,,,,,ServicingAssetAtFairValueAmount
+balance,quarter,line,"Property, equipment and software",558355,416448,,,,,,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization
+balance,quarter,line,Goodwill,1425159,1393505,,,,,,Goodwill
+balance,quarter,line,Intangible assets,208093,231919,,,,,,IntangibleAssetsNetExcludingGoodwill
+balance,quarter,line,Operating lease right-of-use assets,103117,93941,,,,,,OperatingLeaseRightOfUseAsset
+balance,quarter,line,"Other assets (less allowance for credit losses of $1,007 and $2,998, as of September 30, 2026 and December 31, 2025, respectively)",2773757,2177044,,,,,,OtherAssets
+balance,quarter,total,Total assets,67766776,50660478,,,,,,Assets
+balance,quarter,head,Deposits:,,,,,,,,DepositsAbstract
+balance,quarter,line,Interest-bearing deposits,51188033,37387350,,,,,,InterestBearingDepositLiabilities
+balance,quarter,line,Noninterest-bearing deposits,136989,118045,,,,,,NoninterestBearingDepositLiabilities
+balance,quarter,total,Total deposits,51325022,37505395,,,,,,Deposits
+balance,quarter,line,"Accounts payable, accruals and other liabilities",1167208,743716,,,,,,AccountsPayableAndAccruedLiabilitiesCurrentAndNoncurrent
+balance,quarter,line,Operating lease liabilities,116010,106190,,,,,,OperatingLeaseLiability
+balance,quarter,line,Debt,3862925,1815162,,,,,,DebtLongtermAndShorttermCombinedAmount
+balance,quarter,line,Residual interests classified as debt,474,520,,,,,,BeneficialInterest
+balance,quarter,total,Total liabilities,56471639,40170983,,,,,,Liabilities
+balance,quarter,head,"Commitments, guarantees, concentrations and contingencies (Note 15)",,,,,,,,CommitmentsAndContingencies
+balance,quarter,head,Equity:,,,,,,,,EquityAbstract
+balance,quarter,line,"Common stock, $0.00 par value: 3,100,000,000 and 3,100,000,000 shares authorized; 1,296,617,325 and 1,270,568,878 shares issued and outstanding, as of September 30, 2026 and December 31, 2025, respectively",129,126,,,,,,CommonStockValue
+balance,quarter,line,Additional paid-in capital,11679736,11302668,,,,,,AdditionalPaidInCapital
+balance,quarter,line,Accumulated other comprehensive income (loss),-124762,10979,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,quarter,line,Accumulated deficit,-259966,-824278,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,total,Total equity,11295137,10489495,,,,,,StockholdersEquity
+balance,quarter,total,Total liabilities and equity,67766776,50660478,,,,,,LiabilitiesAndStockholdersEquity
+balance,quarter,head,"Variable Interest Entity, Primary Beneficiary",,,,,,,,srt_ConsolidatedEntitiesAxis=us-gaap_VariableInterestEntityPrimaryBeneficiaryMember
+balance,quarter,head,Assets,,,,,,,,AssetsAbstract
+balance,quarter,line,Restricted cash and restricted cash equivalents,2125,2099,,,,,,RestrictedCashAndCashEquivalents
+balance,quarter,line,"Loans held for investment, at fair value",52938,65796,,,,,,sofi_FinancingReceivableHeldForInvestmentAtFairValue
+balance,quarter,total,Total assets,55063,67895,,,,,,Assets
+balance,quarter,head,Deposits:,,,,,,,,DepositsAbstract
+balance,quarter,line,"Accounts payable, accruals and other liabilities",130,95,,,,,,AccountsPayableAndAccruedLiabilitiesCurrentAndNoncurrent
+balance,quarter,line,Debt,43937,54107,,,,,,DebtLongtermAndShorttermCombinedAmount
+balance,quarter,line,Residual interests classified as debt,474,520,,,,,,BeneficialInterest
+balance,quarter,total,Total liabilities,44541,54722,,,,,,Liabilities
 cash,quarter,title,Condensed Consolidated Statements of Cash Flows (Unaudited) - USD ($) $ in Thousands,https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/R6.htm,,,,,,,
 cash,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025","12 months to Dec. 31, 2025",,,
-cash,quarter,head,Operating activities,,,,,,,,
-cash,quarter,line,Net income,240989,139392,564312,307771,,,,
-cash,quarter,head,Adjustments to reconcile net income to net cash used in operating activities:,,,,,,,,
-cash,quarter,line,Share-based compensation expense,,,219761,193481,,,,
-cash,quarter,line,Depreciation and amortization,,,221935,171271,,,,
-cash,quarter,line,Deferred debt issuance and discount expense,,,8361,8367,,,,
-cash,quarter,line,Provision for credit losses,14738,9199,37388,24912,,,,
-cash,quarter,line,Deferred income taxes,,,120665,26558,,,,
-cash,quarter,line,Fair value changes in loans held for investment,,,308304,-270698,,,,
-cash,quarter,line,Fair value changes in securitization investments,,,-414,-1582,,,,
-cash,quarter,line,Other,,,6804,9396,,,,
-cash,quarter,line,"Changes in loans held for sale, net",,,-11298055,-3982094,,,,
-cash,quarter,line,Changes in accrued interest on loans,,,-115349,-20838,,,,
-cash,quarter,line,"Changes in loans previously classified as held for sale, net",,,676285,673997,,,,
-cash,quarter,line,Changes in servicing assets,,,13561,-41397,,,,
-cash,quarter,line,Changes in other assets,,,-261743,-21215,,,,
-cash,quarter,line,Changes in other liabilities,,,280593,170791,,,,
-cash,quarter,total,Net cash used in operating activities,,,-9217592,-2751280,,,,
-cash,quarter,head,Investing activities,,,,,,,,
-cash,quarter,line,"Purchases of property, equipment and software",,,-265581,-176047,,,,
-cash,quarter,line,Capitalized software development costs,,,-3856,-7351,,,,
-cash,quarter,line,Purchases of available-for-sale investments,,,-3559805,-1124421,,,,
-cash,quarter,line,Proceeds from sales of available-for-sale investments,,,605815,249488,,,,
-cash,quarter,line,Proceeds from maturities and paydowns of available-for-sale investments,,,484107,339013,,,,
-cash,quarter,line,Purchases of loans held for investment,,,-145852,-1439681,,,,
-cash,quarter,line,Proceeds from sales of loans held for investment,,,0,392607,,,,
-cash,quarter,line,"Other changes in loans held for investment, net",,,-5399277,-2859336,,,,
-cash,quarter,line,Proceeds from securitization investments,,,94523,49406,,,,
-cash,quarter,line,Proceeds from non-securitization investments,,,7303,16334,,,,
-cash,quarter,line,Purchases of non-securitization investments,,,-54465,-62167,,,,
-cash,quarter,line,"Acquisition of businesses, net of cash acquired",,,-65041,0,,,,
-cash,quarter,total,Net cash used in investing activities,,,-8302129,-4622155,,,,
-cash,quarter,head,Financing activities,,,,,,,,
-cash,quarter,line,Net change in deposits,,,13548001,7101294,,,,
-cash,quarter,line,Net change in stablecoin liability outstanding,,,73542,0,,,,
-cash,quarter,line,Proceeds from issuance of common stock,,,87387,1700345,,,,
-cash,quarter,line,Payment of common stock issuance costs,,,-115,-1620,,,,
-cash,quarter,line,Net change in debt facilities,,,2053325,-359368,,,,
-cash,quarter,line,Repayment of other debt,,,-9810,-25058,,,,
-cash,quarter,line,Payment of debt issuance costs,,,-1988,-2006,,,,
-cash,quarter,line,Taxes paid related to net share settlement of share-based awards,,,-14265,-19849,,,,
-cash,quarter,line,Proceeds from stock option exercises,,,2887,6647,,,,
-cash,quarter,line,Proceeds from issuance of common stock under the ESPP,,,24332,11764,,,,
-cash,quarter,line,Finance lease principal payments,,,-610,-567,,,,
-cash,quarter,total,Net cash provided by financing activities,,,15762686,8411582,,,,
-cash,quarter,line,Effect of exchange rates on cash and cash equivalents,,,-962,-1060,,,,
-cash,quarter,total,"Net increase (decrease) in cash, cash equivalents, restricted cash and restricted cash equivalents",,,-1757997,1037087,,,,
-cash,quarter,line,"Cash, cash equivalents, restricted cash and restricted cash equivalents at beginning of period",,,5356773,2709360,2709360,,,
-cash,quarter,line,"Cash, cash equivalents, restricted cash and restricted cash equivalents at end of period",3598776,3746447,3598776,3746447,5356773,,,
-cash,quarter,head,Reconciliation to amounts on condensed consolidated balance sheets (as of period end),,,,,,,,
-cash,quarter,line,Cash and cash equivalents,2809582,3246351,2809582,3246351,4929452,,,
-cash,quarter,line,Restricted cash and restricted cash equivalents,789194,500096,789194,500096,427321,,,
-cash,quarter,total,"Total cash, cash equivalents, restricted cash and restricted cash equivalents",3598776,3746447,3598776,3746447,5356773,,,
-cash,quarter,head,Supplemental non-cash investing and financing activities,,,,,,,,
-cash,quarter,line,Deposits credited but not yet received in cash,,,1020625,337215,,,,
-cash,quarter,line,Share-based compensation capitalized related to internally-developed software,,,57085,38376,,,,
+cash,quarter,head,Operating activities,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Net income,240989,139392,564312,307771,,,,NetIncomeLoss
+cash,quarter,head,Adjustments to reconcile net income to net cash used in operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Share-based compensation expense,,,219761,193481,,,,ShareBasedCompensation
+cash,quarter,line,Depreciation and amortization,,,221935,171271,,,,DepreciationDepletionAndAmortization
+cash,quarter,line,Deferred debt issuance and discount expense,,,8361,8367,,,,AmortizationOfFinancingCostsAndDiscounts
+cash,quarter,line,Provision for credit losses,14738,9199,37388,24912,,,,FinancingReceivableExcludingAccruedInterestCreditLossExpenseReversal
+cash,quarter,line,Deferred income taxes,,,120665,26558,,,,DeferredIncomeTaxExpenseBenefit
+cash,quarter,line,Fair value changes in loans held for investment,,,308304,-270698,,,,sofi_FairValueAdjustmentOfFinancingReceivableHeldForInvestmentAtFairValue
+cash,quarter,line,Fair value changes in securitization investments,,,-414,-1582,,,,sofi_FairValueAdjustmentOfSecuritizationOfLoans
+cash,quarter,line,Other,,,6804,9396,,,,OtherNoncashIncomeExpense
+cash,quarter,line,"Changes in loans held for sale, net",,,-11298055,-3982094,,,,IncreaseDecreaseInLoansHeldForSale
+cash,quarter,line,Changes in accrued interest on loans,,,-115349,-20838,,,,sofi_IncreaseDecreaseAccruedInterestOnLoans
+cash,quarter,line,"Changes in loans previously classified as held for sale, net",,,676285,673997,,,,sofi_IncreaseDecreaseInFinancingReceivableHeldForSalePreviously
+cash,quarter,line,Changes in servicing assets,,,13561,-41397,,,,sofi_IncreaseDecreaseInServicingAssetsFromSecuritization
+cash,quarter,line,Changes in other assets,,,-261743,-21215,,,,IncreaseDecreaseInOtherOperatingAssets
+cash,quarter,line,Changes in other liabilities,,,280593,170791,,,,IncreaseDecreaseInOtherOperatingLiabilities
+cash,quarter,total,Net cash used in operating activities,,,-9217592,-2751280,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,Investing activities,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,quarter,line,"Purchases of property, equipment and software",,,-265581,-176047,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,quarter,line,Capitalized software development costs,,,-3856,-7351,,,,PaymentsForSoftware
+cash,quarter,line,Purchases of available-for-sale investments,,,-3559805,-1124421,,,,PaymentsToAcquireAvailableForSaleSecuritiesDebt
+cash,quarter,line,Proceeds from sales of available-for-sale investments,,,605815,249488,,,,ProceedsFromSaleOfAvailableForSaleSecuritiesDebt
+cash,quarter,line,Proceeds from maturities and paydowns of available-for-sale investments,,,484107,339013,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities
+cash,quarter,line,Purchases of loans held for investment,,,-145852,-1439681,,,,PaymentsToAcquireLoansHeldForInvestment
+cash,quarter,line,Proceeds from sales of loans held for investment,,,0,392607,,,,sofi_ProceedsFromSaleFinancingReceivableHeldForInvestment
+cash,quarter,line,"Other changes in loans held for investment, net",,,-5399277,-2859336,,,,sofi_IncreaseDecreaseInFinancingReceivablesAfterAllowanceForCreditLoss
+cash,quarter,line,Proceeds from securitization investments,,,94523,49406,,,,sofi_ProceedsFromReceiptsFromSecuritizationInvestments
+cash,quarter,line,Proceeds from non-securitization investments,,,7303,16334,,,,ProceedsFromSaleAndMaturityOfOtherInvestments
+cash,quarter,line,Purchases of non-securitization investments,,,-54465,-62167,,,,PaymentsToAcquireOtherInvestments
+cash,quarter,line,"Acquisition of businesses, net of cash acquired",,,-65041,0,,,,PaymentsToAcquireBusinessesNetOfCashAcquired
+cash,quarter,total,Net cash used in investing activities,,,-8302129,-4622155,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,Financing activities,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,Net change in deposits,,,13548001,7101294,,,,IncreaseDecreaseInDeposits
+cash,quarter,line,Net change in stablecoin liability outstanding,,,73542,0,,,,sofi_IncreaseDecreaseInDepositsHeldForStablecoinHolders
+cash,quarter,line,Proceeds from issuance of common stock,,,87387,1700345,,,,ProceedsFromIssuanceOfCommonStock
+cash,quarter,line,Payment of common stock issuance costs,,,-115,-1620,,,,PaymentsOfStockIssuanceCosts
+cash,quarter,line,Net change in debt facilities,,,2053325,-359368,,,,ProceedsFromIssuanceOfSecuredDebt
+cash,quarter,line,Repayment of other debt,,,-9810,-25058,,,,RepaymentsOfOtherLongTermDebt
+cash,quarter,line,Payment of debt issuance costs,,,-1988,-2006,,,,PaymentsOfDebtIssuanceCosts
+cash,quarter,line,Taxes paid related to net share settlement of share-based awards,,,-14265,-19849,,,,PaymentsRelatedToTaxWithholdingForShareBasedCompensation
+cash,quarter,line,Proceeds from stock option exercises,,,2887,6647,,,,ProceedsFromStockOptionsExercised
+cash,quarter,line,Proceeds from issuance of common stock under the ESPP,,,24332,11764,,,,ProceedsFromIssuanceOfSharesUnderIncentiveAndShareBasedCompensationPlans
+cash,quarter,line,Finance lease principal payments,,,-610,-567,,,,FinanceLeasePrincipalPayments
+cash,quarter,total,Net cash provided by financing activities,,,15762686,8411582,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,line,Effect of exchange rates on cash and cash equivalents,,,-962,-1060,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,total,"Net increase (decrease) in cash, cash equivalents, restricted cash and restricted cash equivalents",,,-1757997,1037087,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,"Cash, cash equivalents, restricted cash and restricted cash equivalents at beginning of period",,,5356773,2709360,2709360,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,"Cash, cash equivalents, restricted cash and restricted cash equivalents at end of period",3598776,3746447,3598776,3746447,5356773,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,head,Reconciliation to amounts on condensed consolidated balance sheets (as of period end),,,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsAbstract
+cash,quarter,line,Cash and cash equivalents,2809582,3246351,2809582,3246351,4929452,,,CashAndCashEquivalentsAtCarryingValue
+cash,quarter,line,Restricted cash and restricted cash equivalents,789194,500096,789194,500096,427321,,,RestrictedCashAndCashEquivalents
+cash,quarter,total,"Total cash, cash equivalents, restricted cash and restricted cash equivalents",3598776,3746447,3598776,3746447,5356773,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,head,Supplemental non-cash investing and financing activities,,,,,,,,CashFlowNoncashInvestingAndFinancingActivitiesDisclosureAbstract
+cash,quarter,line,Deposits credited but not yet received in cash,,,1020625,337215,,,,sofi_DepositsCreditedButNotYetObtainedInCash
+cash,quarter,line,Share-based compensation capitalized related to internally-developed software,,,57085,38376,,,,EmployeeServiceShareBasedCompensationAllocationOfRecognizedPeriodCostsCapitalizedAmount

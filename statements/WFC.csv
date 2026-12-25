@@ -1,308 +1,308 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2025-12-31,https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/wfc-20251231_d2.htm,filed 2026-02-24,,,,,,
 income,year,title,"Consolidated Statement of Income - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/R3.htm,,,,,,,
 income,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-income,year,head,Interest income,,,,,,,,
-income,year,line,Interest-earning deposits with banks,5757,9182,6973,,,,,
-income,year,line,Federal funds sold and securities borrowed or purchased under resale agreements,5046,4021,3374,,,,,
-income,year,line,Trading assets,6698,5541,4228,,,,,
-income,year,line,Available-for-sale and held-to-maturity debt securities,13975,13001,12320,,,,,
-income,year,line,Loans,54737,57895,57155,,,,,
-income,year,line,Other interest income,1101,1137,1068,,,,,
-income,year,total,Total interest income,87314,90777,85118,,,,,
-income,year,head,Interest expense,,,,,,,,
-income,year,line,Deposits,20449,24282,16503,,,,,
-income,year,line,Federal funds purchased and securities loaned or sold under repurchase agreements,6907,4766,3313,,,,,
-income,year,line,Trading liabilities,1042,820,643,,,,,
-income,year,line,Long-term debt,10268,12463,11572,,,,,
-income,year,line,Other interest expense,1164,770,712,,,,,
-income,year,total,Total interest expense,39830,43101,32743,,,,,
-income,year,total,Net interest income,47484,47676,52375,,,,,
-income,year,head,Noninterest income,,,,,,,,
-income,year,line,Deposit and lending-related fees,6613,6515,6140,,,,,
-income,year,line,Card fees,4589,4342,4256,,,,,
-income,year,line,Mortgage banking,1152,1047,829,,,,,
-income,year,line,Net gains (losses) from trading and securities,5247,5516,4448,,,,,
-income,year,line,Other,2533,2239,1855,,,,,
-income,year,total,Total noninterest income,36215,34620,30222,,,,,
-income,year,total,Total revenue,83699,82296,82597,,,,,
-income,year,line,Provision for credit losses,3658,4334,5399,,,,,
-income,year,head,Noninterest expense,,,,,,,,
-income,year,line,Personnel,36281,35729,35829,,,,,
-income,year,line,"Technology, telecommunications and equipment",5203,4583,3920,,,,,
-income,year,line,Occupancy,3151,3052,2884,,,,,
-income,year,line,Professional and outside services,4540,4607,5085,,,,,
-income,year,line,Advertising and promotion,1094,869,812,,,,,
-income,year,line,Other,4573,5758,7032,,,,,
-income,year,total,Total noninterest expense,54842,54598,55562,,,,,
-income,year,total,Income (loss) before income tax expense,25199,23364,21636,,,,,
-income,year,line,Income tax expense (benefit),3841,3399,2607,,,,,
-income,year,total,Net income (loss) before noncontrolling interests,21358,19965,19029,,,,,
-income,year,line,Net income (loss) from noncontrolling interests,20,243,-113,,,,,
-income,year,total,Wells Fargo net income (loss),21338,19722,19142,,,,,
-income,year,line,Preferred stock dividends and other,1053,1116,1160,,,,,
-income,year,total,Wells Fargo net income (loss) applicable to common stock,20285,18606,17982,,,,,
-income,year,head,Per share information,,,,,,,,
-income,year,line,Earnings per common share (in dollars per share),6.34,5.43,4.88,,,,,
-income,year,line,Diluted earnings per common share (in dollars per share),6.26,5.37,4.83,,,,,
-income,year,line,Average common shares outstanding (in shares),3201.8,3426.1,3688.3,,,,,
-income,year,line,Diluted average common shares outstanding (in shares),3242.3,3467.6,3720.4,,,,,
-income,year,head,Investment advisory and other asset-based fees,,,,,,,,
-income,year,head,Noninterest income,,,,,,,,
-income,year,line,Fee income,10498,9775,8670,,,,,
-income,year,head,Commissions and brokerage services fees,,,,,,,,
-income,year,head,Noninterest income,,,,,,,,
-income,year,line,Fee income,2556,2521,2375,,,,,
-income,year,head,Investment banking fees,,,,,,,,
-income,year,head,Noninterest income,,,,,,,,
-income,year,line,Fee income,3027,2665,1649,,,,,
+income,year,head,Interest income,,,,,,,,InterestAndDividendIncomeOperatingAbstract
+income,year,line,Interest-earning deposits with banks,5757,9182,6973,,,,,InterestIncomeDepositsWithFinancialInstitutions
+income,year,line,Federal funds sold and securities borrowed or purchased under resale agreements,5046,4021,3374,,,,,InterestIncomeFederalFundsSoldAndSecuritiesPurchasedUnderAgreementsToResell
+income,year,line,Trading assets,6698,5541,4228,,,,,InterestIncomeDebtSecuritiesTradingOperating
+income,year,line,Available-for-sale and held-to-maturity debt securities,13975,13001,12320,,,,,wfc_InterestAndDividendIncomeSecuritiesAvailableForSaleAndHeldToMaturity
+income,year,line,Loans,54737,57895,57155,,,,,InterestAndFeeIncomeLoansAndLeasesHeldInPortfolio
+income,year,line,Other interest income,1101,1137,1068,,,,,InterestIncomeOther
+income,year,total,Total interest income,87314,90777,85118,,,,,InterestAndDividendIncomeOperating
+income,year,head,Interest expense,,,,,,,,InterestExpenseOperatingAbstract
+income,year,line,Deposits,20449,24282,16503,,,,,InterestExpenseDeposits
+income,year,line,Federal funds purchased and securities loaned or sold under repurchase agreements,6907,4766,3313,,,,,InterestExpenseFederalFundsPurchasedAndSecuritiesSoldUnderAgreementsToRepurchase
+income,year,line,Trading liabilities,1042,820,643,,,,,InterestExpenseTradingLiabilities
+income,year,line,Long-term debt,10268,12463,11572,,,,,InterestExpenseLongTermDebt
+income,year,line,Other interest expense,1164,770,712,,,,,InterestExpenseOther
+income,year,total,Total interest expense,39830,43101,32743,,,,,InterestExpenseOperating
+income,year,total,Net interest income,47484,47676,52375,,,,,InterestIncomeExpenseNet
+income,year,head,Noninterest income,,,,,,,,NoninterestIncomeAbstract
+income,year,line,Deposit and lending-related fees,6613,6515,6140,,,,,wfc_FeesAndCommissionsOnDepositAccountsAndLendingActivities
+income,year,line,Card fees,4589,4342,4256,,,,,wfc_TotalCreditAndDebitCardFees
+income,year,line,Mortgage banking,1152,1047,829,,,,,FeesAndCommissionsMortgageBankingAndServicing
+income,year,line,Net gains (losses) from trading and securities,5247,5516,4448,,,,,DebtAndEquitySecuritiesRealizedGainLoss
+income,year,line,Other,2533,2239,1855,,,,,NoninterestIncomeOtherOperatingIncome
+income,year,total,Total noninterest income,36215,34620,30222,,,,,NoninterestIncome
+income,year,total,Total revenue,83699,82296,82597,,,,,RevenuesNetOfInterestExpense
+income,year,line,Provision for credit losses,3658,4334,5399,,,,,ProvisionForLoanLeaseAndOtherLosses
+income,year,head,Noninterest expense,,,,,,,,NoninterestExpenseAbstract
+income,year,line,Personnel,36281,35729,35829,,,,,LaborAndRelatedExpense
+income,year,line,"Technology, telecommunications and equipment",5203,4583,3920,,,,,wfc_InformationTechnologyCommunicationsAndEquipmentExpense
+income,year,line,Occupancy,3151,3052,2884,,,,,OccupancyNet
+income,year,line,Professional and outside services,4540,4607,5085,,,,,ProfessionalAndContractServicesExpense
+income,year,line,Advertising and promotion,1094,869,812,,,,,MarketingAndAdvertisingExpense
+income,year,line,Other,4573,5758,7032,,,,,OtherNoninterestExpense
+income,year,total,Total noninterest expense,54842,54598,55562,,,,,NoninterestExpense
+income,year,total,Income (loss) before income tax expense,25199,23364,21636,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,Income tax expense (benefit),3841,3399,2607,,,,,IncomeTaxExpenseBenefit
+income,year,total,Net income (loss) before noncontrolling interests,21358,19965,19029,,,,,IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest
+income,year,line,Net income (loss) from noncontrolling interests,20,243,-113,,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,year,total,Wells Fargo net income (loss),21338,19722,19142,,,,,NetIncomeLoss
+income,year,line,Preferred stock dividends and other,1053,1116,1160,,,,,PreferredStockDividendsAndOtherAdjustments
+income,year,total,Wells Fargo net income (loss) applicable to common stock,20285,18606,17982,,,,,NetIncomeLossAvailableToCommonStockholdersBasic
+income,year,head,Per share information,,,,,,,,EarningsPerShareAbstract
+income,year,line,Earnings per common share (in dollars per share),6.34,5.43,4.88,,,,,EarningsPerShareBasic
+income,year,line,Diluted earnings per common share (in dollars per share),6.26,5.37,4.83,,,,,EarningsPerShareDiluted
+income,year,line,Average common shares outstanding (in shares),3201.8,3426.1,3688.3,,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,year,line,Diluted average common shares outstanding (in shares),3242.3,3467.6,3720.4,,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,year,head,Investment advisory and other asset-based fees,,,,,,,,srt_ProductOrServiceAxis=us-gaap_InvestmentAdvisoryManagementAndAdministrativeServiceMember
+income,year,head,Noninterest income,,,,,,,,NoninterestIncomeAbstract
+income,year,line,Fee income,10498,9775,8670,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,Commissions and brokerage services fees,,,,,,,,srt_ProductOrServiceAxis=wfc_CommissionsAndBrokerageServiceFeesMember
+income,year,head,Noninterest income,,,,,,,,NoninterestIncomeAbstract
+income,year,line,Fee income,2556,2521,2375,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,Investment banking fees,,,,,,,,srt_ProductOrServiceAxis=us-gaap_InvestmentAdviceMember
+income,year,head,Noninterest income,,,,,,,,NoninterestIncomeAbstract
+income,year,line,Fee income,3027,2665,1649,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
 balance,year,title,Consolidated Balance Sheet - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/R5.htm,,,,,,,
 balance,year,dates,,"at Dec. 31, 2025","at Dec. 31, 2024",,,,,,
-balance,year,head,Assets,,,,,,,,
-balance,year,line,Cash and due from banks,39182,37080,,,,,,
-balance,year,line,Interest-earning deposits with banks,135028,166281,,,,,,
-balance,year,line,Federal funds sold and securities borrowed or purchased under resale agreements,193929,105330,,,,,,
-balance,year,line,Trading assets,227935,168595,,,,,,
-balance,year,line,Available-for-sale debt securities,213573,162978,,,,,,
-balance,year,line,Held-to-maturity debt securities,208023,234948,,,,,,
-balance,year,line,Total loans,986167,912745,,,,,,
-balance,year,line,Allowance for loan losses,-13797,-14183,,,,,,
-balance,year,total,Net loans,972370,898562,,,,,,
-balance,year,line,"Premises and equipment, net",11395,10297,,,,,,
-balance,year,line,Goodwill,24967,25167,,,,,,
-balance,year,line,Equity securities,40932,41374,,,,,,
-balance,year,line,Other assets,81297,79233,,,,,,
-balance,year,total,Total assets,2148631,1929845,,,,,,
-balance,year,head,Liabilities,,,,,,,,
-balance,year,line,Noninterest-bearing deposits,365368,383616,,,,,,
-balance,year,line,Interest-bearing deposits,1060839,988188,,,,,,
-balance,year,total,Total deposits,1426207,1371804,,,,,,
-balance,year,line,Federal funds purchased and securities loaned or sold under repurchase agreements,232687,95235,,,,,,
-balance,year,line,Short-term borrowings,18323,2704,,,,,,
-balance,year,line,Trading liabilities,45468,44813,,,,,,
-balance,year,line,Accrued expenses and other liabilities,68196,61145,,,,,,
-balance,year,line,Long-term debt,174712,173078,,,,,,
-balance,year,total,Total liabilities,1965593,1748779,,,,,,
-balance,year,head,Wells Fargo stockholders’ equity:,,,,,,,,
-balance,year,line,Preferred stock,16608,18608,,,,,,
-balance,year,line,Common stock,9136,9136,,,,,,
-balance,year,line,Additional paid-in capital,61288,60817,,,,,,
-balance,year,line,Retained earnings,228873,214198,,,,,,
-balance,year,line,Accumulated other comprehensive income (loss),-6673,-12176,,,,,,
-balance,year,line,"Treasury stock, at cost",-128115,-111463,,,,,,
-balance,year,total,Total Wells Fargo stockholders’ equity,181117,179120,,,,,,
-balance,year,line,Noncontrolling interests,1921,1946,,,,,,
-balance,year,total,Total equity,183038,181066,,,,,,
-balance,year,total,Total liabilities and equity,2148631,1929845,,,,,,
+balance,year,head,Assets,,,,,,,,AssetsAbstract
+balance,year,line,Cash and due from banks,39182,37080,,,,,,CashAndDueFromBanks
+balance,year,line,Interest-earning deposits with banks,135028,166281,,,,,,InterestBearingDepositsInBanks
+balance,year,line,Federal funds sold and securities borrowed or purchased under resale agreements,193929,105330,,,,,,FederalFundsSoldAndSecuritiesPurchasedUnderAgreementsToResell
+balance,year,line,Trading assets,227935,168595,,,,,,wfc_TradingAssets
+balance,year,line,Available-for-sale debt securities,213573,162978,,,,,,DebtSecuritiesAvailableForSaleExcludingAccruedInterest
+balance,year,line,Held-to-maturity debt securities,208023,234948,,,,,,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss
+balance,year,line,Total loans,986167,912745,,,,,,wfc_FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestBeforeAllowanceForCreditLoss
+balance,year,line,Allowance for loan losses,-13797,-14183,,,,,,wfc_FinancingReceivableAndNetInvestmentInLeaseAllowanceForLoanLossesExcludingAccruedInterest
+balance,year,total,Net loans,972370,898562,,,,,,wfc_FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestAfterAllowanceForCreditLoss
+balance,year,line,"Premises and equipment, net",11395,10297,,,,,,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization
+balance,year,line,Goodwill,24967,25167,,,,,,Goodwill
+balance,year,line,Equity securities,40932,41374,,,,,,wfc_EquitySecuritiesFVNIAndWithoutReadilyDeterminableFairValueNotHeldForTrading
+balance,year,line,Other assets,81297,79233,,,,,,OtherAssets
+balance,year,total,Total assets,2148631,1929845,,,,,,Assets
+balance,year,head,Liabilities,,,,,,,,LiabilitiesAbstract
+balance,year,line,Noninterest-bearing deposits,365368,383616,,,,,,NoninterestBearingDepositLiabilities
+balance,year,line,Interest-bearing deposits,1060839,988188,,,,,,InterestBearingDepositLiabilities
+balance,year,total,Total deposits,1426207,1371804,,,,,,Deposits
+balance,year,line,Federal funds purchased and securities loaned or sold under repurchase agreements,232687,95235,,,,,,FederalFundsPurchasedAndSecuritiesSoldUnderAgreementsToRepurchase
+balance,year,line,Short-term borrowings,18323,2704,,,,,,ShortTermBorrowings
+balance,year,line,Trading liabilities,45468,44813,,,,,,TradingLiabilities
+balance,year,line,Accrued expenses and other liabilities,68196,61145,,,,,,AccountsPayableAndAccruedLiabilitiesCurrentAndNoncurrent
+balance,year,line,Long-term debt,174712,173078,,,,,,LongTermDebt
+balance,year,total,Total liabilities,1965593,1748779,,,,,,Liabilities
+balance,year,head,Wells Fargo stockholders’ equity:,,,,,,,,StockholdersEquityAbstract
+balance,year,line,Preferred stock,16608,18608,,,,,,PreferredStockValue
+balance,year,line,Common stock,9136,9136,,,,,,CommonStockValue
+balance,year,line,Additional paid-in capital,61288,60817,,,,,,AdditionalPaidInCapital
+balance,year,line,Retained earnings,228873,214198,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,line,Accumulated other comprehensive income (loss),-6673,-12176,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,line,"Treasury stock, at cost",-128115,-111463,,,,,,TreasuryStockValue
+balance,year,total,Total Wells Fargo stockholders’ equity,181117,179120,,,,,,StockholdersEquity
+balance,year,line,Noncontrolling interests,1921,1946,,,,,,MinorityInterest
+balance,year,total,Total equity,183038,181066,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,year,total,Total liabilities and equity,2148631,1929845,,,,,,LiabilitiesAndStockholdersEquity
 cash,year,title,Consolidated Statement of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/R8.htm,,,,,,,
 cash,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-cash,year,head,Cash flows from operating activities:,,,,,,,,
-cash,year,line,Net income (loss) before noncontrolling interests,21358,19965,19029,,,,,
-cash,year,head,Adjustments to reconcile net income to net cash provided (used) by operating activities:,,,,,,,,
-cash,year,line,Provision for credit losses,3658,4334,5399,,,,,
-cash,year,line,Changes in fair value of MSRs and LHFS carried at fair value,387,265,851,,,,,
-cash,year,line,"Depreciation, amortization and accretion",7713,7558,6271,,,,,
-cash,year,line,Deferred income tax benefit,-1870,-911,-50,,,,,
-cash,year,line,"Other, net",6229,-1737,7149,,,,,
-cash,year,line,Originations and purchases of loans held for sale,-48197,-35262,-29973,,,,,
-cash,year,line,Proceeds from sales of and paydowns on loans originally classified as held for sale,43682,30852,26707,,,,,
-cash,year,head,Net change in:,,,,,,,,
-cash,year,line,Trading assets and liabilities,-52956,-25294,11766,,,,,
-cash,year,line,Other assets,-4106,5669,-6277,,,,,
-cash,year,line,Other accrued expenses and liabilities,5101,-2404,-514,,,,,
-cash,year,total,Net cash provided (used) by operating activities,-19001,3035,40358,,,,,
-cash,year,head,Net change in:,,,,,,,,
-cash,year,line,Federal funds sold and securities borrowed or purchased under resale agreements,-88599,-27022,-12729,,,,,
-cash,year,head,Available-for-sale debt securities:,,,,,,,,
-cash,year,line,Proceeds from sales,7176,27901,14651,,,,,
-cash,year,line,Paydowns and maturities,20837,34331,14872,,,,,
-cash,year,line,Purchases,-72125,-95464,-26051,,,,,
-cash,year,head,Held-to-maturity debt securities:,,,,,,,,
-cash,year,line,Paydowns and maturities,27078,27896,18372,,,,,
-cash,year,line,Purchases,0,0,-4225,,,,,
-cash,year,head,Equity securities:,,,,,,,,
-cash,year,line,Proceeds from sales and capital returns,4551,3812,2244,,,,,
-cash,year,line,Purchases,-9381,-8363,-5811,,,,,
-cash,year,head,Loans:,,,,,,,,
-cash,year,line,"Loans originated, net of principal collected",-80727,18663,11691,,,,,
-cash,year,line,Proceeds from sales of loans originally classified as held for investment,3667,3631,4275,,,,,
-cash,year,line,Purchases of loans,-1655,-843,-1637,,,,,
-cash,year,line,"Other, net",1283,-193,391,,,,,
-cash,year,total,Net cash provided (used) by investing activities,-187895,-15651,16043,,,,,
-cash,year,head,Net change in:,,,,,,,,
-cash,year,line,Deposits,54507,13631,-25812,,,,,
-cash,year,line,Federal funds purchased and securities loaned or sold under repurchase agreements,137452,17559,47053,,,,,
-cash,year,line,Short-term borrowings,15619,1151,-8639,,,,,
-cash,year,head,Long-term debt:,,,,,,,,
-cash,year,line,Proceeds from issuance,31340,29014,49071,,,,,
-cash,year,line,Repayment,-34470,-55582,-22886,,,,,
-cash,year,head,Preferred stock:,,,,,,,,
-cash,year,line,Proceeds from issuance,0,1997,1722,,,,,
-cash,year,line,Redeemed,-2000,-2840,-1725,,,,,
-cash,year,line,Cash dividends paid,-1050,-1099,-1141,,,,,
-cash,year,head,Common stock:,,,,,,,,
-cash,year,line,Repurchased,-17516,-19448,-11851,,,,,
-cash,year,line,Cash dividends paid,-5434,-5133,-4789,,,,,
-cash,year,line,"Other, net",-861,-784,-509,,,,,
-cash,year,total,Net cash provided (used) by financing activities,177587,-21534,20494,,,,,
-cash,year,total,"Net change in cash, cash equivalents, and restricted cash",-29309,-34150,76895,,,,,
-cash,year,line,"Cash, cash equivalents, and restricted cash at beginning of period",201902,236052,159157,,,,,
-cash,year,line,"Cash, cash equivalents, and restricted cash at end of period",172593,201902,236052,,,,,
-cash,year,head,Supplemental cash flow disclosures:,,,,,,,,
-cash,year,line,Cash paid for interest,39806,43619,30431,,,,,
-cash,year,head,Significant non-cash activities:,,,,,,,,
-cash,year,line,Transfers from available-for-sale debt securities to held-to-maturity debt securities,0,0,3687,,,,,
-cash,year,line,Reclassification of long-term debt to accrued expenses and other liabilities,0,4927,0,,,,,
-cash,year,head,Fixed rate securities,,,,,,,,
-cash,year,head,Significant non-cash activities:,,,,,,,,
-cash,year,line,Transfers from held-to-maturity debt securities to available-for-sale debt securities,0,0,23919,,,,,
+cash,year,head,Cash flows from operating activities:,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Net income (loss) before noncontrolling interests,21358,19965,19029,,,,,IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest
+cash,year,head,Adjustments to reconcile net income to net cash provided (used) by operating activities:,,,,,,,,AdjustmentsNoncashItemsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Provision for credit losses,3658,4334,5399,,,,,ProvisionForLoanLeaseAndOtherLosses
+cash,year,line,Changes in fair value of MSRs and LHFS carried at fair value,387,265,851,,,,,wfc_ChangeInFairValueOfMortgageServicingRightsMortgagesHeldForSaleAndLoansHeldForSale
+cash,year,line,"Depreciation, amortization and accretion",7713,7558,6271,,,,,DepreciationAmortizationAndAccretionNet
+cash,year,line,Deferred income tax benefit,-1870,-911,-50,,,,,IncreaseDecreaseInDeferredIncomeTaxes
+cash,year,line,"Other, net",6229,-1737,7149,,,,,OtherNoncashIncomeExpense
+cash,year,line,Originations and purchases of loans held for sale,-48197,-35262,-29973,,,,,PaymentsForOriginationAndPurchasesOfLoansHeldForSale
+cash,year,line,Proceeds from sales of and paydowns on loans originally classified as held for sale,43682,30852,26707,,,,,ProceedsFromSaleAndCollectionOfLoansHeldforsale
+cash,year,head,Net change in:,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,Trading assets and liabilities,-52956,-25294,11766,,,,,IncreaseDecreaseInTradingSecurities
+cash,year,line,Other assets,-4106,5669,-6277,,,,,IncreaseDecreaseInOtherOperatingAssets
+cash,year,line,Other accrued expenses and liabilities,5101,-2404,-514,,,,,IncreaseDecreaseInOtherAccountsPayableAndAccruedLiabilities
+cash,year,total,Net cash provided (used) by operating activities,-19001,3035,40358,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,Net change in:,,,,,,,,wfc_NetChangeInInvestingActivitiesAbstract
+cash,year,line,Federal funds sold and securities borrowed or purchased under resale agreements,-88599,-27022,-12729,,,,,ProceedsFromPaymentsForFederalFundsSoldAndSecuritiesPurchasedUnderAgreementsToResellNet
+cash,year,head,Available-for-sale debt securities:,,,,,,,,PaymentsForProceedsFromInvestmentsAbstract
+cash,year,line,Proceeds from sales,7176,27901,14651,,,,,ProceedsFromSaleOfAvailableForSaleSecuritiesDebt
+cash,year,line,Paydowns and maturities,20837,34331,14872,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities
+cash,year,line,Purchases,-72125,-95464,-26051,,,,,PaymentsToAcquireAvailableForSaleSecuritiesDebt
+cash,year,head,Held-to-maturity debt securities:,,,,,,,,PaymentsToAcquireInvestmentsAbstract
+cash,year,line,Paydowns and maturities,27078,27896,18372,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfHeldToMaturitySecurities
+cash,year,line,Purchases,0,0,-4225,,,,,PaymentsToAcquireHeldToMaturitySecurities
+cash,year,head,Equity securities:,,,,,,,,wfc_PaymentsForProceedsFromEquitySecuritiesNotHeldForTradingAbstract
+cash,year,line,Proceeds from sales and capital returns,4551,3812,2244,,,,,wfc_ProceedsfromSaleandCapitalReturnsofEquitySecuritiesNotHeldForTrading
+cash,year,line,Purchases,-9381,-8363,-5811,,,,,wfc_PaymentstoAcquireNotHeldForTradingEquitySecurities
+cash,year,head,Loans:,,,,,,,,PaymentsForProceedsFromLoansAndLeasesAbstract
+cash,year,line,"Loans originated, net of principal collected",-80727,18663,11691,,,,,wfc_ProceedsPaymentsFromLoanAndLeaseOriginationsAndPrincipalCollections
+cash,year,line,Proceeds from sales of loans originally classified as held for investment,3667,3631,4275,,,,,ProceedsFromSaleOfLoansAndLeasesHeldForInvestment
+cash,year,line,Purchases of loans,-1655,-843,-1637,,,,,PaymentsToAcquireLoansAndLeasesHeldForInvestment
+cash,year,line,"Other, net",1283,-193,391,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,year,total,Net cash provided (used) by investing activities,-187895,-15651,16043,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,Net change in:,,,,,,,,wfc_NetChangeInFinancingActivitiesAbstract
+cash,year,line,Deposits,54507,13631,-25812,,,,,IncreaseDecreaseInDeposits
+cash,year,line,Federal funds purchased and securities loaned or sold under repurchase agreements,137452,17559,47053,,,,,IncreaseDecreaseInFederalFundsPurchasedAndSecuritiesSoldUnderAgreementsToRepurchaseNet
+cash,year,line,Short-term borrowings,15619,1151,-8639,,,,,wfc_ProceedsFromRepaymentsOfShortTermDebtNet
+cash,year,head,Long-term debt:,,,,,,,,ProceedsFromRepaymentsOfLongTermDebtAndCapitalSecuritiesAbstract
+cash,year,line,Proceeds from issuance,31340,29014,49071,,,,,ProceedsFromIssuanceOfLongTermDebtAndCapitalSecuritiesNet
+cash,year,line,Repayment,-34470,-55582,-22886,,,,,RepaymentsOfLongTermDebt
+cash,year,head,Preferred stock:,,,,,,,,ProceedsFromIssuanceOfPreferredStockPreferenceStockAndWarrantsAbstract
+cash,year,line,Proceeds from issuance,0,1997,1722,,,,,ProceedsFromIssuanceOfPreferredStockAndPreferenceStock
+cash,year,line,Redeemed,-2000,-2840,-1725,,,,,PaymentsForRepurchaseOfRedeemablePreferredStock
+cash,year,line,Cash dividends paid,-1050,-1099,-1141,,,,,PaymentsOfDividendsPreferredStockAndPreferenceStock
+cash,year,head,Common stock:,,,,,,,,wfc_CommonStockAbstract
+cash,year,line,Repurchased,-17516,-19448,-11851,,,,,PaymentsForRepurchaseOfCommonStock
+cash,year,line,Cash dividends paid,-5434,-5133,-4789,,,,,PaymentsOfDividendsCommonStock
+cash,year,line,"Other, net",-861,-784,-509,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,year,total,Net cash provided (used) by financing activities,177587,-21534,20494,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,total,"Net change in cash, cash equivalents, and restricted cash",-29309,-34150,76895,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,"Cash, cash equivalents, and restricted cash at beginning of period",201902,236052,159157,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,"Cash, cash equivalents, and restricted cash at end of period",172593,201902,236052,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,head,Supplemental cash flow disclosures:,,,,,,,,SupplementalCashFlowInformationAbstract
+cash,year,line,Cash paid for interest,39806,43619,30431,,,,,InterestPaidNet
+cash,year,head,Significant non-cash activities:,,,,,,,,wfc_OtherSignificantNoncashTransactionsAbstract
+cash,year,line,Transfers from available-for-sale debt securities to held-to-maturity debt securities,0,0,3687,,,,,wfc_TransfersFromAvailableForSaleDebtSecuritiesToHeldToMaturityDebtSecurities
+cash,year,line,Reclassification of long-term debt to accrued expenses and other liabilities,0,4927,0,,,,,wfc_LongTermDebtTransferAmount
+cash,year,head,Fixed rate securities,,,,,,,,FinancialInstrumentAxis=wfc_FixedInterestRateDebtSecuritiesMember
+cash,year,head,Significant non-cash activities:,,,,,,,,wfc_OtherSignificantNoncashTransactionsAbstract
+cash,year,line,Transfers from held-to-maturity debt securities to available-for-sale debt securities,0,0,23919,,,,,DebtSecuritiesHeldToMaturityTransferAmount
 report,quarter,10-Q,for the period to 2026-09-30,https://www.sec.gov/Archives/edgar/data/72971/000007297126000327/wfc-20260930.htm,filed 2026-10-28,,,,,,
 income,quarter,title,"Consolidated Statement of Income - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/72971/000007297126000327/R2.htm,,,,,,,
 income,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-income,quarter,head,Interest income,,,,,,,,
-income,quarter,line,Interest-earning deposits with banks,1401,1603,4020,4429,,,,
-income,quarter,line,Federal funds sold and securities borrowed or purchased under resale agreements,1758,1285,5229,3454,,,,
-income,quarter,line,Trading assets,1881,1710,5645,4811,,,,
-income,quarter,line,Available-for-sale and held-to-maturity debt securities,3938,3578,11190,10354,,,,
-income,quarter,line,Loans,14671,13924,42781,40854,,,,
-income,quarter,line,Other interest income,259,319,772,810,,,,
-income,quarter,total,Total interest income,23908,22419,69637,64712,,,,
-income,quarter,head,Interest expense,,,,,,,,
-income,quarter,line,Deposits,5845,5188,16335,15458,,,,
-income,quarter,line,Federal funds purchased and securities loaned or sold under repurchase agreements,2209,2020,6696,4701,,,,
-income,quarter,line,Trading liabilities,331,266,906,753,,,,
-income,quarter,line,Long-term debt,2427,2593,7199,7784,,,,
-income,quarter,line,Other interest expense,579,402,1571,863,,,,
-income,quarter,total,Total interest expense,11391,10469,32707,29559,,,,
-income,quarter,total,Net interest income,12517,11950,36930,35153,,,,
-income,quarter,head,Noninterest income,,,,,,,,
-income,quarter,line,Deposit and lending-related fees,1835,1674,5309,4929,,,,
-income,quarter,line,Card fees,1274,1223,3634,3440,,,,
-income,quarter,line,Mortgage banking,164,268,621,830,,,,
-income,quarter,line,Net gains (losses) from trading and securities,1084,1557,4848,3946,,,,
-income,quarter,line,Other,386,613,1252,2204,,,,
-income,quarter,total,Total noninterest income,9353,9486,29008,27254,,,,
-income,quarter,total,Total revenue,21870,21436,65938,62407,,,,
-income,quarter,line,Provision for credit losses,1029,681,3078,2618,,,,
-income,quarter,head,Noninterest expense,,,,,,,,
-income,quarter,line,Personnel,8745,9021,27189,27204,,,,
-income,quarter,line,"Technology, telecommunications and equipment",1492,1319,4346,3829,,,,
-income,quarter,line,Occupancy,804,784,2385,2311,,,,
-income,quarter,line,Professional and outside services,1168,1177,3343,3304,,,,
-income,quarter,line,Advertising and promotion,337,295,1067,742,,,,
-income,quarter,line,Other,1197,1250,3404,3726,,,,
-income,quarter,total,Total noninterest expense,13743,13846,41734,41116,,,,
-income,quarter,total,Income (loss) before income tax expense,7098,6909,21126,18673,,,,
-income,quarter,line,Income tax expense (benefit),1161,1300,3254,2738,,,,
-income,quarter,total,Net income (loss) before noncontrolling interests,5937,5609,17872,15935,,,,
-income,quarter,line,Net income (loss) from noncontrolling interests,-14,20,261,-42,,,,
-income,quarter,total,Wells Fargo net income (loss),5951,5589,17611,15977,,,,
-income,quarter,line,Preferred stock dividends and other,248,248,748,806,,,,
-income,quarter,total,Wells Fargo net income (loss) applicable to common stock,5703,5341,16863,15171,,,,
-income,quarter,head,Per share information,,,,,,,,
-income,quarter,line,Earnings per common share (in dollars per share),1.89,1.68,5.54,4.69,,,,
-income,quarter,line,Diluted earnings per common share (in dollars per share),1.87,1.66,5.47,4.64,,,,
-income,quarter,line,Average common shares outstanding (in shares),3015.8,3182.2,3046.4,3231.4,,,,
-income,quarter,line,Diluted average common shares outstanding (in shares),3051.5,3223.5,3081.0,3270.3,,,,
-income,quarter,head,Investment advisory and other asset-based fees,,,,,,,,
-income,quarter,head,Noninterest income,,,,,,,,
-income,quarter,line,Fee income,3046,2660,8691,7695,,,,
-income,quarter,head,Commissions and brokerage services fees,,,,,,,,
-income,quarter,head,Noninterest income,,,,,,,,
-income,quarter,line,Fee income,670,651,2024,1899,,,,
-income,quarter,head,Investment banking fees,,,,,,,,
-income,quarter,head,Noninterest income,,,,,,,,
-income,quarter,line,Fee income,894,840,2629,2311,,,,
+income,quarter,head,Interest income,,,,,,,,InterestAndDividendIncomeOperatingAbstract
+income,quarter,line,Interest-earning deposits with banks,1401,1603,4020,4429,,,,InterestIncomeDepositsWithFinancialInstitutions
+income,quarter,line,Federal funds sold and securities borrowed or purchased under resale agreements,1758,1285,5229,3454,,,,InterestIncomeFederalFundsSoldAndSecuritiesPurchasedUnderAgreementsToResell
+income,quarter,line,Trading assets,1881,1710,5645,4811,,,,InterestIncomeDebtSecuritiesTradingOperating
+income,quarter,line,Available-for-sale and held-to-maturity debt securities,3938,3578,11190,10354,,,,wfc_InterestAndDividendIncomeSecuritiesAvailableForSaleAndHeldToMaturity
+income,quarter,line,Loans,14671,13924,42781,40854,,,,InterestAndFeeIncomeLoansAndLeasesHeldInPortfolio
+income,quarter,line,Other interest income,259,319,772,810,,,,InterestIncomeOther
+income,quarter,total,Total interest income,23908,22419,69637,64712,,,,InterestAndDividendIncomeOperating
+income,quarter,head,Interest expense,,,,,,,,InterestExpenseOperatingAbstract
+income,quarter,line,Deposits,5845,5188,16335,15458,,,,InterestExpenseDeposits
+income,quarter,line,Federal funds purchased and securities loaned or sold under repurchase agreements,2209,2020,6696,4701,,,,InterestExpenseFederalFundsPurchasedAndSecuritiesSoldUnderAgreementsToRepurchase
+income,quarter,line,Trading liabilities,331,266,906,753,,,,InterestExpenseTradingLiabilities
+income,quarter,line,Long-term debt,2427,2593,7199,7784,,,,InterestExpenseLongTermDebt
+income,quarter,line,Other interest expense,579,402,1571,863,,,,InterestExpenseOther
+income,quarter,total,Total interest expense,11391,10469,32707,29559,,,,InterestExpenseOperating
+income,quarter,total,Net interest income,12517,11950,36930,35153,,,,InterestIncomeExpenseNet
+income,quarter,head,Noninterest income,,,,,,,,NoninterestIncomeAbstract
+income,quarter,line,Deposit and lending-related fees,1835,1674,5309,4929,,,,wfc_FeesAndCommissionsOnDepositAccountsAndLendingActivities
+income,quarter,line,Card fees,1274,1223,3634,3440,,,,wfc_TotalCreditAndDebitCardFees
+income,quarter,line,Mortgage banking,164,268,621,830,,,,FeesAndCommissionsMortgageBankingAndServicing
+income,quarter,line,Net gains (losses) from trading and securities,1084,1557,4848,3946,,,,DebtAndEquitySecuritiesRealizedGainLoss
+income,quarter,line,Other,386,613,1252,2204,,,,NoninterestIncomeOtherOperatingIncome
+income,quarter,total,Total noninterest income,9353,9486,29008,27254,,,,NoninterestIncome
+income,quarter,total,Total revenue,21870,21436,65938,62407,,,,RevenuesNetOfInterestExpense
+income,quarter,line,Provision for credit losses,1029,681,3078,2618,,,,ProvisionForLoanLeaseAndOtherLosses
+income,quarter,head,Noninterest expense,,,,,,,,NoninterestExpenseAbstract
+income,quarter,line,Personnel,8745,9021,27189,27204,,,,LaborAndRelatedExpense
+income,quarter,line,"Technology, telecommunications and equipment",1492,1319,4346,3829,,,,wfc_InformationTechnologyCommunicationsAndEquipmentExpense
+income,quarter,line,Occupancy,804,784,2385,2311,,,,OccupancyNet
+income,quarter,line,Professional and outside services,1168,1177,3343,3304,,,,ProfessionalAndContractServicesExpense
+income,quarter,line,Advertising and promotion,337,295,1067,742,,,,MarketingAndAdvertisingExpense
+income,quarter,line,Other,1197,1250,3404,3726,,,,OtherNoninterestExpense
+income,quarter,total,Total noninterest expense,13743,13846,41734,41116,,,,NoninterestExpense
+income,quarter,total,Income (loss) before income tax expense,7098,6909,21126,18673,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,quarter,line,Income tax expense (benefit),1161,1300,3254,2738,,,,IncomeTaxExpenseBenefit
+income,quarter,total,Net income (loss) before noncontrolling interests,5937,5609,17872,15935,,,,IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest
+income,quarter,line,Net income (loss) from noncontrolling interests,-14,20,261,-42,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,quarter,total,Wells Fargo net income (loss),5951,5589,17611,15977,,,,NetIncomeLoss
+income,quarter,line,Preferred stock dividends and other,248,248,748,806,,,,PreferredStockDividendsAndOtherAdjustments
+income,quarter,total,Wells Fargo net income (loss) applicable to common stock,5703,5341,16863,15171,,,,NetIncomeLossAvailableToCommonStockholdersBasic
+income,quarter,head,Per share information,,,,,,,,EarningsPerShareAbstract
+income,quarter,line,Earnings per common share (in dollars per share),1.89,1.68,5.54,4.69,,,,EarningsPerShareBasic
+income,quarter,line,Diluted earnings per common share (in dollars per share),1.87,1.66,5.47,4.64,,,,EarningsPerShareDiluted
+income,quarter,line,Average common shares outstanding (in shares),3015.8,3182.2,3046.4,3231.4,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,quarter,line,Diluted average common shares outstanding (in shares),3051.5,3223.5,3081.0,3270.3,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,quarter,head,Investment advisory and other asset-based fees,,,,,,,,srt_ProductOrServiceAxis=us-gaap_InvestmentAdvisoryManagementAndAdministrativeServiceMember
+income,quarter,head,Noninterest income,,,,,,,,NoninterestIncomeAbstract
+income,quarter,line,Fee income,3046,2660,8691,7695,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,head,Commissions and brokerage services fees,,,,,,,,srt_ProductOrServiceAxis=wfc_CommissionsAndBrokerageServiceFeesMember
+income,quarter,head,Noninterest income,,,,,,,,NoninterestIncomeAbstract
+income,quarter,line,Fee income,670,651,2024,1899,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,head,Investment banking fees,,,,,,,,srt_ProductOrServiceAxis=us-gaap_InvestmentAdviceMember
+income,quarter,head,Noninterest income,,,,,,,,NoninterestIncomeAbstract
+income,quarter,line,Fee income,894,840,2629,2311,,,,RevenueFromContractWithCustomerExcludingAssessedTax
 balance,quarter,title,Consolidated Balance Sheet - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/72971/000007297126000327/R4.htm,,,,,,,
 balance,quarter,dates,,"at Sep. 30, 2026","at Dec. 31, 2025",,,,,,
-balance,quarter,head,Assets,,,,,,,,
-balance,quarter,line,Cash and due from banks,40556,39182,,,,,,
-balance,quarter,line,Interest-earning deposits with banks,140503,135028,,,,,,
-balance,quarter,line,Federal funds sold and securities borrowed or purchased under resale agreements,193106,193929,,,,,,
-balance,quarter,line,Trading assets,227000,227935,,,,,,
-balance,quarter,line,Available-for-sale debt securities,255772,213573,,,,,,
-balance,quarter,line,Held-to-maturity debt securities,192584,208023,,,,,,
-balance,quarter,line,Total loans,1048113,986167,,,,,,
-balance,quarter,line,Allowance for loan losses,-13819,-13797,,,,,,
-balance,quarter,total,Net loans,1034294,972370,,,,,,
-balance,quarter,line,"Premises and equipment, net",11685,11395,,,,,,
-balance,quarter,line,Goodwill,24963,24967,,,,,,
-balance,quarter,line,Equity securities,42245,40932,,,,,,
-balance,quarter,line,Other assets,90583,81297,,,,,,
-balance,quarter,total,Total assets,2253291,2148631,,,,,,
-balance,quarter,head,Liabilities,,,,,,,,
-balance,quarter,line,Noninterest-bearing deposits,365666,365368,,,,,,
-balance,quarter,line,Interest-bearing deposits,1136986,1060839,,,,,,
-balance,quarter,total,Total deposits,1502652,1426207,,,,,,
-balance,quarter,line,Federal funds purchased and securities loaned or sold under repurchase agreements,220519,232687,,,,,,
-balance,quarter,line,Short-term borrowings,38192,18323,,,,,,
-balance,quarter,line,Trading liabilities,56133,45468,,,,,,
-balance,quarter,line,Accrued expenses and other liabilities,75067,68196,,,,,,
-balance,quarter,line,Long-term debt,182851,174712,,,,,,
-balance,quarter,total,Total liabilities,2075414,1965593,,,,,,
-balance,quarter,head,Wells Fargo stockholders’ equity:,,,,,,,,
-balance,quarter,line,Preferred stock,17098,16608,,,,,,
-balance,quarter,line,Common stock,9136,9136,,,,,,
-balance,quarter,line,Additional paid-in capital,61515,61288,,,,,,
-balance,quarter,line,Retained earnings,241397,228873,,,,,,
-balance,quarter,line,Accumulated other comprehensive income (loss),-16512,-6673,,,,,,
-balance,quarter,line,"Treasury stock, at cost",-136874,-128115,,,,,,
-balance,quarter,total,Total Wells Fargo stockholders’ equity,175760,181117,,,,,,
-balance,quarter,line,Noncontrolling interests,2117,1921,,,,,,
-balance,quarter,total,Total equity,177877,183038,,,,,,
-balance,quarter,total,Total liabilities and equity,2253291,2148631,,,,,,
+balance,quarter,head,Assets,,,,,,,,AssetsAbstract
+balance,quarter,line,Cash and due from banks,40556,39182,,,,,,CashAndDueFromBanks
+balance,quarter,line,Interest-earning deposits with banks,140503,135028,,,,,,InterestBearingDepositsInBanks
+balance,quarter,line,Federal funds sold and securities borrowed or purchased under resale agreements,193106,193929,,,,,,FederalFundsSoldAndSecuritiesPurchasedUnderAgreementsToResell
+balance,quarter,line,Trading assets,227000,227935,,,,,,wfc_TradingAssets
+balance,quarter,line,Available-for-sale debt securities,255772,213573,,,,,,DebtSecuritiesAvailableForSaleExcludingAccruedInterest
+balance,quarter,line,Held-to-maturity debt securities,192584,208023,,,,,,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss
+balance,quarter,line,Total loans,1048113,986167,,,,,,wfc_FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestBeforeAllowanceForCreditLoss
+balance,quarter,line,Allowance for loan losses,-13819,-13797,,,,,,wfc_FinancingReceivableAndNetInvestmentInLeaseAllowanceForLoanLossesExcludingAccruedInterest
+balance,quarter,total,Net loans,1034294,972370,,,,,,wfc_FinancingReceivableAndNetInvestmentInLeaseExcludingAccruedInterestAfterAllowanceForCreditLoss
+balance,quarter,line,"Premises and equipment, net",11685,11395,,,,,,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization
+balance,quarter,line,Goodwill,24963,24967,,,,,,Goodwill
+balance,quarter,line,Equity securities,42245,40932,,,,,,wfc_EquitySecuritiesFVNIAndWithoutReadilyDeterminableFairValueNotHeldForTrading
+balance,quarter,line,Other assets,90583,81297,,,,,,OtherAssets
+balance,quarter,total,Total assets,2253291,2148631,,,,,,Assets
+balance,quarter,head,Liabilities,,,,,,,,LiabilitiesAbstract
+balance,quarter,line,Noninterest-bearing deposits,365666,365368,,,,,,NoninterestBearingDepositLiabilities
+balance,quarter,line,Interest-bearing deposits,1136986,1060839,,,,,,InterestBearingDepositLiabilities
+balance,quarter,total,Total deposits,1502652,1426207,,,,,,Deposits
+balance,quarter,line,Federal funds purchased and securities loaned or sold under repurchase agreements,220519,232687,,,,,,FederalFundsPurchasedAndSecuritiesSoldUnderAgreementsToRepurchase
+balance,quarter,line,Short-term borrowings,38192,18323,,,,,,ShortTermBorrowings
+balance,quarter,line,Trading liabilities,56133,45468,,,,,,TradingLiabilities
+balance,quarter,line,Accrued expenses and other liabilities,75067,68196,,,,,,AccountsPayableAndAccruedLiabilitiesCurrentAndNoncurrent
+balance,quarter,line,Long-term debt,182851,174712,,,,,,LongTermDebt
+balance,quarter,total,Total liabilities,2075414,1965593,,,,,,Liabilities
+balance,quarter,head,Wells Fargo stockholders’ equity:,,,,,,,,StockholdersEquityAbstract
+balance,quarter,line,Preferred stock,17098,16608,,,,,,PreferredStockValue
+balance,quarter,line,Common stock,9136,9136,,,,,,CommonStockValue
+balance,quarter,line,Additional paid-in capital,61515,61288,,,,,,AdditionalPaidInCapital
+balance,quarter,line,Retained earnings,241397,228873,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,line,Accumulated other comprehensive income (loss),-16512,-6673,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,quarter,line,"Treasury stock, at cost",-136874,-128115,,,,,,TreasuryStockValue
+balance,quarter,total,Total Wells Fargo stockholders’ equity,175760,181117,,,,,,StockholdersEquity
+balance,quarter,line,Noncontrolling interests,2117,1921,,,,,,MinorityInterest
+balance,quarter,total,Total equity,177877,183038,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,quarter,total,Total liabilities and equity,2253291,2148631,,,,,,LiabilitiesAndStockholdersEquity
 cash,quarter,title,Consolidated Statement of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/72971/000007297126000327/R7.htm,,,,,,,
 cash,quarter,dates,,"9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,,,
-cash,quarter,head,Cash flows from operating activities:,,,,,,,,
-cash,quarter,line,Net income (loss) before noncontrolling interests,17872,15935,,,,,,
-cash,quarter,head,Adjustments to reconcile net income to net cash provided (used) by operating activities:,,,,,,,,
-cash,quarter,line,Provision for credit losses,3078,2618,,,,,,
-cash,quarter,line,Changes in fair value of MSRs and LHFS carried at fair value,58,350,,,,,,
-cash,quarter,line,"Depreciation, amortization and accretion",5556,5590,,,,,,
-cash,quarter,line,Deferred income tax expense (benefit),44,-1637,,,,,,
-cash,quarter,line,"Other, net",-955,6413,,,,,,
-cash,quarter,line,Originations and purchases of loans held for sale,-27736,-32133,,,,,,
-cash,quarter,line,Proceeds from sales of and paydowns on loans originally classified as held for sale,25195,27664,,,,,,
-cash,quarter,head,Net change in:,,,,,,,,
-cash,quarter,line,Trading assets and liabilities,8645,-51915,,,,,,
-cash,quarter,line,Other assets,-16342,-2889,,,,,,
-cash,quarter,line,Other accrued expenses and liabilities,9370,6882,,,,,,
-cash,quarter,total,Net cash provided (used) by operating activities,24785,-23122,,,,,,
-cash,quarter,head,Net change in:,,,,,,,,
-cash,quarter,line,Federal funds sold and securities borrowed or purchased under resale agreements,823,-49246,,,,,,
-cash,quarter,head,Available-for-sale debt securities:,,,,,,,,
-cash,quarter,line,Proceeds from sales,21400,4358,,,,,,
-cash,quarter,line,Paydowns and maturities,20144,15767,,,,,,
-cash,quarter,line,Purchases,-97377,-57895,,,,,,
-cash,quarter,head,Held-to-maturity debt securities:,,,,,,,,
-cash,quarter,line,Paydowns and maturities,15555,20809,,,,,,
-cash,quarter,head,Equity securities:,,,,,,,,
-cash,quarter,line,Proceeds from sales and capital returns,3461,3358,,,,,,
-cash,quarter,line,Purchases,-6503,-5932,,,,,,
-cash,quarter,head,Loans:,,,,,,,,
-cash,quarter,line,"Loans originated, net of principal collected",-72404,-35605,,,,,,
-cash,quarter,line,Proceeds from sales of loans originally classified as held for investment,6673,2549,,,,,,
-cash,quarter,line,Purchases of loans,-741,-980,,,,,,
-cash,quarter,line,"Other, net",5069,492,,,,,,
-cash,quarter,total,Net cash provided (used) by investing activities,-103900,-102325,,,,,,
-cash,quarter,head,Net change in:,,,,,,,,
-cash,quarter,line,Deposits,76450,-4443,,,,,,
-cash,quarter,line,Federal funds purchased and securities loaned or sold under repurchase agreements,-12168,107039,,,,,,
-cash,quarter,line,Short-term borrowings,19869,14804,,,,,,
-cash,quarter,head,Long-term debt:,,,,,,,,
-cash,quarter,line,Proceeds from issuance,34007,30111,,,,,,
-cash,quarter,line,Repayment,-17294,-31286,,,,,,
-cash,quarter,head,Preferred stock:,,,,,,,,
-cash,quarter,line,Proceeds from issuance,3993,0,,,,,,
-cash,quarter,line,Redeemed,-3510,-2000,,,,,,
-cash,quarter,line,Cash dividends paid,-743,-802,,,,,,
-cash,quarter,head,Common stock:,,,,,,,,
-cash,quarter,line,Repurchased,-9515,-12516,,,,,,
-cash,quarter,line,Cash dividends paid,-4261,-4036,,,,,,
-cash,quarter,line,"Other, net",-946,-810,,,,,,
-cash,quarter,total,Net cash provided (used) by financing activities,85882,96061,,,,,,
-cash,quarter,total,"Net change in cash, cash equivalents, and restricted cash",6767,-29386,,,,,,
-cash,quarter,line,"Cash, cash equivalents, and restricted cash at beginning of period",172593,201902,,,,,,
-cash,quarter,line,"Cash, cash equivalents, and restricted cash at end of period",179360,172516,,,,,,
-cash,quarter,head,Supplemental cash flow disclosures:,,,,,,,,
-cash,quarter,line,Cash paid for interest,31897,29695,,,,,,
+cash,quarter,head,Cash flows from operating activities:,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Net income (loss) before noncontrolling interests,17872,15935,,,,,,IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest
+cash,quarter,head,Adjustments to reconcile net income to net cash provided (used) by operating activities:,,,,,,,,AdjustmentsNoncashItemsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Provision for credit losses,3078,2618,,,,,,ProvisionForLoanLeaseAndOtherLosses
+cash,quarter,line,Changes in fair value of MSRs and LHFS carried at fair value,58,350,,,,,,wfc_ChangeInFairValueOfMortgageServicingRightsMortgagesHeldForSaleAndLoansHeldForSale
+cash,quarter,line,"Depreciation, amortization and accretion",5556,5590,,,,,,DepreciationAmortizationAndAccretionNet
+cash,quarter,line,Deferred income tax expense (benefit),44,-1637,,,,,,IncreaseDecreaseInDeferredIncomeTaxes
+cash,quarter,line,"Other, net",-955,6413,,,,,,OtherNoncashIncomeExpense
+cash,quarter,line,Originations and purchases of loans held for sale,-27736,-32133,,,,,,PaymentsForOriginationAndPurchasesOfLoansHeldForSale
+cash,quarter,line,Proceeds from sales of and paydowns on loans originally classified as held for sale,25195,27664,,,,,,ProceedsFromSaleAndCollectionOfLoansHeldforsale
+cash,quarter,head,Net change in:,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,quarter,line,Trading assets and liabilities,8645,-51915,,,,,,IncreaseDecreaseInTradingSecurities
+cash,quarter,line,Other assets,-16342,-2889,,,,,,IncreaseDecreaseInOtherOperatingAssets
+cash,quarter,line,Other accrued expenses and liabilities,9370,6882,,,,,,IncreaseDecreaseInOtherAccountsPayableAndAccruedLiabilities
+cash,quarter,total,Net cash provided (used) by operating activities,24785,-23122,,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,Net change in:,,,,,,,,wfc_NetChangeInInvestingActivitiesAbstract
+cash,quarter,line,Federal funds sold and securities borrowed or purchased under resale agreements,823,-49246,,,,,,ProceedsFromPaymentsForFederalFundsSoldAndSecuritiesPurchasedUnderAgreementsToResellNet
+cash,quarter,head,Available-for-sale debt securities:,,,,,,,,PaymentsForProceedsFromInvestmentsAbstract
+cash,quarter,line,Proceeds from sales,21400,4358,,,,,,ProceedsFromSaleOfAvailableForSaleSecuritiesDebt
+cash,quarter,line,Paydowns and maturities,20144,15767,,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities
+cash,quarter,line,Purchases,-97377,-57895,,,,,,PaymentsToAcquireAvailableForSaleSecuritiesDebt
+cash,quarter,head,Held-to-maturity debt securities:,,,,,,,,PaymentsToAcquireInvestmentsAbstract
+cash,quarter,line,Paydowns and maturities,15555,20809,,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfHeldToMaturitySecurities
+cash,quarter,head,Equity securities:,,,,,,,,wfc_PaymentsForProceedsFromEquitySecuritiesNotHeldForTradingAbstract
+cash,quarter,line,Proceeds from sales and capital returns,3461,3358,,,,,,wfc_ProceedsfromSaleandCapitalReturnsofEquitySecuritiesNotHeldForTrading
+cash,quarter,line,Purchases,-6503,-5932,,,,,,wfc_PaymentstoAcquireNotHeldForTradingEquitySecurities
+cash,quarter,head,Loans:,,,,,,,,PaymentsForProceedsFromLoansAndLeasesAbstract
+cash,quarter,line,"Loans originated, net of principal collected",-72404,-35605,,,,,,wfc_ProceedsPaymentsFromLoanAndLeaseOriginationsAndPrincipalCollections
+cash,quarter,line,Proceeds from sales of loans originally classified as held for investment,6673,2549,,,,,,ProceedsFromSaleOfLoansAndLeasesHeldForInvestment
+cash,quarter,line,Purchases of loans,-741,-980,,,,,,PaymentsToAcquireLoansAndLeasesHeldForInvestment
+cash,quarter,line,"Other, net",5069,492,,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,quarter,total,Net cash provided (used) by investing activities,-103900,-102325,,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,Net change in:,,,,,,,,wfc_NetChangeInFinancingActivitiesAbstract
+cash,quarter,line,Deposits,76450,-4443,,,,,,IncreaseDecreaseInDeposits
+cash,quarter,line,Federal funds purchased and securities loaned or sold under repurchase agreements,-12168,107039,,,,,,IncreaseDecreaseInFederalFundsPurchasedAndSecuritiesSoldUnderAgreementsToRepurchaseNet
+cash,quarter,line,Short-term borrowings,19869,14804,,,,,,wfc_ProceedsFromRepaymentsOfShortTermDebtNet
+cash,quarter,head,Long-term debt:,,,,,,,,ProceedsFromRepaymentsOfLongTermDebtAndCapitalSecuritiesAbstract
+cash,quarter,line,Proceeds from issuance,34007,30111,,,,,,ProceedsFromIssuanceOfLongTermDebtAndCapitalSecuritiesNet
+cash,quarter,line,Repayment,-17294,-31286,,,,,,RepaymentsOfLongTermDebt
+cash,quarter,head,Preferred stock:,,,,,,,,ProceedsFromIssuanceOfPreferredStockPreferenceStockAndWarrantsAbstract
+cash,quarter,line,Proceeds from issuance,3993,0,,,,,,ProceedsFromIssuanceOfPreferredStockAndPreferenceStock
+cash,quarter,line,Redeemed,-3510,-2000,,,,,,PaymentsForRepurchaseOfRedeemablePreferredStock
+cash,quarter,line,Cash dividends paid,-743,-802,,,,,,PaymentsOfDividendsPreferredStockAndPreferenceStock
+cash,quarter,head,Common stock:,,,,,,,,wfc_CommonStockAbstract
+cash,quarter,line,Repurchased,-9515,-12516,,,,,,PaymentsForRepurchaseOfCommonStock
+cash,quarter,line,Cash dividends paid,-4261,-4036,,,,,,PaymentsOfDividendsCommonStock
+cash,quarter,line,"Other, net",-946,-810,,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,quarter,total,Net cash provided (used) by financing activities,85882,96061,,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,total,"Net change in cash, cash equivalents, and restricted cash",6767,-29386,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,"Cash, cash equivalents, and restricted cash at beginning of period",172593,201902,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,"Cash, cash equivalents, and restricted cash at end of period",179360,172516,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,head,Supplemental cash flow disclosures:,,,,,,,,SupplementalCashFlowInformationAbstract
+cash,quarter,line,Cash paid for interest,31897,29695,,,,,,InterestPaidNet

@@ -1,212 +1,212 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2026-01-31,https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm,filed 2026-03-13,,,,,,
 income,year,title,"Consolidated Statements of Income - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/R3.htm,,,,,,,
 income,year,dates,,"12 months to Jan. 31, 2026","12 months to Jan. 31, 2025","12 months to Jan. 31, 2024",,,,,
-income,year,head,Revenues:,,,,,,,,
-income,year,line,Net sales,706413,674538,642637,,,,,
-income,year,line,Membership and other income,6750,6447,5488,,,,,
-income,year,total,Total revenues,713163,680985,648125,,,,,
-income,year,head,Costs and expenses:,,,,,,,,
-income,year,line,Cost of sales,535395,511753,490142,,,,,
-income,year,line,"Operating, selling, general and administrative expenses",147943,139884,130971,,,,,
-income,year,total,Operating income,29825,29348,27012,,,,,
-income,year,head,Interest:,,,,,,,,
-income,year,line,Debt,2318,2249,2259,,,,,
-income,year,line,Finance lease,481,479,424,,,,,
-income,year,line,Interest income,-368,-483,-546,,,,,
-income,year,total,"Interest, net",2431,2245,2137,,,,,
-income,year,line,Other (gains) and losses,-2075,794,3027,,,,,
-income,year,total,Income before income taxes,29469,26309,21848,,,,,
-income,year,line,Provision for income taxes,7199,6152,5578,,,,,
-income,year,total,Consolidated net income,22270,20157,16270,,,,,
-income,year,line,Consolidated net income attributable to noncontrolling interest,-377,-721,-759,,,,,
-income,year,line,Consolidated net income attributable to Walmart,21893,19436,15511,,,,,
-income,year,head,Net income per common share:,,,,,,,,
-income,year,line,Basic net income per common share attributable to Walmart (in USD per share),2.74,2.42,1.92,,,,,
-income,year,line,Diluted net income per common share attributable to Walmart (in USD per share),2.73,2.41,1.91,,,,,
-income,year,head,Weighted-average common shares outstanding:,,,,,,,,
-income,year,line,Basic (in shares),7983,8041,8077,,,,,
-income,year,line,Diluted (in shares),8022,8081,8108,,,,,
-income,year,line,Dividends declared per common share (in USD per share),0.94,0.83,0.76,,,,,
+income,year,head,Revenues:,,,,,,,,RevenuesAbstract
+income,year,line,Net sales,706413,674538,642637,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,line,Membership and other income,6750,6447,5488,,,,,OtherIncome
+income,year,total,Total revenues,713163,680985,648125,,,,,Revenues
+income,year,head,Costs and expenses:,,,,,,,,CostsAndExpensesAbstract
+income,year,line,Cost of sales,535395,511753,490142,,,,,CostOfRevenue
+income,year,line,"Operating, selling, general and administrative expenses",147943,139884,130971,,,,,SellingGeneralAndAdministrativeExpense
+income,year,total,Operating income,29825,29348,27012,,,,,OperatingIncomeLoss
+income,year,head,Interest:,,,,,,,,InterestIncomeExpenseNetAbstract
+income,year,line,Debt,2318,2249,2259,,,,,InterestExpenseDebt
+income,year,line,Finance lease,481,479,424,,,,,wmt_FinanceLeaseAndFinancingObligationInterestExpense
+income,year,line,Interest income,-368,-483,-546,,,,,InvestmentIncomeInterest
+income,year,total,"Interest, net",2431,2245,2137,,,,,InterestIncomeExpenseNonoperatingNet
+income,year,line,Other (gains) and losses,-2075,794,3027,,,,,NonoperatingIncomeExpense
+income,year,total,Income before income taxes,29469,26309,21848,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,Provision for income taxes,7199,6152,5578,,,,,IncomeTaxExpenseBenefit
+income,year,total,Consolidated net income,22270,20157,16270,,,,,ProfitLoss
+income,year,line,Consolidated net income attributable to noncontrolling interest,-377,-721,-759,,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,year,line,Consolidated net income attributable to Walmart,21893,19436,15511,,,,,NetIncomeLoss
+income,year,head,Net income per common share:,,,,,,,,EarningsPerShareBasicAbstract
+income,year,line,Basic net income per common share attributable to Walmart (in USD per share),2.74,2.42,1.92,,,,,EarningsPerShareBasic
+income,year,line,Diluted net income per common share attributable to Walmart (in USD per share),2.73,2.41,1.91,,,,,EarningsPerShareDiluted
+income,year,head,Weighted-average common shares outstanding:,,,,,,,,WeightedAverageNumberOfSharesOutstandingAbstract
+income,year,line,Basic (in shares),7983,8041,8077,,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,year,line,Diluted (in shares),8022,8081,8108,,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,year,line,Dividends declared per common share (in USD per share),0.94,0.83,0.76,,,,,CommonStockDividendsPerShareDeclared
 balance,year,title,Consolidated Balance Sheets - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/R5.htm,,,,,,,
 balance,year,dates,,"at Jan. 31, 2026","at Jan. 31, 2025",,,,,,
-balance,year,head,Current assets:,,,,,,,,
-balance,year,line,Cash and cash equivalents,10727,9037,,,,,,
-balance,year,line,"Receivables, net",11172,9975,,,,,,
-balance,year,line,Inventories,58851,56435,,,,,,
-balance,year,line,Prepaid expenses and other,4124,4011,,,,,,
-balance,year,total,Total current assets,84874,79458,,,,,,
-balance,year,line,"Property and equipment, net",136083,119993,,,,,,
-balance,year,line,Operating lease right-of-use assets,14750,13599,,,,,,
-balance,year,line,"Finance lease right-of-use assets, net",6123,6112,,,,,,
-balance,year,line,Goodwill,28735,28792,,,,,,
-balance,year,line,Other long-term assets,14103,12869,,,,,,
-balance,year,total,Total assets,284668,260823,,,,,,
-balance,year,head,Current liabilities:,,,,,,,,
-balance,year,line,Short-term borrowings,6596,3068,,,,,,
-balance,year,line,Accounts payable,63061,58666,,,,,,
-balance,year,line,Accrued liabilities,31187,29345,,,,,,
-balance,year,line,Accrued income taxes,596,608,,,,,,
-balance,year,line,Long-term debt due within one year,3542,2598,,,,,,
-balance,year,line,Operating lease obligations due within one year,1631,1499,,,,,,
-balance,year,line,Finance lease obligations due within one year,856,800,,,,,,
-balance,year,total,Total current liabilities,107469,96584,,,,,,
-balance,year,line,Long-term debt,34624,33401,,,,,,
-balance,year,line,Long-term operating lease obligations,13941,12825,,,,,,
-balance,year,line,Long-term finance lease obligations,5905,5923,,,,,,
-balance,year,line,Deferred income taxes and other,16549,14398,,,,,,
-balance,year,head,Commitments and contingencies,,,,,,,,
-balance,year,line,Redeemable noncontrolling interest,293,271,,,,,,
-balance,year,head,Shareholders' equity:,,,,,,,,
-balance,year,line,Common stock,797,802,,,,,,
-balance,year,line,Capital in excess of par value,6816,5503,,,,,,
-balance,year,line,Retained earnings,104774,98313,,,,,,
-balance,year,line,Accumulated other comprehensive loss,-12770,-13605,,,,,,
-balance,year,total,Total Walmart shareholders' equity,99617,91013,,,,,,
-balance,year,line,Nonredeemable noncontrolling interest,6270,6408,,,,,,
-balance,year,total,Total shareholders' equity,105887,97421,,,,,,
-balance,year,total,"Total liabilities, redeemable noncontrolling interest, and shareholders' equity",284668,260823,,,,,,
+balance,year,head,Current assets:,,,,,,,,AssetsCurrentAbstract
+balance,year,line,Cash and cash equivalents,10727,9037,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,year,line,"Receivables, net",11172,9975,,,,,,ReceivablesNetCurrent
+balance,year,line,Inventories,58851,56435,,,,,,InventoryNet
+balance,year,line,Prepaid expenses and other,4124,4011,,,,,,PrepaidExpenseAndOtherAssetsCurrent
+balance,year,total,Total current assets,84874,79458,,,,,,AssetsCurrent
+balance,year,line,"Property and equipment, net",136083,119993,,,,,,PropertyPlantAndEquipmentNet
+balance,year,line,Operating lease right-of-use assets,14750,13599,,,,,,OperatingLeaseRightOfUseAsset
+balance,year,line,"Finance lease right-of-use assets, net",6123,6112,,,,,,FinanceLeaseRightOfUseAsset
+balance,year,line,Goodwill,28735,28792,,,,,,Goodwill
+balance,year,line,Other long-term assets,14103,12869,,,,,,OtherAssetsNoncurrent
+balance,year,total,Total assets,284668,260823,,,,,,Assets
+balance,year,head,Current liabilities:,,,,,,,,LiabilitiesCurrentAbstract
+balance,year,line,Short-term borrowings,6596,3068,,,,,,ShortTermBorrowings
+balance,year,line,Accounts payable,63061,58666,,,,,,AccountsPayableCurrent
+balance,year,line,Accrued liabilities,31187,29345,,,,,,AccruedLiabilitiesCurrent
+balance,year,line,Accrued income taxes,596,608,,,,,,AccruedIncomeTaxesCurrent
+balance,year,line,Long-term debt due within one year,3542,2598,,,,,,LongTermDebtCurrent
+balance,year,line,Operating lease obligations due within one year,1631,1499,,,,,,OperatingLeaseLiabilityCurrent
+balance,year,line,Finance lease obligations due within one year,856,800,,,,,,FinanceLeaseLiabilityCurrent
+balance,year,total,Total current liabilities,107469,96584,,,,,,LiabilitiesCurrent
+balance,year,line,Long-term debt,34624,33401,,,,,,LongTermDebtNoncurrent
+balance,year,line,Long-term operating lease obligations,13941,12825,,,,,,OperatingLeaseLiabilityNoncurrent
+balance,year,line,Long-term finance lease obligations,5905,5923,,,,,,FinanceLeaseLiabilityNoncurrent
+balance,year,line,Deferred income taxes and other,16549,14398,,,,,,DeferredIncomeTaxesAndOtherLiabilitiesNoncurrent
+balance,year,head,Commitments and contingencies,,,,,,,,CommitmentsAndContingencies
+balance,year,line,Redeemable noncontrolling interest,293,271,,,,,,RedeemableNoncontrollingInterestEquityCarryingAmount
+balance,year,head,Shareholders' equity:,,,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterestAbstract
+balance,year,line,Common stock,797,802,,,,,,CommonStockValue
+balance,year,line,Capital in excess of par value,6816,5503,,,,,,AdditionalPaidInCapital
+balance,year,line,Retained earnings,104774,98313,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,line,Accumulated other comprehensive loss,-12770,-13605,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,total,Total Walmart shareholders' equity,99617,91013,,,,,,StockholdersEquity
+balance,year,line,Nonredeemable noncontrolling interest,6270,6408,,,,,,MinorityInterest
+balance,year,total,Total shareholders' equity,105887,97421,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,year,total,"Total liabilities, redeemable noncontrolling interest, and shareholders' equity",284668,260823,,,,,,LiabilitiesAndStockholdersEquity
 cash,year,title,Consolidated Statements of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/R8.htm,,,,,,,
 cash,year,dates,,"12 months to Jan. 31, 2026","12 months to Jan. 31, 2025","12 months to Jan. 31, 2024",,,,,
-cash,year,head,Cash flows from operating activities:,,,,,,,,
-cash,year,line,Consolidated net income,22270,20157,16270,,,,,
-cash,year,head,Adjustments to reconcile consolidated net income to net cash provided by operating activities:,,,,,,,,
-cash,year,line,Depreciation and amortization,14203,12973,11853,,,,,
-cash,year,line,"Investment (gains) and losses, net",-2016,878,3193,,,,,
-cash,year,line,Deferred income taxes,2277,-635,-175,,,,,
-cash,year,line,Other operating activities,4079,2889,2642,,,,,
-cash,year,head,"Changes in certain assets and liabilities, net of effects of acquisitions and dispositions:",,,,,,,,
-cash,year,line,"Receivables, net",-1136,-1106,-797,,,,,
-cash,year,line,Inventories,-1443,-2755,2017,,,,,
-cash,year,line,Accounts payable,1611,3228,2515,,,,,
-cash,year,line,Accrued liabilities,1607,379,-1324,,,,,
-cash,year,line,Accrued income taxes,113,435,-468,,,,,
-cash,year,total,Net cash provided by operating activities,41565,36443,35726,,,,,
-cash,year,head,Cash flows from investing activities:,,,,,,,,
-cash,year,line,Payments for property and equipment,-26642,-23783,-20606,,,,,
-cash,year,line,Proceeds from the disposal of property and equipment,106,432,250,,,,,
-cash,year,line,Proceeds from disposal of certain strategic investments,927,4080,0,,,,,
-cash,year,line,"Payments for business acquisitions, net of cash acquired",-53,-1896,-9,,,,,
-cash,year,line,Other investing activities,-688,-212,-922,,,,,
-cash,year,total,Net cash used in investing activities,-26350,-21379,-21287,,,,,
-cash,year,head,Cash flows from financing activities:,,,,,,,,
-cash,year,line,Net change in short-term borrowings,3523,2212,512,,,,,
-cash,year,line,Proceeds from issuance of long-term debt,3983,0,4967,,,,,
-cash,year,line,Repayments of long-term debt,-2625,-3468,-4217,,,,,
-cash,year,line,Dividends paid,-7507,-6688,-6140,,,,,
-cash,year,line,Purchase of Company stock,-8088,-4494,-2779,,,,,
-cash,year,line,Dividends paid to noncontrolling interest,-439,-576,-763,,,,,
-cash,year,line,Purchase of noncontrolling interest,0,0,-3462,,,,,
-cash,year,line,Sale of subsidiary stock,111,362,716,,,,,
-cash,year,line,Other financing activities,-2511,-2170,-2248,,,,,
-cash,year,total,Net cash used in financing activities,-13553,-14822,-13414,,,,,
-cash,year,line,"Effect of exchange rates on cash, cash equivalents and restricted cash",123,-641,69,,,,,
-cash,year,total,"Net increase (decrease) in cash, cash equivalents and restricted cash",1785,-399,1094,,,,,
-cash,year,line,"Cash, cash equivalents and restricted cash at beginning of year",9536,9935,8841,,,,,
-cash,year,line,"Cash, cash equivalents and restricted cash at end of year",11321,9536,9935,,,,,
-cash,year,head,Supplemental disclosure of cash flow information:,,,,,,,,
-cash,year,line,Income taxes paid,5364,5884,5879,,,,,
-cash,year,line,Interest paid,2793,2739,2519,,,,,
+cash,year,head,Cash flows from operating activities:,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Consolidated net income,22270,20157,16270,,,,,ProfitLoss
+cash,year,head,Adjustments to reconcile consolidated net income to net cash provided by operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Depreciation and amortization,14203,12973,11853,,,,,DepreciationAmortizationAndAccretionNet
+cash,year,line,"Investment (gains) and losses, net",-2016,878,3193,,,,,GainLossOnInvestments
+cash,year,line,Deferred income taxes,2277,-635,-175,,,,,IncreaseDecreaseInDeferredIncomeTaxes
+cash,year,line,Other operating activities,4079,2889,2642,,,,,OtherNoncashIncomeExpense
+cash,year,head,"Changes in certain assets and liabilities, net of effects of acquisitions and dispositions:",,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,"Receivables, net",-1136,-1106,-797,,,,,IncreaseDecreaseInAccountsAndOtherReceivables
+cash,year,line,Inventories,-1443,-2755,2017,,,,,IncreaseDecreaseInRetailRelatedInventories
+cash,year,line,Accounts payable,1611,3228,2515,,,,,IncreaseDecreaseInAccountsPayable
+cash,year,line,Accrued liabilities,1607,379,-1324,,,,,IncreaseDecreaseInAccruedLiabilities
+cash,year,line,Accrued income taxes,113,435,-468,,,,,IncreaseDecreaseInAccruedTaxesPayable
+cash,year,total,Net cash provided by operating activities,41565,36443,35726,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,Cash flows from investing activities:,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,year,line,Payments for property and equipment,-26642,-23783,-20606,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,year,line,Proceeds from the disposal of property and equipment,106,432,250,,,,,ProceedsFromSaleOfPropertyPlantAndEquipment
+cash,year,line,Proceeds from disposal of certain strategic investments,927,4080,0,,,,,ProceedsFromSaleOfEquitySecuritiesFvNi
+cash,year,line,"Payments for business acquisitions, net of cash acquired",-53,-1896,-9,,,,,PaymentsToAcquireBusinessesNetOfCashAcquired
+cash,year,line,Other investing activities,-688,-212,-922,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,year,total,Net cash used in investing activities,-26350,-21379,-21287,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,Cash flows from financing activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,Net change in short-term borrowings,3523,2212,512,,,,,ProceedsFromRepaymentsOfShortTermDebt
+cash,year,line,Proceeds from issuance of long-term debt,3983,0,4967,,,,,ProceedsFromIssuanceOfLongTermDebt
+cash,year,line,Repayments of long-term debt,-2625,-3468,-4217,,,,,RepaymentsOfLongTermDebt
+cash,year,line,Dividends paid,-7507,-6688,-6140,,,,,PaymentsOfDividendsCommonStock
+cash,year,line,Purchase of Company stock,-8088,-4494,-2779,,,,,PaymentsForRepurchaseOfCommonStock
+cash,year,line,Dividends paid to noncontrolling interest,-439,-576,-763,,,,,PaymentsOfDividendsMinorityInterest
+cash,year,line,Purchase of noncontrolling interest,0,0,-3462,,,,,wmt_PurchaseofNoncontrollingInterest
+cash,year,line,Sale of subsidiary stock,111,362,716,,,,,ProceedsFromIssuanceOrSaleOfEquity
+cash,year,line,Other financing activities,-2511,-2170,-2248,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,year,total,Net cash used in financing activities,-13553,-14822,-13414,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,line,"Effect of exchange rates on cash, cash equivalents and restricted cash",123,-641,69,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,total,"Net increase (decrease) in cash, cash equivalents and restricted cash",1785,-399,1094,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,"Cash, cash equivalents and restricted cash at beginning of year",9536,9935,8841,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,"Cash, cash equivalents and restricted cash at end of year",11321,9536,9935,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,head,Supplemental disclosure of cash flow information:,,,,,,,,SupplementalCashFlowInformationAbstract
+cash,year,line,Income taxes paid,5364,5884,5879,,,,,IncomeTaxesPaidNet
+cash,year,line,Interest paid,2793,2739,2519,,,,,InterestPaidNet
 report,quarter,10-Q,for the period to 2026-10-31,https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm,filed 2026-11-30,,,,,,
 income,quarter,title,"Condensed Consolidated Statements of Income - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/R2.htm,,,,,,,
 income,quarter,dates,,"3 months to Oct. 31, 2026","3 months to Oct. 31, 2025","9 months to Oct. 31, 2026","9 months to Oct. 31, 2025",,,,
-income,quarter,head,Revenues:,,,,,,,,
-income,quarter,line,Net sales,186757,177769,548541,517500,,,,
-income,quarter,line,Membership and other income,2078,1727,5982,5007,,,,
-income,quarter,total,Total revenues,188835,179496,554523,522507,,,,
-income,quarter,head,Costs and expenses:,,,,,,,,
-income,quarter,line,Cost of sales,141003,134706,412865,391780,,,,
-income,quarter,line,"Operating, selling, general and administrative expenses",40062,38094,117012,109610,,,,
-income,quarter,total,Operating income,7770,6696,24646,21117,,,,
-income,quarter,head,Interest:,,,,,,,,
-income,quarter,line,Debt,648,563,1359,1733,,,,
-income,quarter,line,Finance lease,126,121,377,357,,,,
-income,quarter,line,Interest income,-89,-93,-260,-280,,,,
-income,quarter,total,"Interest, net",685,591,1476,1810,,,,
-income,quarter,line,Other (gains) and losses,341,-2081,1266,-4192,,,,
-income,quarter,total,Income before income taxes,6744,8186,21904,23499,,,,
-income,quarter,line,Provision for income taxes,1649,2098,4790,5621,,,,
-income,quarter,total,Consolidated net income,5095,6088,17114,17878,,,,
-income,quarter,line,Consolidated net (income) loss attributable to noncontrolling interest,-150,55,-473,-222,,,,
-income,quarter,line,Consolidated net income attributable to Walmart,4945,6143,16641,17656,,,,
-income,quarter,head,Net income per common share:,,,,,,,,
-income,quarter,line,Basic net income per common share attributable to Walmart (in dollars per share),0.62,0.77,2.09,2.21,,,,
-income,quarter,line,Diluted net income per common share attributable to Walmart (in dollars per share),0.62,0.77,2.09,2.20,,,,
-income,quarter,head,Weighted-average common shares outstanding:,,,,,,,,
-income,quarter,line,Basic (shares),7931,7974,7951,7987,,,,
-income,quarter,line,Diluted (shares),7952,8011,7976,8026,,,,
-income,quarter,line,Dividends declared per common share (in dollars per share),0,0,0.99,0.94,,,,
+income,quarter,head,Revenues:,,,,,,,,RevenuesAbstract
+income,quarter,line,Net sales,186757,177769,548541,517500,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,line,Membership and other income,2078,1727,5982,5007,,,,OtherIncome
+income,quarter,total,Total revenues,188835,179496,554523,522507,,,,Revenues
+income,quarter,head,Costs and expenses:,,,,,,,,CostsAndExpensesAbstract
+income,quarter,line,Cost of sales,141003,134706,412865,391780,,,,CostOfRevenue
+income,quarter,line,"Operating, selling, general and administrative expenses",40062,38094,117012,109610,,,,SellingGeneralAndAdministrativeExpense
+income,quarter,total,Operating income,7770,6696,24646,21117,,,,OperatingIncomeLoss
+income,quarter,head,Interest:,,,,,,,,InterestIncomeExpenseNetAbstract
+income,quarter,line,Debt,648,563,1359,1733,,,,InterestExpenseDebt
+income,quarter,line,Finance lease,126,121,377,357,,,,FinanceLeaseInterestExpense
+income,quarter,line,Interest income,-89,-93,-260,-280,,,,InvestmentIncomeInterest
+income,quarter,total,"Interest, net",685,591,1476,1810,,,,InterestIncomeExpenseNonoperatingNet
+income,quarter,line,Other (gains) and losses,341,-2081,1266,-4192,,,,NonoperatingIncomeExpense
+income,quarter,total,Income before income taxes,6744,8186,21904,23499,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,quarter,line,Provision for income taxes,1649,2098,4790,5621,,,,IncomeTaxExpenseBenefit
+income,quarter,total,Consolidated net income,5095,6088,17114,17878,,,,ProfitLoss
+income,quarter,line,Consolidated net (income) loss attributable to noncontrolling interest,-150,55,-473,-222,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,quarter,line,Consolidated net income attributable to Walmart,4945,6143,16641,17656,,,,NetIncomeLoss
+income,quarter,head,Net income per common share:,,,,,,,,EarningsPerShareBasicAbstract
+income,quarter,line,Basic net income per common share attributable to Walmart (in dollars per share),0.62,0.77,2.09,2.21,,,,EarningsPerShareBasic
+income,quarter,line,Diluted net income per common share attributable to Walmart (in dollars per share),0.62,0.77,2.09,2.20,,,,EarningsPerShareDiluted
+income,quarter,head,Weighted-average common shares outstanding:,,,,,,,,WeightedAverageNumberOfSharesOutstandingAbstract
+income,quarter,line,Basic (shares),7931,7974,7951,7987,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,quarter,line,Diluted (shares),7952,8011,7976,8026,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,quarter,line,Dividends declared per common share (in dollars per share),0,0,0.99,0.94,,,,CommonStockDividendsPerShareDeclared
 balance,quarter,title,Condensed Consolidated Balance Sheets - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/R4.htm,,,,,,,
 balance,quarter,dates,,"at Oct. 31, 2026","at Jan. 31, 2026","at Oct. 31, 2025",,,,,
-balance,quarter,head,Current assets:,,,,,,,,
-balance,quarter,line,Cash and cash equivalents,13432,10727,10582,,,,,
-balance,quarter,line,"Receivables, net",12769,11172,12115,,,,,
-balance,quarter,line,Inventories,70630,58851,65354,,,,,
-balance,quarter,line,Prepaid expenses and other,4611,4124,4869,,,,,
-balance,quarter,total,Total current assets,101442,84874,92920,,,,,
-balance,quarter,line,"Property and equipment, net",146694,136083,130201,,,,,
-balance,quarter,line,Operating lease right-of-use assets,16001,14750,14501,,,,,
-balance,quarter,line,"Finance lease right-of-use assets, net",6177,6123,6138,,,,,
-balance,quarter,line,Goodwill,29027,28735,28722,,,,,
-balance,quarter,line,Other long-term assets,12274,14103,16173,,,,,
-balance,quarter,total,Total assets,311615,284668,288655,,,,,
-balance,quarter,head,Current liabilities:,,,,,,,,
-balance,quarter,line,Short-term borrowings,12277,6596,8401,,,,,
-balance,quarter,line,Accounts payable,71410,63061,67156,,,,,
-balance,quarter,line,Dividends payable,1984,0,1908,,,,,
-balance,quarter,line,Accrued liabilities,32550,31187,31521,,,,,
-balance,quarter,line,Accrued income taxes,487,596,789,,,,,
-balance,quarter,line,Long-term debt due within one year,3221,3542,3523,,,,,
-balance,quarter,line,Operating lease obligations due within one year,1734,1631,1592,,,,,
-balance,quarter,line,Finance lease obligations due within one year,893,856,842,,,,,
-balance,quarter,total,Total current liabilities,124556,107469,115732,,,,,
-balance,quarter,line,Long-term debt,41962,34624,34445,,,,,
-balance,quarter,line,Long-term operating lease obligations,15126,13941,13705,,,,,
-balance,quarter,line,Long-term finance lease obligations,5939,5905,5916,,,,,
-balance,quarter,line,Deferred income taxes and other,17271,16549,16345,,,,,
-balance,quarter,head,Commitments and contingencies,,,,,,,,
-balance,quarter,line,Redeemable noncontrolling interest,293,293,306,,,,,
-balance,quarter,head,Shareholders' equity:,,,,,,,,
-balance,quarter,line,Common stock,792,797,797,,,,,
-balance,quarter,line,Capital in excess of par value,7265,6816,6863,,,,,
-balance,quarter,line,Retained earnings,105860,104774,101558,,,,,
-balance,quarter,line,Accumulated other comprehensive loss,-13694,-12770,-13124,,,,,
-balance,quarter,total,Total Walmart shareholders' equity,100223,99617,96094,,,,,
-balance,quarter,line,Nonredeemable noncontrolling interest,6245,6270,6112,,,,,
-balance,quarter,total,Total shareholders' equity,106468,105887,102206,,,,,
-balance,quarter,total,"Total liabilities, redeemable noncontrolling interest, and shareholders' equity",311615,284668,288655,,,,,
+balance,quarter,head,Current assets:,,,,,,,,AssetsCurrentAbstract
+balance,quarter,line,Cash and cash equivalents,13432,10727,10582,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,quarter,line,"Receivables, net",12769,11172,12115,,,,,ReceivablesNetCurrent
+balance,quarter,line,Inventories,70630,58851,65354,,,,,InventoryNet
+balance,quarter,line,Prepaid expenses and other,4611,4124,4869,,,,,PrepaidExpenseAndOtherAssetsCurrent
+balance,quarter,total,Total current assets,101442,84874,92920,,,,,AssetsCurrent
+balance,quarter,line,"Property and equipment, net",146694,136083,130201,,,,,PropertyPlantAndEquipmentNet
+balance,quarter,line,Operating lease right-of-use assets,16001,14750,14501,,,,,OperatingLeaseRightOfUseAsset
+balance,quarter,line,"Finance lease right-of-use assets, net",6177,6123,6138,,,,,FinanceLeaseRightOfUseAsset
+balance,quarter,line,Goodwill,29027,28735,28722,,,,,Goodwill
+balance,quarter,line,Other long-term assets,12274,14103,16173,,,,,OtherAssetsNoncurrent
+balance,quarter,total,Total assets,311615,284668,288655,,,,,Assets
+balance,quarter,head,Current liabilities:,,,,,,,,LiabilitiesCurrentAbstract
+balance,quarter,line,Short-term borrowings,12277,6596,8401,,,,,ShortTermBorrowings
+balance,quarter,line,Accounts payable,71410,63061,67156,,,,,AccountsPayableCurrent
+balance,quarter,line,Dividends payable,1984,0,1908,,,,,DividendsPayableCurrent
+balance,quarter,line,Accrued liabilities,32550,31187,31521,,,,,AccruedLiabilitiesCurrent
+balance,quarter,line,Accrued income taxes,487,596,789,,,,,AccruedIncomeTaxesCurrent
+balance,quarter,line,Long-term debt due within one year,3221,3542,3523,,,,,LongTermDebtCurrent
+balance,quarter,line,Operating lease obligations due within one year,1734,1631,1592,,,,,OperatingLeaseLiabilityCurrent
+balance,quarter,line,Finance lease obligations due within one year,893,856,842,,,,,FinanceLeaseLiabilityCurrent
+balance,quarter,total,Total current liabilities,124556,107469,115732,,,,,LiabilitiesCurrent
+balance,quarter,line,Long-term debt,41962,34624,34445,,,,,LongTermDebtNoncurrent
+balance,quarter,line,Long-term operating lease obligations,15126,13941,13705,,,,,OperatingLeaseLiabilityNoncurrent
+balance,quarter,line,Long-term finance lease obligations,5939,5905,5916,,,,,FinanceLeaseLiabilityNoncurrent
+balance,quarter,line,Deferred income taxes and other,17271,16549,16345,,,,,DeferredIncomeTaxesAndOtherLiabilitiesNoncurrent
+balance,quarter,head,Commitments and contingencies,,,,,,,,CommitmentsAndContingencies
+balance,quarter,line,Redeemable noncontrolling interest,293,293,306,,,,,RedeemableNoncontrollingInterestEquityCarryingAmount
+balance,quarter,head,Shareholders' equity:,,,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterestAbstract
+balance,quarter,line,Common stock,792,797,797,,,,,CommonStockValue
+balance,quarter,line,Capital in excess of par value,7265,6816,6863,,,,,AdditionalPaidInCapital
+balance,quarter,line,Retained earnings,105860,104774,101558,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,line,Accumulated other comprehensive loss,-13694,-12770,-13124,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,quarter,total,Total Walmart shareholders' equity,100223,99617,96094,,,,,StockholdersEquity
+balance,quarter,line,Nonredeemable noncontrolling interest,6245,6270,6112,,,,,MinorityInterest
+balance,quarter,total,Total shareholders' equity,106468,105887,102206,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,quarter,total,"Total liabilities, redeemable noncontrolling interest, and shareholders' equity",311615,284668,288655,,,,,LiabilitiesAndStockholdersEquity
 cash,quarter,title,Condensed Consolidated Statements of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/R7.htm,,,,,,,
 cash,quarter,dates,,"9 months to Oct. 31, 2026","9 months to Oct. 31, 2025",,,,,,
-cash,quarter,head,Cash flows from operating activities:,,,,,,,,
-cash,quarter,line,Consolidated net income,17114,17878,,,,,,
-cash,quarter,head,Adjustments to reconcile consolidated net income to net cash provided by operating activities:,,,,,,,,
-cash,quarter,line,Depreciation and amortization,11763,10462,,,,,,
-cash,quarter,line,"Investment (gains) and losses, net",1296,-4123,,,,,,
-cash,quarter,line,Deferred income taxes,1670,2310,,,,,,
-cash,quarter,line,Other operating activities,1502,2976,,,,,,
-cash,quarter,head,"Changes in certain assets and liabilities, net of effects of acquisitions and dispositions:",,,,,,,,
-cash,quarter,line,"Receivables, net",-1749,-2128,,,,,,
-cash,quarter,line,Inventories,-11898,-8221,,,,,,
-cash,quarter,line,Accounts payable,8842,7277,,,,,,
-cash,quarter,line,Accrued liabilities,1179,894,,,,,,
-cash,quarter,line,Accrued income taxes,-283,127,,,,,,
-cash,quarter,total,Net cash provided by operating activities,29436,27452,,,,,,
-cash,quarter,head,Cash flows from investing activities:,,,,,,,,
-cash,quarter,line,Payments for property and equipment,-22621,-18627,,,,,,
-cash,quarter,line,Proceeds from disposal of property and equipment,163,69,,,,,,
-cash,quarter,line,Proceeds from disposal of certain strategic investments,115,799,,,,,,
-cash,quarter,line,"Payments for business acquisitions, net of cash acquired",-998,-44,,,,,,
-cash,quarter,line,Other investing activities,-308,-1227,,,,,,
-cash,quarter,total,Net cash used in investing activities,-23649,-19030,,,,,,
-cash,quarter,head,Cash flows from financing activities:,,,,,,,,
-cash,quarter,line,Net change in short-term borrowings,5726,5313,,,,,,
-cash,quarter,line,Proceeds from issuance of long-term debt,10769,3983,,,,,,
-cash,quarter,line,Repayments of long-term debt,-3553,-2625,,,,,,
-cash,quarter,line,Dividends paid,-5913,-5630,,,,,,
-cash,quarter,line,Purchase of Company stock,-7830,-7008,,,,,,
-cash,quarter,line,Other financing activities,-2509,-1045,,,,,,
-cash,quarter,total,Net cash used in financing activities,-3310,-7012,,,,,,
-cash,quarter,line,"Effect of exchange rates on cash, cash equivalents and restricted cash",88,151,,,,,,
-cash,quarter,total,"Net increase in cash, cash equivalents and restricted cash",2565,1561,,,,,,
-cash,quarter,line,"Cash, cash equivalents and restricted cash at beginning of year",11321,9536,,,,,,
-cash,quarter,line,"Cash, cash equivalents and restricted cash at end of period",13886,11097,,,,,,
+cash,quarter,head,Cash flows from operating activities:,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Consolidated net income,17114,17878,,,,,,ProfitLoss
+cash,quarter,head,Adjustments to reconcile consolidated net income to net cash provided by operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Depreciation and amortization,11763,10462,,,,,,DepreciationAmortizationAndAccretionNet
+cash,quarter,line,"Investment (gains) and losses, net",1296,-4123,,,,,,GainLossOnInvestments
+cash,quarter,line,Deferred income taxes,1670,2310,,,,,,IncreaseDecreaseInDeferredIncomeTaxes
+cash,quarter,line,Other operating activities,1502,2976,,,,,,OtherNoncashIncomeExpense
+cash,quarter,head,"Changes in certain assets and liabilities, net of effects of acquisitions and dispositions:",,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,quarter,line,"Receivables, net",-1749,-2128,,,,,,IncreaseDecreaseInAccountsAndOtherReceivables
+cash,quarter,line,Inventories,-11898,-8221,,,,,,IncreaseDecreaseInRetailRelatedInventories
+cash,quarter,line,Accounts payable,8842,7277,,,,,,IncreaseDecreaseInAccountsPayable
+cash,quarter,line,Accrued liabilities,1179,894,,,,,,IncreaseDecreaseInAccruedLiabilities
+cash,quarter,line,Accrued income taxes,-283,127,,,,,,IncreaseDecreaseInAccruedTaxesPayable
+cash,quarter,total,Net cash provided by operating activities,29436,27452,,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,Cash flows from investing activities:,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,quarter,line,Payments for property and equipment,-22621,-18627,,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,quarter,line,Proceeds from disposal of property and equipment,163,69,,,,,,ProceedsFromSaleOfPropertyPlantAndEquipment
+cash,quarter,line,Proceeds from disposal of certain strategic investments,115,799,,,,,,ProceedsFromSaleOfEquitySecuritiesFvNi
+cash,quarter,line,"Payments for business acquisitions, net of cash acquired",-998,-44,,,,,,PaymentsToAcquireBusinessesNetOfCashAcquired
+cash,quarter,line,Other investing activities,-308,-1227,,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,quarter,total,Net cash used in investing activities,-23649,-19030,,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,Cash flows from financing activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,Net change in short-term borrowings,5726,5313,,,,,,ProceedsFromRepaymentsOfShortTermDebt
+cash,quarter,line,Proceeds from issuance of long-term debt,10769,3983,,,,,,ProceedsFromIssuanceOfLongTermDebt
+cash,quarter,line,Repayments of long-term debt,-3553,-2625,,,,,,RepaymentsOfLongTermDebt
+cash,quarter,line,Dividends paid,-5913,-5630,,,,,,PaymentsOfDividendsCommonStock
+cash,quarter,line,Purchase of Company stock,-7830,-7008,,,,,,PaymentsForRepurchaseOfCommonStock
+cash,quarter,line,Other financing activities,-2509,-1045,,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,quarter,total,Net cash used in financing activities,-3310,-7012,,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,line,"Effect of exchange rates on cash, cash equivalents and restricted cash",88,151,,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,total,"Net increase in cash, cash equivalents and restricted cash",2565,1561,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,"Cash, cash equivalents and restricted cash at beginning of year",11321,9536,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,"Cash, cash equivalents and restricted cash at end of period",13886,11097,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents

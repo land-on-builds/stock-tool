@@ -1,278 +1,278 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2025-12-31,https://www.sec.gov/Archives/edgar/data/821189/000082118926000054/eog-20251231.htm,filed 2026-02-24,,,,,,
 income,year,title,"CONSOLIDATED STATEMENTS OF INCOME AND COMPREHENSIVE INCOME - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/821189/000082118926000054/R3.htm,,,,,,,
 income,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-income,year,head,Operating Revenues and Other,,,,,,,,
-income,year,line,"Gains (Losses) on Asset Dispositions, Net",-35,16,95,,,,,
-income,year,total,Total,22632,23698,24186,,,,,
-income,year,head,Operating Expenses,,,,,,,,
-income,year,line,Lease and Well,1675,1572,1454,,,,,
-income,year,line,"Gathering, Processing and Transportation Costs",2134,1722,1620,,,,,
-income,year,line,Exploration Costs,236,174,181,,,,,
-income,year,line,Dry Hole Costs,49,14,1,,,,,
-income,year,line,Impairments,843,391,202,,,,,
-income,year,line,Marketing Costs,4795,5717,5709,,,,,
-income,year,line,"Depreciation, Depletion and Amortization",4461,4108,3492,,,,,
-income,year,line,General and Administrative,820,669,640,,,,,
-income,year,line,Taxes Other Than Income,1234,1249,1284,,,,,
-income,year,total,Total,16247,15616,14583,,,,,
-income,year,total,Operating Income,6385,8082,9603,,,,,
-income,year,line,"Other Income, Net",212,274,234,,,,,
-income,year,total,Income Before Interest Expense and Income Taxes,6597,8356,9837,,,,,
-income,year,head,Interest Expense,,,,,,,,
-income,year,line,Incurred,321,183,181,,,,,
-income,year,line,Capitalized,-86,-45,-33,,,,,
-income,year,total,"Interest Expense, Net",235,138,148,,,,,
-income,year,total,Income Before Income Taxes,6362,8218,9689,,,,,
-income,year,line,Income Tax Provision,1382,1815,2095,,,,,
-income,year,total,Net Income,4980,6403,7594,,,,,
-income,year,head,Net Income Per Share,,,,,,,,
-income,year,line,Basic ( in usd per share),9.17,11.31,13.07,,,,,
-income,year,line,Diluted (in usd per share),9.12,11.25,13.00,,,,,
-income,year,head,Average Number of Common Shares,,,,,,,,
-income,year,line,Basic (in shares),543,566,581,,,,,
-income,year,line,Diluted (in shares),546,569,584,,,,,
-income,year,head,Comprehensive Income,,,,,,,,
-income,year,line,Net Income,4980,6403,7594,,,,,
-income,year,head,Other Comprehensive Income (Loss),,,,,,,,
-income,year,line,Foreign Currency Translation Adjustments,-2,4,-1,,,,,
-income,year,line,Deferred Postretirement Plan,-1,1,0,,,,,
-income,year,total,Other comprehensive income (loss),-3,5,-1,,,,,
-income,year,total,Comprehensive Income,4977,6408,7593,,,,,
-income,year,head,Crude Oil and Condensate,,,,,,,,
-income,year,head,Operating Revenues and Other,,,,,,,,
-income,year,line,Revenue from contract with customer,12501,13921,13748,,,,,
-income,year,head,Natural Gas Liquids,,,,,,,,
-income,year,head,Operating Revenues and Other,,,,,,,,
-income,year,line,Revenue from contract with customer,2376,2106,1884,,,,,
-income,year,head,Natural Gas,,,,,,,,
-income,year,head,Operating Revenues and Other,,,,,,,,
-income,year,line,Revenue from contract with customer,2791,1551,1744,,,,,
-income,year,head,"Gains on Mark-to-Market Financial Commodity and Other Derivative Contracts, Net",,,,,,,,
-income,year,head,Operating Revenues and Other,,,,,,,,
-income,year,line,Revenue not from contract with customer,13,204,818,,,,,
-income,year,head,"Gathering, Processing and Marketing",,,,,,,,
-income,year,head,Operating Revenues and Other,,,,,,,,
-income,year,line,Revenue from contract with customer,4914,5800,5806,,,,,
-income,year,head,"Other, Net",,,,,,,,
-income,year,head,Operating Revenues and Other,,,,,,,,
-income,year,line,Revenue not from contract with customer,72,100,91,,,,,
+income,year,head,Operating Revenues and Other,,,,,,,,RevenuesAbstract
+income,year,line,"Gains (Losses) on Asset Dispositions, Net",-35,16,95,,,,,GainLossOnDispositionOfAssets1
+income,year,total,Total,22632,23698,24186,,,,,Revenues
+income,year,head,Operating Expenses,,,,,,,,CostOfRevenueAbstract
+income,year,line,Lease and Well,1675,1572,1454,,,,,OperatingLeaseExpense
+income,year,line,"Gathering, Processing and Transportation Costs",2134,1722,1620,,,,,eog_GatheringProcessingAndTransportationCosts
+income,year,line,Exploration Costs,236,174,181,,,,,ExplorationExpense
+income,year,line,Dry Hole Costs,49,14,1,,,,,ResultsOfOperationsDryHoleCosts
+income,year,line,Impairments,843,391,202,,,,,ImpairmentOfOilAndGasProperties
+income,year,line,Marketing Costs,4795,5717,5709,,,,,eog_MarketingCosts
+income,year,line,"Depreciation, Depletion and Amortization",4461,4108,3492,,,,,DepreciationDepletionAndAmortization
+income,year,line,General and Administrative,820,669,640,,,,,GeneralAndAdministrativeExpense
+income,year,line,Taxes Other Than Income,1234,1249,1284,,,,,eog_TaxesOtherThanIncome
+income,year,total,Total,16247,15616,14583,,,,,CostsAndExpenses
+income,year,total,Operating Income,6385,8082,9603,,,,,OperatingIncomeLoss
+income,year,line,"Other Income, Net",212,274,234,,,,,OtherNonoperatingIncomeExpense
+income,year,total,Income Before Interest Expense and Income Taxes,6597,8356,9837,,,,,eog_IncomeBeforeInterestExpenseAndIncomeTaxes
+income,year,head,Interest Expense,,,,,,,,InterestExpenseAbstract
+income,year,line,Incurred,321,183,181,,,,,InterestCostsIncurred
+income,year,line,Capitalized,-86,-45,-33,,,,,InterestCostsCapitalizedAdjustment
+income,year,total,"Interest Expense, Net",235,138,148,,,,,InterestExpenseNonoperating
+income,year,total,Income Before Income Taxes,6362,8218,9689,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,Income Tax Provision,1382,1815,2095,,,,,IncomeTaxExpenseBenefit
+income,year,total,Net Income,4980,6403,7594,,,,,NetIncomeLoss
+income,year,head,Net Income Per Share,,,,,,,,EarningsPerShareBasicAbstract
+income,year,line,Basic ( in usd per share),9.17,11.31,13.07,,,,,EarningsPerShareBasic
+income,year,line,Diluted (in usd per share),9.12,11.25,13.00,,,,,EarningsPerShareDiluted
+income,year,head,Average Number of Common Shares,,,,,,,,EarningsPerShareBasicOtherDisclosuresAbstract
+income,year,line,Basic (in shares),543,566,581,,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,year,line,Diluted (in shares),546,569,584,,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,year,head,Comprehensive Income,,,,,,,,StatementOfIncomeAndComprehensiveIncomeAbstract
+income,year,line,Net Income,4980,6403,7594,,,,,NetIncomeLoss
+income,year,head,Other Comprehensive Income (Loss),,,,,,,,OtherComprehensiveIncomeLossNetOfTaxPeriodIncreaseDecreaseAbstract
+income,year,line,Foreign Currency Translation Adjustments,-2,4,-1,,,,,OtherComprehensiveIncomeLossForeignCurrencyTransactionAndTranslationAdjustmentNetOfTax
+income,year,line,Deferred Postretirement Plan,-1,1,0,,,,,OtherComprehensiveIncomeLossPensionAndOtherPostretirementBenefitPlansAdjustmentNetOfTax
+income,year,total,Other comprehensive income (loss),-3,5,-1,,,,,OtherComprehensiveIncomeLossNetOfTax
+income,year,total,Comprehensive Income,4977,6408,7593,,,,,ComprehensiveIncomeNetOfTaxIncludingPortionAttributableToNoncontrollingInterest
+income,year,head,Crude Oil and Condensate,,,,,,,,srt_ProductOrServiceAxis=us-gaap_OilAndCondensateMember
+income,year,head,Operating Revenues and Other,,,,,,,,RevenuesAbstract
+income,year,line,Revenue from contract with customer,12501,13921,13748,,,,,RevenueFromContractWithCustomerIncludingAssessedTax
+income,year,head,Natural Gas Liquids,,,,,,,,srt_ProductOrServiceAxis=srt_NaturalGasLiquidsReservesMember
+income,year,head,Operating Revenues and Other,,,,,,,,RevenuesAbstract
+income,year,line,Revenue from contract with customer,2376,2106,1884,,,,,RevenueFromContractWithCustomerIncludingAssessedTax
+income,year,head,Natural Gas,,,,,,,,srt_ProductOrServiceAxis=us-gaap_NaturalGasProductionMember
+income,year,head,Operating Revenues and Other,,,,,,,,RevenuesAbstract
+income,year,line,Revenue from contract with customer,2791,1551,1744,,,,,RevenueFromContractWithCustomerIncludingAssessedTax
+income,year,head,"Gains on Mark-to-Market Financial Commodity and Other Derivative Contracts, Net",,,,,,,,srt_ProductOrServiceAxis=eog_GainsLossesOnMarkToMarketCommodityDerivativeContractsAndOtherDerivativeContractsNetMember
+income,year,head,Operating Revenues and Other,,,,,,,,RevenuesAbstract
+income,year,line,Revenue not from contract with customer,13,204,818,,,,,RevenueNotFromContractWithCustomer
+income,year,head,"Gathering, Processing and Marketing",,,,,,,,srt_ProductOrServiceAxis=us-gaap_NaturalGasGatheringTransportationMarketingAndProcessingMember
+income,year,head,Operating Revenues and Other,,,,,,,,RevenuesAbstract
+income,year,line,Revenue from contract with customer,4914,5800,5806,,,,,RevenueFromContractWithCustomerIncludingAssessedTax
+income,year,head,"Other, Net",,,,,,,,srt_ProductOrServiceAxis=eog_OtherNetMember
+income,year,head,Operating Revenues and Other,,,,,,,,RevenuesAbstract
+income,year,line,Revenue not from contract with customer,72,100,91,,,,,RevenueNotFromContractWithCustomer
 balance,year,title,CONSOLIDATED BALANCE SHEETS - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/821189/000082118926000054/R4.htm,,,,,,,
 balance,year,dates,,"at Dec. 31, 2025","at Dec. 31, 2024",,,,,,
-balance,year,head,Current Assets,,,,,,,,
-balance,year,line,Cash and Cash Equivalents,3396,7092,,,,,,
-balance,year,line,"Accounts Receivable, Net",2681,2650,,,,,,
-balance,year,line,Inventories,1014,985,,,,,,
-balance,year,line,Assets from Price Risk Management Activities,18,0,,,,,,
-balance,year,line,Other,547,503,,,,,,
-balance,year,total,Total,7656,11230,,,,,,
-balance,year,head,"Property, Plant and Equipment",,,,,,,,
-balance,year,line,Oil and Gas Properties (Successful Efforts Method),89857,77091,,,,,,
-balance,year,line,"Other Property, Plant and Equipment",6832,6418,,,,,,
-balance,year,total,"Total Property, Plant and Equipment",96689,83509,,,,,,
-balance,year,line,"Less: Accumulated Depreciation, Depletion and Amortization",-54348,-49297,,,,,,
-balance,year,total,"Total Property, Plant and Equipment, Net",42341,34212,,,,,,
-balance,year,line,Deferred Income Taxes,39,39,,,,,,
-balance,year,line,Other Assets,1763,1705,,,,,,
-balance,year,total,Total Assets,51799,47186,,,,,,
-balance,year,head,Current Liabilities,,,,,,,,
-balance,year,line,Accounts Payable,2904,2464,,,,,,
-balance,year,line,Accrued Taxes Payable,299,1007,,,,,,
-balance,year,line,Dividends Payable,544,539,,,,,,
-balance,year,line,Liabilities from Price Risk Management Activities,0,116,,,,,,
-balance,year,line,Current Portion of Long-Term Debt,27,532,,,,,,
-balance,year,line,Current Portion of Operating Lease Liabilities,472,315,,,,,,
-balance,year,line,Other,445,381,,,,,,
-balance,year,total,Total,4691,5354,,,,,,
-balance,year,line,Long-Term Debt,7909,4220,,,,,,
-balance,year,line,Other Liabilities,2512,2395,,,,,,
-balance,year,line,Deferred Income Taxes,6854,5866,,,,,,
-balance,year,head,Commitments and Contingencies (Note 8),,,,,,,,
-balance,year,head,Stockholders' Equity,,,,,,,,
-balance,year,line,"Common Stock, $0.01 Par, 1,280,000,000 Shares Authorized and 589,044,385 Shares and 588,939,584 Shares Issued at December 31, 2025 and 2024, respectively",206,206,,,,,,
-balance,year,line,Additional Paid in Capital,6027,6090,,,,,,
-balance,year,line,Accumulated Other Comprehensive Loss,-7,-4,,,,,,
-balance,year,line,Retained Earnings,29765,26941,,,,,,
-balance,year,line,"Common Stock Held in Treasury, 51,374,169 Shares and 31,731,107 Shares at December 31, 2025 and 2024, respectively",-6158,-3882,,,,,,
-balance,year,total,Total Stockholders' Equity,29833,29351,,,,,,
-balance,year,total,Total Liabilities and Stockholders' Equity,51799,47186,,,,,,
+balance,year,head,Current Assets,,,,,,,,CashAndCashEquivalentsAtCarryingValueAbstract
+balance,year,line,Cash and Cash Equivalents,3396,7092,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,year,line,"Accounts Receivable, Net",2681,2650,,,,,,AccountsReceivableNetCurrent
+balance,year,line,Inventories,1014,985,,,,,,InventoryNet
+balance,year,line,Assets from Price Risk Management Activities,18,0,,,,,,eog_AssetsFromPriceRiskManagementActivities
+balance,year,line,Other,547,503,,,,,,OtherAssetsCurrent
+balance,year,total,Total,7656,11230,,,,,,AssetsCurrent
+balance,year,head,"Property, Plant and Equipment",,,,,,,,PropertyPlantAndEquipmentNetAbstract
+balance,year,line,Oil and Gas Properties (Successful Efforts Method),89857,77091,,,,,,OilAndGasPropertySuccessfulEffortMethodGross
+balance,year,line,"Other Property, Plant and Equipment",6832,6418,,,,,,PropertyPlantAndEquipmentOther
+balance,year,total,"Total Property, Plant and Equipment",96689,83509,,,,,,PropertyPlantAndEquipmentGross
+balance,year,line,"Less: Accumulated Depreciation, Depletion and Amortization",-54348,-49297,,,,,,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment
+balance,year,total,"Total Property, Plant and Equipment, Net",42341,34212,,,,,,PropertyPlantAndEquipmentNet
+balance,year,line,Deferred Income Taxes,39,39,,,,,,DeferredIncomeTaxAssetsNet
+balance,year,line,Other Assets,1763,1705,,,,,,OtherAssetsNoncurrent
+balance,year,total,Total Assets,51799,47186,,,,,,Assets
+balance,year,head,Current Liabilities,,,,,,,,LiabilitiesCurrentAbstract
+balance,year,line,Accounts Payable,2904,2464,,,,,,AccountsPayableCurrent
+balance,year,line,Accrued Taxes Payable,299,1007,,,,,,TaxesPayableCurrent
+balance,year,line,Dividends Payable,544,539,,,,,,DividendsPayableCurrentAndNoncurrent
+balance,year,line,Liabilities from Price Risk Management Activities,0,116,,,,,,DerivativeLiabilitiesCurrent
+balance,year,line,Current Portion of Long-Term Debt,27,532,,,,,,LongTermDebtCurrent
+balance,year,line,Current Portion of Operating Lease Liabilities,472,315,,,,,,OperatingLeaseLiabilityCurrent
+balance,year,line,Other,445,381,,,,,,OtherLiabilitiesCurrent
+balance,year,total,Total,4691,5354,,,,,,LiabilitiesCurrent
+balance,year,line,Long-Term Debt,7909,4220,,,,,,LongTermDebtNoncurrent
+balance,year,line,Other Liabilities,2512,2395,,,,,,OtherLiabilitiesNoncurrent
+balance,year,line,Deferred Income Taxes,6854,5866,,,,,,DeferredIncomeTaxLiabilitiesNet
+balance,year,head,Commitments and Contingencies (Note 8),,,,,,,,CommitmentsAndContingencies
+balance,year,head,Stockholders' Equity,,,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterestAbstract
+balance,year,line,"Common Stock, $0.01 Par, 1,280,000,000 Shares Authorized and 589,044,385 Shares and 588,939,584 Shares Issued at December 31, 2025 and 2024, respectively",206,206,,,,,,CommonStockValue
+balance,year,line,Additional Paid in Capital,6027,6090,,,,,,AdditionalPaidInCapital
+balance,year,line,Accumulated Other Comprehensive Loss,-7,-4,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,line,Retained Earnings,29765,26941,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,line,"Common Stock Held in Treasury, 51,374,169 Shares and 31,731,107 Shares at December 31, 2025 and 2024, respectively",-6158,-3882,,,,,,TreasuryStockCommonValue
+balance,year,total,Total Stockholders' Equity,29833,29351,,,,,,StockholdersEquity
+balance,year,total,Total Liabilities and Stockholders' Equity,51799,47186,,,,,,LiabilitiesAndStockholdersEquity
 cash,year,title,CONSOLIDATED STATEMENTS OF CASH FLOWS - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/821189/000082118926000054/R8.htm,,,,,,,
 cash,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-cash,year,head,Cash Flows from Operating Activities,,,,,,,,
-cash,year,line,Net Income,4980,6403,7594,,,,,
-cash,year,head,Items Not Requiring (Providing) Cash,,,,,,,,
-cash,year,line,"Depreciation, Depletion and Amortization",4461,4108,3492,,,,,
-cash,year,line,Impairments,843,391,202,,,,,
-cash,year,line,Stock-Based Compensation Expenses,216,199,177,,,,,
-cash,year,line,Deferred Income Taxes,343,467,683,,,,,
-cash,year,line,"(Gains) Losses on Asset Dispositions, Net",35,-16,-95,,,,,
-cash,year,line,"Other, Net",27,17,27,,,,,
-cash,year,line,Dry Hole Costs,49,14,1,,,,,
-cash,year,head,Mark-to-Market Financial Commodity and Other Derivative Contracts,,,,,,,,
-cash,year,line,"Gains, Net",-13,-204,-818,,,,,
-cash,year,line,Net Cash Received from (Payments for) Settlements of Financial Commodity Derivative Contracts,-56,214,-112,,,,,
-cash,year,line,"Other, Net",-1,0,-2,,,,,
-cash,year,head,Changes in Components of Working Capital and Other Assets and Liabilities,,,,,,,,
-cash,year,line,Accounts Receivable,300,101,-38,,,,,
-cash,year,line,Inventories,-49,259,-231,,,,,
-cash,year,line,Accounts Payable,-271,-36,-119,,,,,
-cash,year,line,Accrued Taxes Payable,-735,541,61,,,,,
-cash,year,line,Other Assets,-17,44,39,,,,,
-cash,year,line,Other Liabilities,17,23,184,,,,,
-cash,year,line,Changes in Components of Working Capital Associated with Investing Activities,-85,-382,295,,,,,
-cash,year,total,Net Cash Provided by Operating Activities,10044,12143,11340,,,,,
-cash,year,head,Investing Cash Flows,,,,,,,,
-cash,year,line,"Acquisition of Encino Acquisition Partners, LLC, Net of Cash Acquired",-4451,0,0,,,,,
-cash,year,line,Additions to Oil and Gas Properties,-6115,-5353,-5385,,,,,
-cash,year,line,"Additions to Other Property, Plant and Equipment",-479,-1019,-800,,,,,
-cash,year,line,Proceeds from Sales of Assets,24,23,140,,,,,
-cash,year,line,Changes in Components of Working Capital Associated with Investing Activities,85,382,-295,,,,,
-cash,year,total,Net Cash Used in Investing Activities,-10936,-5967,-6340,,,,,
-cash,year,head,Financing Cash Flows,,,,,,,,
-cash,year,line,Long-Term Debt Borrowings,4471,985,0,,,,,
-cash,year,line,Long-Term Debt Repayments,-2516,0,-1250,,,,,
-cash,year,line,Dividends Paid,-2161,-2087,-3386,,,,,
-cash,year,line,Treasury Stock Purchased,-2564,-3246,-1038,,,,,
-cash,year,line,Proceeds from Stock Options Exercised and Employee Stock Purchase Plan,23,22,20,,,,,
-cash,year,line,Debt Issuance and Other Financing Costs,-25,-2,-8,,,,,
-cash,year,line,Repayment of Finance Lease Liabilities,-32,-33,-32,,,,,
-cash,year,total,Net Cash Used in Financing Activities,-2804,-4361,-5694,,,,,
-cash,year,line,Effect of Exchange Rate Changes on Cash,0,-1,0,,,,,
-cash,year,total,Increase (Decrease) in Cash and Cash Equivalents,-3696,1814,-694,,,,,
-cash,year,line,Cash and Cash Equivalents at Beginning of Year,7092,5278,5972,,,,,
-cash,year,line,Cash and Cash Equivalents at End of Year,3396,7092,5278,,,,,
+cash,year,head,Cash Flows from Operating Activities,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Net Income,4980,6403,7594,,,,,NetIncomeLoss
+cash,year,head,Items Not Requiring (Providing) Cash,,,,,,,,AdjustmentsNoncashItemsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,"Depreciation, Depletion and Amortization",4461,4108,3492,,,,,DepreciationDepletionAndAmortization
+cash,year,line,Impairments,843,391,202,,,,,ImpairmentOfOilAndGasProperties
+cash,year,line,Stock-Based Compensation Expenses,216,199,177,,,,,ShareBasedCompensation
+cash,year,line,Deferred Income Taxes,343,467,683,,,,,DeferredIncomeTaxExpenseBenefit
+cash,year,line,"(Gains) Losses on Asset Dispositions, Net",35,-16,-95,,,,,GainLossOnDispositionOfAssets1
+cash,year,line,"Other, Net",27,17,27,,,,,OtherNoncashIncomeExpense
+cash,year,line,Dry Hole Costs,49,14,1,,,,,ResultsOfOperationsDryHoleCosts
+cash,year,head,Mark-to-Market Financial Commodity and Other Derivative Contracts,,,,,,,,UnrealizedGainLossOnDerivativesAndCommodityContractsAbstract
+cash,year,line,"Gains, Net",-13,-204,-818,,,,,GainLossOnDerivativeInstrumentsNetPretax
+cash,year,line,Net Cash Received from (Payments for) Settlements of Financial Commodity Derivative Contracts,-56,214,-112,,,,,eog_CashReceivedPaidOnDerivativeInstrumentsNet
+cash,year,line,"Other, Net",-1,0,-2,,,,,eog_OtherNetExcludingGainsLosses
+cash,year,head,Changes in Components of Working Capital and Other Assets and Liabilities,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,Accounts Receivable,300,101,-38,,,,,IncreaseDecreaseInReceivables
+cash,year,line,Inventories,-49,259,-231,,,,,IncreaseDecreaseInInventories
+cash,year,line,Accounts Payable,-271,-36,-119,,,,,IncreaseDecreaseInAccountsPayable
+cash,year,line,Accrued Taxes Payable,-735,541,61,,,,,IncreaseDecreaseInAccruedTaxesPayable
+cash,year,line,Other Assets,-17,44,39,,,,,IncreaseDecreaseInOtherOperatingAssets
+cash,year,line,Other Liabilities,17,23,184,,,,,IncreaseDecreaseInOtherOperatingLiabilities
+cash,year,line,Changes in Components of Working Capital Associated with Investing Activities,-85,-382,295,,,,,eog_ChangesInComponentsOfWorkingCapitalAssociatedWithInvestingAndFinancingActivities
+cash,year,total,Net Cash Provided by Operating Activities,10044,12143,11340,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,Investing Cash Flows,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,year,line,"Acquisition of Encino Acquisition Partners, LLC, Net of Cash Acquired",-4451,0,0,,,,,PaymentsToAcquireBusinessesNetOfCashAcquired
+cash,year,line,Additions to Oil and Gas Properties,-6115,-5353,-5385,,,,,PaymentsToAcquireOilAndGasPropertyAndEquipment
+cash,year,line,"Additions to Other Property, Plant and Equipment",-479,-1019,-800,,,,,PaymentsToAcquireOtherPropertyPlantAndEquipment
+cash,year,line,Proceeds from Sales of Assets,24,23,140,,,,,ProceedsFromSaleOfOilAndGasPropertyAndEquipment
+cash,year,line,Changes in Components of Working Capital Associated with Investing Activities,85,382,-295,,,,,eog_ChangesInComponentsOfWorkingCapitalAssociatedWithInvestingActivities
+cash,year,total,Net Cash Used in Investing Activities,-10936,-5967,-6340,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,Financing Cash Flows,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,Long-Term Debt Borrowings,4471,985,0,,,,,ProceedsFromIssuanceOfDebt
+cash,year,line,Long-Term Debt Repayments,-2516,0,-1250,,,,,RepaymentsOfLongTermDebt
+cash,year,line,Dividends Paid,-2161,-2087,-3386,,,,,PaymentsOfOrdinaryDividends
+cash,year,line,Treasury Stock Purchased,-2564,-3246,-1038,,,,,PaymentsForRepurchaseOfCommonStock
+cash,year,line,Proceeds from Stock Options Exercised and Employee Stock Purchase Plan,23,22,20,,,,,ProceedsFromStockOptionsExercised
+cash,year,line,Debt Issuance and Other Financing Costs,-25,-2,-8,,,,,PaymentsOfDebtIssuanceCosts
+cash,year,line,Repayment of Finance Lease Liabilities,-32,-33,-32,,,,,FinanceLeasePrincipalPayments
+cash,year,total,Net Cash Used in Financing Activities,-2804,-4361,-5694,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,line,Effect of Exchange Rate Changes on Cash,0,-1,0,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,total,Increase (Decrease) in Cash and Cash Equivalents,-3696,1814,-694,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,Cash and Cash Equivalents at Beginning of Year,7092,5278,5972,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,Cash and Cash Equivalents at End of Year,3396,7092,5278,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
 report,quarter,10-Q,for the period to 2026-09-30,https://www.sec.gov/Archives/edgar/data/821189/000082118926000227/eog-20260930.htm,filed 2026-11-05,,,,,,
 income,quarter,title,"CONDENSED CONSOLIDATED STATEMENTS OF INCOME AND COMPREHENSIVE INCOME - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/821189/000082118926000227/R2.htm,,,,,,,
 income,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-income,quarter,head,Operating Revenues and Other,,,,,,,,
-income,quarter,line,"Gains (Losses) on Asset Dispositions, Net",242,-18,331,-19,,,,
-income,quarter,total,Total,8549,5847,24090,16994,,,,
-income,quarter,head,Operating Expenses,,,,,,,,
-income,quarter,line,Lease and Well,493,431,1422,1228,,,,
-income,quarter,line,"Gathering, Processing and Transportation Costs",693,587,2023,1482,,,,
-income,quarter,line,Exploration Costs,54,71,146,186,,,,
-income,quarter,line,Dry Hole Costs,29,0,82,45,,,,
-income,quarter,line,Impairments,24,71,82,154,,,,
-income,quarter,line,Marketing Costs,1781,1134,5115,3675,,,,
-income,quarter,line,"Depreciation, Depletion and Amortization",1292,1169,3744,3235,,,,
-income,quarter,line,General and Administrative,196,239,594,596,,,,
-income,quarter,line,Taxes Other Than Income,401,309,1170,951,,,,
-income,quarter,total,Total,4963,4011,14378,11552,,,,
-income,quarter,total,Operating Income,3586,1836,9712,5442,,,,
-income,quarter,line,"Other Income, Net",45,59,106,179,,,,
-income,quarter,total,Income Before Interest Expense and Income Taxes,3631,1895,9818,5621,,,,
-income,quarter,line,"Interest Expense, Net",67,71,200,169,,,,
-income,quarter,total,Income Before Income Taxes,3564,1824,9618,5452,,,,
-income,quarter,line,Income Tax Provision,783,353,2133,1173,,,,
-income,quarter,total,Net Income,2781,1471,7485,4279,,,,
-income,quarter,head,Net Income Per Share,,,,,,,,
-income,quarter,line,Basic (in USD per share),5.37,2.72,14.26,7.85,,,,
-income,quarter,line,Diluted (in USD per share),5.33,2.70,14.18,7.81,,,,
-income,quarter,head,Average Number of Common Shares,,,,,,,,
-income,quarter,line,Basic (in shares),518,541,525,545,,,,
-income,quarter,line,Diluted (in shares),522,544,528,548,,,,
-income,quarter,head,Comprehensive Income,,,,,,,,
-income,quarter,line,Net Income,2781,1471,7485,4279,,,,
-income,quarter,head,Other Comprehensive Income (Loss),,,,,,,,
-income,quarter,line,Foreign Currency Translation Adjustments,0,2,2,-1,,,,
-income,quarter,total,Other Comprehensive Income (Loss),0,2,2,-1,,,,
-income,quarter,total,Comprehensive Income,2781,1473,7487,4278,,,,
-income,quarter,head,Crude Oil and Condensate,,,,,,,,
-income,quarter,head,Operating Revenues and Other,,,,,,,,
-income,quarter,line,Revenue from contract with customer,4392,3243,12870,9510,,,,
-income,quarter,head,Natural Gas Liquids,,,,,,,,
-income,quarter,head,Operating Revenues and Other,,,,,,,,
-income,quarter,line,Revenue from contract with customer,858,604,2292,1710,,,,
-income,quarter,head,Natural Gas,,,,,,,,
-income,quarter,head,Operating Revenues and Other,,,,,,,,
-income,quarter,line,Revenue from contract with customer,1085,707,2918,1944,,,,
-income,quarter,head,"Gains on Mark-to-Market Financial Commodity and Other Derivative Contracts, Net",,,,,,,,
-income,quarter,head,Operating Revenues and Other,,,,,,,,
-income,quarter,line,Revenue not from contract with customer,105,116,258,32,,,,
-income,quarter,head,"Gathering, Processing and Marketing",,,,,,,,
-income,quarter,head,Operating Revenues and Other,,,,,,,,
-income,quarter,line,Revenue from contract with customer,1846,1178,5353,3765,,,,
-income,quarter,head,"Other, Net",,,,,,,,
-income,quarter,head,Operating Revenues and Other,,,,,,,,
-income,quarter,line,Revenue not from contract with customer,21,17,68,52,,,,
+income,quarter,head,Operating Revenues and Other,,,,,,,,RevenuesAbstract
+income,quarter,line,"Gains (Losses) on Asset Dispositions, Net",242,-18,331,-19,,,,GainLossOnDispositionOfAssets1
+income,quarter,total,Total,8549,5847,24090,16994,,,,Revenues
+income,quarter,head,Operating Expenses,,,,,,,,CostOfRevenueAbstract
+income,quarter,line,Lease and Well,493,431,1422,1228,,,,OperatingLeaseExpense
+income,quarter,line,"Gathering, Processing and Transportation Costs",693,587,2023,1482,,,,eog_GatheringProcessingAndTransportationCosts
+income,quarter,line,Exploration Costs,54,71,146,186,,,,ExplorationExpense
+income,quarter,line,Dry Hole Costs,29,0,82,45,,,,ResultsOfOperationsDryHoleCosts
+income,quarter,line,Impairments,24,71,82,154,,,,ImpairmentOfOilAndGasProperties
+income,quarter,line,Marketing Costs,1781,1134,5115,3675,,,,eog_MarketingCosts
+income,quarter,line,"Depreciation, Depletion and Amortization",1292,1169,3744,3235,,,,DepreciationDepletionAndAmortization
+income,quarter,line,General and Administrative,196,239,594,596,,,,GeneralAndAdministrativeExpense
+income,quarter,line,Taxes Other Than Income,401,309,1170,951,,,,eog_TaxesOtherThanIncome
+income,quarter,total,Total,4963,4011,14378,11552,,,,CostsAndExpenses
+income,quarter,total,Operating Income,3586,1836,9712,5442,,,,OperatingIncomeLoss
+income,quarter,line,"Other Income, Net",45,59,106,179,,,,OtherNonoperatingIncomeExpense
+income,quarter,total,Income Before Interest Expense and Income Taxes,3631,1895,9818,5621,,,,eog_IncomeBeforeInterestExpenseAndIncomeTaxes
+income,quarter,line,"Interest Expense, Net",67,71,200,169,,,,InterestExpenseNonoperating
+income,quarter,total,Income Before Income Taxes,3564,1824,9618,5452,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,quarter,line,Income Tax Provision,783,353,2133,1173,,,,IncomeTaxExpenseBenefit
+income,quarter,total,Net Income,2781,1471,7485,4279,,,,NetIncomeLoss
+income,quarter,head,Net Income Per Share,,,,,,,,EarningsPerShareBasicAbstract
+income,quarter,line,Basic (in USD per share),5.37,2.72,14.26,7.85,,,,EarningsPerShareBasic
+income,quarter,line,Diluted (in USD per share),5.33,2.70,14.18,7.81,,,,EarningsPerShareDiluted
+income,quarter,head,Average Number of Common Shares,,,,,,,,EarningsPerShareBasicOtherDisclosuresAbstract
+income,quarter,line,Basic (in shares),518,541,525,545,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,quarter,line,Diluted (in shares),522,544,528,548,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,quarter,head,Comprehensive Income,,,,,,,,StatementOfIncomeAndComprehensiveIncomeAbstract
+income,quarter,line,Net Income,2781,1471,7485,4279,,,,NetIncomeLoss
+income,quarter,head,Other Comprehensive Income (Loss),,,,,,,,OtherComprehensiveIncomeLossNetOfTaxPeriodIncreaseDecreaseAbstract
+income,quarter,line,Foreign Currency Translation Adjustments,0,2,2,-1,,,,OtherComprehensiveIncomeLossForeignCurrencyTransactionAndTranslationAdjustmentNetOfTax
+income,quarter,total,Other Comprehensive Income (Loss),0,2,2,-1,,,,OtherComprehensiveIncomeLossNetOfTax
+income,quarter,total,Comprehensive Income,2781,1473,7487,4278,,,,ComprehensiveIncomeNetOfTaxIncludingPortionAttributableToNoncontrollingInterest
+income,quarter,head,Crude Oil and Condensate,,,,,,,,srt_ProductOrServiceAxis=us-gaap_OilAndCondensateMember
+income,quarter,head,Operating Revenues and Other,,,,,,,,RevenuesAbstract
+income,quarter,line,Revenue from contract with customer,4392,3243,12870,9510,,,,RevenueFromContractWithCustomerIncludingAssessedTax
+income,quarter,head,Natural Gas Liquids,,,,,,,,srt_ProductOrServiceAxis=srt_NaturalGasLiquidsReservesMember
+income,quarter,head,Operating Revenues and Other,,,,,,,,RevenuesAbstract
+income,quarter,line,Revenue from contract with customer,858,604,2292,1710,,,,RevenueFromContractWithCustomerIncludingAssessedTax
+income,quarter,head,Natural Gas,,,,,,,,srt_ProductOrServiceAxis=us-gaap_NaturalGasProductionMember
+income,quarter,head,Operating Revenues and Other,,,,,,,,RevenuesAbstract
+income,quarter,line,Revenue from contract with customer,1085,707,2918,1944,,,,RevenueFromContractWithCustomerIncludingAssessedTax
+income,quarter,head,"Gains on Mark-to-Market Financial Commodity and Other Derivative Contracts, Net",,,,,,,,srt_ProductOrServiceAxis=eog_GainsLossesOnMarkToMarketCommodityAndOtherDerivativeContractsMember
+income,quarter,head,Operating Revenues and Other,,,,,,,,RevenuesAbstract
+income,quarter,line,Revenue not from contract with customer,105,116,258,32,,,,RevenueNotFromContractWithCustomer
+income,quarter,head,"Gathering, Processing and Marketing",,,,,,,,srt_ProductOrServiceAxis=us-gaap_NaturalGasGatheringTransportationMarketingAndProcessingMember
+income,quarter,head,Operating Revenues and Other,,,,,,,,RevenuesAbstract
+income,quarter,line,Revenue from contract with customer,1846,1178,5353,3765,,,,RevenueFromContractWithCustomerIncludingAssessedTax
+income,quarter,head,"Other, Net",,,,,,,,srt_ProductOrServiceAxis=eog_OtherNetMember
+income,quarter,head,Operating Revenues and Other,,,,,,,,RevenuesAbstract
+income,quarter,line,Revenue not from contract with customer,21,17,68,52,,,,RevenueNotFromContractWithCustomer
 balance,quarter,title,CONDENSED CONSOLIDATED BALANCE SHEETS - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/821189/000082118926000227/R3.htm,,,,,,,
 balance,quarter,dates,,"at Sep. 30, 2026","at Dec. 31, 2025",,,,,,
-balance,quarter,head,Current Assets,,,,,,,,
-balance,quarter,line,Cash and Cash Equivalents,5747,3396,,,,,,
-balance,quarter,line,"Accounts Receivable, Net",3955,2681,,,,,,
-balance,quarter,line,Inventories,938,1014,,,,,,
-balance,quarter,line,Other,607,565,,,,,,
-balance,quarter,total,Total,11247,7656,,,,,,
-balance,quarter,head,"Property, Plant and Equipment",,,,,,,,
-balance,quarter,line,Oil and Gas Properties (Successful Efforts Method),88943,89857,,,,,,
-balance,quarter,line,"Other Property, Plant and Equipment",6757,6832,,,,,,
-balance,quarter,total,"Total Property, Plant and Equipment",95700,96689,,,,,,
-balance,quarter,line,"Less: Accumulated Depreciation, Depletion and Amortization",-52212,-54348,,,,,,
-balance,quarter,total,"Total Property, Plant and Equipment, Net",43488,42341,,,,,,
-balance,quarter,line,Deferred Income Taxes,31,39,,,,,,
-balance,quarter,line,Other Assets,1702,1763,,,,,,
-balance,quarter,total,Total Assets,56468,51799,,,,,,
-balance,quarter,head,Current Liabilities,,,,,,,,
-balance,quarter,line,Accounts Payable,3364,2904,,,,,,
-balance,quarter,line,Accrued Taxes Payable,1234,299,,,,,,
-balance,quarter,line,Dividends Payable,525,544,,,,,,
-balance,quarter,line,Current Portion of Long-Term Debt,28,27,,,,,,
-balance,quarter,line,Current Portion of Operating Lease Liabilities,340,472,,,,,,
-balance,quarter,line,Other,433,445,,,,,,
-balance,quarter,total,Total,5924,4691,,,,,,
-balance,quarter,line,Long-Term Debt,7894,7909,,,,,,
-balance,quarter,line,Other Liabilities,2441,2512,,,,,,
-balance,quarter,line,Deferred Income Taxes,7108,6854,,,,,,
-balance,quarter,head,Commitments and Contingencies (Note 5),,,,,,,,
-balance,quarter,head,Stockholders' Equity,,,,,,,,
-balance,quarter,line,"Common Stock, $0.01 Par, 1,280,000,000 Shares Authorized and 589,044,385 Shares Issued at both September 30, 2026 and December 31, 2025",206,206,,,,,,
-balance,quarter,line,Additional Paid-In Capital,5899,6027,,,,,,
-balance,quarter,line,Accumulated Other Comprehensive Loss,-5,-7,,,,,,
-balance,quarter,line,Retained Earnings,35642,29765,,,,,,
-balance,quarter,line,"Common Stock Held in Treasury, 69,108,372 Shares at September 30, 2026 and 51,374,169 Shares at December 31, 2025",-8641,-6158,,,,,,
-balance,quarter,total,Total Stockholders' Equity,33101,29833,,,,,,
-balance,quarter,total,Total Liabilities and Stockholders' Equity,56468,51799,,,,,,
+balance,quarter,head,Current Assets,,,,,,,,CashAndCashEquivalentsAtCarryingValueAbstract
+balance,quarter,line,Cash and Cash Equivalents,5747,3396,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,quarter,line,"Accounts Receivable, Net",3955,2681,,,,,,AccountsReceivableNetCurrent
+balance,quarter,line,Inventories,938,1014,,,,,,InventoryNet
+balance,quarter,line,Other,607,565,,,,,,OtherAssetsCurrent
+balance,quarter,total,Total,11247,7656,,,,,,AssetsCurrent
+balance,quarter,head,"Property, Plant and Equipment",,,,,,,,PropertyPlantAndEquipmentNetAbstract
+balance,quarter,line,Oil and Gas Properties (Successful Efforts Method),88943,89857,,,,,,OilAndGasPropertySuccessfulEffortMethodGross
+balance,quarter,line,"Other Property, Plant and Equipment",6757,6832,,,,,,PropertyPlantAndEquipmentOther
+balance,quarter,total,"Total Property, Plant and Equipment",95700,96689,,,,,,PropertyPlantAndEquipmentGross
+balance,quarter,line,"Less: Accumulated Depreciation, Depletion and Amortization",-52212,-54348,,,,,,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment
+balance,quarter,total,"Total Property, Plant and Equipment, Net",43488,42341,,,,,,PropertyPlantAndEquipmentNet
+balance,quarter,line,Deferred Income Taxes,31,39,,,,,,DeferredIncomeTaxAssetsNet
+balance,quarter,line,Other Assets,1702,1763,,,,,,OtherAssetsNoncurrent
+balance,quarter,total,Total Assets,56468,51799,,,,,,Assets
+balance,quarter,head,Current Liabilities,,,,,,,,LiabilitiesCurrentAbstract
+balance,quarter,line,Accounts Payable,3364,2904,,,,,,AccountsPayableCurrent
+balance,quarter,line,Accrued Taxes Payable,1234,299,,,,,,TaxesPayableCurrent
+balance,quarter,line,Dividends Payable,525,544,,,,,,DividendsPayableCurrentAndNoncurrent
+balance,quarter,line,Current Portion of Long-Term Debt,28,27,,,,,,LongTermDebtCurrent
+balance,quarter,line,Current Portion of Operating Lease Liabilities,340,472,,,,,,OperatingLeaseLiabilityCurrent
+balance,quarter,line,Other,433,445,,,,,,OtherLiabilitiesCurrent
+balance,quarter,total,Total,5924,4691,,,,,,LiabilitiesCurrent
+balance,quarter,line,Long-Term Debt,7894,7909,,,,,,LongTermDebtNoncurrent
+balance,quarter,line,Other Liabilities,2441,2512,,,,,,OtherLiabilitiesNoncurrent
+balance,quarter,line,Deferred Income Taxes,7108,6854,,,,,,DeferredIncomeTaxLiabilitiesNet
+balance,quarter,head,Commitments and Contingencies (Note 5),,,,,,,,CommitmentsAndContingencies
+balance,quarter,head,Stockholders' Equity,,,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterestAbstract
+balance,quarter,line,"Common Stock, $0.01 Par, 1,280,000,000 Shares Authorized and 589,044,385 Shares Issued at both September 30, 2026 and December 31, 2025",206,206,,,,,,CommonStockValue
+balance,quarter,line,Additional Paid-In Capital,5899,6027,,,,,,AdditionalPaidInCapital
+balance,quarter,line,Accumulated Other Comprehensive Loss,-5,-7,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,quarter,line,Retained Earnings,35642,29765,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,line,"Common Stock Held in Treasury, 69,108,372 Shares at September 30, 2026 and 51,374,169 Shares at December 31, 2025",-8641,-6158,,,,,,TreasuryStockCommonValue
+balance,quarter,total,Total Stockholders' Equity,33101,29833,,,,,,StockholdersEquity
+balance,quarter,total,Total Liabilities and Stockholders' Equity,56468,51799,,,,,,LiabilitiesAndStockholdersEquity
 cash,quarter,title,CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/821189/000082118926000227/R7.htm,,,,,,,
 cash,quarter,dates,,"9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,,,
-cash,quarter,head,Cash Flows from Operating Activities,,,,,,,,
-cash,quarter,line,Net Income,7485,4279,,,,,,
-cash,quarter,head,Items Not Requiring (Providing) Cash,,,,,,,,
-cash,quarter,line,"Depreciation, Depletion and Amortization",3744,3235,,,,,,
-cash,quarter,line,Impairments,82,154,,,,,,
-cash,quarter,line,Stock-Based Compensation Expenses,173,156,,,,,,
-cash,quarter,line,Deferred Income Taxes,258,427,,,,,,
-cash,quarter,line,"(Gains) Losses on Asset Dispositions, Net",-331,19,,,,,,
-cash,quarter,line,"Other, Net",23,24,,,,,,
-cash,quarter,line,Dry Hole Costs,82,45,,,,,,
-cash,quarter,head,Mark-to-Market Financial Commodity and Other Derivative Contracts,,,,,,,,
-cash,quarter,line,"Gains, Net",-258,-32,,,,,,
-cash,quarter,line,Net Cash Received from (Payments for) Settlements of Financial Commodity Derivative Contracts,32,-35,,,,,,
-cash,quarter,line,"Other, Net",-2,0,,,,,,
-cash,quarter,head,Changes in Components of Working Capital and Other Assets and Liabilities,,,,,,,,
-cash,quarter,line,Accounts Receivable,-1261,303,,,,,,
-cash,quarter,line,Inventories,20,35,,,,,,
-cash,quarter,line,Accounts Payable,411,-231,,,,,,
-cash,quarter,line,Accrued Taxes Payable,934,-632,,,,,,
-cash,quarter,line,Other Assets,39,-114,,,,,,
-cash,quarter,line,Other Liabilities,-39,7,,,,,,
-cash,quarter,line,Changes in Components of Working Capital Associated with Investing Activities,56,-208,,,,,,
-cash,quarter,total,Net Cash Provided by Operating Activities,11448,7432,,,,,,
-cash,quarter,head,Investing Cash Flows,,,,,,,,
-cash,quarter,line,"Acquisition of Encino Acquisition Partners, LLC, Net of Cash Acquired",0,-4464,,,,,,
-cash,quarter,line,Additions to Oil and Gas Properties,-4605,-4572,,,,,,
-cash,quarter,line,"Additions to Other Property, Plant and Equipment",-418,-367,,,,,,
-cash,quarter,line,Proceeds from Sales of Assets,394,21,,,,,,
-cash,quarter,line,Changes in Components of Working Capital Associated with Investing Activities,-56,208,,,,,,
-cash,quarter,total,Net Cash Used in Investing Activities,-4685,-9174,,,,,,
-cash,quarter,head,Financing Cash Flows,,,,,,,,
-cash,quarter,line,Long-Term Debt Borrowings,0,3472,,,,,,
-cash,quarter,line,Long-Term Debt Repayments,0,-1766,,,,,,
-cash,quarter,line,Dividends Paid,-1628,-1611,,,,,,
-cash,quarter,line,Treasury Stock Purchased,-2780,-1887,,,,,,
-cash,quarter,line,Proceeds from Stock Options Exercised and Employee Stock Purchase Plan,16,11,,,,,,
-cash,quarter,line,Debt Issuance and Other Financing Costs,0,-14,,,,,,
-cash,quarter,line,Repayment of Finance Lease Liabilities,-20,-25,,,,,,
-cash,quarter,total,Net Cash Used in Financing Activities,-4412,-1820,,,,,,
-cash,quarter,total,Increase (Decrease) in Cash and Cash Equivalents,2351,-3562,,,,,,
-cash,quarter,line,Cash and Cash Equivalents at Beginning of Period,3396,7092,,,,,,
-cash,quarter,line,Cash and Cash Equivalents at End of Period,5747,3530,,,,,,
+cash,quarter,head,Cash Flows from Operating Activities,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Net Income,7485,4279,,,,,,NetIncomeLoss
+cash,quarter,head,Items Not Requiring (Providing) Cash,,,,,,,,AdjustmentsNoncashItemsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,"Depreciation, Depletion and Amortization",3744,3235,,,,,,DepreciationDepletionAndAmortization
+cash,quarter,line,Impairments,82,154,,,,,,ImpairmentOfOilAndGasProperties
+cash,quarter,line,Stock-Based Compensation Expenses,173,156,,,,,,ShareBasedCompensation
+cash,quarter,line,Deferred Income Taxes,258,427,,,,,,DeferredIncomeTaxExpenseBenefit
+cash,quarter,line,"(Gains) Losses on Asset Dispositions, Net",-331,19,,,,,,GainLossOnDispositionOfAssets1
+cash,quarter,line,"Other, Net",23,24,,,,,,OtherNoncashIncomeExpense
+cash,quarter,line,Dry Hole Costs,82,45,,,,,,ResultsOfOperationsDryHoleCosts
+cash,quarter,head,Mark-to-Market Financial Commodity and Other Derivative Contracts,,,,,,,,UnrealizedGainLossOnDerivativesAndCommodityContractsAbstract
+cash,quarter,line,"Gains, Net",-258,-32,,,,,,GainLossOnDerivativeInstrumentsNetPretax
+cash,quarter,line,Net Cash Received from (Payments for) Settlements of Financial Commodity Derivative Contracts,32,-35,,,,,,eog_NetCashReceivedFromPaymentsForSettlementsOfFinancialCommodityDerivativeContracts
+cash,quarter,line,"Other, Net",-2,0,,,,,,eog_OtherNetRelatedToProductImbalance
+cash,quarter,head,Changes in Components of Working Capital and Other Assets and Liabilities,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,quarter,line,Accounts Receivable,-1261,303,,,,,,IncreaseDecreaseInReceivables
+cash,quarter,line,Inventories,20,35,,,,,,IncreaseDecreaseInInventories
+cash,quarter,line,Accounts Payable,411,-231,,,,,,IncreaseDecreaseInAccountsPayable
+cash,quarter,line,Accrued Taxes Payable,934,-632,,,,,,IncreaseDecreaseInAccruedTaxesPayable
+cash,quarter,line,Other Assets,39,-114,,,,,,IncreaseDecreaseInOtherOperatingAssets
+cash,quarter,line,Other Liabilities,-39,7,,,,,,IncreaseDecreaseInOtherOperatingLiabilities
+cash,quarter,line,Changes in Components of Working Capital Associated with Investing Activities,56,-208,,,,,,eog_ChangesInComponentsOfWorkingCapitalAssociatedWithInvestingAndFinancingActivities
+cash,quarter,total,Net Cash Provided by Operating Activities,11448,7432,,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,Investing Cash Flows,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,quarter,line,"Acquisition of Encino Acquisition Partners, LLC, Net of Cash Acquired",0,-4464,,,,,,PaymentsToAcquireBusinessesNetOfCashAcquired
+cash,quarter,line,Additions to Oil and Gas Properties,-4605,-4572,,,,,,PaymentsToAcquireOilAndGasPropertyAndEquipment
+cash,quarter,line,"Additions to Other Property, Plant and Equipment",-418,-367,,,,,,PaymentsToAcquireOtherPropertyPlantAndEquipment
+cash,quarter,line,Proceeds from Sales of Assets,394,21,,,,,,ProceedsFromSaleOfOilAndGasPropertyAndEquipment
+cash,quarter,line,Changes in Components of Working Capital Associated with Investing Activities,-56,208,,,,,,eog_ChangesInComponentsOfWorkingCapitalAssociatedWithInvestingActivities
+cash,quarter,total,Net Cash Used in Investing Activities,-4685,-9174,,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,Financing Cash Flows,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,Long-Term Debt Borrowings,0,3472,,,,,,ProceedsFromIssuanceOfDebt
+cash,quarter,line,Long-Term Debt Repayments,0,-1766,,,,,,RepaymentsOfLongTermDebt
+cash,quarter,line,Dividends Paid,-1628,-1611,,,,,,PaymentsOfOrdinaryDividends
+cash,quarter,line,Treasury Stock Purchased,-2780,-1887,,,,,,PaymentsForRepurchaseOfCommonStock
+cash,quarter,line,Proceeds from Stock Options Exercised and Employee Stock Purchase Plan,16,11,,,,,,ProceedsFromStockOptionsExercised
+cash,quarter,line,Debt Issuance and Other Financing Costs,0,-14,,,,,,PaymentsOfDebtIssuanceCosts
+cash,quarter,line,Repayment of Finance Lease Liabilities,-20,-25,,,,,,FinanceLeasePrincipalPayments
+cash,quarter,total,Net Cash Used in Financing Activities,-4412,-1820,,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,total,Increase (Decrease) in Cash and Cash Equivalents,2351,-3562,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,Cash and Cash Equivalents at Beginning of Period,3396,7092,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,Cash and Cash Equivalents at End of Period,5747,3530,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents

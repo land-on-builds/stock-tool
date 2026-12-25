@@ -1,253 +1,253 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2025-12-31,https://www.sec.gov/Archives/edgar/data/4962/000000496226000080/axp-20251231.htm,filed 2026-02-06,,,,,,
 income,year,title,"Consolidated Statements of Income - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/4962/000000496226000080/R3.htm,,,,,,,
 income,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-income,year,head,Non-interest revenues,,,,,,,,
-income,year,line,Total non-interest revenues,54865,50406,47381,,,,,
-income,year,head,Interest income,,,,,,,,
-income,year,line,Interest on loans,23234,21095,17697,,,,,
-income,year,line,Interest and dividends on investment securities,63,86,128,,,,,
-income,year,line,Deposits with banks and other,2301,2614,2158,,,,,
-income,year,total,Total interest income,25598,23795,19983,,,,,
-income,year,head,Interest expense,,,,,,,,
-income,year,line,Deposits,5425,5695,4865,,,,,
-income,year,line,Long-term debt and other,2809,2557,1984,,,,,
-income,year,total,Total interest expense,8234,8252,6849,,,,,
-income,year,total,Net interest income,17364,15543,13134,,,,,
-income,year,total,Total revenues net of interest expense,72229,65949,60515,,,,,
-income,year,head,Provisions for credit losses,,,,,,,,
-income,year,line,Provisions for credit losses,5256,5185,4923,,,,,
-income,year,total,Total revenues net of interest expense after provisions for credit losses,66973,60764,55592,,,,,
-income,year,head,Expenses,,,,,,,,
-income,year,line,Card Member rewards,18409,16599,15367,,,,,
-income,year,line,Business development,6457,5886,5657,,,,,
-income,year,line,Card Member services,6057,4782,3968,,,,,
-income,year,line,Marketing,6252,6040,5213,,,,,
-income,year,line,Salaries and employee benefits,9016,8198,8067,,,,,
-income,year,line,"Other, net",6987,6364,6807,,,,,
-income,year,total,Total expenses,53178,47869,45079,,,,,
-income,year,total,Pretax income,13795,12895,10513,,,,,
-income,year,line,Income tax provision,2962,2766,2139,,,,,
-income,year,total,Net income,10833,10129,8374,,,,,
-income,year,head,Earnings per Common Share,,,,,,,,
-income,year,line,Basic (in dollars per share),15.41,14.04,11.23,,,,,
-income,year,line,Diluted (in dollars per share),15.38,14.01,11.21,,,,,
-income,year,head,Average common shares outstanding for earnings per common share:,,,,,,,,
-income,year,line,Basic (in shares),695,712,735,,,,,
-income,year,line,Diluted (in shares),696,713,736,,,,,
-income,year,head,Card Member receivables,,,,,,,,
-income,year,head,Provisions for credit losses,,,,,,,,
-income,year,line,Provisions for credit losses,751,774,880,,,,,
-income,year,head,Card Member loans,,,,,,,,
-income,year,head,Provisions for credit losses,,,,,,,,
-income,year,line,Provisions for credit losses,4067,4109,3839,,,,,
-income,year,head,Other,,,,,,,,
-income,year,head,Provisions for credit losses,,,,,,,,
-income,year,line,Provisions for credit losses,438,302,204,,,,,
-income,year,head,Discount revenue,,,,,,,,
-income,year,head,Non-interest revenues,,,,,,,,
-income,year,line,Total non-interest revenues,37401,35192,33416,,,,,
-income,year,head,Net card fees,,,,,,,,
-income,year,head,Non-interest revenues,,,,,,,,
-income,year,line,Total non-interest revenues,9993,8449,7255,,,,,
-income,year,head,Service fees and other revenue,,,,,,,,
-income,year,head,Non-interest revenues,,,,,,,,
-income,year,line,Total non-interest revenues,7471,6765,6710,,,,,
+income,year,head,Non-interest revenues,,,,,,,,NoninterestIncomeAbstract
+income,year,line,Total non-interest revenues,54865,50406,47381,,,,,NoninterestIncome
+income,year,head,Interest income,,,,,,,,InterestAndDividendIncomeOperatingAbstract
+income,year,line,Interest on loans,23234,21095,17697,,,,,InterestAndFeeIncomeLoansAndLeases
+income,year,line,Interest and dividends on investment securities,63,86,128,,,,,InterestAndDividendIncomeSecurities
+income,year,line,Deposits with banks and other,2301,2614,2158,,,,,InterestIncomeDepositsWithFinancialInstitutions
+income,year,total,Total interest income,25598,23795,19983,,,,,InterestAndDividendIncomeOperating
+income,year,head,Interest expense,,,,,,,,InterestExpenseOperatingAbstract
+income,year,line,Deposits,5425,5695,4865,,,,,InterestExpenseDeposits
+income,year,line,Long-term debt and other,2809,2557,1984,,,,,InterestExpenseLongTermDebt
+income,year,total,Total interest expense,8234,8252,6849,,,,,InterestExpenseOperating
+income,year,total,Net interest income,17364,15543,13134,,,,,InterestIncomeExpenseNet
+income,year,total,Total revenues net of interest expense,72229,65949,60515,,,,,RevenuesNetOfInterestExpense
+income,year,head,Provisions for credit losses,,,,,,,,ProvisionForLoanLeaseAndOtherLossesAbstract
+income,year,line,Provisions for credit losses,5256,5185,4923,,,,,ProvisionForLoanLossesExpensed
+income,year,total,Total revenues net of interest expense after provisions for credit losses,66973,60764,55592,,,,,axp_TotalRevenuesNetOfInterestExpenseAfterProvisionsForLosses
+income,year,head,Expenses,,,,,,,,NoninterestExpenseAbstract
+income,year,line,Card Member rewards,18409,16599,15367,,,,,axp_CardMemberRewards
+income,year,line,Business development,6457,5886,5657,,,,,BusinessDevelopment
+income,year,line,Card Member services,6057,4782,3968,,,,,axp_Cardmemberservices
+income,year,line,Marketing,6252,6040,5213,,,,,MarketingExpense
+income,year,line,Salaries and employee benefits,9016,8198,8067,,,,,LaborAndRelatedExpense
+income,year,line,"Other, net",6987,6364,6807,,,,,OtherNoninterestExpense
+income,year,total,Total expenses,53178,47869,45079,,,,,NoninterestExpense
+income,year,total,Pretax income,13795,12895,10513,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,Income tax provision,2962,2766,2139,,,,,IncomeTaxExpenseBenefit
+income,year,total,Net income,10833,10129,8374,,,,,NetIncomeLoss
+income,year,head,Earnings per Common Share,,,,,,,,EarningsPerShareAbstract
+income,year,line,Basic (in dollars per share),15.41,14.04,11.23,,,,,EarningsPerShareBasic
+income,year,line,Diluted (in dollars per share),15.38,14.01,11.21,,,,,EarningsPerShareDiluted
+income,year,head,Average common shares outstanding for earnings per common share:,,,,,,,,axp_WeightedAverageNumberOfSharesOutstandingBasicAndDilutedAbstract
+income,year,line,Basic (in shares),695,712,735,,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,year,line,Diluted (in shares),696,713,736,,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,year,head,Card Member receivables,,,,,,,,FinancingReceivableRecordedInvestmentByClassOfFinancingReceivableAxis=axp_CardMemberReceivablesMember
+income,year,head,Provisions for credit losses,,,,,,,,ProvisionForLoanLeaseAndOtherLossesAbstract
+income,year,line,Provisions for credit losses,751,774,880,,,,,ProvisionForLoanLossesExpensed
+income,year,head,Card Member loans,,,,,,,,FinancingReceivableRecordedInvestmentByClassOfFinancingReceivableAxis=axp_CardmemberLoansMember
+income,year,head,Provisions for credit losses,,,,,,,,ProvisionForLoanLeaseAndOtherLossesAbstract
+income,year,line,Provisions for credit losses,4067,4109,3839,,,,,ProvisionForLoanLossesExpensed
+income,year,head,Other,,,,,,,,FinancingReceivableRecordedInvestmentByClassOfFinancingReceivableAxis=axp_OtherLoansAndOtherReceivablesMember
+income,year,head,Provisions for credit losses,,,,,,,,ProvisionForLoanLeaseAndOtherLossesAbstract
+income,year,line,Provisions for credit losses,438,302,204,,,,,ProvisionForLoanLossesExpensed
+income,year,head,Discount revenue,,,,,,,,srt_ProductOrServiceAxis=us-gaap_CreditCardMerchantDiscountMember
+income,year,head,Non-interest revenues,,,,,,,,NoninterestIncomeAbstract
+income,year,line,Total non-interest revenues,37401,35192,33416,,,,,NoninterestIncome
+income,year,head,Net card fees,,,,,,,,srt_ProductOrServiceAxis=us-gaap_CreditCardMember
+income,year,head,Non-interest revenues,,,,,,,,NoninterestIncomeAbstract
+income,year,line,Total non-interest revenues,9993,8449,7255,,,,,NoninterestIncome
+income,year,head,Service fees and other revenue,,,,,,,,srt_ProductOrServiceAxis=us-gaap_FinancialServiceOtherMember
+income,year,head,Non-interest revenues,,,,,,,,NoninterestIncomeAbstract
+income,year,line,Total non-interest revenues,7471,6765,6710,,,,,NoninterestIncome
 balance,year,title,Consolidated Balance Sheets - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/4962/000000496226000080/R6.htm,,,,,,,
 balance,year,dates,,"at Dec. 31, 2025","at Dec. 31, 2024",,,,,,
-balance,year,head,Cash and cash equivalents,,,,,,,,
-balance,year,line,"Cash and due from banks (includes restricted cash of consolidated variable interest entities: 2025, nil; 2024, $6)",3559,3413,,,,,,
-balance,year,line,Interest-bearing deposits in other banks,43491,37006,,,,,,
-balance,year,line,"Short-term investment securities (includes restricted investments of consolidated variable interest entities: 2025, $84; 2024, $82)",742,221,,,,,,
-balance,year,total,"Total cash and cash equivalents (includes restricted cash: 2025, $169; 2024, $427)",47792,40640,,,,,,
-balance,year,line,Investment securities,1043,1240,,,,,,
-balance,year,line,"Premises and equipment, less accumulated depreciation and amortization: 2025, $12,039; 2024, $10,739",6118,5371,,,,,,
-balance,year,line,"Other assets, less reserves for credit losses: 2025, $86; 2024, $27",24263,21179,,,,,,
-balance,year,total,Total assets,300052,271461,,,,,,
-balance,year,head,Liabilities,,,,,,,,
-balance,year,line,Customer deposits,152488,139413,,,,,,
-balance,year,line,Accounts payable,14700,13884,,,,,,
-balance,year,line,Short-term borrowings,1371,1374,,,,,,
-balance,year,line,"Long-term debt (includes debt issued by consolidated variable interest entities: 2025, $13,022; 2024, $13,880)",56387,49715,,,,,,
-balance,year,line,Other liabilities,41632,36811,,,,,,
-balance,year,total,Total liabilities,266578,241197,,,,,,
-balance,year,head,"Contingencies, Commitments and Guarantees (Note 12)",,,,,,,,
-balance,year,head,Shareholders’ Equity,,,,,,,,
-balance,year,line,"Preferred shares, $1.662/3 par value, authorized 20 million shares; issued and outstanding 1,600 shares as of December 31, 2025 and 2024 (Note 15)",0,0,,,,,,
-balance,year,line,"Common shares, $0.20 par value, authorized 3.6 billion shares; issued and outstanding 686 million shares as of December 31, 2025 and 702 million shares as of December 31, 2024",138,141,,,,,,
-balance,year,line,Additional paid-in capital,11126,11370,,,,,,
-balance,year,line,Retained earnings,25487,22148,,,,,,
-balance,year,line,Accumulated other comprehensive income (loss),-3277,-3395,,,,,,
-balance,year,total,Total shareholders’ equity,33474,30264,,,,,,
-balance,year,total,Total liabilities and shareholders’ equity,300052,271461,,,,,,
-balance,year,head,Card Member receivables,,,,,,,,
-balance,year,head,Cash and cash equivalents,,,,,,,,
-balance,year,line,"Financing receivables, net",61851,59240,,,,,,
-balance,year,head,Card Member loans,,,,,,,,
-balance,year,head,Cash and cash equivalents,,,,,,,,
-balance,year,line,"Financing receivables, net",145923,133995,,,,,,
-balance,year,line,Financing receivables held for sale,2457,758,,,,,,
-balance,year,head,Other loans,,,,,,,,
-balance,year,head,Cash and cash equivalents,,,,,,,,
-balance,year,line,"Financing receivables, net",10605,9038,,,,,,
+balance,year,head,Cash and cash equivalents,,,,,,,,CashAndCashEquivalentsAtCarryingValueAbstract
+balance,year,line,"Cash and due from banks (includes restricted cash of consolidated variable interest entities: 2025, nil; 2024, $6)",3559,3413,,,,,,CashAndDueFromBanks
+balance,year,line,Interest-bearing deposits in other banks,43491,37006,,,,,,InterestBearingDepositsInBanks
+balance,year,line,"Short-term investment securities (includes restricted investments of consolidated variable interest entities: 2025, $84; 2024, $82)",742,221,,,,,,ShortTermInvestments
+balance,year,total,"Total cash and cash equivalents (includes restricted cash: 2025, $169; 2024, $427)",47792,40640,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+balance,year,line,Investment securities,1043,1240,,,,,,axp_DebtAndEquitySecuritiesAvailableForSale
+balance,year,line,"Premises and equipment, less accumulated depreciation and amortization: 2025, $12,039; 2024, $10,739",6118,5371,,,,,,PropertyPlantAndEquipmentNet
+balance,year,line,"Other assets, less reserves for credit losses: 2025, $86; 2024, $27",24263,21179,,,,,,OtherAssets
+balance,year,total,Total assets,300052,271461,,,,,,Assets
+balance,year,head,Liabilities,,,,,,,,LiabilitiesAbstract
+balance,year,line,Customer deposits,152488,139413,,,,,,Deposits
+balance,year,line,Accounts payable,14700,13884,,,,,,AccountsPayableCurrentAndNoncurrent
+balance,year,line,Short-term borrowings,1371,1374,,,,,,ShortTermBorrowings
+balance,year,line,"Long-term debt (includes debt issued by consolidated variable interest entities: 2025, $13,022; 2024, $13,880)",56387,49715,,,,,,LongTermDebt
+balance,year,line,Other liabilities,41632,36811,,,,,,OtherLiabilities
+balance,year,total,Total liabilities,266578,241197,,,,,,Liabilities
+balance,year,head,"Contingencies, Commitments and Guarantees (Note 12)",,,,,,,,CommitmentsAndContingencies
+balance,year,head,Shareholders’ Equity,,,,,,,,StockholdersEquityAbstract
+balance,year,line,"Preferred shares, $1.662/3 par value, authorized 20 million shares; issued and outstanding 1,600 shares as of December 31, 2025 and 2024 (Note 15)",0,0,,,,,,PreferredStockValue
+balance,year,line,"Common shares, $0.20 par value, authorized 3.6 billion shares; issued and outstanding 686 million shares as of December 31, 2025 and 702 million shares as of December 31, 2024",138,141,,,,,,CommonStockValue
+balance,year,line,Additional paid-in capital,11126,11370,,,,,,AdditionalPaidInCapital
+balance,year,line,Retained earnings,25487,22148,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,line,Accumulated other comprehensive income (loss),-3277,-3395,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,total,Total shareholders’ equity,33474,30264,,,,,,StockholdersEquity
+balance,year,total,Total liabilities and shareholders’ equity,300052,271461,,,,,,LiabilitiesAndStockholdersEquity
+balance,year,head,Card Member receivables,,,,,,,,FinancingReceivableRecordedInvestmentByClassOfFinancingReceivableAxis=axp_CardMemberReceivablesMember
+balance,year,head,Cash and cash equivalents,,,,,,,,CashAndCashEquivalentsAtCarryingValueAbstract
+balance,year,line,"Financing receivables, net",61851,59240,,,,,,NotesReceivableNet
+balance,year,head,Card Member loans,,,,,,,,FinancingReceivableRecordedInvestmentByClassOfFinancingReceivableAxis=axp_CardmemberLoansMember
+balance,year,head,Cash and cash equivalents,,,,,,,,CashAndCashEquivalentsAtCarryingValueAbstract
+balance,year,line,"Financing receivables, net",145923,133995,,,,,,NotesReceivableNet
+balance,year,line,Financing receivables held for sale,2457,758,,,,,,LoansReceivableHeldForSaleAmount
+balance,year,head,Other loans,,,,,,,,FinancingReceivableRecordedInvestmentByClassOfFinancingReceivableAxis=axp_OtherLoansMember
+balance,year,head,Cash and cash equivalents,,,,,,,,CashAndCashEquivalentsAtCarryingValueAbstract
+balance,year,line,"Financing receivables, net",10605,9038,,,,,,NotesReceivableNet
 cash,year,title,Consolidated Statements of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/4962/000000496226000080/R8.htm,,,,,,,
 cash,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-cash,year,head,Cash Flows from Operating Activities,,,,,,,,
-cash,year,line,Net income,10833,10129,8374,,,,,
-cash,year,head,Adjustments to reconcile net income to net cash provided by operating activities:,,,,,,,,
-cash,year,line,Provisions for credit losses,5256,5185,4923,,,,,
-cash,year,line,Depreciation and amortization,1777,1676,1651,,,,,
-cash,year,line,Stock-based compensation,551,504,450,,,,,
-cash,year,line,Deferred taxes,-542,-990,-1329,,,,,
-cash,year,line,Other items,-237,-564,664,,,,,
-cash,year,line,Originations of loans held for sale,-74,0,-54,,,,,
-cash,year,line,Proceeds from sales of loans held for sale,0,0,59,,,,,
-cash,year,head,"Changes in operating assets and liabilities, net of effects of acquisitions and dispositions:",,,,,,,,
-cash,year,line,Other assets,-2781,1007,-1244,,,,,
-cash,year,line,Accounts payable & other liabilities,3645,-2897,5065,,,,,
-cash,year,total,Net cash provided by operating activities,18428,14050,18559,,,,,
-cash,year,head,Cash Flows from Investing Activities,,,,,,,,
-cash,year,line,Sale of investments,47,42,2,,,,,
-cash,year,line,Maturities and redemptions of investments,1453,2179,3888,,,,,
-cash,year,line,Purchase of investments,-1760,-1593,-1572,,,,,
-cash,year,line,"Net increase in loans and Card Member receivables, including Card Member loans held for sale",-19573,-23259,-25124,,,,,
-cash,year,line,"Purchase of premises and equipment, net of sales: 2025, $1; 2024, $6; 2023, $2",-2425,-1911,-1563,,,,,
-cash,year,line,"Acquisitions, net of cash acquired",-633,-454,-64,,,,,
-cash,year,line,"Dispositions, net of cash disposed",0,594,0,,,,,
-cash,year,total,Net cash used in investing activities,-22891,-24402,-24433,,,,,
-cash,year,head,Cash Flows from Financing Activities,,,,,,,,
-cash,year,line,Net increase in customer deposits,13045,10305,18915,,,,,
-cash,year,line,Net (decrease) increase in short-term borrowings,-27,207,-105,,,,,
-cash,year,line,Proceeds from long-term debt,24377,12602,15674,,,,,
-cash,year,line,Payments of long-term debt,-18157,-10759,-10703,,,,,
-cash,year,line,Issuance of American Express common shares,57,100,28,,,,,
-cash,year,line,Repurchase of American Express common shares and other,-5814,-6020,-3650,,,,,
-cash,year,line,Dividends paid,-2271,-1999,-1780,,,,,
-cash,year,total,Net cash provided by financing activities,11210,4436,18379,,,,,
-cash,year,line,Effect of foreign currency exchange rates on cash and cash equivalents,405,-40,177,,,,,
-cash,year,total,Net increase (decrease) in cash and cash equivalents,7152,-5956,12682,,,,,
-cash,year,line,Cash and cash equivalents at beginning of year,40640,46596,33914,,,,,
-cash,year,line,Cash and cash equivalents at end of year,47792,40640,46596,,,,,
+cash,year,head,Cash Flows from Operating Activities,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Net income,10833,10129,8374,,,,,NetIncomeLoss
+cash,year,head,Adjustments to reconcile net income to net cash provided by operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Provisions for credit losses,5256,5185,4923,,,,,ProvisionForLoanLossesExpensed
+cash,year,line,Depreciation and amortization,1777,1676,1651,,,,,DepreciationAmortizationAndAccretionNet
+cash,year,line,Stock-based compensation,551,504,450,,,,,ShareBasedCompensation
+cash,year,line,Deferred taxes,-542,-990,-1329,,,,,DeferredIncomeTaxExpenseBenefit
+cash,year,line,Other items,-237,-564,664,,,,,OtherNoncashIncomeExpense
+cash,year,line,Originations of loans held for sale,-74,0,-54,,,,,PaymentsForOriginationAndPurchasesOfLoansHeldForSale
+cash,year,line,Proceeds from sales of loans held for sale,0,0,59,,,,,ProceedsFromSaleOfOtherLoansHeldForSale
+cash,year,head,"Changes in operating assets and liabilities, net of effects of acquisitions and dispositions:",,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,Other assets,-2781,1007,-1244,,,,,IncreaseDecreaseInOtherOperatingAssets
+cash,year,line,Accounts payable & other liabilities,3645,-2897,5065,,,,,IncreaseDecreaseInAccountsPayableAndOtherOperatingLiabilities
+cash,year,total,Net cash provided by operating activities,18428,14050,18559,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,Cash Flows from Investing Activities,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,year,line,Sale of investments,47,42,2,,,,,ProceedsFromSaleOfAvailableForSaleSecuritiesDebt
+cash,year,line,Maturities and redemptions of investments,1453,2179,3888,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities
+cash,year,line,Purchase of investments,-1760,-1593,-1572,,,,,PaymentsToAcquireInvestments
+cash,year,line,"Net increase in loans and Card Member receivables, including Card Member loans held for sale",-19573,-23259,-25124,,,,,PaymentsForProceedsFromLoansReceivable
+cash,year,line,"Purchase of premises and equipment, net of sales: 2025, $1; 2024, $6; 2023, $2",-2425,-1911,-1563,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,year,line,"Acquisitions, net of cash acquired",-633,-454,-64,,,,,PaymentsToAcquireBusinessesNetOfCashAcquired
+cash,year,line,"Dispositions, net of cash disposed",0,594,0,,,,,ProceedsFromDivestitureOfBusinessesNetOfCashDivested
+cash,year,total,Net cash used in investing activities,-22891,-24402,-24433,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,Cash Flows from Financing Activities,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,Net increase in customer deposits,13045,10305,18915,,,,,IncreaseDecreaseInDeposits
+cash,year,line,Net (decrease) increase in short-term borrowings,-27,207,-105,,,,,ProceedsFromRepaymentsOfShortTermDebt
+cash,year,line,Proceeds from long-term debt,24377,12602,15674,,,,,ProceedsFromIssuanceOfLongTermDebt
+cash,year,line,Payments of long-term debt,-18157,-10759,-10703,,,,,RepaymentsOfLongTermDebt
+cash,year,line,Issuance of American Express common shares,57,100,28,,,,,ProceedsFromIssuanceOfCommonStock
+cash,year,line,Repurchase of American Express common shares and other,-5814,-6020,-3650,,,,,PaymentsForRepurchaseOfCommonStock
+cash,year,line,Dividends paid,-2271,-1999,-1780,,,,,PaymentsOfDividends
+cash,year,total,Net cash provided by financing activities,11210,4436,18379,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,line,Effect of foreign currency exchange rates on cash and cash equivalents,405,-40,177,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,total,Net increase (decrease) in cash and cash equivalents,7152,-5956,12682,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,Cash and cash equivalents at beginning of year,40640,46596,33914,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,Cash and cash equivalents at end of year,47792,40640,46596,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
 report,quarter,10-Q,for the period to 2026-09-30,https://www.sec.gov/Archives/edgar/data/4962/000000496226000409/axp-20260930.htm,filed 2026-10-23,,,,,,
 income,quarter,title,"Consolidated Statements of Income (Unaudited) - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/4962/000000496226000409/R2.htm,,,,,,,
 income,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-income,quarter,head,Non-interest revenues,,,,,,,,
-income,quarter,line,Non-interest revenues,15122,13940,44324,40407,,,,
-income,quarter,head,Interest income,,,,,,,,
-income,quarter,line,Interest on Card balances and Other loans,6387,5970,18643,17170,,,,
-income,quarter,line,Interest and dividends on investment securities,45,15,97,46,,,,
-income,quarter,line,Deposits with banks and other,426,632,1389,1800,,,,
-income,quarter,total,Total interest income,6858,6617,20129,19016,,,,
-income,quarter,head,Interest expense,,,,,,,,
-income,quarter,line,Deposits,1242,1371,3804,4082,,,,
-income,quarter,line,Long-term debt and other,676,760,2043,2092,,,,
-income,quarter,total,Total interest expense,1918,2131,5847,6174,,,,
-income,quarter,total,Net interest income,4940,4486,14282,12842,,,,
-income,quarter,total,Total revenues net of interest expense,20062,18426,58606,53249,,,,
-income,quarter,head,Provisions for credit losses,,,,,,,,
-income,quarter,line,Total provisions for credit losses,985,1287,3320,3842,,,,
-income,quarter,total,Total revenues net of interest expense after provisions for credit losses,19077,17139,55286,49407,,,,
-income,quarter,head,Expenses,,,,,,,,
-income,quarter,line,Card Member rewards,5090,4608,15031,13604,,,,
-income,quarter,line,Business development,1795,1611,5141,4729,,,,
-income,quarter,line,Card Member services,2006,1477,5930,4106,,,,
-income,quarter,line,Marketing,1770,1599,4900,4640,,,,
-income,quarter,line,Salaries and employee benefits,2570,2239,7396,6511,,,,
-income,quarter,line,"Other, net",1315,1780,4508,5112,,,,
-income,quarter,total,Total expenses,14546,13314,42906,38702,,,,
-income,quarter,total,Pretax income,4531,3825,12380,10705,,,,
-income,quarter,line,Income tax provision,819,923,2586,2334,,,,
-income,quarter,total,Net income,3712,2902,9794,8371,,,,
-income,quarter,head,Earnings per Common Share,,,,,,,,
-income,quarter,line,Basic (in dollars per share),5.43,4.14,14.24,11.87,,,,
-income,quarter,line,Diluted (in dollars per share),5.42,4.14,14.22,11.85,,,,
-income,quarter,head,Average common shares outstanding for earnings per common share:,,,,,,,,
-income,quarter,line,Basic (in shares),673,692,678,697,,,,
-income,quarter,line,Diluted (in shares),674,693,680,698,,,,
-income,quarter,head,Card Balances,,,,,,,,
-income,quarter,head,Provisions for credit losses,,,,,,,,
-income,quarter,line,Total provisions for credit losses,895,1220,3099,3587,,,,
-income,quarter,head,Other,,,,,,,,
-income,quarter,head,Provisions for credit losses,,,,,,,,
-income,quarter,line,Total provisions for credit losses,90,67,221,255,,,,
-income,quarter,head,Discount revenue,,,,,,,,
-income,quarter,head,Non-interest revenues,,,,,,,,
-income,quarter,line,Non-interest revenues,10169,9413,29845,27517,,,,
-income,quarter,head,Net card fees,,,,,,,,
-income,quarter,head,Non-interest revenues,,,,,,,,
-income,quarter,line,Non-interest revenues,2969,2551,8583,7364,,,,
-income,quarter,head,Service fees and other revenue,,,,,,,,
-income,quarter,head,Non-interest revenues,,,,,,,,
-income,quarter,line,Non-interest revenues,1984,1976,5896,5526,,,,
+income,quarter,head,Non-interest revenues,,,,,,,,NoninterestIncomeAbstract
+income,quarter,line,Non-interest revenues,15122,13940,44324,40407,,,,NoninterestIncome
+income,quarter,head,Interest income,,,,,,,,InterestAndDividendIncomeOperatingAbstract
+income,quarter,line,Interest on Card balances and Other loans,6387,5970,18643,17170,,,,InterestAndFeeIncomeLoansAndLeases
+income,quarter,line,Interest and dividends on investment securities,45,15,97,46,,,,InterestAndDividendIncomeSecurities
+income,quarter,line,Deposits with banks and other,426,632,1389,1800,,,,InterestIncomeDepositsWithFinancialInstitutions
+income,quarter,total,Total interest income,6858,6617,20129,19016,,,,InterestAndDividendIncomeOperating
+income,quarter,head,Interest expense,,,,,,,,InterestExpenseOperatingAbstract
+income,quarter,line,Deposits,1242,1371,3804,4082,,,,InterestExpenseDeposits
+income,quarter,line,Long-term debt and other,676,760,2043,2092,,,,InterestExpenseLongTermDebt
+income,quarter,total,Total interest expense,1918,2131,5847,6174,,,,InterestExpenseOperating
+income,quarter,total,Net interest income,4940,4486,14282,12842,,,,InterestIncomeExpenseNet
+income,quarter,total,Total revenues net of interest expense,20062,18426,58606,53249,,,,RevenuesNetOfInterestExpense
+income,quarter,head,Provisions for credit losses,,,,,,,,ProvisionForLoanLeaseAndOtherLossesAbstract
+income,quarter,line,Total provisions for credit losses,985,1287,3320,3842,,,,ProvisionForLoanLossesExpensed
+income,quarter,total,Total revenues net of interest expense after provisions for credit losses,19077,17139,55286,49407,,,,axp_TotalRevenuesNetOfInterestExpenseAfterProvisionsForLosses
+income,quarter,head,Expenses,,,,,,,,NoninterestExpenseAbstract
+income,quarter,line,Card Member rewards,5090,4608,15031,13604,,,,axp_CardMemberRewards
+income,quarter,line,Business development,1795,1611,5141,4729,,,,BusinessDevelopment
+income,quarter,line,Card Member services,2006,1477,5930,4106,,,,axp_CardMemberServices
+income,quarter,line,Marketing,1770,1599,4900,4640,,,,MarketingExpense
+income,quarter,line,Salaries and employee benefits,2570,2239,7396,6511,,,,LaborAndRelatedExpense
+income,quarter,line,"Other, net",1315,1780,4508,5112,,,,OtherNoninterestExpense
+income,quarter,total,Total expenses,14546,13314,42906,38702,,,,NoninterestExpense
+income,quarter,total,Pretax income,4531,3825,12380,10705,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,quarter,line,Income tax provision,819,923,2586,2334,,,,IncomeTaxExpenseBenefit
+income,quarter,total,Net income,3712,2902,9794,8371,,,,NetIncomeLoss
+income,quarter,head,Earnings per Common Share,,,,,,,,EarningsPerShareAbstract
+income,quarter,line,Basic (in dollars per share),5.43,4.14,14.24,11.87,,,,EarningsPerShareBasic
+income,quarter,line,Diluted (in dollars per share),5.42,4.14,14.22,11.85,,,,EarningsPerShareDiluted
+income,quarter,head,Average common shares outstanding for earnings per common share:,,,,,,,,axp_WeightedAverageNumberOfSharesOutstandingBasicAndDilutedAbstract
+income,quarter,line,Basic (in shares),673,692,678,697,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,quarter,line,Diluted (in shares),674,693,680,698,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,quarter,head,Card Balances,,,,,,,,FinancingReceivableRecordedInvestmentByClassOfFinancingReceivableAxis=axp_CardBalancesMember
+income,quarter,head,Provisions for credit losses,,,,,,,,ProvisionForLoanLeaseAndOtherLossesAbstract
+income,quarter,line,Total provisions for credit losses,895,1220,3099,3587,,,,ProvisionForLoanLossesExpensed
+income,quarter,head,Other,,,,,,,,FinancingReceivableRecordedInvestmentByClassOfFinancingReceivableAxis=axp_OtherLoansAndOtherReceivablesMember
+income,quarter,head,Provisions for credit losses,,,,,,,,ProvisionForLoanLeaseAndOtherLossesAbstract
+income,quarter,line,Total provisions for credit losses,90,67,221,255,,,,ProvisionForLoanLossesExpensed
+income,quarter,head,Discount revenue,,,,,,,,srt_ProductOrServiceAxis=us-gaap_CreditCardMerchantDiscountMember
+income,quarter,head,Non-interest revenues,,,,,,,,NoninterestIncomeAbstract
+income,quarter,line,Non-interest revenues,10169,9413,29845,27517,,,,NoninterestIncome
+income,quarter,head,Net card fees,,,,,,,,srt_ProductOrServiceAxis=us-gaap_CreditCardMember
+income,quarter,head,Non-interest revenues,,,,,,,,NoninterestIncomeAbstract
+income,quarter,line,Non-interest revenues,2969,2551,8583,7364,,,,NoninterestIncome
+income,quarter,head,Service fees and other revenue,,,,,,,,srt_ProductOrServiceAxis=us-gaap_FinancialServiceOtherMember
+income,quarter,head,Non-interest revenues,,,,,,,,NoninterestIncomeAbstract
+income,quarter,line,Non-interest revenues,1984,1976,5896,5526,,,,NoninterestIncome
 balance,quarter,title,Consolidated Balance Sheets (Unaudited) - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/4962/000000496226000409/R5.htm,,,,,,,
 balance,quarter,dates,,"at Sep. 30, 2026","at Dec. 31, 2025",,,,,,
-balance,quarter,head,Cash and cash equivalents,,,,,,,,
-balance,quarter,line,Cash and due from banks,3669,3559,,,,,,
-balance,quarter,line,Interest-bearing deposits in other banks,39294,43491,,,,,,
-balance,quarter,line,"Short-term investment securities (includes restricted investments of consolidated variable interest entities: 2026, $72; 2025, $84)",240,742,,,,,,
-balance,quarter,total,"Total cash and cash equivalents (includes restricted cash: 2026, $166; 2025, $169)",43203,47792,,,,,,
-balance,quarter,line,Investment securities,5117,1043,,,,,,
-balance,quarter,line,"Premises and equipment, less accumulated depreciation and amortization: 2026, $13,266; 2025, $12,039",8122,6118,,,,,,
-balance,quarter,line,"Other assets, less reserves for credit losses: 2026, $123; 2025, $86",26649,24263,,,,,,
-balance,quarter,total,Total assets,310275,300052,,,,,,
-balance,quarter,head,Liabilities,,,,,,,,
-balance,quarter,line,Customer deposits,155019,152488,,,,,,
-balance,quarter,line,Accounts payable,15184,14700,,,,,,
-balance,quarter,line,Short-term borrowings,1415,1371,,,,,,
-balance,quarter,line,"Long-term debt (includes debt issued by consolidated variable interest entities: 2026, $12,177; 2025, $13,022)",58538,56387,,,,,,
-balance,quarter,line,Other liabilities,44322,41632,,,,,,
-balance,quarter,total,Total liabilities,274478,266578,,,,,,
-balance,quarter,head,Contingencies (Note 7),,,,,,,,
-balance,quarter,head,Shareholders’ Equity,,,,,,,,
-balance,quarter,line,"Preferred shares, $1.662/3 par value, authorized 20 million shares; issued and outstanding 1,600 shares as of September 30, 2026 and December 31, 2025",0,0,,,,,,
-balance,quarter,line,"Common shares, $0.20 par value, authorized 3.6 billion shares; issued and outstanding 671 million shares as of September 30, 2026 and 686 million shares as of December 31, 2025",134,138,,,,,,
-balance,quarter,line,Additional paid-in capital,11168,11126,,,,,,
-balance,quarter,line,Retained earnings,27888,25487,,,,,,
-balance,quarter,line,Accumulated other comprehensive income (loss),-3393,-3277,,,,,,
-balance,quarter,total,Total shareholders’ equity,35797,33474,,,,,,
-balance,quarter,total,Total liabilities and shareholders’ equity,310275,300052,,,,,,
-balance,quarter,head,Card Balances,,,,,,,,
-balance,quarter,head,Cash and cash equivalents,,,,,,,,
-balance,quarter,line,"Financing receivables, net",215440,207774,,,,,,
-balance,quarter,line,Financing receivables held for sale,0,2457,,,,,,
-balance,quarter,head,Other Loans,,,,,,,,
-balance,quarter,head,Cash and cash equivalents,,,,,,,,
-balance,quarter,line,"Financing receivables, net",11744,10605,,,,,,
+balance,quarter,head,Cash and cash equivalents,,,,,,,,CashAndCashEquivalentsAtCarryingValueAbstract
+balance,quarter,line,Cash and due from banks,3669,3559,,,,,,CashAndDueFromBanks
+balance,quarter,line,Interest-bearing deposits in other banks,39294,43491,,,,,,InterestBearingDepositsInBanks
+balance,quarter,line,"Short-term investment securities (includes restricted investments of consolidated variable interest entities: 2026, $72; 2025, $84)",240,742,,,,,,ShortTermInvestments
+balance,quarter,total,"Total cash and cash equivalents (includes restricted cash: 2026, $166; 2025, $169)",43203,47792,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+balance,quarter,line,Investment securities,5117,1043,,,,,,axp_DebtAndEquitySecuritiesFairValue
+balance,quarter,line,"Premises and equipment, less accumulated depreciation and amortization: 2026, $13,266; 2025, $12,039",8122,6118,,,,,,PropertyPlantAndEquipmentNet
+balance,quarter,line,"Other assets, less reserves for credit losses: 2026, $123; 2025, $86",26649,24263,,,,,,OtherAssets
+balance,quarter,total,Total assets,310275,300052,,,,,,Assets
+balance,quarter,head,Liabilities,,,,,,,,LiabilitiesAbstract
+balance,quarter,line,Customer deposits,155019,152488,,,,,,Deposits
+balance,quarter,line,Accounts payable,15184,14700,,,,,,AccountsPayableCurrentAndNoncurrent
+balance,quarter,line,Short-term borrowings,1415,1371,,,,,,ShortTermBorrowings
+balance,quarter,line,"Long-term debt (includes debt issued by consolidated variable interest entities: 2026, $12,177; 2025, $13,022)",58538,56387,,,,,,LongTermDebt
+balance,quarter,line,Other liabilities,44322,41632,,,,,,OtherLiabilities
+balance,quarter,total,Total liabilities,274478,266578,,,,,,Liabilities
+balance,quarter,head,Contingencies (Note 7),,,,,,,,CommitmentsAndContingencies
+balance,quarter,head,Shareholders’ Equity,,,,,,,,StockholdersEquityAbstract
+balance,quarter,line,"Preferred shares, $1.662/3 par value, authorized 20 million shares; issued and outstanding 1,600 shares as of September 30, 2026 and December 31, 2025",0,0,,,,,,PreferredStockValue
+balance,quarter,line,"Common shares, $0.20 par value, authorized 3.6 billion shares; issued and outstanding 671 million shares as of September 30, 2026 and 686 million shares as of December 31, 2025",134,138,,,,,,CommonStockValue
+balance,quarter,line,Additional paid-in capital,11168,11126,,,,,,AdditionalPaidInCapital
+balance,quarter,line,Retained earnings,27888,25487,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,line,Accumulated other comprehensive income (loss),-3393,-3277,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,quarter,total,Total shareholders’ equity,35797,33474,,,,,,StockholdersEquity
+balance,quarter,total,Total liabilities and shareholders’ equity,310275,300052,,,,,,LiabilitiesAndStockholdersEquity
+balance,quarter,head,Card Balances,,,,,,,,FinancingReceivableRecordedInvestmentByClassOfFinancingReceivableAxis=axp_CardBalancesMember
+balance,quarter,head,Cash and cash equivalents,,,,,,,,CashAndCashEquivalentsAtCarryingValueAbstract
+balance,quarter,line,"Financing receivables, net",215440,207774,,,,,,NotesReceivableNet
+balance,quarter,line,Financing receivables held for sale,0,2457,,,,,,LoansReceivableHeldForSaleAmount
+balance,quarter,head,Other Loans,,,,,,,,FinancingReceivableRecordedInvestmentByClassOfFinancingReceivableAxis=axp_OtherLoansMember
+balance,quarter,head,Cash and cash equivalents,,,,,,,,CashAndCashEquivalentsAtCarryingValueAbstract
+balance,quarter,line,"Financing receivables, net",11744,10605,,,,,,NotesReceivableNet
 cash,quarter,title,Consolidated Statements of Cash Flows (Unaudited) - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/4962/000000496226000409/R7.htm,,,,,,,
 cash,quarter,dates,,"9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,,,
-cash,quarter,head,Cash Flows from Operating Activities,,,,,,,,
-cash,quarter,line,Net income,9794,8371,,,,,,
-cash,quarter,head,Adjustments to reconcile net income to net cash provided by operating activities:,,,,,,,,
-cash,quarter,line,Provisions for credit losses,3320,3842,,,,,,
-cash,quarter,line,Depreciation and amortization,1450,1315,,,,,,
-cash,quarter,line,Stock-based compensation,495,410,,,,,,
-cash,quarter,line,Deferred taxes,-77,-642,,,,,,
-cash,quarter,line,Other items,-2825,74,,,,,,
-cash,quarter,line,Net decrease in Card balances held for sale,69,0,,,,,,
-cash,quarter,head,"Changes in operating assets and liabilities, net of effects of acquisitions and dispositions:",,,,,,,,
-cash,quarter,line,Other assets,-1298,-1333,,,,,,
-cash,quarter,line,Accounts payable & other liabilities,3631,3324,,,,,,
-cash,quarter,total,Net cash provided by operating activities,14559,15361,,,,,,
-cash,quarter,head,Cash Flows from Investing Activities,,,,,,,,
-cash,quarter,line,Sale of investments,28,42,,,,,,
-cash,quarter,line,Maturities and redemptions of investments,808,876,,,,,,
-cash,quarter,line,Purchase of investments,-5324,-1314,,,,,,
-cash,quarter,line,"Net increase in Card balances and Other loans, including Card balances held for sale",-8878,-10212,,,,,,
-cash,quarter,line,"Purchase of premises and equipment, net of sales",-2994,-1703,,,,,,
-cash,quarter,line,"Acquisitions, net of cash acquired",-524,-633,,,,,,
-cash,quarter,total,Net cash used in investing activities,-16884,-12944,,,,,,
-cash,quarter,head,Cash Flows from Financing Activities,,,,,,,,
-cash,quarter,line,Net increase in customer deposits,2446,10439,,,,,,
-cash,quarter,line,Net (decrease) increase in short-term borrowings,-140,1,,,,,,
-cash,quarter,line,Proceeds from long-term debt,10895,22375,,,,,,
-cash,quarter,line,Payments of long-term debt,-7823,-14896,,,,,,
-cash,quarter,line,Issuance of American Express preferred shares,1584,0,,,,,,
-cash,quarter,line,Redemption of American Express preferred shares,-1600,0,,,,,,
-cash,quarter,line,Issuance of American Express common shares,14,48,,,,,,
-cash,quarter,line,Repurchase of American Express common shares and other,-5805,-4915,,,,,,
-cash,quarter,line,Dividends paid,-1916,-1688,,,,,,
-cash,quarter,total,Net cash (used in) provided by financing activities,-2345,11364,,,,,,
-cash,quarter,line,Effect of foreign currency exchange rates on cash and cash equivalents,81,285,,,,,,
-cash,quarter,total,Net (decrease) increase in cash and cash equivalents,-4589,14066,,,,,,
-cash,quarter,line,Cash and cash equivalents at beginning of period,47792,40640,,,,,,
-cash,quarter,line,Cash and cash equivalents at end of period,43203,54706,,,,,,
+cash,quarter,head,Cash Flows from Operating Activities,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Net income,9794,8371,,,,,,NetIncomeLoss
+cash,quarter,head,Adjustments to reconcile net income to net cash provided by operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Provisions for credit losses,3320,3842,,,,,,ProvisionForLoanLossesExpensed
+cash,quarter,line,Depreciation and amortization,1450,1315,,,,,,DepreciationAmortizationAndAccretionNet
+cash,quarter,line,Stock-based compensation,495,410,,,,,,ShareBasedCompensation
+cash,quarter,line,Deferred taxes,-77,-642,,,,,,DeferredIncomeTaxExpenseBenefit
+cash,quarter,line,Other items,-2825,74,,,,,,OtherNoncashIncomeExpense
+cash,quarter,line,Net decrease in Card balances held for sale,69,0,,,,,,IncreaseDecreaseInLoansHeldForSale
+cash,quarter,head,"Changes in operating assets and liabilities, net of effects of acquisitions and dispositions:",,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,quarter,line,Other assets,-1298,-1333,,,,,,IncreaseDecreaseInOtherOperatingAssets
+cash,quarter,line,Accounts payable & other liabilities,3631,3324,,,,,,IncreaseDecreaseInAccountsPayableAndOtherOperatingLiabilities
+cash,quarter,total,Net cash provided by operating activities,14559,15361,,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,Cash Flows from Investing Activities,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,quarter,line,Sale of investments,28,42,,,,,,ProceedsFromSaleOfOtherInvestments
+cash,quarter,line,Maturities and redemptions of investments,808,876,,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities
+cash,quarter,line,Purchase of investments,-5324,-1314,,,,,,PaymentsToAcquireInvestments
+cash,quarter,line,"Net increase in Card balances and Other loans, including Card balances held for sale",-8878,-10212,,,,,,PaymentsForProceedsFromLoansReceivable
+cash,quarter,line,"Purchase of premises and equipment, net of sales",-2994,-1703,,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,quarter,line,"Acquisitions, net of cash acquired",-524,-633,,,,,,PaymentsToAcquireBusinessesNetOfCashAcquired
+cash,quarter,total,Net cash used in investing activities,-16884,-12944,,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,Cash Flows from Financing Activities,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,Net increase in customer deposits,2446,10439,,,,,,IncreaseDecreaseInDeposits
+cash,quarter,line,Net (decrease) increase in short-term borrowings,-140,1,,,,,,ProceedsFromRepaymentsOfShortTermDebt
+cash,quarter,line,Proceeds from long-term debt,10895,22375,,,,,,ProceedsFromIssuanceOfLongTermDebt
+cash,quarter,line,Payments of long-term debt,-7823,-14896,,,,,,RepaymentsOfLongTermDebt
+cash,quarter,line,Issuance of American Express preferred shares,1584,0,,,,,,ProceedsFromIssuanceOfPreferredStockAndPreferenceStock
+cash,quarter,line,Redemption of American Express preferred shares,-1600,0,,,,,,PaymentsForRepurchaseOfPreferredStockAndPreferenceStock
+cash,quarter,line,Issuance of American Express common shares,14,48,,,,,,ProceedsFromIssuanceOfCommonStock
+cash,quarter,line,Repurchase of American Express common shares and other,-5805,-4915,,,,,,PaymentsForRepurchaseOfCommonStock
+cash,quarter,line,Dividends paid,-1916,-1688,,,,,,PaymentsOfDividends
+cash,quarter,total,Net cash (used in) provided by financing activities,-2345,11364,,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,line,Effect of foreign currency exchange rates on cash and cash equivalents,81,285,,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,total,Net (decrease) increase in cash and cash equivalents,-4589,14066,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,Cash and cash equivalents at beginning of period,47792,40640,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,Cash and cash equivalents at end of period,43203,54706,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents

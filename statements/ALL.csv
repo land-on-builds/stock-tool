@@ -1,278 +1,278 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2025-12-31,https://www.sec.gov/Archives/edgar/data/899051/000089905126000031/all-20251231.htm,filed 2026-02-20,,,,,,
 income,year,title,"Consolidated Statements of Operations - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/899051/000089905126000031/R3.htm,,,,,,,
 income,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-income,year,head,Revenues,,,,,,,,
-income,year,line,Insurance premiums and contract charges,61449,58309,52516,,,,,
-income,year,line,Other revenue,2955,2930,2400,,,,,
-income,year,line,Net investment income,3449,3092,2478,,,,,
-income,year,line,Net gains (losses) on investments and derivatives,-168,-225,-300,,,,,
-income,year,total,Total revenues,67685,64106,57094,,,,,
-income,year,head,Costs and expenses,,,,,,,,
-income,year,line,"Accident, health and other policy benefits",656,1241,1071,,,,,
-income,year,line,Amortization of deferred policy acquisition costs,8389,8039,7278,,,,,
-income,year,line,Operating costs and expenses,8977,8626,7137,,,,,
-income,year,line,Pension and other postretirement remeasurement (gains) losses,-35,-37,9,,,,,
-income,year,line,Restructuring and related charges,61,61,169,,,,,
-income,year,line,Amortization of purchased intangibles,231,280,329,,,,,
-income,year,line,Interest expense,399,400,379,,,,,
-income,year,total,Total costs and expenses,56132,58345,57442,,,,,
-income,year,line,Gain on disposition of operations,1603,0,0,,,,,
-income,year,total,Income (loss) from operations before income taxes,13156,5761,-348,,,,,
-income,year,line,Income tax expense (benefit),2890,1162,-135,,,,,
-income,year,total,Net income (loss),10266,4599,-213,,,,,
-income,year,line,Less: Net loss attributable to noncontrolling interest,-16,-68,-25,,,,,
-income,year,total,Net income (loss) attributable to Allstate,10282,4667,-188,,,,,
-income,year,line,Less: Preferred stock dividends,117,117,128,,,,,
-income,year,total,"Net income (loss) applicable to common shareholders, basic",10165,4550,-316,,,,,
-income,year,total,"Net income (loss) applicable to common shareholders, diluted",10165,4550,-316,,,,,
-income,year,head,Earnings per common share:,,,,,,,,
-income,year,line,Net income (loss) applicable to common shareholders per common share - Basic (in dollars per share),38.56,17.22,-1.20,,,,,
-income,year,line,Weighted average common shares - Basic (in shares),263.6,264.3,262.5,,,,,
-income,year,line,Net income (loss) applicable to common shareholders per common share - Diluted (in dollars per share),38.06,16.99,-1.20,,,,,
-income,year,line,Weighted average common shares - Diluted (in shares),267.1,267.8,262.5,,,,,
-income,year,head,Property and casualty insurance premiums,,,,,,,,
-income,year,head,Revenues,,,,,,,,
-income,year,line,Insurance premiums and contract charges,60503,56388,50670,,,,,
-income,year,head,Costs and expenses,,,,,,,,
-income,year,line,Property and casualty insurance claims and claims expense,37454,39735,41070,,,,,
-income,year,head,Accident and health insurance premiums and contract charges,,,,,,,,
-income,year,head,Revenues,,,,,,,,
-income,year,line,Insurance premiums and contract charges,946,1921,1846,,,,,
+income,year,head,Revenues,,,,,,,,RevenuesAbstract
+income,year,line,Insurance premiums and contract charges,61449,58309,52516,,,,,PremiumsEarnedNet
+income,year,line,Other revenue,2955,2930,2400,,,,,OtherIncome
+income,year,line,Net investment income,3449,3092,2478,,,,,NetInvestmentIncome
+income,year,line,Net gains (losses) on investments and derivatives,-168,-225,-300,,,,,RealizedInvestmentGainsLosses
+income,year,total,Total revenues,67685,64106,57094,,,,,Revenues
+income,year,head,Costs and expenses,,,,,,,,BenefitsLossesAndExpensesAbstract
+income,year,line,"Accident, health and other policy benefits",656,1241,1071,,,,,all_AccidentAndHealthInsuranceContractBenefitsNetOfReinsuranceRecoveries
+income,year,line,Amortization of deferred policy acquisition costs,8389,8039,7278,,,,,DeferredPolicyAcquisitionCostAmortizationExpense
+income,year,line,Operating costs and expenses,8977,8626,7137,,,,,OtherCostAndExpenseOperating
+income,year,line,Pension and other postretirement remeasurement (gains) losses,-35,-37,9,,,,,DefinedBenefitPlanActuarialGainLossImmediateRecognitionAsComponentInNetPeriodicBenefitCostCredit
+income,year,line,Restructuring and related charges,61,61,169,,,,,RestructuringCharges
+income,year,line,Amortization of purchased intangibles,231,280,329,,,,,AmortizationOfIntangibleAssets
+income,year,line,Interest expense,399,400,379,,,,,InterestExpenseOperating
+income,year,total,Total costs and expenses,56132,58345,57442,,,,,BenefitsLossesAndExpenses
+income,year,line,Gain on disposition of operations,1603,0,0,,,,,DisposalGroupNotDiscontinuedOperationGainLossOnDisposal
+income,year,total,Income (loss) from operations before income taxes,13156,5761,-348,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,Income tax expense (benefit),2890,1162,-135,,,,,IncomeTaxExpenseBenefit
+income,year,total,Net income (loss),10266,4599,-213,,,,,ProfitLoss
+income,year,line,Less: Net loss attributable to noncontrolling interest,-16,-68,-25,,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,year,total,Net income (loss) attributable to Allstate,10282,4667,-188,,,,,NetIncomeLoss
+income,year,line,Less: Preferred stock dividends,117,117,128,,,,,PreferredStockDividendsIncomeStatementImpact
+income,year,total,"Net income (loss) applicable to common shareholders, basic",10165,4550,-316,,,,,NetIncomeLossAvailableToCommonStockholdersBasic
+income,year,total,"Net income (loss) applicable to common shareholders, diluted",10165,4550,-316,,,,,NetIncomeLossAvailableToCommonStockholdersDiluted
+income,year,head,Earnings per common share:,,,,,,,,EarningsPerShareAbstract
+income,year,line,Net income (loss) applicable to common shareholders per common share - Basic (in dollars per share),38.56,17.22,-1.20,,,,,EarningsPerShareBasic
+income,year,line,Weighted average common shares - Basic (in shares),263.6,264.3,262.5,,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,year,line,Net income (loss) applicable to common shareholders per common share - Diluted (in dollars per share),38.06,16.99,-1.20,,,,,EarningsPerShareDiluted
+income,year,line,Weighted average common shares - Diluted (in shares),267.1,267.8,262.5,,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,year,head,Property and casualty insurance premiums,,,,,,,,srt_ProductOrServiceAxis=us-gaap_PropertyLiabilityAndCasualtyInsuranceSegmentMember
+income,year,head,Revenues,,,,,,,,RevenuesAbstract
+income,year,line,Insurance premiums and contract charges,60503,56388,50670,,,,,PremiumsEarnedNet
+income,year,head,Costs and expenses,,,,,,,,BenefitsLossesAndExpensesAbstract
+income,year,line,Property and casualty insurance claims and claims expense,37454,39735,41070,,,,,PolicyholderBenefitsAndClaimsIncurredNet
+income,year,head,Accident and health insurance premiums and contract charges,,,,,,,,srt_ProductOrServiceAxis=all_AccidentHealthAndLifeInsuranceProductLineMember
+income,year,head,Revenues,,,,,,,,RevenuesAbstract
+income,year,line,Insurance premiums and contract charges,946,1921,1846,,,,,PremiumsEarnedNet
 balance,year,title,Consolidated Statements of Financial Position - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/899051/000089905126000031/R5.htm,,,,,,,
 balance,year,dates,,"at Dec. 31, 2025","at Dec. 31, 2024",,,,,,
-balance,year,head,Investments,,,,,,,,
-balance,year,line,"Fixed income securities, at fair value (amortized cost, net $58,730 and $53,616)",59115,52747,,,,,,
-balance,year,line,"Equity securities, at fair value (cost $8,026 and $4,329)",8398,4463,,,,,,
-balance,year,line,"Mortgage loans, net",879,784,,,,,,
-balance,year,line,Limited partnership interests,8844,9255,,,,,,
-balance,year,line,"Short-term, at fair value (amortized cost $4,888 and $4,539)",4887,4537,,,,,,
-balance,year,line,"Other investments, net",1114,824,,,,,,
-balance,year,total,Total investments,83237,72610,,,,,,
-balance,year,line,Cash,678,704,,,,,,
-balance,year,line,"Premium installment receivables, net",11474,10614,,,,,,
-balance,year,line,Deferred policy acquisition costs,6163,5773,,,,,,
-balance,year,line,"Reinsurance and indemnification recoverables, net",8501,8924,,,,,,
-balance,year,line,Accrued investment income,708,615,,,,,,
-balance,year,line,Deferred income taxes,0,231,,,,,,
-balance,year,line,"Property and equipment, net",627,669,,,,,,
-balance,year,line,Goodwill,3118,3245,,,,,,
-balance,year,line,"Other assets, net",5252,5140,,,,,,
-balance,year,line,Assets held for sale,0,3092,,,,,,
-balance,year,total,Total assets,119758,111617,,,,,,
-balance,year,head,Liabilities,,,,,,,,
-balance,year,line,Reserve for property and casualty insurance claims and claims expense,41079,41917,,,,,,
-balance,year,line,Unearned premiums,29080,26909,,,,,,
-balance,year,line,Claim payments outstanding,1419,1567,,,,,,
-balance,year,line,Deferred income taxes,227,0,,,,,,
-balance,year,line,Other liabilities and accrued expenses,9874,9659,,,,,,
-balance,year,line,Debt,7490,8085,,,,,,
-balance,year,line,Liabilities held for sale,0,2113,,,,,,
-balance,year,total,Total liabilities,89169,90250,,,,,,
-balance,year,head,"Commitments and Contingent Liabilities (Note 8, 10 and 14)",,,,,,,,
-balance,year,head,Equity,,,,,,,,
-balance,year,line,"Preferred stock and additional capital paid-in, $1 par value, 25 million shares authorized, 82.0 thousand shares issued and outstanding, $2,050 aggregate liquidation preference",2001,2001,,,,,,
-balance,year,line,"Common stock, $.01 par value, 2.0 billion shares authorized and 900 million issued, 260 million and 265 million shares outstanding",9,9,,,,,,
-balance,year,line,Additional capital paid-in,4158,4029,,,,,,
-balance,year,line,Retained income,62393,53288,,,,,,
-balance,year,line,"Treasury stock, at cost (640 million and 635 million shares)",-38206,-36996,,,,,,
-balance,year,head,Accumulated other comprehensive income (loss):,,,,,,,,
-balance,year,line,Unrealized net capital gains and losses,297,-771,,,,,,
-balance,year,line,Unrealized foreign currency translation adjustments,-55,-145,,,,,,
-balance,year,line,Unamortized pension and other postretirement prior service credit,11,11,,,,,,
-balance,year,line,Discount rate for reserve for future policy benefits,2,16,,,,,,
-balance,year,total,Total accumulated other comprehensive income (loss),255,-889,,,,,,
-balance,year,total,Total Allstate shareholders’ equity,30610,21442,,,,,,
-balance,year,line,Noncontrolling interest,-21,-75,,,,,,
-balance,year,total,Total equity,30589,21367,,,,,,
-balance,year,total,Total liabilities and equity,119758,111617,,,,,,
+balance,year,head,Investments,,,,,,,,InvestmentsAbstract
+balance,year,line,"Fixed income securities, at fair value (amortized cost, net $58,730 and $53,616)",59115,52747,,,,,,DebtSecuritiesAvailableForSaleExcludingAccruedInterest
+balance,year,line,"Equity securities, at fair value (cost $8,026 and $4,329)",8398,4463,,,,,,EquitySecuritiesFvNi
+balance,year,line,"Mortgage loans, net",879,784,,,,,,MortgageLoansOnRealEstateCommercialAndConsumerNet
+balance,year,line,Limited partnership interests,8844,9255,,,,,,InvestmentsInAffiliatesSubsidiariesAssociatesAndJointVentures
+balance,year,line,"Short-term, at fair value (amortized cost $4,888 and $4,539)",4887,4537,,,,,,OtherShortTermInvestments
+balance,year,line,"Other investments, net",1114,824,,,,,,OtherInvestments
+balance,year,total,Total investments,83237,72610,,,,,,Investments
+balance,year,line,Cash,678,704,,,,,,Cash
+balance,year,line,"Premium installment receivables, net",11474,10614,,,,,,PremiumsReceivableAtCarryingValue
+balance,year,line,Deferred policy acquisition costs,6163,5773,,,,,,DeferredPolicyAcquisitionCostsAndValueOfBusinessAcquired
+balance,year,line,"Reinsurance and indemnification recoverables, net",8501,8924,,,,,,all_ReinsuranceAndIndemnificationRecoverablesNet
+balance,year,line,Accrued investment income,708,615,,,,,,AccruedInvestmentIncomeReceivable
+balance,year,line,Deferred income taxes,0,231,,,,,,DeferredIncomeTaxAssetsNet
+balance,year,line,"Property and equipment, net",627,669,,,,,,PropertyPlantAndEquipmentNet
+balance,year,line,Goodwill,3118,3245,,,,,,Goodwill
+balance,year,line,"Other assets, net",5252,5140,,,,,,OtherAssets
+balance,year,line,Assets held for sale,0,3092,,,,,,AssetsOfDisposalGroupIncludingDiscontinuedOperation
+balance,year,total,Total assets,119758,111617,,,,,,Assets
+balance,year,head,Liabilities,,,,,,,,LiabilitiesAbstract
+balance,year,line,Reserve for property and casualty insurance claims and claims expense,41079,41917,,,,,,LiabilityForClaimsAndClaimsAdjustmentExpense
+balance,year,line,Unearned premiums,29080,26909,,,,,,UnearnedPremiums
+balance,year,line,Claim payments outstanding,1419,1567,,,,,,all_ClaimPaymentsOutstanding
+balance,year,line,Deferred income taxes,227,0,,,,,,DeferredIncomeTaxLiabilitiesNet
+balance,year,line,Other liabilities and accrued expenses,9874,9659,,,,,,all_OtherLiabilitiesAndAccruedExpenses
+balance,year,line,Debt,7490,8085,,,,,,LongTermDebt
+balance,year,line,Liabilities held for sale,0,2113,,,,,,LiabilitiesOfDisposalGroupIncludingDiscontinuedOperation
+balance,year,total,Total liabilities,89169,90250,,,,,,Liabilities
+balance,year,head,"Commitments and Contingent Liabilities (Note 8, 10 and 14)",,,,,,,,CommitmentsAndContingencies
+balance,year,head,Equity,,,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterestAbstract
+balance,year,line,"Preferred stock and additional capital paid-in, $1 par value, 25 million shares authorized, 82.0 thousand shares issued and outstanding, $2,050 aggregate liquidation preference",2001,2001,,,,,,PreferredStockIncludingAdditionalPaidInCapital
+balance,year,line,"Common stock, $.01 par value, 2.0 billion shares authorized and 900 million issued, 260 million and 265 million shares outstanding",9,9,,,,,,CommonStockValueOutstanding
+balance,year,line,Additional capital paid-in,4158,4029,,,,,,AdditionalPaidInCapitalCommonStock
+balance,year,line,Retained income,62393,53288,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,line,"Treasury stock, at cost (640 million and 635 million shares)",-38206,-36996,,,,,,TreasuryStockCommonValue
+balance,year,head,Accumulated other comprehensive income (loss):,,,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTaxAbstract
+balance,year,line,Unrealized net capital gains and losses,297,-771,,,,,,AccumulatedOtherComprehensiveIncomeLossAvailableForSaleSecuritiesAdjustmentNetOfTax
+balance,year,line,Unrealized foreign currency translation adjustments,-55,-145,,,,,,AccumulatedOtherComprehensiveIncomeLossForeignCurrencyTranslationAdjustmentNetOfTax
+balance,year,line,Unamortized pension and other postretirement prior service credit,11,11,,,,,,AccumulatedOtherComprehensiveIncomeLossDefinedBenefitPensionAndOtherPostretirementPlansNetOfTax
+balance,year,line,Discount rate for reserve for future policy benefits,2,16,,,,,,all_AOCILiabilityForFuturePolicyBenefitDiscountRateBeforeTax
+balance,year,total,Total accumulated other comprehensive income (loss),255,-889,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,total,Total Allstate shareholders’ equity,30610,21442,,,,,,StockholdersEquity
+balance,year,line,Noncontrolling interest,-21,-75,,,,,,MinorityInterest
+balance,year,total,Total equity,30589,21367,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,year,total,Total liabilities and equity,119758,111617,,,,,,LiabilitiesAndStockholdersEquity
 cash,year,title,Consolidated Statements of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/899051/000089905126000031/R9.htm,,,,,,,
 cash,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-cash,year,head,Cash flows from operating activities,,,,,,,,
-cash,year,line,Net income (loss),10266,4599,-213,,,,,
-cash,year,head,Adjustments to reconcile net income (loss) to net cash provided by operating activities:,,,,,,,,
-cash,year,line,"Depreciation, amortization and other non-cash items",482,555,704,,,,,
-cash,year,line,Net (gains) losses on investments and derivatives,168,225,300,,,,,
-cash,year,line,Pension and other postretirement remeasurement (gains) losses,-35,-37,9,,,,,
-cash,year,line,Gain on disposition of operations,-1603,0,0,,,,,
-cash,year,head,Changes in:,,,,,,,,
-cash,year,line,Claims and claims expense and other insurance reserves,-943,2171,2202,,,,,
-cash,year,line,Unearned premiums,2120,2294,2385,,,,,
-cash,year,line,Deferred policy acquisition costs,-365,-347,-489,,,,,
-cash,year,line,"Premium installment receivables, net",-831,-705,-861,,,,,
-cash,year,line,"Reinsurance and indemnification recoverables, net",630,-226,807,,,,,
-cash,year,line,Income taxes,583,753,-229,,,,,
-cash,year,line,Other operating assets and liabilities,-362,-351,-387,,,,,
-cash,year,total,Net cash provided by operating activities,10110,8931,4228,,,,,
-cash,year,head,Proceeds from sales,,,,,,,,
-cash,year,line,Fixed income securities,72897,38751,22973,,,,,
-cash,year,line,Equity securities,6729,3168,5400,,,,,
-cash,year,line,Limited partnership interests,1357,633,710,,,,,
-cash,year,line,Other investments,243,265,594,,,,,
-cash,year,head,Investment collections,,,,,,,,
-cash,year,line,Fixed income securities,814,1509,1641,,,,,
-cash,year,line,Mortgage loans,127,151,81,,,,,
-cash,year,line,Other investments,55,41,152,,,,,
-cash,year,head,Investment purchases,,,,,,,,
-cash,year,line,Fixed income securities,-78784,-46590,-29431,,,,,
-cash,year,line,Equity securities,-10595,-4980,-2935,,,,,
-cash,year,line,Limited partnership interests,-1269,-1434,-890,,,,,
-cash,year,line,Mortgage loans,-242,-113,-145,,,,,
-cash,year,line,Other investments,-609,-172,-292,,,,,
-cash,year,line,"Change in short-term and other investments, net",-791,724,-617,,,,,
-cash,year,line,"Purchases of property and equipment, net",-228,-210,-267,,,,,
-cash,year,line,Proceeds from sale of property and equipment,0,18,27,,,,,
-cash,year,line,"Acquisition of operations, net of cash acquired",0,-13,0,,,,,
-cash,year,line,"Proceeds from disposition of operations, net of cash transferred",3041,0,0,,,,,
-cash,year,total,Net cash used in investing activities,-7255,-8252,-2999,,,,,
-cash,year,head,Cash flows from financing activities,,,,,,,,
-cash,year,line,Proceeds from issuance of debt,0,495,743,,,,,
-cash,year,line,Redemption and repayment of debt,-600,-350,-750,,,,,
-cash,year,line,Proceeds from issuance of preferred stock,0,0,587,,,,,
-cash,year,line,Redemption of preferred stock,0,0,-575,,,,,
-cash,year,line,Contractholder fund deposits,30,129,130,,,,,
-cash,year,line,Contractholder fund withdrawals,-15,-37,-35,,,,,
-cash,year,line,Dividends paid on common stock,-1036,-962,-925,,,,,
-cash,year,line,Dividends paid on preferred stock,-117,-117,-107,,,,,
-cash,year,line,Treasury stock purchases,-1233,-2,-335,,,,,
-cash,year,line,"Shares reissued under equity incentive plans, net",48,163,73,,,,,
-cash,year,line,Other,42,-16,-49,,,,,
-cash,year,total,Net cash used in financing activities,-2881,-697,-1243,,,,,
-cash,year,total,Net decrease in cash,-26,-18,-14,,,,,
-cash,year,line,Cash at beginning of period,704,722,736,,,,,
-cash,year,line,Cash at end of period,678,704,722,,,,,
+cash,year,head,Cash flows from operating activities,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Net income (loss),10266,4599,-213,,,,,ProfitLoss
+cash,year,head,Adjustments to reconcile net income (loss) to net cash provided by operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,"Depreciation, amortization and other non-cash items",482,555,704,,,,,DepreciationAmortizationAndAccretionNet
+cash,year,line,Net (gains) losses on investments and derivatives,168,225,300,,,,,RealizedInvestmentGainsLosses
+cash,year,line,Pension and other postretirement remeasurement (gains) losses,-35,-37,9,,,,,all_DefinedBenefitPlanRemeasurementGainLoss
+cash,year,line,Gain on disposition of operations,-1603,0,0,,,,,DisposalGroupNotDiscontinuedOperationGainLossOnDisposal
+cash,year,head,Changes in:,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,Claims and claims expense and other insurance reserves,-943,2171,2202,,,,,IncreaseDecreaseInFuturePolicyBenefitReservesAndOtherInsuranceLiabilities
+cash,year,line,Unearned premiums,2120,2294,2385,,,,,IncreaseDecreaseInUnearnedPremiums
+cash,year,line,Deferred policy acquisition costs,-365,-347,-489,,,,,IncreaseDecreaseInDeferredPolicyAcquisitionCosts
+cash,year,line,"Premium installment receivables, net",-831,-705,-861,,,,,IncreaseDecreaseInPremiumsReceivable
+cash,year,line,"Reinsurance and indemnification recoverables, net",630,-226,807,,,,,IncreaseDecreaseInReinsuranceRecoverable
+cash,year,line,Income taxes,583,753,-229,,,,,IncreaseDecreaseInIncomeTaxesPayableNetOfIncomeTaxesReceivable
+cash,year,line,Other operating assets and liabilities,-362,-351,-387,,,,,IncreaseDecreaseInOtherOperatingCapitalNet
+cash,year,total,Net cash provided by operating activities,10110,8931,4228,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,Proceeds from sales,,,,,,,,all_ProceedsFromSaleOfInvestmentsAbstract
+cash,year,line,Fixed income securities,72897,38751,22973,,,,,ProceedsFromSaleOfAvailableForSaleSecuritiesDebt
+cash,year,line,Equity securities,6729,3168,5400,,,,,ProceedsFromSaleOfEquitySecuritiesFvNi
+cash,year,line,Limited partnership interests,1357,633,710,,,,,all_ProceedsFromDivestitureOfInterestInLimitedPartnershipInterest
+cash,year,line,Other investments,243,265,594,,,,,ProceedsFromSaleOfOtherInvestments
+cash,year,head,Investment collections,,,,,,,,all_ProceedsFromCollectionOfInvestmentsAbstract
+cash,year,line,Fixed income securities,814,1509,1641,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities
+cash,year,line,Mortgage loans,127,151,81,,,,,all_ProceedsFromCollectionOfMortgageLoans
+cash,year,line,Other investments,55,41,152,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfOtherInvestments
+cash,year,head,Investment purchases,,,,,,,,PaymentsToAcquireInvestmentsAbstract
+cash,year,line,Fixed income securities,-78784,-46590,-29431,,,,,PaymentsToAcquireAvailableForSaleSecuritiesDebt
+cash,year,line,Equity securities,-10595,-4980,-2935,,,,,PaymentsToAcquireEquitySecuritiesFvNi
+cash,year,line,Limited partnership interests,-1269,-1434,-890,,,,,PaymentsToAcquireInterestInSubsidiariesAndAffiliates
+cash,year,line,Mortgage loans,-242,-113,-145,,,,,all_PaymentsToPurchaseMortgageLoans
+cash,year,line,Other investments,-609,-172,-292,,,,,PaymentsToAcquireOtherInvestments
+cash,year,line,"Change in short-term and other investments, net",-791,724,-617,,,,,PaymentsForProceedsFromShortTermInvestments
+cash,year,line,"Purchases of property and equipment, net",-228,-210,-267,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,year,line,Proceeds from sale of property and equipment,0,18,27,,,,,ProceedsFromSaleOfPropertyPlantAndEquipment
+cash,year,line,"Acquisition of operations, net of cash acquired",0,-13,0,,,,,all_PaymentsToAcquireOperations
+cash,year,line,"Proceeds from disposition of operations, net of cash transferred",3041,0,0,,,,,ProceedsFromDivestitureOfBusinessesNetOfCashDivested
+cash,year,total,Net cash used in investing activities,-7255,-8252,-2999,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,Cash flows from financing activities,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,Proceeds from issuance of debt,0,495,743,,,,,ProceedsFromIssuanceOfLongTermDebt
+cash,year,line,Redemption and repayment of debt,-600,-350,-750,,,,,RepaymentsOfLongTermDebt
+cash,year,line,Proceeds from issuance of preferred stock,0,0,587,,,,,ProceedsFromIssuanceOfPreferredStockAndPreferenceStock
+cash,year,line,Redemption of preferred stock,0,0,-575,,,,,ProceedsFromRepurchaseOfRedeemablePreferredStock
+cash,year,line,Contractholder fund deposits,30,129,130,,,,,AdditionsToContractHoldersFunds
+cash,year,line,Contractholder fund withdrawals,-15,-37,-35,,,,,WithdrawalFromContractHoldersFunds
+cash,year,line,Dividends paid on common stock,-1036,-962,-925,,,,,PaymentsOfDividendsCommonStock
+cash,year,line,Dividends paid on preferred stock,-117,-117,-107,,,,,PaymentsOfDividendsPreferredStockAndPreferenceStock
+cash,year,line,Treasury stock purchases,-1233,-2,-335,,,,,PaymentsForRepurchaseOfCommonStock
+cash,year,line,"Shares reissued under equity incentive plans, net",48,163,73,,,,,ProceedsFromIssuanceOfSharesUnderIncentiveAndShareBasedCompensationPlansIncludingStockOptions
+cash,year,line,Other,42,-16,-49,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,year,total,Net cash used in financing activities,-2881,-697,-1243,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,total,Net decrease in cash,-26,-18,-14,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,Cash at beginning of period,704,722,736,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,Cash at end of period,678,704,722,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
 report,quarter,10-Q,for the period to 2026-09-30,https://www.sec.gov/Archives/edgar/data/899051/000089905126000157/all-20260930.htm,filed 2026-11-04,,,,,,
 income,quarter,title,"Condensed Consolidated Statements of Operations (unaudited) - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/899051/000089905126000157/R2.htm,,,,,,,
 income,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-income,quarter,head,Revenues,,,,,,,,
-income,quarter,line,Other revenue,724,691,2171,2200,,,,
-income,quarter,line,Net investment income,1177,949,3124,2557,,,,
-income,quarter,line,Net gains (losses) on investments and derivatives,-545,252,105,-241,,,,
-income,quarter,total,Total revenues,17348,17255,52885,50340,,,,
-income,quarter,head,Costs and expenses,,,,,,,,
-income,quarter,line,"Accident, health and other policy benefits",77,67,225,588,,,,
-income,quarter,line,Amortization of deferred policy acquisition costs,2220,2101,6600,6264,,,,
-income,quarter,line,Operating costs and expenses,2336,2265,6876,6645,,,,
-income,quarter,line,Pension and other postretirement remeasurement (gains) losses,-28,-108,-155,-30,,,,
-income,quarter,line,Restructuring and related charges,40,17,52,48,,,,
-income,quarter,line,Amortization of purchased intangibles,46,59,139,175,,,,
-income,quarter,line,Interest expense,97,101,291,301,,,,
-income,quarter,total,Total costs and expenses,14731,13156,43018,43709,,,,
-income,quarter,line,Gain on disposition of operations,0,720,0,1610,,,,
-income,quarter,total,Income from operations before income tax expense,2617,4819,9867,8241,,,,
-income,quarter,line,Income tax expense,537,1075,2058,1802,,,,
-income,quarter,total,Net income,2080,3744,7809,6439,,,,
-income,quarter,line,Less: Net income (loss) attributable to noncontrolling interest,1,-2,2,-11,,,,
-income,quarter,total,Net income attributable to Allstate,2079,3746,7807,6450,,,,
-income,quarter,line,Less: Preferred stock dividends,29,29,88,88,,,,
-income,quarter,total,"Net income applicable to common shareholders, basic",2050,3717,7719,6362,,,,
-income,quarter,total,"Net income applicable to common shareholders, diluted",2050,3717,7719,6362,,,,
-income,quarter,head,Earnings per common share:,,,,,,,,
-income,quarter,line,Net income applicable to common shareholders per common share - Basic (in dollars per share),8.15,14.13,30.20,24.07,,,,
-income,quarter,line,Weighted average common shares - Basic (in shares),251.6,263.1,255.6,264.3,,,,
-income,quarter,line,Net income applicable to common shareholders per common share - Diluted (in dollars per share),8.03,13.95,29.79,23.76,,,,
-income,quarter,line,Weighted average common shares - Diluted (in shares),255.3,266.4,259.1,267.8,,,,
-income,quarter,head,Property and casualty insurance premiums,,,,,,,,
-income,quarter,head,Revenues,,,,,,,,
-income,quarter,line,Insurance premiums and contract charges,15856,15253,47079,44992,,,,
-income,quarter,head,Costs and expenses,,,,,,,,
-income,quarter,line,Property and casualty insurance claims and claims expense,9943,8654,28990,29718,,,,
-income,quarter,head,Accident and health insurance premiums and contract charges,,,,,,,,
-income,quarter,head,Revenues,,,,,,,,
-income,quarter,line,Insurance premiums and contract charges,136,110,406,832,,,,
+income,quarter,head,Revenues,,,,,,,,RevenuesAbstract
+income,quarter,line,Other revenue,724,691,2171,2200,,,,OtherIncome
+income,quarter,line,Net investment income,1177,949,3124,2557,,,,NetInvestmentIncome
+income,quarter,line,Net gains (losses) on investments and derivatives,-545,252,105,-241,,,,RealizedInvestmentGainsLosses
+income,quarter,total,Total revenues,17348,17255,52885,50340,,,,Revenues
+income,quarter,head,Costs and expenses,,,,,,,,BenefitsLossesAndExpensesAbstract
+income,quarter,line,"Accident, health and other policy benefits",77,67,225,588,,,,all_AccidentAndHealthInsuranceContractBenefitsNetOfReinsuranceRecoveries
+income,quarter,line,Amortization of deferred policy acquisition costs,2220,2101,6600,6264,,,,DeferredPolicyAcquisitionCostAmortizationExpense
+income,quarter,line,Operating costs and expenses,2336,2265,6876,6645,,,,OtherCostAndExpenseOperating
+income,quarter,line,Pension and other postretirement remeasurement (gains) losses,-28,-108,-155,-30,,,,DefinedBenefitPlanActuarialGainLossImmediateRecognitionAsComponentInNetPeriodicBenefitCostCredit
+income,quarter,line,Restructuring and related charges,40,17,52,48,,,,RestructuringCharges
+income,quarter,line,Amortization of purchased intangibles,46,59,139,175,,,,AmortizationOfIntangibleAssets
+income,quarter,line,Interest expense,97,101,291,301,,,,InterestExpenseOperating
+income,quarter,total,Total costs and expenses,14731,13156,43018,43709,,,,BenefitsLossesAndExpenses
+income,quarter,line,Gain on disposition of operations,0,720,0,1610,,,,DisposalGroupNotDiscontinuedOperationGainLossOnDisposal
+income,quarter,total,Income from operations before income tax expense,2617,4819,9867,8241,,,,all_IncomeLossFromOperationsBeforeIncomeTaxExpenseBenefit
+income,quarter,line,Income tax expense,537,1075,2058,1802,,,,IncomeTaxExpenseBenefit
+income,quarter,total,Net income,2080,3744,7809,6439,,,,ProfitLoss
+income,quarter,line,Less: Net income (loss) attributable to noncontrolling interest,1,-2,2,-11,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,quarter,total,Net income attributable to Allstate,2079,3746,7807,6450,,,,NetIncomeLoss
+income,quarter,line,Less: Preferred stock dividends,29,29,88,88,,,,PreferredStockDividendsIncomeStatementImpact
+income,quarter,total,"Net income applicable to common shareholders, basic",2050,3717,7719,6362,,,,NetIncomeLossAvailableToCommonStockholdersBasic
+income,quarter,total,"Net income applicable to common shareholders, diluted",2050,3717,7719,6362,,,,NetIncomeLossAvailableToCommonStockholdersDiluted
+income,quarter,head,Earnings per common share:,,,,,,,,EarningsPerShareAbstract
+income,quarter,line,Net income applicable to common shareholders per common share - Basic (in dollars per share),8.15,14.13,30.20,24.07,,,,EarningsPerShareBasic
+income,quarter,line,Weighted average common shares - Basic (in shares),251.6,263.1,255.6,264.3,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,quarter,line,Net income applicable to common shareholders per common share - Diluted (in dollars per share),8.03,13.95,29.79,23.76,,,,EarningsPerShareDiluted
+income,quarter,line,Weighted average common shares - Diluted (in shares),255.3,266.4,259.1,267.8,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,quarter,head,Property and casualty insurance premiums,,,,,,,,srt_ProductOrServiceAxis=us-gaap_PropertyLiabilityAndCasualtyInsuranceSegmentMember
+income,quarter,head,Revenues,,,,,,,,RevenuesAbstract
+income,quarter,line,Insurance premiums and contract charges,15856,15253,47079,44992,,,,PremiumsEarnedNet
+income,quarter,head,Costs and expenses,,,,,,,,BenefitsLossesAndExpensesAbstract
+income,quarter,line,Property and casualty insurance claims and claims expense,9943,8654,28990,29718,,,,PolicyholderBenefitsAndClaimsIncurredNet
+income,quarter,head,Accident and health insurance premiums and contract charges,,,,,,,,srt_ProductOrServiceAxis=all_AccidentHealthAndLifeInsuranceProductLineMember
+income,quarter,head,Revenues,,,,,,,,RevenuesAbstract
+income,quarter,line,Insurance premiums and contract charges,136,110,406,832,,,,PremiumsEarnedNet
 balance,quarter,title,Condensed Consolidated Statements of Financial Position (unaudited) - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/899051/000089905126000157/R4.htm,,,,,,,
 balance,quarter,dates,,"at Sep. 30, 2026","at Dec. 31, 2025",,,,,,
-balance,quarter,head,Investments,,,,,,,,
-balance,quarter,line,"Fixed income securities, at fair value (amortized cost, net $62,818 and $58,730)",60246,59115,,,,,,
-balance,quarter,line,"Equity securities, at fair value (cost $9,200 and $8,026)",10172,8398,,,,,,
-balance,quarter,line,"Mortgage loans, net",1040,879,,,,,,
-balance,quarter,line,Limited partnership interests,9058,8844,,,,,,
-balance,quarter,line,"Short-term, at fair value (amortized cost $5,781 and $4,888)",5779,4887,,,,,,
-balance,quarter,line,"Other investments, net",1080,1114,,,,,,
-balance,quarter,total,Total investments,87375,83237,,,,,,
-balance,quarter,line,Cash,549,678,,,,,,
-balance,quarter,line,"Premium installment receivables, net",12376,11474,,,,,,
-balance,quarter,line,Deferred policy acquisition costs,6213,6163,,,,,,
-balance,quarter,line,"Reinsurance and indemnification recoverables, net",7724,8501,,,,,,
-balance,quarter,line,Accrued investment income,722,708,,,,,,
-balance,quarter,line,Deferred income taxes,235,0,,,,,,
-balance,quarter,line,"Property and equipment, net",589,627,,,,,,
-balance,quarter,line,Goodwill,3118,3118,,,,,,
-balance,quarter,line,Receivable for securities sold,3750,133,,,,,,
-balance,quarter,line,"Other assets, net",5198,5119,,,,,,
-balance,quarter,total,Total assets,127849,119758,,,,,,
-balance,quarter,head,Liabilities,,,,,,,,
-balance,quarter,line,Reserve for property and casualty insurance claims and claims expense,40796,41079,,,,,,
-balance,quarter,line,Unearned premiums,30378,29080,,,,,,
-balance,quarter,line,Claim payments outstanding,1661,1419,,,,,,
-balance,quarter,line,Deferred income taxes,0,227,,,,,,
-balance,quarter,line,Payable for securities purchased,4241,49,,,,,,
-balance,quarter,line,Other liabilities and accrued expenses,10987,9825,,,,,,
-balance,quarter,line,Debt,7494,7490,,,,,,
-balance,quarter,total,Total liabilities,95557,89169,,,,,,
-balance,quarter,head,Commitments and Contingent Liabilities (Note 11),,,,,,,,
-balance,quarter,head,Equity,,,,,,,,
-balance,quarter,line,"Preferred stock and additional capital paid-in, $1 par value, 25 million shares authorized, 82.0 thousand shares issued and outstanding, $2,050 aggregate liquidation preference",2001,2001,,,,,,
-balance,quarter,line,"Common stock, $.01 par value, 2.0 billion shares authorized and 900 million issued, 249 million and 260 million shares outstanding",9,9,,,,,,
-balance,quarter,line,Additional capital paid-in,4257,4158,,,,,,
-balance,quarter,line,Retained income,69282,62393,,,,,,
-balance,quarter,line,"Treasury stock, at cost (651 million and 640 million shares)",-41090,-38206,,,,,,
-balance,quarter,head,Accumulated other comprehensive income (loss):,,,,,,,,
-balance,quarter,line,Unrealized net capital gains and losses,-2024,297,,,,,,
-balance,quarter,line,Unrealized foreign currency translation adjustments,-136,-55,,,,,,
-balance,quarter,line,Unamortized pension and other postretirement prior service credit,10,11,,,,,,
-balance,quarter,line,Discount rate for reserve for future policy benefits,2,2,,,,,,
-balance,quarter,total,Total accumulated other comprehensive (loss) income,-2148,255,,,,,,
-balance,quarter,total,Total Allstate shareholders’ equity,32311,30610,,,,,,
-balance,quarter,line,Noncontrolling interest,-19,-21,,,,,,
-balance,quarter,total,Total equity,32292,30589,,,,,,
-balance,quarter,total,Total liabilities and equity,127849,119758,,,,,,
+balance,quarter,head,Investments,,,,,,,,InvestmentsAbstract
+balance,quarter,line,"Fixed income securities, at fair value (amortized cost, net $62,818 and $58,730)",60246,59115,,,,,,DebtSecuritiesAvailableForSaleExcludingAccruedInterest
+balance,quarter,line,"Equity securities, at fair value (cost $9,200 and $8,026)",10172,8398,,,,,,EquitySecuritiesFvNi
+balance,quarter,line,"Mortgage loans, net",1040,879,,,,,,MortgageLoansOnRealEstateCommercialAndConsumerNet
+balance,quarter,line,Limited partnership interests,9058,8844,,,,,,InvestmentsInAffiliatesSubsidiariesAssociatesAndJointVentures
+balance,quarter,line,"Short-term, at fair value (amortized cost $5,781 and $4,888)",5779,4887,,,,,,OtherShortTermInvestments
+balance,quarter,line,"Other investments, net",1080,1114,,,,,,OtherInvestments
+balance,quarter,total,Total investments,87375,83237,,,,,,Investments
+balance,quarter,line,Cash,549,678,,,,,,Cash
+balance,quarter,line,"Premium installment receivables, net",12376,11474,,,,,,PremiumsReceivableAtCarryingValue
+balance,quarter,line,Deferred policy acquisition costs,6213,6163,,,,,,DeferredPolicyAcquisitionCostsAndValueOfBusinessAcquired
+balance,quarter,line,"Reinsurance and indemnification recoverables, net",7724,8501,,,,,,all_ReinsuranceAndIndemnificationRecoverablesNet
+balance,quarter,line,Accrued investment income,722,708,,,,,,AccruedInvestmentIncomeReceivable
+balance,quarter,line,Deferred income taxes,235,0,,,,,,DeferredIncomeTaxAssetsNet
+balance,quarter,line,"Property and equipment, net",589,627,,,,,,PropertyPlantAndEquipmentNet
+balance,quarter,line,Goodwill,3118,3118,,,,,,Goodwill
+balance,quarter,line,Receivable for securities sold,3750,133,,,,,,all_ReceivablesSecuritiesSold
+balance,quarter,line,"Other assets, net",5198,5119,,,,,,OtherAssets
+balance,quarter,total,Total assets,127849,119758,,,,,,Assets
+balance,quarter,head,Liabilities,,,,,,,,LiabilitiesAbstract
+balance,quarter,line,Reserve for property and casualty insurance claims and claims expense,40796,41079,,,,,,LiabilityForClaimsAndClaimsAdjustmentExpense
+balance,quarter,line,Unearned premiums,30378,29080,,,,,,UnearnedPremiums
+balance,quarter,line,Claim payments outstanding,1661,1419,,,,,,all_ClaimPaymentsOutstanding
+balance,quarter,line,Deferred income taxes,0,227,,,,,,DeferredIncomeTaxLiabilitiesNet
+balance,quarter,line,Payable for securities purchased,4241,49,,,,,,all_PayableForSecuritiesPurchased
+balance,quarter,line,Other liabilities and accrued expenses,10987,9825,,,,,,all_OtherLiabilitiesAndAccruedExpenses
+balance,quarter,line,Debt,7494,7490,,,,,,LongTermDebt
+balance,quarter,total,Total liabilities,95557,89169,,,,,,Liabilities
+balance,quarter,head,Commitments and Contingent Liabilities (Note 11),,,,,,,,CommitmentsAndContingencies
+balance,quarter,head,Equity,,,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterestAbstract
+balance,quarter,line,"Preferred stock and additional capital paid-in, $1 par value, 25 million shares authorized, 82.0 thousand shares issued and outstanding, $2,050 aggregate liquidation preference",2001,2001,,,,,,PreferredStockIncludingAdditionalPaidInCapital
+balance,quarter,line,"Common stock, $.01 par value, 2.0 billion shares authorized and 900 million issued, 249 million and 260 million shares outstanding",9,9,,,,,,CommonStockValueOutstanding
+balance,quarter,line,Additional capital paid-in,4257,4158,,,,,,AdditionalPaidInCapitalCommonStock
+balance,quarter,line,Retained income,69282,62393,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,line,"Treasury stock, at cost (651 million and 640 million shares)",-41090,-38206,,,,,,TreasuryStockCommonValue
+balance,quarter,head,Accumulated other comprehensive income (loss):,,,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTaxAbstract
+balance,quarter,line,Unrealized net capital gains and losses,-2024,297,,,,,,AccumulatedOtherComprehensiveIncomeLossAvailableForSaleSecuritiesAdjustmentNetOfTax
+balance,quarter,line,Unrealized foreign currency translation adjustments,-136,-55,,,,,,AccumulatedOtherComprehensiveIncomeLossForeignCurrencyTranslationAdjustmentNetOfTax
+balance,quarter,line,Unamortized pension and other postretirement prior service credit,10,11,,,,,,AccumulatedOtherComprehensiveIncomeLossDefinedBenefitPensionAndOtherPostretirementPlansNetOfTax
+balance,quarter,line,Discount rate for reserve for future policy benefits,2,2,,,,,,all_AOCILiabilityForFuturePolicyBenefitDiscountRateBeforeTax
+balance,quarter,total,Total accumulated other comprehensive (loss) income,-2148,255,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,quarter,total,Total Allstate shareholders’ equity,32311,30610,,,,,,StockholdersEquity
+balance,quarter,line,Noncontrolling interest,-19,-21,,,,,,MinorityInterest
+balance,quarter,total,Total equity,32292,30589,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,quarter,total,Total liabilities and equity,127849,119758,,,,,,LiabilitiesAndStockholdersEquity
 cash,quarter,title,Condensed Consolidated Statements of Cash Flows (unaudited) - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/899051/000089905126000157/R8.htm,,,,,,,
 cash,quarter,dates,,"9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,,,
-cash,quarter,head,Cash flows from operating activities,,,,,,,,
-cash,quarter,line,Net income,7809,6439,,,,,,
-cash,quarter,head,Adjustments to reconcile net income to net cash provided by operating activities:,,,,,,,,
-cash,quarter,line,"Depreciation, amortization and other non-cash items",268,374,,,,,,
-cash,quarter,line,Net (gains) losses on investments and derivatives,-105,241,,,,,,
-cash,quarter,line,Pension and other postretirement remeasurement (gains) losses,-155,-30,,,,,,
-cash,quarter,line,Gain on disposition of operations,0,-1610,,,,,,
-cash,quarter,head,Changes in:,,,,,,,,
-cash,quarter,line,Claims and claims expense and other insurance reserves,-213,1129,,,,,,
-cash,quarter,line,Unearned premiums,1339,2212,,,,,,
-cash,quarter,line,Deferred policy acquisition costs,-63,-297,,,,,,
-cash,quarter,line,"Premium installment receivables, net",-927,-1113,,,,,,
-cash,quarter,line,"Reinsurance and indemnification recoverables, net",774,-394,,,,,,
-cash,quarter,line,Income taxes,790,286,,,,,,
-cash,quarter,line,Other operating assets and liabilities,462,-116,,,,,,
-cash,quarter,total,Net cash provided by operating activities,9979,7121,,,,,,
-cash,quarter,head,Proceeds from sales,,,,,,,,
-cash,quarter,line,Fixed income securities,53612,57477,,,,,,
-cash,quarter,line,Equity securities,14284,5646,,,,,,
-cash,quarter,line,Limited partnership interests,888,941,,,,,,
-cash,quarter,line,Other investments,77,2,,,,,,
-cash,quarter,head,Investment collections,,,,,,,,
-cash,quarter,line,Fixed income securities,715,489,,,,,,
-cash,quarter,line,Mortgage loans,113,64,,,,,,
-cash,quarter,line,Other investments,75,32,,,,,,
-cash,quarter,head,Investment purchases,,,,,,,,
-cash,quarter,line,Fixed income securities,-58099,-60481,,,,,,
-cash,quarter,line,Equity securities,-15273,-6447,,,,,,
-cash,quarter,line,Limited partnership interests,-1004,-961,,,,,,
-cash,quarter,line,Mortgage loans,-229,-117,,,,,,
-cash,quarter,line,Other investments,-193,-253,,,,,,
-cash,quarter,line,"Change in short-term and other investments, net",-1163,-4600,,,,,,
-cash,quarter,line,"Purchases of property and equipment, net",-145,-139,,,,,,
-cash,quarter,line,"Proceeds from disposition of operations, net of cash transferred",0,3041,,,,,,
-cash,quarter,total,Net cash used in investing activities,-6342,-5306,,,,,,
-cash,quarter,head,Cash flows from financing activities,,,,,,,,
-cash,quarter,line,Contractholder fund deposits,0,30,,,,,,
-cash,quarter,line,Contractholder fund withdrawals,0,-15,,,,,,
-cash,quarter,line,Dividends paid on common stock,-816,-773,,,,,,
-cash,quarter,line,Dividends paid on preferred stock,-88,-88,,,,,,
-cash,quarter,line,Treasury stock purchases,-2904,-799,,,,,,
-cash,quarter,line,"Shares reissued under equity incentive plans, net",62,38,,,,,,
-cash,quarter,line,Other,-20,19,,,,,,
-cash,quarter,total,Net cash used in financing activities,-3766,-1588,,,,,,
-cash,quarter,total,Net (decrease) increase in cash,-129,227,,,,,,
-cash,quarter,line,Cash at beginning of period,678,704,,,,,,
-cash,quarter,line,Cash at end of period,549,931,,,,,,
+cash,quarter,head,Cash flows from operating activities,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Net income,7809,6439,,,,,,ProfitLoss
+cash,quarter,head,Adjustments to reconcile net income to net cash provided by operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,"Depreciation, amortization and other non-cash items",268,374,,,,,,DepreciationAmortizationAndAccretionNet
+cash,quarter,line,Net (gains) losses on investments and derivatives,-105,241,,,,,,RealizedInvestmentGainsLosses
+cash,quarter,line,Pension and other postretirement remeasurement (gains) losses,-155,-30,,,,,,all_DefinedBenefitPlanRemeasurementGainLoss
+cash,quarter,line,Gain on disposition of operations,0,-1610,,,,,,DisposalGroupNotDiscontinuedOperationGainLossOnDisposal
+cash,quarter,head,Changes in:,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,quarter,line,Claims and claims expense and other insurance reserves,-213,1129,,,,,,IncreaseDecreaseInFuturePolicyBenefitReservesAndOtherInsuranceLiabilities
+cash,quarter,line,Unearned premiums,1339,2212,,,,,,IncreaseDecreaseInUnearnedPremiums
+cash,quarter,line,Deferred policy acquisition costs,-63,-297,,,,,,IncreaseDecreaseInDeferredPolicyAcquisitionCosts
+cash,quarter,line,"Premium installment receivables, net",-927,-1113,,,,,,IncreaseDecreaseInPremiumsReceivable
+cash,quarter,line,"Reinsurance and indemnification recoverables, net",774,-394,,,,,,IncreaseDecreaseInReinsuranceRecoverable
+cash,quarter,line,Income taxes,790,286,,,,,,IncreaseDecreaseInIncomeTaxesPayableNetOfIncomeTaxesReceivable
+cash,quarter,line,Other operating assets and liabilities,462,-116,,,,,,IncreaseDecreaseInOtherOperatingCapitalNet
+cash,quarter,total,Net cash provided by operating activities,9979,7121,,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,Proceeds from sales,,,,,,,,all_ProceedsFromSaleOfInvestmentsAbstract
+cash,quarter,line,Fixed income securities,53612,57477,,,,,,ProceedsFromSaleOfAvailableForSaleSecuritiesDebt
+cash,quarter,line,Equity securities,14284,5646,,,,,,ProceedsFromSaleOfEquitySecuritiesFvNi
+cash,quarter,line,Limited partnership interests,888,941,,,,,,all_ProceedsFromDivestitureOfInterestInLimitedPartnershipInterest
+cash,quarter,line,Other investments,77,2,,,,,,all_PaymentsForProceedsFromOtherInvestments
+cash,quarter,head,Investment collections,,,,,,,,all_ProceedsFromCollectionOfInvestmentsAbstract
+cash,quarter,line,Fixed income securities,715,489,,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities
+cash,quarter,line,Mortgage loans,113,64,,,,,,all_ProceedsFromCollectionOfMortgageLoans
+cash,quarter,line,Other investments,75,32,,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfOtherInvestments
+cash,quarter,head,Investment purchases,,,,,,,,PaymentsToAcquireInvestmentsAbstract
+cash,quarter,line,Fixed income securities,-58099,-60481,,,,,,PaymentsToAcquireAvailableForSaleSecuritiesDebt
+cash,quarter,line,Equity securities,-15273,-6447,,,,,,PaymentsToAcquireEquitySecuritiesFvNi
+cash,quarter,line,Limited partnership interests,-1004,-961,,,,,,PaymentsToAcquireInterestInSubsidiariesAndAffiliates
+cash,quarter,line,Mortgage loans,-229,-117,,,,,,all_PaymentsToPurchaseMortgageLoans
+cash,quarter,line,Other investments,-193,-253,,,,,,PaymentsToAcquireOtherInvestments
+cash,quarter,line,"Change in short-term and other investments, net",-1163,-4600,,,,,,PaymentsForProceedsFromShortTermInvestments
+cash,quarter,line,"Purchases of property and equipment, net",-145,-139,,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,quarter,line,"Proceeds from disposition of operations, net of cash transferred",0,3041,,,,,,ProceedsFromDivestitureOfBusinessesNetOfCashDivested
+cash,quarter,total,Net cash used in investing activities,-6342,-5306,,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,Cash flows from financing activities,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,Contractholder fund deposits,0,30,,,,,,AdditionsToContractHoldersFunds
+cash,quarter,line,Contractholder fund withdrawals,0,-15,,,,,,WithdrawalFromContractHoldersFunds
+cash,quarter,line,Dividends paid on common stock,-816,-773,,,,,,PaymentsOfDividendsCommonStock
+cash,quarter,line,Dividends paid on preferred stock,-88,-88,,,,,,PaymentsOfDividendsPreferredStockAndPreferenceStock
+cash,quarter,line,Treasury stock purchases,-2904,-799,,,,,,PaymentsForRepurchaseOfCommonStock
+cash,quarter,line,"Shares reissued under equity incentive plans, net",62,38,,,,,,all_ProceedsIssuanceOfSharesShareBasedPaymentArrangementIncludingOptionExercisedNet
+cash,quarter,line,Other,-20,19,,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,quarter,total,Net cash used in financing activities,-3766,-1588,,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,total,Net (decrease) increase in cash,-129,227,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,Cash at beginning of period,678,704,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,Cash at end of period,549,931,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents

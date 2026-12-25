@@ -1,296 +1,296 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2025-12-31,https://www.sec.gov/Archives/edgar/data/1783879/000178387926000023/hood-20251231.htm,filed 2026-02-18,,,,,,
 income,year,title,CONSOLIDATED STATEMENTS OF OPERATIONS - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1783879/000178387926000023/R5.htm,,,,,,,
 income,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-income,year,head,Revenues:,,,,,,,,
-income,year,line,Net interest revenues,1514,1109,929,,,,,
-income,year,total,Total net revenues,4473,2951,1865,,,,,
-income,year,head,Operating expenses:,,,,,,,,
-income,year,line,Brokerage and transaction,211,164,146,,,,,
-income,year,line,Technology and development,897,818,805,,,,,
-income,year,line,Operations,130,112,116,,,,,
-income,year,line,Provision for credit losses,114,76,43,,,,,
-income,year,line,Marketing,399,272,122,,,,,
-income,year,line,General and administrative,628,455,1169,,,,,
-income,year,total,Total operating expenses,2379,1897,2401,,,,,
-income,year,line,"Other income, net",14,10,3,,,,,
-income,year,total,Income (loss) before income taxes,2108,1064,-533,,,,,
-income,year,line,Provision for (benefit from) income taxes,225,-347,8,,,,,
-income,year,total,Net income (loss),1883,1411,-541,,,,,
-income,year,line,Net income (loss) attributable to non-controlling interest,0,0,0,,,,,
-income,year,total,Net income (loss) attributable to Robinhood,1883,1411,-541,,,,,
-income,year,head,Net income (loss) attributable to Robinhood,,,,,,,,
-income,year,line,"Net income (loss) attributable to Robinhood Markets, Inc., Basic",1883,1411,-541,,,,,
-income,year,line,"Net income (loss) attributable to Robinhood Markets, Inc., Diluted",1883,1411,-541,,,,,
-income,year,head,Net income (loss) per share attributable to Robinhood common stockholders:,,,,,,,,
-income,year,line,Basic (in dollars per share),2.12,1.60,-0.61,,,,,
-income,year,line,Diluted (in dollars per share),2.05,1.56,-0.61,,,,,
-income,year,head,Weighted-average shares used to compute net income (loss) per share attributable to Robinhood common stockholders:,,,,,,,,
-income,year,line,Basic (in shares),888504958,881113156,890857659,,,,,
-income,year,line,Diluted (in shares),918781846,906171504,890857659,,,,,
-income,year,head,Transaction-based revenues,,,,,,,,
-income,year,head,Revenues:,,,,,,,,
-income,year,line,Revenues,2628,1647,785,,,,,
-income,year,head,Total other revenues,,,,,,,,
-income,year,head,Revenues:,,,,,,,,
-income,year,line,Revenues,331,195,151,,,,,
+income,year,head,Revenues:,,,,,,,,RevenuesAbstract
+income,year,line,Net interest revenues,1514,1109,929,,,,,InterestIncomeExpenseNet
+income,year,total,Total net revenues,4473,2951,1865,,,,,Revenues
+income,year,head,Operating expenses:,,,,,,,,OperatingExpensesAbstract
+income,year,line,Brokerage and transaction,211,164,146,,,,,FloorBrokerageExchangeAndClearanceFees
+income,year,line,Technology and development,897,818,805,,,,,hood_TechnologyAndDevelopmentExpense
+income,year,line,Operations,130,112,116,,,,,OtherCostAndExpenseOperating
+income,year,line,Provision for credit losses,114,76,43,,,,,ProvisionForDoubtfulAccounts
+income,year,line,Marketing,399,272,122,,,,,MarketingExpense
+income,year,line,General and administrative,628,455,1169,,,,,GeneralAndAdministrativeExpense
+income,year,total,Total operating expenses,2379,1897,2401,,,,,OperatingExpenses
+income,year,line,"Other income, net",14,10,3,,,,,OtherNonoperatingIncomeExpense
+income,year,total,Income (loss) before income taxes,2108,1064,-533,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,Provision for (benefit from) income taxes,225,-347,8,,,,,IncomeTaxExpenseBenefit
+income,year,total,Net income (loss),1883,1411,-541,,,,,IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest
+income,year,line,Net income (loss) attributable to non-controlling interest,0,0,0,,,,,NetIncomeLossAttributableToRedeemableNoncontrollingInterest
+income,year,total,Net income (loss) attributable to Robinhood,1883,1411,-541,,,,,NetIncomeLoss
+income,year,head,Net income (loss) attributable to Robinhood,,,,,,,,EarningsPerShareReconciliationAbstract
+income,year,line,"Net income (loss) attributable to Robinhood Markets, Inc., Basic",1883,1411,-541,,,,,NetIncomeLossAvailableToCommonStockholdersBasic
+income,year,line,"Net income (loss) attributable to Robinhood Markets, Inc., Diluted",1883,1411,-541,,,,,NetIncomeLossAvailableToCommonStockholdersDiluted
+income,year,head,Net income (loss) per share attributable to Robinhood common stockholders:,,,,,,,,EarningsPerShareAbstract
+income,year,line,Basic (in dollars per share),2.12,1.60,-0.61,,,,,EarningsPerShareBasic
+income,year,line,Diluted (in dollars per share),2.05,1.56,-0.61,,,,,EarningsPerShareDiluted
+income,year,head,Weighted-average shares used to compute net income (loss) per share attributable to Robinhood common stockholders:,,,,,,,,WeightedAverageNumberOfSharesOutstandingAbstract
+income,year,line,Basic (in shares),888504958,881113156,890857659,,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,year,line,Diluted (in shares),918781846,906171504,890857659,,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,year,head,Transaction-based revenues,,,,,,,,srt_ProductOrServiceAxis=hood_TransactionBasedRevenuesMember
+income,year,head,Revenues:,,,,,,,,RevenuesAbstract
+income,year,line,Revenues,2628,1647,785,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,Total other revenues,,,,,,,,srt_ProductOrServiceAxis=us-gaap_FinancialServiceOtherMember
+income,year,head,Revenues:,,,,,,,,RevenuesAbstract
+income,year,line,Revenues,331,195,151,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
 balance,year,title,CONSOLIDATED BALANCE SHEETS - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1783879/000178387926000023/R3.htm,,,,,,,
 balance,year,dates,,"at Dec. 31, 2025","at Dec. 31, 2024",,,,,,
-balance,year,head,Current assets:,,,,,,,,
-balance,year,line,Cash and cash equivalents,4261,4332,,,,,,
-balance,year,line,"Cash, cash equivalents, and securities segregated under federal and other regulations",5749,4724,,,,,,
-balance,year,line,"Receivables from brokers, dealers, and clearing organizations",426,471,,,,,,
-balance,year,line,"Receivables from users, net",17994,8239,,,,,,
-balance,year,line,Securities borrowed,2408,3236,,,,,,
-balance,year,line,Deposits with clearing organizations,702,489,,,,,,
-balance,year,line,User-held fractional shares,3782,2530,,,,,,
-balance,year,line,Held-to-maturity investments,0,398,,,,,,
-balance,year,line,Deferred customer match incentives,185,100,,,,,,
-balance,year,line,"Other current assets, including current prepaid expenses of $75 as of December 31, 2024 and $127 as of December 31, 2025",798,584,,,,,,
-balance,year,total,Total current assets,36305,25103,,,,,,
-balance,year,line,"Property, software, and equipment, net",154,139,,,,,,
-balance,year,line,Goodwill,385,179,,,,,,
-balance,year,line,"Intangible assets, net",168,38,,,,,,
-balance,year,line,Non-current deferred customer match incentives,428,195,,,,,,
-balance,year,line,"Other non-current assets, including non-current prepaid expenses of $17 as of December 31, 2024 and $11 as of December 31, 2025",697,533,,,,,,
-balance,year,total,Total assets,38137,26187,,,,,,
-balance,year,head,Current liabilities:,,,,,,,,
-balance,year,line,Accounts payable and accrued expenses,463,397,,,,,,
-balance,year,line,Payables to users,11986,7448,,,,,,
-balance,year,line,Securities loaned,11626,7463,,,,,,
-balance,year,line,Fractional shares repurchase obligation,3782,2530,,,,,,
-balance,year,line,Other current liabilities,914,266,,,,,,
-balance,year,total,Total current liabilities,28771,18104,,,,,,
-balance,year,line,Other non-current liabilities,215,111,,,,,,
-balance,year,total,Total liabilities,28986,18215,,,,,,
-balance,year,head,Commitments and contingencies (Note 15),,,,,,,,
-balance,year,head,Stockholders’ equity:,,,,,,,,
-balance,year,line,"Preferred stock, $0.0001 par value. 210,000,000 shares authorized, no shares issued and outstanding as of December 31, 2024 and December 31, 2025.",0,0,,,,,,
-balance,year,line,Additional paid-in capital,11284,12008,,,,,,
-balance,year,line,Accumulated other comprehensive income (loss),8,-1,,,,,,
-balance,year,line,Accumulated deficit,-2152,-4035,,,,,,
-balance,year,line,Non-controlling interest,11,0,,,,,,
-balance,year,total,Total stockholders’ equity,9151,7972,,,,,,
-balance,year,total,Total liabilities and stockholders’ equity,38137,26187,,,,,,
-balance,year,head,Common Class A,,,,,,,,
-balance,year,head,Stockholders’ equity:,,,,,,,,
-balance,year,line,"Common stock, value",0,0,,,,,,
-balance,year,head,Common Class B,,,,,,,,
-balance,year,head,Stockholders’ equity:,,,,,,,,
-balance,year,line,"Common stock, value",0,0,,,,,,
-balance,year,head,Common Class C,,,,,,,,
-balance,year,head,Stockholders’ equity:,,,,,,,,
-balance,year,line,"Common stock, value",0,0,,,,,,
+balance,year,head,Current assets:,,,,,,,,AssetsCurrentAbstract
+balance,year,line,Cash and cash equivalents,4261,4332,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,year,line,"Cash, cash equivalents, and securities segregated under federal and other regulations",5749,4724,,,,,,CashAndSecuritiesSegregatedUnderFederalAndOtherRegulations
+balance,year,line,"Receivables from brokers, dealers, and clearing organizations",426,471,,,,,,ReceivablesFromBrokersDealersAndClearingOrganizations
+balance,year,line,"Receivables from users, net",17994,8239,,,,,,ContractWithCustomerReceivableAfterAllowanceForCreditLossCurrent
+balance,year,line,Securities borrowed,2408,3236,,,,,,SecuritiesBorrowed
+balance,year,line,Deposits with clearing organizations,702,489,,,,,,DepositsWithClearingOrganizationsAndOthersSecurities
+balance,year,line,User-held fractional shares,3782,2530,,,,,,hood_UserHeldFractionalSharesAmount
+balance,year,line,Held-to-maturity investments,0,398,,,,,,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLossCurrent
+balance,year,line,Deferred customer match incentives,185,100,,,,,,DeferredCostsCurrent
+balance,year,line,"Other current assets, including current prepaid expenses of $75 as of December 31, 2024 and $127 as of December 31, 2025",798,584,,,,,,OtherAssetsCurrent
+balance,year,total,Total current assets,36305,25103,,,,,,AssetsCurrent
+balance,year,line,"Property, software, and equipment, net",154,139,,,,,,PropertyPlantAndEquipmentNet
+balance,year,line,Goodwill,385,179,,,,,,Goodwill
+balance,year,line,"Intangible assets, net",168,38,,,,,,IntangibleAssetsNetExcludingGoodwill
+balance,year,line,Non-current deferred customer match incentives,428,195,,,,,,DeferredCosts
+balance,year,line,"Other non-current assets, including non-current prepaid expenses of $17 as of December 31, 2024 and $11 as of December 31, 2025",697,533,,,,,,OtherAssetsNoncurrent
+balance,year,total,Total assets,38137,26187,,,,,,Assets
+balance,year,head,Current liabilities:,,,,,,,,LiabilitiesCurrentAbstract
+balance,year,line,Accounts payable and accrued expenses,463,397,,,,,,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,year,line,Payables to users,11986,7448,,,,,,ContractWithCustomerLiabilityCurrent
+balance,year,line,Securities loaned,11626,7463,,,,,,SecuritiesLoaned
+balance,year,line,Fractional shares repurchase obligation,3782,2530,,,,,,hood_FractionalSharesRepurchaseObligationAmount
+balance,year,line,Other current liabilities,914,266,,,,,,OtherLiabilitiesCurrent
+balance,year,total,Total current liabilities,28771,18104,,,,,,LiabilitiesCurrent
+balance,year,line,Other non-current liabilities,215,111,,,,,,OtherLiabilitiesNoncurrent
+balance,year,total,Total liabilities,28986,18215,,,,,,Liabilities
+balance,year,head,Commitments and contingencies (Note 15),,,,,,,,CommitmentsAndContingencies
+balance,year,head,Stockholders’ equity:,,,,,,,,StockholdersEquityAbstract
+balance,year,line,"Preferred stock, $0.0001 par value. 210,000,000 shares authorized, no shares issued and outstanding as of December 31, 2024 and December 31, 2025.",0,0,,,,,,PreferredStockValue
+balance,year,line,Additional paid-in capital,11284,12008,,,,,,AdditionalPaidInCapital
+balance,year,line,Accumulated other comprehensive income (loss),8,-1,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,line,Accumulated deficit,-2152,-4035,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,line,Non-controlling interest,11,0,,,,,,MinorityInterest
+balance,year,total,Total stockholders’ equity,9151,7972,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,year,total,Total liabilities and stockholders’ equity,38137,26187,,,,,,LiabilitiesAndStockholdersEquity
+balance,year,head,Common Class A,,,,,,,,StatementClassOfStockAxis=us-gaap_CommonClassAMember
+balance,year,head,Stockholders’ equity:,,,,,,,,StockholdersEquityAbstract
+balance,year,line,"Common stock, value",0,0,,,,,,CommonStockValue
+balance,year,head,Common Class B,,,,,,,,StatementClassOfStockAxis=us-gaap_CommonClassBMember
+balance,year,head,Stockholders’ equity:,,,,,,,,StockholdersEquityAbstract
+balance,year,line,"Common stock, value",0,0,,,,,,CommonStockValue
+balance,year,head,Common Class C,,,,,,,,StatementClassOfStockAxis=us-gaap_CommonClassCMember
+balance,year,head,Stockholders’ equity:,,,,,,,,StockholdersEquityAbstract
+balance,year,line,"Common stock, value",0,0,,,,,,CommonStockValue
 cash,year,title,CONSOLIDATED STATEMENTS OF CASH FLOWS - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1783879/000178387926000023/R7.htm,,,,,,,
 cash,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-cash,year,head,Operating activities:,,,,,,,,
-cash,year,line,Net income (loss),1883,1411,-541,,,,,
-cash,year,head,Adjustments to reconcile net income (loss) to net cash provided by (used in) operating activities:,,,,,,,,
-cash,year,line,Depreciation and amortization,86,77,71,,,,,
-cash,year,line,Provision for credit losses,114,76,43,,,,,
-cash,year,line,Deferred income taxes,181,-369,0,,,,,
-cash,year,line,Share-based compensation,305,304,871,,,,,
-cash,year,line,Other,3,0,8,,,,,
-cash,year,head,Changes in operating assets and liabilities:,,,,,,,,
-cash,year,line,Securities segregated under federal and other regulations,197,-397,0,,,,,
-cash,year,line,"Receivables from brokers, dealers, and clearing organizations",62,-382,-13,,,,,
-cash,year,line,"Receivables from users, net",-9106,-4592,-298,,,,,
-cash,year,line,Securities borrowed,828,-1634,-1085,,,,,
-cash,year,line,Deposits with clearing organizations,-213,-151,-152,,,,,
-cash,year,line,Current and non-current prepaid expenses,-28,-25,37,,,,,
-cash,year,line,Current and non-current deferred customer match incentives,-318,-265,-30,,,,,
-cash,year,line,Other current and non-current assets,-152,-415,-18,,,,,
-cash,year,line,Accounts payable and accrued expenses,-18,-35,134,,,,,
-cash,year,line,Payables to users,3423,2351,396,,,,,
-cash,year,line,Securities loaned,4163,3916,1713,,,,,
-cash,year,line,Other current and non-current liabilities,228,-27,45,,,,,
-cash,year,total,Net cash provided by (used in) operating activities,1638,-157,1181,,,,,
-cash,year,head,Investing activities:,,,,,,,,
-cash,year,line,"Purchases of property, software, and equipment",-15,-13,-2,,,,,
-cash,year,line,Capitalization of internally developed software,-39,-37,-19,,,,,
-cash,year,line,Consideration transferred for business acquisitions and asset acquisitions,-399,-134,-107,,,,,
-cash,year,line,"Cash, cash equivalents, and segregated cash acquired in business acquisitions and asset acquisitions",1193,125,14,,,,,
-cash,year,line,Purchases of non-marketable securities,-244,-1,-1,,,,,
-cash,year,line,Purchases of held-to-maturity investments,0,-556,-759,,,,,
-cash,year,line,Proceeds from maturities of held-to-maturity investments,400,658,282,,,,,
-cash,year,line,Purchases of credit card receivables by Credit Card Funding Trust,-5195,-748,0,,,,,
-cash,year,line,Collections of purchased credit card receivables,4440,556,0,,,,,
-cash,year,line,Other,0,2,10,,,,,
-cash,year,total,Net cash provided by (used in) investing activities,141,-148,-582,,,,,
-cash,year,head,Financing activities:,,,,,,,,
-cash,year,line,Proceeds from exercise of stock options,16,18,5,,,,,
-cash,year,line,Proceeds from issuance of common stock under the Employee Share Purchase Plan,22,16,14,,,,,
-cash,year,line,Taxes paid related to net share settlement of equity awards,-437,-244,-12,,,,,
-cash,year,line,Repurchase of Class A common stock,-653,-257,-608,,,,,
-cash,year,line,Draws on credit facilities,4752,22,20,,,,,
-cash,year,line,Repayments on credit facilities,-4752,-22,-20,,,,,
-cash,year,line,Borrowings by the Credit Card Funding Trust,468,132,0,,,,,
-cash,year,line,Repayments on borrowings by the Credit Card Funding Trust,0,-1,0,,,,,
-cash,year,line,Change in principal collected from customers due to Coastal Bank,0,6,1,,,,,
-cash,year,line,Payments of debt issuance costs,-17,-15,-10,,,,,
-cash,year,line,Contributions from noncontrolling interests,11,0,0,,,,,
-cash,year,total,Net cash used in financing activities,-590,-345,-610,,,,,
-cash,year,line,Effect of foreign exchange rate changes on cash and cash equivalents,9,-1,0,,,,,
-cash,year,total,"Net increase (decrease) in cash, cash equivalents, segregated cash, and restricted cash",1198,-651,-11,,,,,
-cash,year,line,"Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation, Beginning Balance",8695,9346,9357,,,,,
-cash,year,line,"Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation, Ending Balance",9893,8695,9346,,,,,
-cash,year,head,"Reconciliation of cash, cash equivalents, segregated cash, and restricted cash, end of the period:",,,,,,,,
-cash,year,line,"Cash and cash equivalents, end of the period",4261,4332,4835,,,,,
-cash,year,line,"Segregated cash and cash equivalents, end of the period",5549,4327,4448,,,,,
-cash,year,line,"Restricted cash in other current assets, end of the period",66,18,46,,,,,
-cash,year,line,"Restricted cash in other non-current assets, end of the period",17,18,17,,,,,
-cash,year,total,"Cash, cash equivalents, segregated cash and restricted cash, end of the period",9893,8695,9346,,,,,
-cash,year,head,Supplemental disclosures:,,,,,,,,
-cash,year,line,Cash paid for interest,31,16,12,,,,,
-cash,year,line,"Cash paid for income taxes, net of refund received",95,18,9,,,,,
+cash,year,head,Operating activities:,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Net income (loss),1883,1411,-541,,,,,NetIncomeLoss
+cash,year,head,Adjustments to reconcile net income (loss) to net cash provided by (used in) operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Depreciation and amortization,86,77,71,,,,,DepreciationDepletionAndAmortization
+cash,year,line,Provision for credit losses,114,76,43,,,,,ProvisionForDoubtfulAccounts
+cash,year,line,Deferred income taxes,181,-369,0,,,,,DeferredIncomeTaxExpenseBenefit
+cash,year,line,Share-based compensation,305,304,871,,,,,ShareBasedCompensation
+cash,year,line,Other,3,0,8,,,,,OtherOperatingActivitiesCashFlowStatement
+cash,year,head,Changes in operating assets and liabilities:,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,Securities segregated under federal and other regulations,197,-397,0,,,,,hood_IncreaseDecreaseInSegregatedSecuritiesUnderFederalAndOtherRegulations
+cash,year,line,"Receivables from brokers, dealers, and clearing organizations",62,-382,-13,,,,,IncreaseDecreaseInBrokerageReceivables
+cash,year,line,"Receivables from users, net",-9106,-4592,-298,,,,,IncreaseDecreaseInAccountsReceivable
+cash,year,line,Securities borrowed,828,-1634,-1085,,,,,IncreaseDecreaseInSecuritiesBorrowed
+cash,year,line,Deposits with clearing organizations,-213,-151,-152,,,,,IncreaseDecreaseInDepositOtherAssets
+cash,year,line,Current and non-current prepaid expenses,-28,-25,37,,,,,IncreaseDecreaseInPrepaidExpense
+cash,year,line,Current and non-current deferred customer match incentives,-318,-265,-30,,,,,IncreaseDecreaseInDeferredCharges
+cash,year,line,Other current and non-current assets,-152,-415,-18,,,,,IncreaseDecreaseInOtherOperatingAssets
+cash,year,line,Accounts payable and accrued expenses,-18,-35,134,,,,,IncreaseDecreaseInAccountsPayableAndAccruedLiabilities
+cash,year,line,Payables to users,3423,2351,396,,,,,IncreaseDecreaseInPayablesToCustomers
+cash,year,line,Securities loaned,4163,3916,1713,,,,,IncreaseDecreaseInSecuritiesLoanedTransactions
+cash,year,line,Other current and non-current liabilities,228,-27,45,,,,,IncreaseDecreaseInOtherOperatingLiabilities
+cash,year,total,Net cash provided by (used in) operating activities,1638,-157,1181,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,Investing activities:,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,year,line,"Purchases of property, software, and equipment",-15,-13,-2,,,,,PaymentsToAcquireOtherProductiveAssets
+cash,year,line,Capitalization of internally developed software,-39,-37,-19,,,,,PaymentsToDevelopSoftware
+cash,year,line,Consideration transferred for business acquisitions and asset acquisitions,-399,-134,-107,,,,,PaymentsToAcquireBusinessesGross
+cash,year,line,"Cash, cash equivalents, and segregated cash acquired in business acquisitions and asset acquisitions",1193,125,14,,,,,hood_CashCashEquivalentsAndSegregatedCashAcquiredInBusinessAcquisitionsAndAssetAcquisitions
+cash,year,line,Purchases of non-marketable securities,-244,-1,-1,,,,,PaymentsToAcquireOtherInvestments
+cash,year,line,Purchases of held-to-maturity investments,0,-556,-759,,,,,PaymentsToAcquireHeldToMaturitySecurities
+cash,year,line,Proceeds from maturities of held-to-maturity investments,400,658,282,,,,,ProceedsFromSaleAndMaturityOfHeldToMaturitySecurities
+cash,year,line,Purchases of credit card receivables by Credit Card Funding Trust,-5195,-748,0,,,,,PaymentsToAcquireReceivables
+cash,year,line,Collections of purchased credit card receivables,4440,556,0,,,,,hood_ProceedsFromPurchasesOfCreditCardReceivables
+cash,year,line,Other,0,2,10,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,year,total,Net cash provided by (used in) investing activities,141,-148,-582,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,Financing activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,Proceeds from exercise of stock options,16,18,5,,,,,ProceedsFromStockOptionsExercised
+cash,year,line,Proceeds from issuance of common stock under the Employee Share Purchase Plan,22,16,14,,,,,ProceedsFromStockPlans
+cash,year,line,Taxes paid related to net share settlement of equity awards,-437,-244,-12,,,,,PaymentsRelatedToTaxWithholdingForShareBasedCompensation
+cash,year,line,Repurchase of Class A common stock,-653,-257,-608,,,,,PaymentsForRepurchaseOfCommonStock
+cash,year,line,Draws on credit facilities,4752,22,20,,,,,ProceedsFromLinesOfCredit
+cash,year,line,Repayments on credit facilities,-4752,-22,-20,,,,,RepaymentsOfLinesOfCredit
+cash,year,line,Borrowings by the Credit Card Funding Trust,468,132,0,,,,,ProceedsFromIssuanceOfSecuredDebt
+cash,year,line,Repayments on borrowings by the Credit Card Funding Trust,0,-1,0,,,,,RepaymentsOfSecuredDebt
+cash,year,line,Change in principal collected from customers due to Coastal Bank,0,6,1,,,,,hood_ChangeInCustomerFundsRestrictedFromUseInOperations
+cash,year,line,Payments of debt issuance costs,-17,-15,-10,,,,,PaymentsOfDebtIssuanceCosts
+cash,year,line,Contributions from noncontrolling interests,11,0,0,,,,,ProceedsFromMinorityShareholders
+cash,year,total,Net cash used in financing activities,-590,-345,-610,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,line,Effect of foreign exchange rate changes on cash and cash equivalents,9,-1,0,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,total,"Net increase (decrease) in cash, cash equivalents, segregated cash, and restricted cash",1198,-651,-11,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,"Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation, Beginning Balance",8695,9346,9357,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,"Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Continuing Operation, Ending Balance",9893,8695,9346,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,head,"Reconciliation of cash, cash equivalents, segregated cash, and restricted cash, end of the period:",,,,,,,,hood_ReconciliationOfCashCashEquivalentsSegregatedCashAndRestrictedCashAbstract
+cash,year,line,"Cash and cash equivalents, end of the period",4261,4332,4835,,,,,CashAndCashEquivalentsAtCarryingValue
+cash,year,line,"Segregated cash and cash equivalents, end of the period",5549,4327,4448,,,,,CashSegregatedUnderOtherRegulations
+cash,year,line,"Restricted cash in other current assets, end of the period",66,18,46,,,,,RestrictedCashCurrent
+cash,year,line,"Restricted cash in other non-current assets, end of the period",17,18,17,,,,,RestrictedCashNoncurrent
+cash,year,total,"Cash, cash equivalents, segregated cash and restricted cash, end of the period",9893,8695,9346,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,head,Supplemental disclosures:,,,,,,,,SupplementalCashFlowInformationAbstract
+cash,year,line,Cash paid for interest,31,16,12,,,,,InterestPaidNet
+cash,year,line,"Cash paid for income taxes, net of refund received",95,18,9,,,,,IncomeTaxesPaidNet
 report,quarter,10-Q,for the period to 2026-09-30,https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/hood-20260930.htm,filed 2026-10-28,,,,,,
 income,quarter,title,"CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/R4.htm,,,,,,,
 income,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-income,quarter,head,Revenues:,,,,,,,,
-income,quarter,line,Net interest revenues,415,456,1163,1103,,,,
-income,quarter,total,Total net revenues,1424,1274,3799,3190,,,,
-income,quarter,head,Operating expenses:,,,,,,,,
-income,quarter,line,Brokerage and transaction,68,56,190,154,,,,
-income,quarter,line,Technology and development,254,237,751,665,,,,
-income,quarter,line,Operations,79,33,174,93,,,,
-income,quarter,line,Provision for credit losses,71,26,163,78,,,,
-income,quarter,line,Marketing,104,102,315,306,,,,
-income,quarter,line,General and administrative,163,185,536,450,,,,
-income,quarter,total,Total operating expenses,739,639,2129,1746,,,,
-income,quarter,line,"Other income (expense), net",-60,-1,75,3,,,,
-income,quarter,total,Income before income taxes,625,634,1745,1447,,,,
-income,quarter,line,Provision for income taxes,149,78,350,169,,,,
-income,quarter,total,Net income,476,556,1395,1278,,,,
-income,quarter,line,Less: Net income (loss) attributable to non-controlling interests,8,0,16,0,,,,
-income,quarter,total,Net income attributable to Robinhood,468,556,1379,1278,,,,
-income,quarter,head,Net income attributable to Robinhood common stockholders:,,,,,,,,
-income,quarter,line,"Net income attributable to Robinhood Markets, Inc., Basic",468,556,1379,1278,,,,
-income,quarter,line,"Net income attributable to Robinhood Markets, Inc., Diluted",468,556,1379,1278,,,,
-income,quarter,head,Net income per share attributable to Robinhood common stockholders:,,,,,,,,
-income,quarter,line,Basic (in dollars per share),0.52,0.63,1.53,1.44,,,,
-income,quarter,line,Diluted (in dollars per share),0.51,0.61,1.51,1.39,,,,
-income,quarter,head,Weighted-average shares used to compute net income per share attributable to Robinhood common stockholders:,,,,,,,,
-income,quarter,line,Basic (in shares),898,889,899,885,,,,
-income,quarter,line,Diluted (in shares),911,918,913,919,,,,
-income,quarter,head,Transaction-based revenues,,,,,,,,
-income,quarter,head,Revenues:,,,,,,,,
-income,quarter,line,Transaction-based revenues and other revenues,867,730,2266,1852,,,,
-income,quarter,head,Other revenues,,,,,,,,
-income,quarter,head,Revenues:,,,,,,,,
-income,quarter,line,Transaction-based revenues and other revenues,142,88,370,235,,,,
+income,quarter,head,Revenues:,,,,,,,,RevenuesAbstract
+income,quarter,line,Net interest revenues,415,456,1163,1103,,,,InterestIncomeExpenseNet
+income,quarter,total,Total net revenues,1424,1274,3799,3190,,,,Revenues
+income,quarter,head,Operating expenses:,,,,,,,,OperatingExpensesAbstract
+income,quarter,line,Brokerage and transaction,68,56,190,154,,,,FloorBrokerageExchangeAndClearanceFees
+income,quarter,line,Technology and development,254,237,751,665,,,,hood_TechnologyAndDevelopmentExpense
+income,quarter,line,Operations,79,33,174,93,,,,OtherCostAndExpenseOperating
+income,quarter,line,Provision for credit losses,71,26,163,78,,,,ProvisionForDoubtfulAccounts
+income,quarter,line,Marketing,104,102,315,306,,,,MarketingExpense
+income,quarter,line,General and administrative,163,185,536,450,,,,GeneralAndAdministrativeExpense
+income,quarter,total,Total operating expenses,739,639,2129,1746,,,,OperatingExpenses
+income,quarter,line,"Other income (expense), net",-60,-1,75,3,,,,OtherNonoperatingIncomeExpense
+income,quarter,total,Income before income taxes,625,634,1745,1447,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,quarter,line,Provision for income taxes,149,78,350,169,,,,IncomeTaxExpenseBenefit
+income,quarter,total,Net income,476,556,1395,1278,,,,IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest
+income,quarter,line,Less: Net income (loss) attributable to non-controlling interests,8,0,16,0,,,,NetIncomeLossAttributableToRedeemableNoncontrollingInterest
+income,quarter,total,Net income attributable to Robinhood,468,556,1379,1278,,,,NetIncomeLoss
+income,quarter,head,Net income attributable to Robinhood common stockholders:,,,,,,,,EarningsPerShareReconciliationAbstract
+income,quarter,line,"Net income attributable to Robinhood Markets, Inc., Basic",468,556,1379,1278,,,,NetIncomeLossAvailableToCommonStockholdersBasic
+income,quarter,line,"Net income attributable to Robinhood Markets, Inc., Diluted",468,556,1379,1278,,,,NetIncomeLossAvailableToCommonStockholdersDiluted
+income,quarter,head,Net income per share attributable to Robinhood common stockholders:,,,,,,,,EarningsPerShareAbstract
+income,quarter,line,Basic (in dollars per share),0.52,0.63,1.53,1.44,,,,EarningsPerShareBasic
+income,quarter,line,Diluted (in dollars per share),0.51,0.61,1.51,1.39,,,,EarningsPerShareDiluted
+income,quarter,head,Weighted-average shares used to compute net income per share attributable to Robinhood common stockholders:,,,,,,,,WeightedAverageNumberOfSharesOutstandingAbstract
+income,quarter,line,Basic (in shares),898,889,899,885,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,quarter,line,Diluted (in shares),911,918,913,919,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,quarter,head,Transaction-based revenues,,,,,,,,srt_ProductOrServiceAxis=hood_TransactionBasedRevenuesMember
+income,quarter,head,Revenues:,,,,,,,,RevenuesAbstract
+income,quarter,line,Transaction-based revenues and other revenues,867,730,2266,1852,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,head,Other revenues,,,,,,,,srt_ProductOrServiceAxis=us-gaap_FinancialServiceOtherMember
+income,quarter,head,Revenues:,,,,,,,,RevenuesAbstract
+income,quarter,line,Transaction-based revenues and other revenues,142,88,370,235,,,,RevenueFromContractWithCustomerExcludingAssessedTax
 balance,quarter,title,CONDENSED CONSOLIDATED BALANCE SHEETS - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/R2.htm,,,,,,,
 balance,quarter,dates,,"at Sep. 30, 2026","at Dec. 31, 2025",,,,,,
-balance,quarter,head,Current assets:,,,,,,,,
-balance,quarter,line,Cash and cash equivalents,5829,4261,,,,,,
-balance,quarter,line,"Cash, cash equivalents, and securities segregated under federal and other regulations",13443,5749,,,,,,
-balance,quarter,line,"Receivables from brokers, dealers, and clearing organizations",537,426,,,,,,
-balance,quarter,line,"Receivables from users, net",23598,17994,,,,,,
-balance,quarter,line,Securities borrowed,4781,2408,,,,,,
-balance,quarter,line,Deposits with clearing organizations,1125,702,,,,,,
-balance,quarter,line,User-held fractional shares,5123,3782,,,,,,
-balance,quarter,line,Deferred customer match incentives,226,185,,,,,,
-balance,quarter,line,"Other current assets, including current prepaid expenses of $127 as of December 31, 2025 and $182 as of September 30, 2026",1616,798,,,,,,
-balance,quarter,total,Total current assets,56278,36305,,,,,,
-balance,quarter,line,"Property, software, and equipment, net",187,154,,,,,,
-balance,quarter,line,Goodwill,515,385,,,,,,
-balance,quarter,line,"Intangible assets, net",231,168,,,,,,
-balance,quarter,line,Non-current deferred customer match incentives,578,428,,,,,,
-balance,quarter,line,"Other non-current assets, including non-current prepaid expenses of $11 as of December 31, 2025 and $22 as of September 30, 2026",482,697,,,,,,
-balance,quarter,total,Total assets,58271,38137,,,,,,
-balance,quarter,head,Current liabilities:,,,,,,,,
-balance,quarter,line,Accounts payable and accrued expenses,658,463,,,,,,
-balance,quarter,line,Payables to users,18473,11986,,,,,,
-balance,quarter,line,Securities loaned,19480,11626,,,,,,
-balance,quarter,line,Fractional shares repurchase obligation,5123,3782,,,,,,
-balance,quarter,line,Other current liabilities,1509,914,,,,,,
-balance,quarter,total,Total current liabilities,45243,28771,,,,,,
-balance,quarter,line,Long-term borrowings,2660,0,,,,,,
-balance,quarter,line,Other non-current liabilities,290,215,,,,,,
-balance,quarter,total,Total liabilities,48193,28986,,,,,,
-balance,quarter,head,Commitments and contingencies (Note 16),,,,,,,,
-balance,quarter,head,Stockholders’ equity:,,,,,,,,
-balance,quarter,line,"Preferred stock, $0.0001 par value. 210 million shares authorized, no shares issued and outstanding as of December 31, 2025 and September 30, 2026.",0,0,,,,,,
-balance,quarter,line,Additional paid-in capital,10783,11284,,,,,,
-balance,quarter,line,Accumulated other comprehensive income (loss),-9,8,,,,,,
-balance,quarter,line,Accumulated deficit,-773,-2152,,,,,,
-balance,quarter,line,Non-controlling interests,77,11,,,,,,
-balance,quarter,total,Total stockholders’ equity,10078,9151,,,,,,
-balance,quarter,total,Total liabilities and stockholders’ equity,58271,38137,,,,,,
-balance,quarter,head,Common Class A,,,,,,,,
-balance,quarter,head,Stockholders’ equity:,,,,,,,,
-balance,quarter,line,"Common stock, value",0,0,,,,,,
-balance,quarter,head,Common Class B,,,,,,,,
-balance,quarter,head,Stockholders’ equity:,,,,,,,,
-balance,quarter,line,"Common stock, value",0,0,,,,,,
-balance,quarter,head,Common Class C,,,,,,,,
-balance,quarter,head,Stockholders’ equity:,,,,,,,,
-balance,quarter,line,"Common stock, value",0,0,,,,,,
+balance,quarter,head,Current assets:,,,,,,,,AssetsCurrentAbstract
+balance,quarter,line,Cash and cash equivalents,5829,4261,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,quarter,line,"Cash, cash equivalents, and securities segregated under federal and other regulations",13443,5749,,,,,,CashAndSecuritiesSegregatedUnderFederalAndOtherRegulations
+balance,quarter,line,"Receivables from brokers, dealers, and clearing organizations",537,426,,,,,,ReceivablesFromBrokersDealersAndClearingOrganizations
+balance,quarter,line,"Receivables from users, net",23598,17994,,,,,,ContractWithCustomerReceivableAfterAllowanceForCreditLossCurrent
+balance,quarter,line,Securities borrowed,4781,2408,,,,,,SecuritiesBorrowed
+balance,quarter,line,Deposits with clearing organizations,1125,702,,,,,,DepositsWithClearingOrganizationsAndOthersSecurities
+balance,quarter,line,User-held fractional shares,5123,3782,,,,,,hood_UserHeldFractionalSharesAmount
+balance,quarter,line,Deferred customer match incentives,226,185,,,,,,DeferredCostsCurrent
+balance,quarter,line,"Other current assets, including current prepaid expenses of $127 as of December 31, 2025 and $182 as of September 30, 2026",1616,798,,,,,,OtherAssetsCurrent
+balance,quarter,total,Total current assets,56278,36305,,,,,,AssetsCurrent
+balance,quarter,line,"Property, software, and equipment, net",187,154,,,,,,PropertyPlantAndEquipmentNet
+balance,quarter,line,Goodwill,515,385,,,,,,Goodwill
+balance,quarter,line,"Intangible assets, net",231,168,,,,,,IntangibleAssetsNetExcludingGoodwill
+balance,quarter,line,Non-current deferred customer match incentives,578,428,,,,,,DeferredCosts
+balance,quarter,line,"Other non-current assets, including non-current prepaid expenses of $11 as of December 31, 2025 and $22 as of September 30, 2026",482,697,,,,,,OtherAssetsNoncurrent
+balance,quarter,total,Total assets,58271,38137,,,,,,Assets
+balance,quarter,head,Current liabilities:,,,,,,,,LiabilitiesCurrentAbstract
+balance,quarter,line,Accounts payable and accrued expenses,658,463,,,,,,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,quarter,line,Payables to users,18473,11986,,,,,,ContractWithCustomerLiabilityCurrent
+balance,quarter,line,Securities loaned,19480,11626,,,,,,SecuritiesLoaned
+balance,quarter,line,Fractional shares repurchase obligation,5123,3782,,,,,,hood_FractionalSharesRepurchaseObligationAmount
+balance,quarter,line,Other current liabilities,1509,914,,,,,,OtherLiabilitiesCurrent
+balance,quarter,total,Total current liabilities,45243,28771,,,,,,LiabilitiesCurrent
+balance,quarter,line,Long-term borrowings,2660,0,,,,,,LongTermDebtNoncurrent
+balance,quarter,line,Other non-current liabilities,290,215,,,,,,OtherLiabilitiesNoncurrent
+balance,quarter,total,Total liabilities,48193,28986,,,,,,Liabilities
+balance,quarter,head,Commitments and contingencies (Note 16),,,,,,,,CommitmentsAndContingencies
+balance,quarter,head,Stockholders’ equity:,,,,,,,,StockholdersEquityAbstract
+balance,quarter,line,"Preferred stock, $0.0001 par value. 210 million shares authorized, no shares issued and outstanding as of December 31, 2025 and September 30, 2026.",0,0,,,,,,PreferredStockValue
+balance,quarter,line,Additional paid-in capital,10783,11284,,,,,,AdditionalPaidInCapital
+balance,quarter,line,Accumulated other comprehensive income (loss),-9,8,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,quarter,line,Accumulated deficit,-773,-2152,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,line,Non-controlling interests,77,11,,,,,,MinorityInterest
+balance,quarter,total,Total stockholders’ equity,10078,9151,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,quarter,total,Total liabilities and stockholders’ equity,58271,38137,,,,,,LiabilitiesAndStockholdersEquity
+balance,quarter,head,Common Class A,,,,,,,,StatementClassOfStockAxis=us-gaap_CommonClassAMember
+balance,quarter,head,Stockholders’ equity:,,,,,,,,StockholdersEquityAbstract
+balance,quarter,line,"Common stock, value",0,0,,,,,,CommonStockValue
+balance,quarter,head,Common Class B,,,,,,,,StatementClassOfStockAxis=us-gaap_CommonClassBMember
+balance,quarter,head,Stockholders’ equity:,,,,,,,,StockholdersEquityAbstract
+balance,quarter,line,"Common stock, value",0,0,,,,,,CommonStockValue
+balance,quarter,head,Common Class C,,,,,,,,StatementClassOfStockAxis=us-gaap_CommonClassCMember
+balance,quarter,head,Stockholders’ equity:,,,,,,,,StockholdersEquityAbstract
+balance,quarter,line,"Common stock, value",0,0,,,,,,CommonStockValue
 cash,quarter,title,CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/R6.htm,,,,,,,
 cash,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025","12 months to Dec. 31, 2025",,,
-cash,quarter,head,Operating activities:,,,,,,,,
-cash,quarter,line,Net income,476,556,1395,1278,,,,
-cash,quarter,head,Adjustments to reconcile net income to net cash (used in) provided by operating activities:,,,,,,,,
-cash,quarter,line,Depreciation and amortization,,,72,63,,,,
-cash,quarter,line,Provision for credit losses,71,26,163,78,,,,
-cash,quarter,line,Deferred income taxes,,,63,0,,,,
-cash,quarter,line,Share-based compensation,,,277,229,,,,
-cash,quarter,line,Gain on deconsolidations,,,-107,0,,,,
-cash,quarter,line,"Unrealized and realized (gain) loss on equity securities, net",,,46,0,,,,
-cash,quarter,line,Other,,,26,13,,,,
-cash,quarter,head,Changes in operating assets and liabilities:,,,,,,,,
-cash,quarter,line,Securities segregated under federal and other regulations,,,-4360,-1193,,,,
-cash,quarter,line,"Receivables from brokers, dealers, and clearing organizations",,,-111,19,,,,
-cash,quarter,line,"Receivables from users, net",,,-4939,-5814,,,,
-cash,quarter,line,Securities borrowed,,,-2373,-3371,,,,
-cash,quarter,line,Deposits with clearing organizations,,,-423,-951,,,,
-cash,quarter,line,Current and non-current deferred customer match incentives,,,-190,-226,,,,
-cash,quarter,line,Other current and non-current assets and prepaid expenses,,,-328,395,,,,
-cash,quarter,line,Accounts payable and accrued expenses,,,47,-75,,,,
-cash,quarter,line,Payables to users,,,6447,3754,,,,
-cash,quarter,line,Securities loaned,,,7854,8203,,,,
-cash,quarter,line,Other current and non-current liabilities,,,424,173,,,,
-cash,quarter,total,Net cash provided by operating activities,,,3983,2575,,,,
-cash,quarter,head,Investing activities:,,,,,,,,
-cash,quarter,line,"Purchases of property, software, and equipment",,,-31,-13,,,,
-cash,quarter,line,Capitalization of internally developed software,,,-32,-28,,,,
-cash,quarter,line,Consideration transferred for business acquisitions and asset acquisitions,,,-249,-399,,,,
-cash,quarter,line,"Cash, cash equivalents, and segregated cash acquired in business acquisitions and asset acquisitions",,,95,1193,,,,
-cash,quarter,line,Purchases of non-marketable securities,,,-230,-8,,,,
-cash,quarter,line,Proceeds from maturities of held-to-maturity investments,,,0,347,,,,
-cash,quarter,line,Purchases of credit card receivables by Credit Card Funding Trust,,,-10834,-2917,,,,
-cash,quarter,line,Collections of purchased credit card receivables,,,9961,2526,,,,
-cash,quarter,line,Proceeds from sales of investment in RVI,,,40,0,,,,
-cash,quarter,line,Cash derecognized upon deconsolidations,,,-225,0,,,,
-cash,quarter,line,Other,,,-28,-2,,,,
-cash,quarter,total,Net cash provided by (used in) investing activities,,,-1533,699,,,,
-cash,quarter,head,Financing activities:,,,,,,,,
-cash,quarter,line,Proceeds from issuance of long-term borrowings,,,2700,0,,,,
-cash,quarter,line,Proceeds from exercise of stock options,,,4,14,,,,
-cash,quarter,line,"Proceeds from issuance of RVI common stock in connection with initial public offering, net of offering costs",,,312,0,,,,
-cash,quarter,line,Proceeds from issuance of common stock under the Employee Share Purchase Plan,,,17,15,,,,
-cash,quarter,line,Taxes paid related to net share settlement of equity awards,,,-34,-413,,,,
-cash,quarter,line,Repurchase of Class A common stock,,,-689,-553,,,,
-cash,quarter,line,Draws on credit facilities,,,2511,2701,,,,
-cash,quarter,line,Repayments on credit facilities,,,-2511,-2701,,,,
-cash,quarter,line,Borrowings by the Credit Card Funding Trust,,,757,245,,,,
-cash,quarter,line,Repayments on borrowings by the Credit Card Funding Trust,,,-523,0,,,,
-cash,quarter,line,Payments of debt issuance costs,,,-33,-16,,,,
-cash,quarter,line,Purchase of Capped Calls,,,-123,0,,,,
-cash,quarter,line,Contributions from noncontrolling interests,,,49,0,,,,
-cash,quarter,line,Other,,,2,0,,,,
-cash,quarter,total,Net cash (used in) provided by financing activities,,,2439,-708,,,,
-cash,quarter,line,Effect of foreign exchange rate changes on cash and cash equivalents,,,-28,8,,,,
-cash,quarter,total,"Net increase in cash, cash equivalents, segregated cash, and restricted cash",,,4861,2574,,,,
-cash,quarter,line,"Cash, cash equivalents, segregated cash, and restricted cash, beginning of the period",,,9893,8695,8695,,,
-cash,quarter,line,"Cash, cash equivalents, segregated cash, and restricted cash, end of the period",14754,11269,14754,11269,9893,,,
-cash,quarter,head,"Reconciliation of cash, cash equivalents, segregated cash and restricted cash, end of the period:",,,,,,,,
-cash,quarter,line,"Cash and cash equivalents, end of the period",5829,4331,5829,4331,4261,,,
-cash,quarter,line,"Segregated cash and cash equivalents, end of the period",8883,6853,8883,6853,,,,
-cash,quarter,line,"Restricted cash in other current assets, end of the period",28,68,28,68,,,,
-cash,quarter,line,"Restricted cash in other non-current assets, end of the period",14,17,14,17,,,,
-cash,quarter,total,"Cash, cash equivalents, segregated cash and restricted cash, end of the period",14754,11269,14754,11269,9893,,,
-cash,quarter,head,Supplemental disclosures:,,,,,,,,
-cash,quarter,line,Cash paid for interest,,,46,20,,,,
-cash,quarter,line,"Cash paid for income taxes, net of refund received",,,230,83,,,,
-cash,quarter,line,Derecognized assets and liabilities (net),,,376,0,,,,
-cash,quarter,line,Retained RVI and RVII interest at fair value,,,461,0,,,,
+cash,quarter,head,Operating activities:,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Net income,476,556,1395,1278,,,,IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest
+cash,quarter,head,Adjustments to reconcile net income to net cash (used in) provided by operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Depreciation and amortization,,,72,63,,,,DepreciationDepletionAndAmortization
+cash,quarter,line,Provision for credit losses,71,26,163,78,,,,ProvisionForDoubtfulAccounts
+cash,quarter,line,Deferred income taxes,,,63,0,,,,DeferredIncomeTaxExpenseBenefit
+cash,quarter,line,Share-based compensation,,,277,229,,,,ShareBasedCompensation
+cash,quarter,line,Gain on deconsolidations,,,-107,0,,,,DeconsolidationGainOrLossAmount
+cash,quarter,line,"Unrealized and realized (gain) loss on equity securities, net",,,46,0,,,,EquitySecuritiesFvNiUnrealizedGainLoss
+cash,quarter,line,Other,,,26,13,,,,OtherOperatingActivitiesCashFlowStatement
+cash,quarter,head,Changes in operating assets and liabilities:,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,quarter,line,Securities segregated under federal and other regulations,,,-4360,-1193,,,,hood_IncreaseDecreaseInSegregatedSecuritiesUnderFederalAndOtherRegulations
+cash,quarter,line,"Receivables from brokers, dealers, and clearing organizations",,,-111,19,,,,IncreaseDecreaseInBrokerageReceivables
+cash,quarter,line,"Receivables from users, net",,,-4939,-5814,,,,IncreaseDecreaseInAccountsReceivable
+cash,quarter,line,Securities borrowed,,,-2373,-3371,,,,IncreaseDecreaseInSecuritiesBorrowed
+cash,quarter,line,Deposits with clearing organizations,,,-423,-951,,,,IncreaseDecreaseInDepositOtherAssets
+cash,quarter,line,Current and non-current deferred customer match incentives,,,-190,-226,,,,IncreaseDecreaseInDeferredCharges
+cash,quarter,line,Other current and non-current assets and prepaid expenses,,,-328,395,,,,IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets
+cash,quarter,line,Accounts payable and accrued expenses,,,47,-75,,,,IncreaseDecreaseInAccountsPayableAndAccruedLiabilities
+cash,quarter,line,Payables to users,,,6447,3754,,,,IncreaseDecreaseInPayablesToCustomers
+cash,quarter,line,Securities loaned,,,7854,8203,,,,IncreaseDecreaseInSecuritiesLoanedTransactions
+cash,quarter,line,Other current and non-current liabilities,,,424,173,,,,IncreaseDecreaseInOtherOperatingLiabilities
+cash,quarter,total,Net cash provided by operating activities,,,3983,2575,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,Investing activities:,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,quarter,line,"Purchases of property, software, and equipment",,,-31,-13,,,,PaymentsToAcquireOtherProductiveAssets
+cash,quarter,line,Capitalization of internally developed software,,,-32,-28,,,,PaymentsToDevelopSoftware
+cash,quarter,line,Consideration transferred for business acquisitions and asset acquisitions,,,-249,-399,,,,PaymentsToAcquireBusinessesGross
+cash,quarter,line,"Cash, cash equivalents, and segregated cash acquired in business acquisitions and asset acquisitions",,,95,1193,,,,hood_CashCashEquivalentsAndSegregatedCashAcquiredInBusinessAcquisitions
+cash,quarter,line,Purchases of non-marketable securities,,,-230,-8,,,,PaymentsToAcquireOtherInvestments
+cash,quarter,line,Proceeds from maturities of held-to-maturity investments,,,0,347,,,,ProceedsFromSaleAndMaturityOfHeldToMaturitySecurities
+cash,quarter,line,Purchases of credit card receivables by Credit Card Funding Trust,,,-10834,-2917,,,,PaymentsToAcquireReceivables
+cash,quarter,line,Collections of purchased credit card receivables,,,9961,2526,,,,hood_ProceedsFromPurchasesOfCreditCardReceivables
+cash,quarter,line,Proceeds from sales of investment in RVI,,,40,0,,,,ProceedsFromSaleOfOtherInvestments
+cash,quarter,line,Cash derecognized upon deconsolidations,,,-225,0,,,,hood_CashDerecognizedUponDeconsolidationOfNoncontrollingInterest
+cash,quarter,line,Other,,,-28,-2,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,quarter,total,Net cash provided by (used in) investing activities,,,-1533,699,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,Financing activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,Proceeds from issuance of long-term borrowings,,,2700,0,,,,hood_ProceedsFromIssuanceOfConvertibleNotesAndAssetBackNotes
+cash,quarter,line,Proceeds from exercise of stock options,,,4,14,,,,ProceedsFromStockOptionsExercised
+cash,quarter,line,"Proceeds from issuance of RVI common stock in connection with initial public offering, net of offering costs",,,312,0,,,,ProceedsFromIssuanceInitialPublicOffering
+cash,quarter,line,Proceeds from issuance of common stock under the Employee Share Purchase Plan,,,17,15,,,,ProceedsFromStockPlans
+cash,quarter,line,Taxes paid related to net share settlement of equity awards,,,-34,-413,,,,PaymentsRelatedToTaxWithholdingForShareBasedCompensation
+cash,quarter,line,Repurchase of Class A common stock,,,-689,-553,,,,PaymentsForRepurchaseOfCommonStock
+cash,quarter,line,Draws on credit facilities,,,2511,2701,,,,ProceedsFromLinesOfCredit
+cash,quarter,line,Repayments on credit facilities,,,-2511,-2701,,,,RepaymentsOfLinesOfCredit
+cash,quarter,line,Borrowings by the Credit Card Funding Trust,,,757,245,,,,ProceedsFromShortTermDebt
+cash,quarter,line,Repayments on borrowings by the Credit Card Funding Trust,,,-523,0,,,,RepaymentsOfShortTermDebt
+cash,quarter,line,Payments of debt issuance costs,,,-33,-16,,,,PaymentsOfDebtIssuanceCosts
+cash,quarter,line,Purchase of Capped Calls,,,-123,0,,,,hood_PurchaseOfCappedCalls
+cash,quarter,line,Contributions from noncontrolling interests,,,49,0,,,,ProceedsFromMinorityShareholders
+cash,quarter,line,Other,,,2,0,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,quarter,total,Net cash (used in) provided by financing activities,,,2439,-708,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,line,Effect of foreign exchange rate changes on cash and cash equivalents,,,-28,8,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,total,"Net increase in cash, cash equivalents, segregated cash, and restricted cash",,,4861,2574,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,"Cash, cash equivalents, segregated cash, and restricted cash, beginning of the period",,,9893,8695,8695,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,"Cash, cash equivalents, segregated cash, and restricted cash, end of the period",14754,11269,14754,11269,9893,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,head,"Reconciliation of cash, cash equivalents, segregated cash and restricted cash, end of the period:",,,,,,,,hood_ReconciliationOfCashCashEquivalentsSegregatedCashAndRestrictedCashAbstract
+cash,quarter,line,"Cash and cash equivalents, end of the period",5829,4331,5829,4331,4261,,,CashAndCashEquivalentsAtCarryingValue
+cash,quarter,line,"Segregated cash and cash equivalents, end of the period",8883,6853,8883,6853,,,,CashSegregatedUnderOtherRegulations
+cash,quarter,line,"Restricted cash in other current assets, end of the period",28,68,28,68,,,,RestrictedCashCurrent
+cash,quarter,line,"Restricted cash in other non-current assets, end of the period",14,17,14,17,,,,RestrictedCashNoncurrent
+cash,quarter,total,"Cash, cash equivalents, segregated cash and restricted cash, end of the period",14754,11269,14754,11269,9893,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,head,Supplemental disclosures:,,,,,,,,SupplementalCashFlowInformationAbstract
+cash,quarter,line,Cash paid for interest,,,46,20,,,,InterestPaidNet
+cash,quarter,line,"Cash paid for income taxes, net of refund received",,,230,83,,,,IncomeTaxesPaidNet
+cash,quarter,line,Derecognized assets and liabilities (net),,,376,0,,,,hood_DerecognizedAssetsAndLiabilitiesNet
+cash,quarter,line,Retained RVI and RVII interest at fair value,,,461,0,,,,hood_RetainedNoncontrollingInterestAtFairValue

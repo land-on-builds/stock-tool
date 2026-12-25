@@ -1,298 +1,298 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2025-12-31,https://www.sec.gov/Archives/edgar/data/1839341/000162828026013305/core-20251231.htm,filed 2026-03-02,,,,,,
 income,year,title,"Consolidated Statements of Operations - USD ($) shares in Thousands, $ in Thousands",https://www.sec.gov/Archives/edgar/data/1839341/000162828026013305/R5.htm,,,,,,,
 income,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-income,year,head,Revenue:,,,,,,,,
-income,year,total,Total revenue,319019,510672,502400,,,,,
-income,year,line,Total cost of revenue,281121,389602,378941,,,,,
-income,year,total,Gross profit,37898,121070,123459,,,,,
-income,year,line,Decrease in fair value of digital assets,31603,1052,0,,,,,
-income,year,line,Gain from sale of digital assets,0,0,-3893,,,,,
-income,year,line,Impairment of digital assets,0,0,4406,,,,,
-income,year,line,Decrease in fair value of energy derivatives,0,2757,3918,,,,,
-income,year,line,"Loss on disposal of property, plant and equipment",9680,4210,1956,,,,,
-income,year,line,"Impairment of property, plant and equipment",11359,122869,0,,,,,
-income,year,line,Colocation organizational and site startup costs,48249,13734,0,,,,,
-income,year,line,Advisor fees,23372,4822,0,,,,,
-income,year,line,"Selling, general and administrative",159224,113691,108111,,,,,
-income,year,total,Operating (loss) income,-245589,-142065,8961,,,,,
-income,year,head,"Non-operating expenses (income), net:",,,,,,,,
-income,year,line,Loss (gain) on debt extinguishment,1933,487,-20065,,,,,
-income,year,line,"Interest (income) expense, net",-3277,37070,86238,,,,,
-income,year,line,Change in fair value of warrants and contingent value rights,33059,1369157,0,,,,,
-income,year,line,"Reorganization items, net",0,-111439,191122,,,,,
-income,year,line,Loss on legal settlements,10690,2070,0,,,,,
-income,year,line,"Other non-operating expense (income), net",39,-2395,-2530,,,,,
-income,year,total,"Total non-operating expense, net",42444,1294950,254765,,,,,
-income,year,total,Loss before income taxes,-288033,-1437015,-245804,,,,,
-income,year,line,Income tax expense,583,859,683,,,,,
-income,year,total,Net loss,-288616,-1437874,-246487,,,,,
-income,year,line,"Net loss per share, basic (in dollars per share)",-0.88,-4.87,-0.65,,,,,
-income,year,line,"Net loss per share, diluted (in dollars per share)",-0.88,-4.87,-0.65,,,,,
-income,year,line,"Weighted average shares outstanding, basic (in shares)",318068,255832,379863,,,,,
-income,year,line,"Weighted average shares outstanding, diluted (in shares)",318068,255832,379863,,,,,
-income,year,head,Colocation service,,,,,,,,
-income,year,head,Revenue:,,,,,,,,
-income,year,line,Total cost of revenue,45679,21709,0,,,,,
-income,year,head,Colocation service | Nonrelated Party,,,,,,,,
-income,year,head,Revenue:,,,,,,,,
-income,year,line,Revenue from customers and related parties,65424,24378,0,,,,,
-income,year,head,Digital asset self-mining,,,,,,,,
-income,year,head,Revenue:,,,,,,,,
-income,year,line,Total cost of revenue,218868,314335,291696,,,,,
-income,year,head,Digital asset self-mining | Nonrelated Party,,,,,,,,
-income,year,head,Revenue:,,,,,,,,
-income,year,line,Digital asset self-mining revenue,229207,408740,390333,,,,,
-income,year,head,Digital asset hosted mining service,,,,,,,,
-income,year,head,Revenue:,,,,,,,,
-income,year,line,Total cost of revenue,16574,53558,87245,,,,,
-income,year,head,Digital asset hosted mining service | Nonrelated Party,,,,,,,,
-income,year,head,Revenue:,,,,,,,,
-income,year,line,Revenue from customers and related parties,24388,77554,102005,,,,,
-income,year,head,Digital asset hosted mining service | Related Party,,,,,,,,
-income,year,head,Revenue:,,,,,,,,
-income,year,line,Revenue from customers and related parties,0,0,10062,,,,,
+income,year,head,Revenue:,,,,,,,,RevenuesAbstract
+income,year,total,Total revenue,319019,510672,502400,,,,,Revenues
+income,year,line,Total cost of revenue,281121,389602,378941,,,,,CostOfRevenue
+income,year,total,Gross profit,37898,121070,123459,,,,,GrossProfit
+income,year,line,Decrease in fair value of digital assets,31603,1052,0,,,,,CryptoAssetUnrealizedGainLossOperating
+income,year,line,Gain from sale of digital assets,0,0,-3893,,,,,core_GainLossOnSaleOfCryptoAssets
+income,year,line,Impairment of digital assets,0,0,4406,,,,,core_ImpairmentOfDigitalCurrencyAssets
+income,year,line,Decrease in fair value of energy derivatives,0,2757,3918,,,,,GainLossOnDerivativeInstrumentsNetPretax
+income,year,line,"Loss on disposal of property, plant and equipment",9680,4210,1956,,,,,GainLossOnSaleOfPropertyPlantEquipment
+income,year,line,"Impairment of property, plant and equipment",11359,122869,0,,,,,TangibleAssetImpairmentCharges
+income,year,line,Colocation organizational and site startup costs,48249,13734,0,,,,,core_ColocationOrganizationalAndSiteStartupCosts
+income,year,line,Advisor fees,23372,4822,0,,,,,core_AdvisorFees
+income,year,line,"Selling, general and administrative",159224,113691,108111,,,,,SellingGeneralAndAdministrativeExpense
+income,year,total,Operating (loss) income,-245589,-142065,8961,,,,,OperatingIncomeLoss
+income,year,head,"Non-operating expenses (income), net:",,,,,,,,NonoperatingIncomeExpenseAbstract
+income,year,line,Loss (gain) on debt extinguishment,1933,487,-20065,,,,,GainsLossesOnExtinguishmentOfDebt
+income,year,line,"Interest (income) expense, net",-3277,37070,86238,,,,,InterestIncomeExpenseNonoperatingNet
+income,year,line,Change in fair value of warrants and contingent value rights,33059,1369157,0,,,,,core_FairValueAdjustmentOfWarrantsAndContingentValueRights
+income,year,line,"Reorganization items, net",0,-111439,191122,,,,,ReorganizationItems
+income,year,line,Loss on legal settlements,10690,2070,0,,,,,GainLossRelatedToLitigationSettlement
+income,year,line,"Other non-operating expense (income), net",39,-2395,-2530,,,,,OtherNonoperatingIncomeExpense
+income,year,total,"Total non-operating expense, net",42444,1294950,254765,,,,,NonoperatingIncomeExpense
+income,year,total,Loss before income taxes,-288033,-1437015,-245804,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,Income tax expense,583,859,683,,,,,IncomeTaxExpenseBenefit
+income,year,total,Net loss,-288616,-1437874,-246487,,,,,NetIncomeLoss
+income,year,line,"Net loss per share, basic (in dollars per share)",-0.88,-4.87,-0.65,,,,,EarningsPerShareBasic
+income,year,line,"Net loss per share, diluted (in dollars per share)",-0.88,-4.87,-0.65,,,,,EarningsPerShareDiluted
+income,year,line,"Weighted average shares outstanding, basic (in shares)",318068,255832,379863,,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,year,line,"Weighted average shares outstanding, diluted (in shares)",318068,255832,379863,,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,year,head,Colocation service,,,,,,,,srt_ProductOrServiceAxis=core_ColocationServiceMember
+income,year,head,Revenue:,,,,,,,,RevenuesAbstract
+income,year,line,Total cost of revenue,45679,21709,0,,,,,CostOfRevenue
+income,year,head,Colocation service | Nonrelated Party,,,,,,,,srt_ProductOrServiceAxis=core_ColocationServiceMember
+income,year,head,Revenue:,,,,,,,,RevenuesAbstract
+income,year,line,Revenue from customers and related parties,65424,24378,0,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,Digital asset self-mining,,,,,,,,srt_ProductOrServiceAxis=core_DigitalAssetSelfMiningServiceMember
+income,year,head,Revenue:,,,,,,,,RevenuesAbstract
+income,year,line,Total cost of revenue,218868,314335,291696,,,,,CostOfRevenue
+income,year,head,Digital asset self-mining | Nonrelated Party,,,,,,,,srt_ProductOrServiceAxis=core_DigitalAssetSelfMiningServiceMember
+income,year,head,Revenue:,,,,,,,,RevenuesAbstract
+income,year,line,Digital asset self-mining revenue,229207,408740,390333,,,,,core_RevenueDigitalAssetSelfMiningIncome
+income,year,head,Digital asset hosted mining service,,,,,,,,srt_ProductOrServiceAxis=core_DigitalAssetHostedMiningServiceMember
+income,year,head,Revenue:,,,,,,,,RevenuesAbstract
+income,year,line,Total cost of revenue,16574,53558,87245,,,,,CostOfRevenue
+income,year,head,Digital asset hosted mining service | Nonrelated Party,,,,,,,,srt_ProductOrServiceAxis=core_DigitalAssetHostedMiningServiceMember
+income,year,head,Revenue:,,,,,,,,RevenuesAbstract
+income,year,line,Revenue from customers and related parties,24388,77554,102005,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,Digital asset hosted mining service | Related Party,,,,,,,,srt_ProductOrServiceAxis=core_DigitalAssetHostedMiningServiceMember
+income,year,head,Revenue:,,,,,,,,RevenuesAbstract
+income,year,line,Revenue from customers and related parties,0,0,10062,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
 balance,year,title,Consolidated Balance Sheets - USD ($) $ in Thousands,https://www.sec.gov/Archives/edgar/data/1839341/000162828026013305/R3.htm,,,,,,,
 balance,year,dates,,"at Dec. 31, 2025","at Dec. 31, 2024",,,,,,
-balance,year,head,Current Assets:,,,,,,,,
-balance,year,line,Cash and cash equivalents,311378,836197,,,,,,
-balance,year,line,Restricted cash,0,783,,,,,,
-balance,year,line,Digital assets,222000,23893,,,,,,
-balance,year,line,Customer funding receivable and other current assets,362159,43089,,,,,,
-balance,year,total,Total Current Assets,895537,903962,,,,,,
-balance,year,line,"Property, plant and equipment, net",1293299,433473,,,,,,
-balance,year,line,Operating lease right-of-use assets,108484,114472,,,,,,
-balance,year,line,Other noncurrent assets,50324,24039,,,,,,
-balance,year,total,Total Assets,2347644,1475946,,,,,,
-balance,year,head,Current Liabilities:,,,,,,,,
-balance,year,line,Accounts payable,126106,19265,,,,,,
-balance,year,line,Accrued expenses,511957,64670,,,,,,
-balance,year,line,Deferred revenue,127561,18134,,,,,,
-balance,year,line,Other current liabilities,15777,32493,,,,,,
-balance,year,total,Total Current Liabilities,781401,134562,,,,,,
-balance,year,line,"Convertible and other notes payable, net of current portion",1060325,1073990,,,,,,
-balance,year,line,Warrant liabilities,936107,1097285,,,,,,
-balance,year,line,"Deferred revenue, net of current portion",428290,0,,,,,,
-balance,year,line,Other noncurrent liabilities,104261,113158,,,,,,
-balance,year,total,Total Liabilities,3310384,2418995,,,,,,
-balance,year,head,Commitments and contingencies (Note 11),,,,,,,,
-balance,year,head,Stockholders’ Deficit:,,,,,,,,
-balance,year,line,"Preferred stock; $0.00001 par value; 2,000,000 shares authorized; none issued and outstanding at December 31, 2025 and December 31, 2024",0,0,,,,,,
-balance,year,line,"Common stock; $0.00001 par value; 10,000,000 shares authorized at December 31, 2025 and December 31, 2024; 314,231 and 292,606 shares issued and outstanding at December 31, 2025 and December 31, 2024, respectively",3,3,,,,,,
-balance,year,line,Additional paid-in capital,3183960,2915035,,,,,,
-balance,year,line,Accumulated deficit,-4146703,-3858087,,,,,,
-balance,year,total,Total Stockholders’ Deficit,-962740,-943049,,,,,,
-balance,year,total,Total Liabilities and Stockholders’ Deficit,2347644,1475946,,,,,,
+balance,year,head,Current Assets:,,,,,,,,AssetsCurrentAbstract
+balance,year,line,Cash and cash equivalents,311378,836197,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,year,line,Restricted cash,0,783,,,,,,RestrictedCashCurrent
+balance,year,line,Digital assets,222000,23893,,,,,,CryptoAssetFairValueCurrent
+balance,year,line,Customer funding receivable and other current assets,362159,43089,,,,,,core_CustomerFundingReceivableAndOtherAssetsCurrent
+balance,year,total,Total Current Assets,895537,903962,,,,,,AssetsCurrent
+balance,year,line,"Property, plant and equipment, net",1293299,433473,,,,,,PropertyPlantAndEquipmentNet
+balance,year,line,Operating lease right-of-use assets,108484,114472,,,,,,OperatingLeaseRightOfUseAsset
+balance,year,line,Other noncurrent assets,50324,24039,,,,,,OtherAssetsNoncurrent
+balance,year,total,Total Assets,2347644,1475946,,,,,,Assets
+balance,year,head,Current Liabilities:,,,,,,,,LiabilitiesCurrentAbstract
+balance,year,line,Accounts payable,126106,19265,,,,,,AccountsPayableCurrent
+balance,year,line,Accrued expenses,511957,64670,,,,,,AccruedLiabilitiesCurrent
+balance,year,line,Deferred revenue,127561,18134,,,,,,DeferredRevenueCurrent
+balance,year,line,Other current liabilities,15777,32493,,,,,,OtherLiabilitiesCurrent
+balance,year,total,Total Current Liabilities,781401,134562,,,,,,LiabilitiesCurrent
+balance,year,line,"Convertible and other notes payable, net of current portion",1060325,1073990,,,,,,LongTermNotesPayable
+balance,year,line,Warrant liabilities,936107,1097285,,,,,,DerivativeLiabilitiesNoncurrent
+balance,year,line,"Deferred revenue, net of current portion",428290,0,,,,,,DeferredRevenueNoncurrent
+balance,year,line,Other noncurrent liabilities,104261,113158,,,,,,OtherLiabilitiesNoncurrent
+balance,year,total,Total Liabilities,3310384,2418995,,,,,,Liabilities
+balance,year,head,Commitments and contingencies (Note 11),,,,,,,,CommitmentsAndContingencies
+balance,year,head,Stockholders’ Deficit:,,,,,,,,StockholdersEquityAbstract
+balance,year,line,"Preferred stock; $0.00001 par value; 2,000,000 shares authorized; none issued and outstanding at December 31, 2025 and December 31, 2024",0,0,,,,,,PreferredStockValue
+balance,year,line,"Common stock; $0.00001 par value; 10,000,000 shares authorized at December 31, 2025 and December 31, 2024; 314,231 and 292,606 shares issued and outstanding at December 31, 2025 and December 31, 2024, respectively",3,3,,,,,,CommonStockValue
+balance,year,line,Additional paid-in capital,3183960,2915035,,,,,,AdditionalPaidInCapital
+balance,year,line,Accumulated deficit,-4146703,-3858087,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,total,Total Stockholders’ Deficit,-962740,-943049,,,,,,StockholdersEquity
+balance,year,total,Total Liabilities and Stockholders’ Deficit,2347644,1475946,,,,,,LiabilitiesAndStockholdersEquity
 cash,year,title,Consolidated Statements of Cash Flows - USD ($) $ in Thousands,https://www.sec.gov/Archives/edgar/data/1839341/000162828026013305/R8.htm,,,,,,,
 cash,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-cash,year,head,Cash flows from Operating Activities:,,,,,,,,
-cash,year,line,Net loss,-288616,-1437874,-246487,,,,,
-cash,year,head,Adjustments to reconcile net loss to net cash provided by operating activities:,,,,,,,,
-cash,year,line,Depreciation and amortization,68913,113205,96003,,,,,
-cash,year,line,"Loss on disposal of property, plant and equipment",9680,4210,1956,,,,,
-cash,year,line,"Impairment of property, plant and equipment",11359,122869,0,,,,,
-cash,year,line,Change in right-of-use assets,11266,6916,442,,,,,
-cash,year,line,Stock-based compensation,98236,51924,58892,,,,,
-cash,year,line,Digital asset self-mining,-229710,-425253,-407082,,,,,
-cash,year,line,Proceeds from sale of digital assets generated by self-mining and shared hosting revenues,0,402461,404686,,,,,
-cash,year,line,Decrease in fair value of digital assets,31603,1052,0,,,,,
-cash,year,line,Impairment of digital assets,0,0,4406,,,,,
-cash,year,line,Gain from sale of digital assets,0,0,-3886,,,,,
-cash,year,line,Change in fair value of energy derivatives,0,-2262,0,,,,,
-cash,year,line,Decrease in fair value of contingent value rights,-906,-82053,0,,,,,
-cash,year,line,Loss (gain) on debt extinguishment,1933,487,-20065,,,,,
-cash,year,line,Loss on issuance of notes payable through settlements,0,0,8515,,,,,
-cash,year,line,Amortization of debt discount,5994,3756,752,,,,,
-cash,year,line,Non-cash reorganization items,0,-143791,0,,,,,
-cash,year,line,Non-cash PIK interest expense,0,3676,0,,,,,
-cash,year,head,Changes in operating assets and liabilities:,,,,,,,,
-cash,year,line,"Accounts receivable, net",0,659,-767,,,,,
-cash,year,line,Accounts receivable from related parties,0,0,23,,,,,
-cash,year,line,Deposits for equipment for sales to customers,0,0,-2403,,,,,
-cash,year,line,Customer funding receivable and other current assets,16223,-20393,-18351,,,,,
-cash,year,line,Accounts payable,10782,-12272,118911,,,,,
-cash,year,line,Accrued expenses,-17400,1880,130382,,,,,
-cash,year,line,"Other noncurrent assets and liabilities, net",-22789,-5815,-13006,,,,,
-cash,year,total,Net cash provided by operating activities,278250,42896,65114,,,,,
-cash,year,head,Cash flows from Investing Activities:,,,,,,,,
-cash,year,line,"Purchases of property, plant and equipment",-729000,-94961,-16161,,,,,
-cash,year,line,Proceeds from sales of property and equipment,3461,0,0,,,,,
-cash,year,line,Proceeds from sale of Cedarvale,0,0,13998,,,,,
-cash,year,line,Purchase of equity investments,-5000,0,0,,,,,
-cash,year,line,Investments in intangible assets,-10211,-231,-833,,,,,
-cash,year,total,Net cash used in investing activities,-740750,-95192,-2996,,,,,
-cash,year,head,Cash flows from Financing Activities:,,,,,,,,
-cash,year,line,Principal repayments of finance leases,-1672,-6038,-3658,,,,,
-cash,year,line,Principal payments on debt,-8613,-304819,-40991,,,,,
-cash,year,line,Debt extinguishment payments,-27512,0,0,,,,,
-cash,year,line,Taxes paid related to net share settlement of equity awards,-32216,0,0,,,,,
-cash,year,line,Proceeds from issuance of new common stock,0,55000,0,,,,,
-cash,year,line,Proceeds from draw from exit facility,0,20000,0,,,,,
-cash,year,line,Restricted stock tax holding obligations,0,-3393,0,,,,,
-cash,year,line,Proceeds from exercise of warrants,6911,4885,0,,,,,
-cash,year,line,Proceeds from exercise of stock options,0,9,0,,,,,
-cash,year,total,Net cash (used in) provided by financing activities,-63102,819567,-44649,,,,,
-cash,year,total,"Net (decrease) increase in cash, cash equivalents and restricted cash",-525602,767271,17469,,,,,
-cash,year,line,"Cash, cash equivalents and restricted cash—beginning of period",836980,69709,52240,,,,,
-cash,year,line,"Cash, cash equivalents and restricted cash—end of period",311378,836980,69709,,,,,
-cash,year,head,"Reconciliation of cash, cash equivalents, and restricted cash within the consolidated balance sheets to the amounts shown in the consolidated statements of cash flows above:",,,,,,,,
-cash,year,line,Cash and cash equivalents,311378,836197,50409,,,,,
-cash,year,line,Restricted cash,0,783,19300,,,,,
-cash,year,total,"Total cash, cash equivalents and restricted cash",311378,836980,69709,,,,,
-cash,year,head,3.00% Convertible Senior Notes,,,,,,,,
-cash,year,head,Cash flows from Financing Activities:,,,,,,,,
-cash,year,line,"Proceeds for the issuance of senior convertible notes, net",0,447609,0,,,,,
-cash,year,line,Issuance costs for senior convertible notes,0,-2529,0,,,,,
-cash,year,head,0% Convertible Senior Notes,,,,,,,,
-cash,year,head,Cash flows from Financing Activities:,,,,,,,,
-cash,year,line,"Proceeds for the issuance of senior convertible notes, net",0,610156,0,,,,,
-cash,year,line,Issuance costs for senior convertible notes,0,-1313,0,,,,,
-cash,year,head,Colocation service,,,,,,,,
-cash,year,head,Changes in operating assets and liabilities:,,,,,,,,
-cash,year,line,Deferred revenue from services,536093,17785,0,,,,,
-cash,year,head,Digital asset hosted mining service,,,,,,,,
-cash,year,head,Changes in operating assets and liabilities:,,,,,,,,
-cash,year,line,Deferred revenue from services,1624,-9481,-47807,,,,,
-cash,year,head,Warrant Liability,,,,,,,,
-cash,year,head,Adjustments to reconcile net loss to net cash provided by operating activities:,,,,,,,,
-cash,year,line,Increase in fair value of warrant liabilities,33965,1451210,0,,,,,
+cash,year,head,Cash flows from Operating Activities:,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Net loss,-288616,-1437874,-246487,,,,,NetIncomeLoss
+cash,year,head,Adjustments to reconcile net loss to net cash provided by operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Depreciation and amortization,68913,113205,96003,,,,,DepreciationDepletionAndAmortization
+cash,year,line,"Loss on disposal of property, plant and equipment",9680,4210,1956,,,,,GainLossOnSaleOfPropertyPlantEquipment
+cash,year,line,"Impairment of property, plant and equipment",11359,122869,0,,,,,TangibleAssetImpairmentCharges
+cash,year,line,Change in right-of-use assets,11266,6916,442,,,,,OperatingLeaseRightOfUseAssetAmortizationExpense
+cash,year,line,Stock-based compensation,98236,51924,58892,,,,,ShareBasedCompensation
+cash,year,line,Digital asset self-mining,-229710,-425253,-407082,,,,,core_RevenueDigitalAssetSelfMiningIncomeAndShareHosting
+cash,year,line,Proceeds from sale of digital assets generated by self-mining and shared hosting revenues,0,402461,404686,,,,,core_ProceedsFromSaleOfSelfMiningAndDigitalCurrencyAssets
+cash,year,line,Decrease in fair value of digital assets,31603,1052,0,,,,,CryptoAssetUnrealizedGainLossOperating
+cash,year,line,Impairment of digital assets,0,0,4406,,,,,core_ImpairmentOfDigitalCurrencyAssets
+cash,year,line,Gain from sale of digital assets,0,0,-3886,,,,,core_CryptoAssetsCurrentGainFromSale
+cash,year,line,Change in fair value of energy derivatives,0,-2262,0,,,,,UnrealizedGainLossOnDerivatives
+cash,year,line,Decrease in fair value of contingent value rights,-906,-82053,0,,,,,core_FairValueAdjustmentContingentValueRightsNoncashAdjustment
+cash,year,line,Loss (gain) on debt extinguishment,1933,487,-20065,,,,,GainsLossesOnExtinguishmentOfDebt
+cash,year,line,Loss on issuance of notes payable through settlements,0,0,8515,,,,,core_ReorganizationForIssuanceOfNotesPayable
+cash,year,line,Amortization of debt discount,5994,3756,752,,,,,AmortizationOfFinancingCostsAndDiscounts
+cash,year,line,Non-cash reorganization items,0,-143791,0,,,,,core_GainLossOnSettlementOfReorganizationItems
+cash,year,line,Non-cash PIK interest expense,0,3676,0,,,,,PaidInKindInterest
+cash,year,head,Changes in operating assets and liabilities:,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,"Accounts receivable, net",0,659,-767,,,,,IncreaseDecreaseInAccountsReceivable
+cash,year,line,Accounts receivable from related parties,0,0,23,,,,,IncreaseDecreaseInAccountsReceivableRelatedParties
+cash,year,line,Deposits for equipment for sales to customers,0,0,-2403,,,,,IncreaseDecreaseInDepositOtherAssets
+cash,year,line,Customer funding receivable and other current assets,16223,-20393,-18351,,,,,IncreaseDecreaseInOtherCurrentAssets
+cash,year,line,Accounts payable,10782,-12272,118911,,,,,IncreaseDecreaseInAccountsPayable
+cash,year,line,Accrued expenses,-17400,1880,130382,,,,,IncreaseDecreaseInAccruedLiabilities
+cash,year,line,"Other noncurrent assets and liabilities, net",-22789,-5815,-13006,,,,,IncreaseDecreaseInOtherNoncurrentAssetsAndLiabilitiesNet
+cash,year,total,Net cash provided by operating activities,278250,42896,65114,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,Cash flows from Investing Activities:,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,year,line,"Purchases of property, plant and equipment",-729000,-94961,-16161,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,year,line,Proceeds from sales of property and equipment,3461,0,0,,,,,ProceedsFromSaleOfPropertyPlantAndEquipment
+cash,year,line,Proceeds from sale of Cedarvale,0,0,13998,,,,,ProceedsFromSaleOfOtherProductiveAssets
+cash,year,line,Purchase of equity investments,-5000,0,0,,,,,PaymentsToAcquireEquityMethodInvestments
+cash,year,line,Investments in intangible assets,-10211,-231,-833,,,,,PaymentsToAcquireIntangibleAssets
+cash,year,total,Net cash used in investing activities,-740750,-95192,-2996,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,Cash flows from Financing Activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,Principal repayments of finance leases,-1672,-6038,-3658,,,,,FinanceLeasePrincipalPayments
+cash,year,line,Principal payments on debt,-8613,-304819,-40991,,,,,RepaymentsOfLongTermDebt
+cash,year,line,Debt extinguishment payments,-27512,0,0,,,,,PaymentsOfDebtExtinguishmentCosts
+cash,year,line,Taxes paid related to net share settlement of equity awards,-32216,0,0,,,,,core_PaymentOfTaxesRelatedToNetShareSettlementOfShareBasedPaymentArrangement
+cash,year,line,Proceeds from issuance of new common stock,0,55000,0,,,,,ProceedsFromIssuanceOfCommonStock
+cash,year,line,Proceeds from draw from exit facility,0,20000,0,,,,,ProceedsFromLinesOfCredit
+cash,year,line,Restricted stock tax holding obligations,0,-3393,0,,,,,PaymentsRelatedToTaxWithholdingForShareBasedCompensation
+cash,year,line,Proceeds from exercise of warrants,6911,4885,0,,,,,ProceedsFromWarrantExercises
+cash,year,line,Proceeds from exercise of stock options,0,9,0,,,,,ProceedsFromStockOptionsExercised
+cash,year,total,Net cash (used in) provided by financing activities,-63102,819567,-44649,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,total,"Net (decrease) increase in cash, cash equivalents and restricted cash",-525602,767271,17469,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,"Cash, cash equivalents and restricted cash—beginning of period",836980,69709,52240,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,"Cash, cash equivalents and restricted cash—end of period",311378,836980,69709,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,head,"Reconciliation of cash, cash equivalents, and restricted cash within the consolidated balance sheets to the amounts shown in the consolidated statements of cash flows above:",,,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsAbstract
+cash,year,line,Cash and cash equivalents,311378,836197,50409,,,,,CashAndCashEquivalentsAtCarryingValue
+cash,year,line,Restricted cash,0,783,19300,,,,,RestrictedCashCurrent
+cash,year,total,"Total cash, cash equivalents and restricted cash",311378,836980,69709,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,head,3.00% Convertible Senior Notes,,,,,,,,DebtInstrumentAxis=core_A3.00ConvertibleSeniorNotesDue2029Member
+cash,year,head,Cash flows from Financing Activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,"Proceeds for the issuance of senior convertible notes, net",0,447609,0,,,,,ProceedsFromIssuanceOfSeniorLongTermDebt
+cash,year,line,Issuance costs for senior convertible notes,0,-2529,0,,,,,PaymentsOfDebtIssuanceCosts
+cash,year,head,0% Convertible Senior Notes,,,,,,,,DebtInstrumentAxis=core_ConvertibleSeniorNotesDue2031Member
+cash,year,head,Cash flows from Financing Activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,"Proceeds for the issuance of senior convertible notes, net",0,610156,0,,,,,ProceedsFromIssuanceOfSeniorLongTermDebt
+cash,year,line,Issuance costs for senior convertible notes,0,-1313,0,,,,,PaymentsOfDebtIssuanceCosts
+cash,year,head,Colocation service,,,,,,,,srt_ProductOrServiceAxis=core_ColocationServiceMember
+cash,year,head,Changes in operating assets and liabilities:,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,Deferred revenue from services,536093,17785,0,,,,,IncreaseDecreaseInDeferredRevenue
+cash,year,head,Digital asset hosted mining service,,,,,,,,srt_ProductOrServiceAxis=core_DigitalAssetHostedMiningServiceMember
+cash,year,head,Changes in operating assets and liabilities:,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,Deferred revenue from services,1624,-9481,-47807,,,,,IncreaseDecreaseInDeferredRevenue
+cash,year,head,Warrant Liability,,,,,,,,ClassOfWarrantOrRightAxis=core_WarrantLiabilityMember
+cash,year,head,Adjustments to reconcile net loss to net cash provided by operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Increase in fair value of warrant liabilities,33965,1451210,0,,,,,FairValueAdjustmentOfWarrants
 report,quarter,10-Q,for the period to 2026-09-30,https://www.sec.gov/Archives/edgar/data/1839341/000183934126000030/core-20260930.htm,filed 2026-11-05,,,,,,
 income,quarter,title,"Condensed Consolidated Statements of Operations - USD ($) shares in Thousands, $ in Thousands",https://www.sec.gov/Archives/edgar/data/1839341/000183934126000030/R4.htm,,,,,,,
 income,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-income,quarter,head,Revenue:,,,,,,,,
-income,quarter,total,Total revenue,232866,81103,512311,239256,,,,
-income,quarter,line,Total cost of revenue,109594,77198,288889,222113,,,,
-income,quarter,total,Gross profit,123272,3905,223422,17143,,,,
-income,quarter,line,Gain on fair value of digital assets,-19264,-10957,-3338,-30066,,,,
-income,quarter,line,"Loss on disposal of property, plant and equipment",5342,300,20253,4472,,,,
-income,quarter,line,"Loss on remeasurement of assets held for sale, net",1518,0,21013,0,,,,
-income,quarter,line,"Impairment of property, plant and equipment",0,0,266488,0,,,,
-income,quarter,line,Loss on contract termination,0,0,41948,0,,,,
-income,quarter,line,Colocation organizational and site startup costs,12932,16174,48636,39496,,,,
-income,quarter,line,Advisor fees,4839,5785,5553,7083,,,,
-income,quarter,line,"Selling, general and administrative",45555,47395,139408,124272,,,,
-income,quarter,total,Operating income (loss),72350,-54792,-316539,-128114,,,,
-income,quarter,head,"Non-operating expenses (income), net:",,,,,,,,
-income,quarter,line,Loss on debt extinguishment,0,0,5435,1377,,,,
-income,quarter,line,"Interest expense (income), net",35047,-821,63737,-4193,,,,
-income,quarter,line,Change in fair value of warrants and contingent value rights,-1034358,74864,41956,363358,,,,
-income,quarter,line,Loss on legal settlements,0,15075,500,15504,,,,
-income,quarter,line,"Other non-operating expenses (income), net",37,-8,200,-73,,,,
-income,quarter,total,"Total non-operating expenses (income), net",-999274,89110,111828,375973,,,,
-income,quarter,total,Income (loss) before income tax expense (benefit),1071624,-143902,-428367,-504087,,,,
-income,quarter,line,Income tax expense (benefit),-106506,125,-103999,488,,,,
-income,quarter,total,Net income (loss),1178130,-144027,-324368,-504575,,,,
-income,quarter,head,Net income (loss) per share:,,,,,,,,
-income,quarter,line,Basic (in dollars per share),3.42,-0.45,-0.93,-1.48,,,,
-income,quarter,line,Diluted (in dollars per share),0.47,-0.45,-0.93,-1.48,,,,
-income,quarter,head,Weighted average shares outstanding:,,,,,,,,
-income,quarter,line,Basic (in shares),327700,318562,325334,317363,,,,
-income,quarter,line,Diluted (in shares),469006,318562,325334,317363,,,,
-income,quarter,head,Colocation,,,,,,,,
-income,quarter,head,Revenue:,,,,,,,,
-income,quarter,line,Revenue from customers,215432,14951,429640,34084,,,,
-income,quarter,line,Total cost of revenue,87059,11066,177363,28602,,,,
-income,quarter,head,Digital asset self-mining,,,,,,,,
-income,quarter,head,Revenue:,,,,,,,,
-income,quarter,line,Digital asset self-mining revenue,12263,57438,63903,187041,,,,
-income,quarter,line,Total cost of revenue,19755,59438,100644,180197,,,,
-income,quarter,head,Digital asset hosted mining,,,,,,,,
-income,quarter,head,Revenue:,,,,,,,,
-income,quarter,line,Revenue from customers,5171,8714,18768,18131,,,,
-income,quarter,line,Total cost of revenue,2780,6694,10882,13314,,,,
+income,quarter,head,Revenue:,,,,,,,,RevenuesAbstract
+income,quarter,total,Total revenue,232866,81103,512311,239256,,,,Revenues
+income,quarter,line,Total cost of revenue,109594,77198,288889,222113,,,,CostOfRevenue
+income,quarter,total,Gross profit,123272,3905,223422,17143,,,,GrossProfit
+income,quarter,line,Gain on fair value of digital assets,-19264,-10957,-3338,-30066,,,,CryptoAssetUnrealizedGainLossOperating
+income,quarter,line,"Loss on disposal of property, plant and equipment",5342,300,20253,4472,,,,GainLossOnSaleOfPropertyPlantEquipment
+income,quarter,line,"Loss on remeasurement of assets held for sale, net",1518,0,21013,0,,,,DisposalGroupNotDiscontinuedOperationLossGainOnWriteDown
+income,quarter,line,"Impairment of property, plant and equipment",0,0,266488,0,,,,ImpairmentOfLongLivedAssetsHeldForUse
+income,quarter,line,Loss on contract termination,0,0,41948,0,,,,GainLossOnContractTermination
+income,quarter,line,Colocation organizational and site startup costs,12932,16174,48636,39496,,,,core_ColocationOrganizationalAndSiteStartupCosts
+income,quarter,line,Advisor fees,4839,5785,5553,7083,,,,core_AdvisorFees
+income,quarter,line,"Selling, general and administrative",45555,47395,139408,124272,,,,SellingGeneralAndAdministrativeExpense
+income,quarter,total,Operating income (loss),72350,-54792,-316539,-128114,,,,OperatingIncomeLoss
+income,quarter,head,"Non-operating expenses (income), net:",,,,,,,,NonoperatingIncomeExpenseAbstract
+income,quarter,line,Loss on debt extinguishment,0,0,5435,1377,,,,GainsLossesOnExtinguishmentOfDebt
+income,quarter,line,"Interest expense (income), net",35047,-821,63737,-4193,,,,InterestIncomeExpenseNonoperatingNet
+income,quarter,line,Change in fair value of warrants and contingent value rights,-1034358,74864,41956,363358,,,,core_FairValueAdjustmentOfWarrantsAndContingentValueRights
+income,quarter,line,Loss on legal settlements,0,15075,500,15504,,,,GainLossRelatedToLitigationSettlement
+income,quarter,line,"Other non-operating expenses (income), net",37,-8,200,-73,,,,OtherNonoperatingIncomeExpense
+income,quarter,total,"Total non-operating expenses (income), net",-999274,89110,111828,375973,,,,NonoperatingIncomeExpense
+income,quarter,total,Income (loss) before income tax expense (benefit),1071624,-143902,-428367,-504087,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,quarter,line,Income tax expense (benefit),-106506,125,-103999,488,,,,IncomeTaxExpenseBenefit
+income,quarter,total,Net income (loss),1178130,-144027,-324368,-504575,,,,NetIncomeLoss
+income,quarter,head,Net income (loss) per share:,,,,,,,,EarningsPerShareBasicAbstract
+income,quarter,line,Basic (in dollars per share),3.42,-0.45,-0.93,-1.48,,,,EarningsPerShareBasic
+income,quarter,line,Diluted (in dollars per share),0.47,-0.45,-0.93,-1.48,,,,EarningsPerShareDiluted
+income,quarter,head,Weighted average shares outstanding:,,,,,,,,WeightedAverageNumberOfSharesOutstandingBasicAbstract
+income,quarter,line,Basic (in shares),327700,318562,325334,317363,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,quarter,line,Diluted (in shares),469006,318562,325334,317363,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,quarter,head,Colocation,,,,,,,,srt_ProductOrServiceAxis=core_ColocationServiceMember
+income,quarter,head,Revenue:,,,,,,,,RevenuesAbstract
+income,quarter,line,Revenue from customers,215432,14951,429640,34084,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,line,Total cost of revenue,87059,11066,177363,28602,,,,CostOfRevenue
+income,quarter,head,Digital asset self-mining,,,,,,,,srt_ProductOrServiceAxis=core_DigitalAssetSelfMiningServiceMember
+income,quarter,head,Revenue:,,,,,,,,RevenuesAbstract
+income,quarter,line,Digital asset self-mining revenue,12263,57438,63903,187041,,,,core_RevenueDigitalAssetSelfMiningIncome
+income,quarter,line,Total cost of revenue,19755,59438,100644,180197,,,,CostOfRevenue
+income,quarter,head,Digital asset hosted mining,,,,,,,,srt_ProductOrServiceAxis=core_DigitalAssetHostedMiningServiceMember
+income,quarter,head,Revenue:,,,,,,,,RevenuesAbstract
+income,quarter,line,Revenue from customers,5171,8714,18768,18131,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,line,Total cost of revenue,2780,6694,10882,13314,,,,CostOfRevenue
 balance,quarter,title,Condensed Consolidated Balance Sheets - USD ($) $ in Thousands,https://www.sec.gov/Archives/edgar/data/1839341/000183934126000030/R2.htm,,,,,,,
 balance,quarter,dates,,"at Sep. 30, 2026","at Dec. 31, 2025",,,,,,
-balance,quarter,head,Current assets:,,,,,,,,
-balance,quarter,line,Cash and cash equivalents,803941,311378,,,,,,
-balance,quarter,line,Digital assets,2690,222000,,,,,,
-balance,quarter,line,Customer funding receivable,282659,337158,,,,,,
-balance,quarter,line,"Restricted cash, current portion",201745,0,,,,,,
-balance,quarter,line,Other current assets,131115,25001,,,,,,
-balance,quarter,total,Total current assets,1422150,895537,,,,,,
-balance,quarter,line,"Property, plant and equipment, net",2630353,1293299,,,,,,
-balance,quarter,line,"Intangibles, net",737531,1076,,,,,,
-balance,quarter,line,Operating lease right-of-use assets,110503,108484,,,,,,
-balance,quarter,line,"Deferred lease incentive, net of current portion",295000,0,,,,,,
-balance,quarter,line,"Restricted cash, net of current portion",635858,0,,,,,,
-balance,quarter,line,Other noncurrent assets,104319,49248,,,,,,
-balance,quarter,total,Total assets,5935714,2347644,,,,,,
-balance,quarter,head,Current liabilities:,,,,,,,,
-balance,quarter,line,Accounts payable,120876,126106,,,,,,
-balance,quarter,line,Accrued expenses,779520,511957,,,,,,
-balance,quarter,line,"Deferred revenue, current portion",309065,127561,,,,,,
-balance,quarter,line,"Warrant liabilities, current portion",880725,0,,,,,,
-balance,quarter,line,Other current liabilities,17028,15777,,,,,,
-balance,quarter,total,Total current liabilities,2107214,781401,,,,,,
-balance,quarter,line,Long-term debt,4302175,1060325,,,,,,
-balance,quarter,line,"Deferred revenue, net of current portion",264506,428290,,,,,,
-balance,quarter,line,"Warrant liabilities, net of current portion",238180,936107,,,,,,
-balance,quarter,line,Other noncurrent liabilities,115717,104261,,,,,,
-balance,quarter,total,Total liabilities,7027792,3310384,,,,,,
-balance,quarter,head,Commitments and contingencies (Note 10),,,,,,,,
-balance,quarter,head,Stockholders’ deficit:,,,,,,,,
-balance,quarter,line,"Preferred stock; $0.00001 par value; 2,000,000 shares authorized; none issued and outstanding at September 30, 2026 and December 31, 2025",0,0,,,,,,
-balance,quarter,line,"Common stock; $0.00001 par value; 10,000,000 shares authorized at September 30, 2026 and December 31, 2025; 321,972 and 314,231 shares issued and outstanding at September 30, 2026 and December 31, 2025, respectively",3,3,,,,,,
-balance,quarter,line,Additional paid-in capital,3378990,3183960,,,,,,
-balance,quarter,line,Accumulated deficit,-4471071,-4146703,,,,,,
-balance,quarter,total,Total stockholders’ deficit,-1092078,-962740,,,,,,
-balance,quarter,total,Total liabilities and stockholders’ deficit,5935714,2347644,,,,,,
+balance,quarter,head,Current assets:,,,,,,,,AssetsCurrentAbstract
+balance,quarter,line,Cash and cash equivalents,803941,311378,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,quarter,line,Digital assets,2690,222000,,,,,,CryptoAssetFairValueCurrent
+balance,quarter,line,Customer funding receivable,282659,337158,,,,,,core_CustomerFundingReceivableCurrent
+balance,quarter,line,"Restricted cash, current portion",201745,0,,,,,,RestrictedCashCurrent
+balance,quarter,line,Other current assets,131115,25001,,,,,,OtherAssetsCurrent
+balance,quarter,total,Total current assets,1422150,895537,,,,,,AssetsCurrent
+balance,quarter,line,"Property, plant and equipment, net",2630353,1293299,,,,,,PropertyPlantAndEquipmentNet
+balance,quarter,line,"Intangibles, net",737531,1076,,,,,,IntangibleAssetsNetExcludingGoodwill
+balance,quarter,line,Operating lease right-of-use assets,110503,108484,,,,,,OperatingLeaseRightOfUseAsset
+balance,quarter,line,"Deferred lease incentive, net of current portion",295000,0,,,,,,core_DeferredLeaseIncentiveNoncurrent
+balance,quarter,line,"Restricted cash, net of current portion",635858,0,,,,,,RestrictedCashNoncurrent
+balance,quarter,line,Other noncurrent assets,104319,49248,,,,,,OtherAssetsNoncurrent
+balance,quarter,total,Total assets,5935714,2347644,,,,,,Assets
+balance,quarter,head,Current liabilities:,,,,,,,,LiabilitiesCurrentAbstract
+balance,quarter,line,Accounts payable,120876,126106,,,,,,AccountsPayableCurrent
+balance,quarter,line,Accrued expenses,779520,511957,,,,,,AccruedLiabilitiesCurrent
+balance,quarter,line,"Deferred revenue, current portion",309065,127561,,,,,,DeferredRevenueCurrent
+balance,quarter,line,"Warrant liabilities, current portion",880725,0,,,,,,core_WarrantLiabilityCurrent
+balance,quarter,line,Other current liabilities,17028,15777,,,,,,OtherLiabilitiesCurrent
+balance,quarter,total,Total current liabilities,2107214,781401,,,,,,LiabilitiesCurrent
+balance,quarter,line,Long-term debt,4302175,1060325,,,,,,LongTermDebtNoncurrent
+balance,quarter,line,"Deferred revenue, net of current portion",264506,428290,,,,,,DeferredRevenueNoncurrent
+balance,quarter,line,"Warrant liabilities, net of current portion",238180,936107,,,,,,core_WarrantLiabilityNoncurrent
+balance,quarter,line,Other noncurrent liabilities,115717,104261,,,,,,OtherLiabilitiesNoncurrent
+balance,quarter,total,Total liabilities,7027792,3310384,,,,,,Liabilities
+balance,quarter,head,Commitments and contingencies (Note 10),,,,,,,,CommitmentsAndContingencies
+balance,quarter,head,Stockholders’ deficit:,,,,,,,,StockholdersEquityAbstract
+balance,quarter,line,"Preferred stock; $0.00001 par value; 2,000,000 shares authorized; none issued and outstanding at September 30, 2026 and December 31, 2025",0,0,,,,,,PreferredStockValue
+balance,quarter,line,"Common stock; $0.00001 par value; 10,000,000 shares authorized at September 30, 2026 and December 31, 2025; 321,972 and 314,231 shares issued and outstanding at September 30, 2026 and December 31, 2025, respectively",3,3,,,,,,CommonStockValue
+balance,quarter,line,Additional paid-in capital,3378990,3183960,,,,,,AdditionalPaidInCapital
+balance,quarter,line,Accumulated deficit,-4471071,-4146703,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,total,Total stockholders’ deficit,-1092078,-962740,,,,,,StockholdersEquity
+balance,quarter,total,Total liabilities and stockholders’ deficit,5935714,2347644,,,,,,LiabilitiesAndStockholdersEquity
 cash,quarter,title,Condensed Consolidated Statements of Cash Flows $ in Thousands,https://www.sec.gov/Archives/edgar/data/1839341/000183934126000030/R6.htm,,,,,,,
 cash,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-cash,quarter,head,Cash flows from Operating Activities:,,,,,,,,
-cash,quarter,line,Net loss,1178130,-144027,-324368,-504575,,,,
-cash,quarter,head,Adjustments to reconcile net loss to net cash provided by operating activities:,,,,,,,,
-cash,quarter,line,Depreciation and amortization,,,50133,54816,,,,
-cash,quarter,line,"Loss on disposal of property, plant and equipment",5342,300,20253,4472,,,,
-cash,quarter,line,"Loss on remeasurement of assets held for sale, net",1518,0,21013,0,,,,
-cash,quarter,line,"Impairment of property, plant and equipment",0,0,266488,0,,,,
-cash,quarter,line,Change in operating lease right-of-use assets,,,10046,8248,,,,
-cash,quarter,line,Stock-based compensation,,,61186,70301,,,,
-cash,quarter,line,Digital asset self-mining revenue,,,-63903,-187396,,,,
-cash,quarter,line,Proceeds from sales of digital assets generated by self-mining revenues,,,286765,0,,,,
-cash,quarter,line,Gain on fair value of digital assets,-19264,-10957,-3338,-30066,,,,
-cash,quarter,line,Change in fair value of warrants and contingent value rights,-1034358,74864,41956,363358,,,,
-cash,quarter,line,Loss on debt extinguishment,0,0,5435,1377,,,,
-cash,quarter,line,Deferred income taxes,,,-105816,0,,,,
-cash,quarter,line,Accrued interest capitalized to construction in progress,,,-23273,0,,,,
-cash,quarter,head,Changes in operating assets and liabilities:,,,,,,,,
-cash,quarter,line,Customer funding receivable,,,54499,-335643,,,,
-cash,quarter,line,Accounts payable,,,-82177,105615,,,,
-cash,quarter,line,Accrued expenses,,,167124,244977,,,,
-cash,quarter,line,Deferred revenue from colocation services,,,19151,323796,,,,
-cash,quarter,line,Other current assets,,,-50979,11500,,,,
-cash,quarter,line,"Other operating assets and liabilities, net",,,-53952,-10040,,,,
-cash,quarter,total,Net cash provided by operating activities,,,296243,120740,,,,
-cash,quarter,head,Cash flows from Investing Activities:,,,,,,,,
-cash,quarter,line,"Purchases of property, plant and equipment",,,-1494979,-449752,,,,
-cash,quarter,line,"Proceeds from sales of property, plant and equipment",,,6094,1929,,,,
-cash,quarter,line,Cash paid for asset acquisitions,,,-676881,0,,,,
-cash,quarter,line,Other investing activities,,,-149,-15160,,,,
-cash,quarter,total,Net cash used in investing activities,,,-2165915,-462983,,,,
-cash,quarter,head,Cash flows from Financing Activities:,,,,,,,,
-cash,quarter,line,Debt extinguishment payments,,,-1000000,-26862,,,,
-cash,quarter,line,Proceeds from the issuance of debt,,,4275250,0,,,,
-cash,quarter,line,Debt issuance costs,,,-50907,0,,,,
-cash,quarter,line,Taxes paid related to net share settlement of equity awards,,,-35152,-5893,,,,
-cash,quarter,line,Principal payments on debt,,,0,-8613,,,,
-cash,quarter,line,Proceeds from exercise of warrants,,,11742,1746,,,,
-cash,quarter,line,Other financing activities,,,-1095,-1672,,,,
-cash,quarter,total,Net cash provided by (used in) financing activities,,,3199838,-41294,,,,
-cash,quarter,total,"Net increase (decrease) in cash, cash equivalents and restricted cash",,,1330166,-383537,,,,
-cash,quarter,line,"Cash, cash equivalents and restricted cash—beginning of period",,,311378,836980,,,,
-cash,quarter,line,"Cash, cash equivalents and restricted cash—end of period",1641544,453443,1641544,453443,,,,
-cash,quarter,head,Supplemental disclosures of other cash flow information:,,,,,,,,
-cash,quarter,line,"Cash paid for interest, net of capitalized interest",,,19313,15285,,,,
-cash,quarter,line,Income tax payments,,,640,298,,,,
-cash,quarter,head,Supplemental disclosures of non-cash investing and financing activities:,,,,,,,,
-cash,quarter,line,"Purchases of property, plant and equipment in accounts payable and accrued expenses",,,429937,154440,,,,
-cash,quarter,line,"Reclass of property, plant and equipment to held for sale",,,51262,0,,,,
-cash,quarter,line,Operating lease right-of-use assets obtained in exchange for lease obligations,,,13440,2154,,,,
-cash,quarter,line,Non-cash exercise of warrants,,,1514,24692,,,,
-cash,quarter,line,Liabilities assumed in acquisition,,,115790,0,,,,
-cash,quarter,line,Issuance of warrants,,,296423,0,,,,
-cash,quarter,line,Interest capitalized to construction in progress,,,25828,0,,,,
-cash,quarter,head,"Reconciliation of cash, cash equivalents and restricted cash within the Condensed Consolidated Balance Sheets to the amounts shown in the Condensed Consolidated Statements of Cash Flows above:",,,,,,,,
-cash,quarter,line,Cash and cash equivalents,803941,453443,803941,453443,,,,
-cash,quarter,line,"Restricted cash, current portion",201745,0,201745,0,,,,
-cash,quarter,line,"Restricted cash, net of current portion",635858,0,635858,0,,,,
-cash,quarter,total,"Total cash, cash equivalents and restricted cash",1641544,453443,1641544,453443,,,,
+cash,quarter,head,Cash flows from Operating Activities:,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Net loss,1178130,-144027,-324368,-504575,,,,NetIncomeLoss
+cash,quarter,head,Adjustments to reconcile net loss to net cash provided by operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Depreciation and amortization,,,50133,54816,,,,DepreciationDepletionAndAmortization
+cash,quarter,line,"Loss on disposal of property, plant and equipment",5342,300,20253,4472,,,,GainLossOnSaleOfPropertyPlantEquipment
+cash,quarter,line,"Loss on remeasurement of assets held for sale, net",1518,0,21013,0,,,,DisposalGroupNotDiscontinuedOperationLossGainOnWriteDown
+cash,quarter,line,"Impairment of property, plant and equipment",0,0,266488,0,,,,ImpairmentOfLongLivedAssetsHeldForUse
+cash,quarter,line,Change in operating lease right-of-use assets,,,10046,8248,,,,OperatingLeaseRightOfUseAssetAmortizationExpense
+cash,quarter,line,Stock-based compensation,,,61186,70301,,,,ShareBasedCompensation
+cash,quarter,line,Digital asset self-mining revenue,,,-63903,-187396,,,,core_RevenueDigitalAssetSelfMiningIncomeAndShareHosting
+cash,quarter,line,Proceeds from sales of digital assets generated by self-mining revenues,,,286765,0,,,,core_ProceedsFromSaleOfSelfMiningAndDigitalCurrencyAssets
+cash,quarter,line,Gain on fair value of digital assets,-19264,-10957,-3338,-30066,,,,CryptoAssetUnrealizedGainLossOperating
+cash,quarter,line,Change in fair value of warrants and contingent value rights,-1034358,74864,41956,363358,,,,core_FairValueAdjustmentOfWarrantsAndContingentValueRights
+cash,quarter,line,Loss on debt extinguishment,0,0,5435,1377,,,,GainsLossesOnExtinguishmentOfDebt
+cash,quarter,line,Deferred income taxes,,,-105816,0,,,,DeferredIncomeTaxExpenseBenefit
+cash,quarter,line,Accrued interest capitalized to construction in progress,,,-23273,0,,,,core_AccruedInterestCapitalizedToConstructionInProgress
+cash,quarter,head,Changes in operating assets and liabilities:,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,quarter,line,Customer funding receivable,,,54499,-335643,,,,core_IncreaseDecreaseInCustomerFundingReceivable
+cash,quarter,line,Accounts payable,,,-82177,105615,,,,IncreaseDecreaseInAccountsPayable
+cash,quarter,line,Accrued expenses,,,167124,244977,,,,IncreaseDecreaseInAccruedLiabilities
+cash,quarter,line,Deferred revenue from colocation services,,,19151,323796,,,,IncreaseDecreaseInDeferredRevenue
+cash,quarter,line,Other current assets,,,-50979,11500,,,,IncreaseDecreaseInOtherCurrentAssets
+cash,quarter,line,"Other operating assets and liabilities, net",,,-53952,-10040,,,,IncreaseDecreaseInOtherOperatingCapitalNet
+cash,quarter,total,Net cash provided by operating activities,,,296243,120740,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,Cash flows from Investing Activities:,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,quarter,line,"Purchases of property, plant and equipment",,,-1494979,-449752,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,quarter,line,"Proceeds from sales of property, plant and equipment",,,6094,1929,,,,ProceedsFromSaleOfPropertyPlantAndEquipment
+cash,quarter,line,Cash paid for asset acquisitions,,,-676881,0,,,,PaymentsToAcquireOtherProductiveAssets
+cash,quarter,line,Other investing activities,,,-149,-15160,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,quarter,total,Net cash used in investing activities,,,-2165915,-462983,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,Cash flows from Financing Activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,Debt extinguishment payments,,,-1000000,-26862,,,,PaymentsOfDebtExtinguishmentCosts
+cash,quarter,line,Proceeds from the issuance of debt,,,4275250,0,,,,ProceedsFromDebtNetOfIssuanceCosts
+cash,quarter,line,Debt issuance costs,,,-50907,0,,,,PaymentsOfDebtIssuanceCosts
+cash,quarter,line,Taxes paid related to net share settlement of equity awards,,,-35152,-5893,,,,core_PaymentOfTaxesRelatedToNetShareSettlementOfShareBasedPaymentArrangement
+cash,quarter,line,Principal payments on debt,,,0,-8613,,,,RepaymentsOfLongTermDebt
+cash,quarter,line,Proceeds from exercise of warrants,,,11742,1746,,,,ProceedsFromWarrantExercises
+cash,quarter,line,Other financing activities,,,-1095,-1672,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,quarter,total,Net cash provided by (used in) financing activities,,,3199838,-41294,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,total,"Net increase (decrease) in cash, cash equivalents and restricted cash",,,1330166,-383537,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,"Cash, cash equivalents and restricted cash—beginning of period",,,311378,836980,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,"Cash, cash equivalents and restricted cash—end of period",1641544,453443,1641544,453443,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,head,Supplemental disclosures of other cash flow information:,,,,,,,,SupplementalCashFlowInformationAbstract
+cash,quarter,line,"Cash paid for interest, net of capitalized interest",,,19313,15285,,,,InterestPaidNet
+cash,quarter,line,Income tax payments,,,640,298,,,,IncomeTaxesPaidNet
+cash,quarter,head,Supplemental disclosures of non-cash investing and financing activities:,,,,,,,,NoncashInvestingAndFinancingItemsAbstract
+cash,quarter,line,"Purchases of property, plant and equipment in accounts payable and accrued expenses",,,429937,154440,,,,core_ChangeInAccruedCapitalExpenditures
+cash,quarter,line,"Reclass of property, plant and equipment to held for sale",,,51262,0,,,,core_NoncashPropertyPlantAndEquipmentReclassificationToHeldForSale
+cash,quarter,line,Operating lease right-of-use assets obtained in exchange for lease obligations,,,13440,2154,,,,RightOfUseAssetObtainedInExchangeForOperatingLeaseLiability
+cash,quarter,line,Non-cash exercise of warrants,,,1514,24692,,,,core_NoncashWarrantsExercised
+cash,quarter,line,Liabilities assumed in acquisition,,,115790,0,,,,NoncashOrPartNoncashAcquisitionValueOfLiabilitiesAssumed1
+cash,quarter,line,Issuance of warrants,,,296423,0,,,,core_WarrantsIssued
+cash,quarter,line,Interest capitalized to construction in progress,,,25828,0,,,,ConstructionInProgressExpendituresIncurredButNotYetPaid
+cash,quarter,head,"Reconciliation of cash, cash equivalents and restricted cash within the Condensed Consolidated Balance Sheets to the amounts shown in the Condensed Consolidated Statements of Cash Flows above:",,,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsAbstract
+cash,quarter,line,Cash and cash equivalents,803941,453443,803941,453443,,,,CashAndCashEquivalentsAtCarryingValue
+cash,quarter,line,"Restricted cash, current portion",201745,0,201745,0,,,,RestrictedCashCurrent
+cash,quarter,line,"Restricted cash, net of current portion",635858,0,635858,0,,,,RestrictedCashNoncurrent
+cash,quarter,total,"Total cash, cash equivalents and restricted cash",1641544,453443,1641544,453443,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents

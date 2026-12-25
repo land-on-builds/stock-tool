@@ -1,222 +1,222 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2025-12-31,https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm,filed 2026-02-24,,,,,,
 income,year,title,Consolidated Statement of Income - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/R3.htm,,,,,,,
 income,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-income,year,head,Revenues and Other Income,,,,,,,,
-income,year,line,Sales and other operating revenues,184432,193414,196913,,,,,
-income,year,line,Income (loss) from equity affiliates,3000,4596,5131,,,,,
-income,year,line,Other income (loss),1599,4782,-1095,,,,,
-income,year,total,Total Revenues and Other Income,189031,202792,200949,,,,,
-income,year,head,Costs and Other Deductions,,,,,,,,
-income,year,line,Purchased crude oil and products,108214,119206,119196,,,,,
-income,year,line,Operating expenses,28005,27464,24887,,,,,
-income,year,line,"Selling, general and administrative expenses",5126,4834,4141,,,,,
-income,year,line,Exploration expenses,1051,995,914,,,,,
-income,year,line,"Depreciation, depletion and amortization",20132,17282,17326,,,,,
-income,year,line,Taxes other than on income,5230,4716,4220,,,,,
-income,year,line,Interest and debt expense,1217,594,469,,,,,
-income,year,line,Other components of net periodic benefit costs,313,195,212,,,,,
-income,year,total,Total Costs and Other Deductions,169288,175286,171365,,,,,
-income,year,total,Income (Loss) Before Income Tax Expense,19743,27506,29584,,,,,
-income,year,line,Income Tax Expense (Benefit),7258,9757,8173,,,,,
-income,year,total,Net Income (Loss),12485,17749,21411,,,,,
-income,year,line,Less: Net income (loss) attributable to noncontrolling interests,186,88,42,,,,,
-income,year,total,Net Income (Loss) Attributable to Chevron Corporation,12299,17661,21369,,,,,
-income,year,head,Net Income (Loss) Attributable to Chevron Corporation,,,,,,,,
-income,year,line,Basic (in dollars per share),6.65,9.76,11.41,,,,,
-income,year,line,Diluted (in dollars per share),6.63,9.72,11.36,,,,,
+income,year,head,Revenues and Other Income,,,,,,,,RevenuesAbstract
+income,year,line,Sales and other operating revenues,184432,193414,196913,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,line,Income (loss) from equity affiliates,3000,4596,5131,,,,,cvx_EquityMethodInvestmentIncome
+income,year,line,Other income (loss),1599,4782,-1095,,,,,cvx_NonoperatingIncome
+income,year,total,Total Revenues and Other Income,189031,202792,200949,,,,,Revenues
+income,year,head,Costs and Other Deductions,,,,,,,,CostsAndExpensesAbstract
+income,year,line,Purchased crude oil and products,108214,119206,119196,,,,,CostOfGoodsAndServicesSold
+income,year,line,Operating expenses,28005,27464,24887,,,,,OperatingCostsAndExpenses
+income,year,line,"Selling, general and administrative expenses",5126,4834,4141,,,,,SellingGeneralAndAdministrativeExpense
+income,year,line,Exploration expenses,1051,995,914,,,,,ExplorationExpense
+income,year,line,"Depreciation, depletion and amortization",20132,17282,17326,,,,,DepreciationDepletionAndAmortization
+income,year,line,Taxes other than on income,5230,4716,4220,,,,,TaxesOther
+income,year,line,Interest and debt expense,1217,594,469,,,,,InterestExpenseDebt
+income,year,line,Other components of net periodic benefit costs,313,195,212,,,,,NetPeriodicDefinedBenefitsExpenseReversalOfExpenseExcludingServiceCostComponent
+income,year,total,Total Costs and Other Deductions,169288,175286,171365,,,,,CostsAndExpenses
+income,year,total,Income (Loss) Before Income Tax Expense,19743,27506,29584,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments
+income,year,line,Income Tax Expense (Benefit),7258,9757,8173,,,,,IncomeTaxExpenseBenefit
+income,year,total,Net Income (Loss),12485,17749,21411,,,,,ProfitLoss
+income,year,line,Less: Net income (loss) attributable to noncontrolling interests,186,88,42,,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,year,total,Net Income (Loss) Attributable to Chevron Corporation,12299,17661,21369,,,,,NetIncomeLoss
+income,year,head,Net Income (Loss) Attributable to Chevron Corporation,,,,,,,,EarningsPerShareAbstract
+income,year,line,Basic (in dollars per share),6.65,9.76,11.41,,,,,EarningsPerShareBasic
+income,year,line,Diluted (in dollars per share),6.63,9.72,11.36,,,,,EarningsPerShareDiluted
 balance,year,title,Consolidated Balance Sheet - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/R5.htm,,,,,,,
 balance,year,dates,,"at Dec. 31, 2025","at Dec. 31, 2024",,,,,,
-balance,year,head,Assets,,,,,,,,
-balance,year,line,Cash and cash equivalents,6293,6781,,,,,,
-balance,year,line,Time deposits,4,4,,,,,,
-balance,year,line,Marketable securities,0,0,,,,,,
-balance,year,line,Accounts and notes receivable (less allowance: 2025 - $176; 2024 - $259),18075,20684,,,,,,
-balance,year,head,Inventories:,,,,,,,,
-balance,year,line,Crude oil and products,6640,6490,,,,,,
-balance,year,line,Chemicals,571,502,,,,,,
-balance,year,line,"Materials, supplies and other",2500,2082,,,,,,
-balance,year,total,Total inventories,9711,9074,,,,,,
-balance,year,line,Prepaid expenses and other current assets,4469,4368,,,,,,
-balance,year,total,Total Current Assets,38552,40911,,,,,,
-balance,year,line,"Long-term receivables, net (less allowances: 2025 - $216; 2024 - $352)",1035,877,,,,,,
-balance,year,line,Investments and advances,43867,47438,,,,,,
-balance,year,line,"Properties, plant and equipment, at cost",434955,345933,,,,,,
-balance,year,line,"Less: Accumulated depreciation, depletion and amortization",215226,198134,,,,,,
-balance,year,total,"Properties, plant and equipment, net",219729,147799,,,,,,
-balance,year,line,Deferred charges and other assets,16236,14854,,,,,,
-balance,year,line,Goodwill,4568,4578,,,,,,
-balance,year,line,Assets held for sale,25,481,,,,,,
-balance,year,total,Total Assets,324012,256938,,,,,,
-balance,year,head,Liabilities and Equity,,,,,,,,
-balance,year,line,Short-term debt,977,4406,,,,,,
-balance,year,line,Accounts payable,19280,22079,,,,,,
-balance,year,line,Accrued liabilities,10763,8486,,,,,,
-balance,year,line,Federal and other taxes on income,844,1872,,,,,,
-balance,year,line,Other taxes payable,1523,1715,,,,,,
-balance,year,total,Total Current Liabilities,33387,38558,,,,,,
-balance,year,line,Long-term debt,39781,20135,,,,,,
-balance,year,line,Deferred credits and other noncurrent obligations,24543,22094,,,,,,
-balance,year,line,Noncurrent deferred income taxes,30014,19137,,,,,,
-balance,year,line,Noncurrent employee benefit plans,4111,3857,,,,,,
-balance,year,total,Total Liabilities,131836,103781,,,,,,
-balance,year,line,"Preferred stock (authorized 100,000,000 shares; $1.00 par value; none issued)",0,0,,,,,,
-balance,year,line,"Common stock (authorized 6,000,000,000 shares; $0.75 par value; 2,442,676,580 shares issued at December 31, 2025 and 2024)",1832,1832,,,,,,
-balance,year,line,Capital in excess of par value,33886,21671,,,,,,
-balance,year,line,Retained earnings,205365,205852,,,,,,
-balance,year,line,Accumulated other comprehensive losses,-2464,-2760,,,,,,
-balance,year,line,Deferred compensation and benefit plan trust,-240,-240,,,,,,
-balance,year,line,"Treasury stock, at cost (2025 - 448,260,458 shares; 2024 - 673,664,306 shares)",-51929,-74037,,,,,,
-balance,year,total,Total Chevron Corporation Stockholders’ Equity,186450,152318,,,,,,
-balance,year,line,Noncontrolling interests,5726,839,,,,,,
-balance,year,total,Total Equity,192176,153157,,,,,,
-balance,year,total,Total Liabilities and Equity,324012,256938,,,,,,
+balance,year,head,Assets,,,,,,,,AssetsAbstract
+balance,year,line,Cash and cash equivalents,6293,6781,,,,,,cvx_CashAndCashEquivalentsExcludingTimeDeposits
+balance,year,line,Time deposits,4,4,,,,,,TimeDepositsAtCarryingValue
+balance,year,line,Marketable securities,0,0,,,,,,MarketableSecuritiesCurrent
+balance,year,line,Accounts and notes receivable (less allowance: 2025 - $176; 2024 - $259),18075,20684,,,,,,AccountsNotesAndLoansReceivableNetCurrent
+balance,year,head,Inventories:,,,,,,,,InventoryNetAbstract
+balance,year,line,Crude oil and products,6640,6490,,,,,,InventoryFinishedGoodsAndWorkInProcess
+balance,year,line,Chemicals,571,502,,,,,,EnergyRelatedInventoryChemicals
+balance,year,line,"Materials, supplies and other",2500,2082,,,,,,OtherInventorySupplies
+balance,year,total,Total inventories,9711,9074,,,,,,InventoryNet
+balance,year,line,Prepaid expenses and other current assets,4469,4368,,,,,,PrepaidExpenseCurrent
+balance,year,total,Total Current Assets,38552,40911,,,,,,AssetsCurrent
+balance,year,line,"Long-term receivables, net (less allowances: 2025 - $216; 2024 - $352)",1035,877,,,,,,AccountsReceivableExcludingAccruedInterestAfterAllowanceForCreditLossNoncurrent
+balance,year,line,Investments and advances,43867,47438,,,,,,InvestmentsInAffiliatesSubsidiariesAssociatesAndJointVentures
+balance,year,line,"Properties, plant and equipment, at cost",434955,345933,,,,,,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetBeforeAccumulatedDepreciationAndAmortization
+balance,year,line,"Less: Accumulated depreciation, depletion and amortization",215226,198134,,,,,,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAccumulatedDepreciationAndAmortization
+balance,year,total,"Properties, plant and equipment, net",219729,147799,,,,,,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization
+balance,year,line,Deferred charges and other assets,16236,14854,,,,,,OtherAssetsNoncurrent
+balance,year,line,Goodwill,4568,4578,,,,,,Goodwill
+balance,year,line,Assets held for sale,25,481,,,,,,DisposalGroupIncludingDiscontinuedOperationPropertyPlantAndEquipment
+balance,year,total,Total Assets,324012,256938,,,,,,Assets
+balance,year,head,Liabilities and Equity,,,,,,,,LiabilitiesAndStockholdersEquityAbstract
+balance,year,line,Short-term debt,977,4406,,,,,,ShortTermBorrowings
+balance,year,line,Accounts payable,19280,22079,,,,,,AccountsPayableCurrent
+balance,year,line,Accrued liabilities,10763,8486,,,,,,AccruedLiabilitiesCurrent
+balance,year,line,Federal and other taxes on income,844,1872,,,,,,AccruedIncomeTaxesCurrent
+balance,year,line,Other taxes payable,1523,1715,,,,,,AccrualForTaxesOtherThanIncomeTaxesCurrent
+balance,year,total,Total Current Liabilities,33387,38558,,,,,,LiabilitiesCurrent
+balance,year,line,Long-term debt,39781,20135,,,,,,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities
+balance,year,line,Deferred credits and other noncurrent obligations,24543,22094,,,,,,cvx_ContractWithCustomerLiabilityAndOtherNoncurrentLiability
+balance,year,line,Noncurrent deferred income taxes,30014,19137,,,,,,DeferredIncomeTaxLiabilitiesNet
+balance,year,line,Noncurrent employee benefit plans,4111,3857,,,,,,PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent
+balance,year,total,Total Liabilities,131836,103781,,,,,,Liabilities
+balance,year,line,"Preferred stock (authorized 100,000,000 shares; $1.00 par value; none issued)",0,0,,,,,,PreferredStockValue
+balance,year,line,"Common stock (authorized 6,000,000,000 shares; $0.75 par value; 2,442,676,580 shares issued at December 31, 2025 and 2024)",1832,1832,,,,,,CommonStockValue
+balance,year,line,Capital in excess of par value,33886,21671,,,,,,AdditionalPaidInCapitalCommonStock
+balance,year,line,Retained earnings,205365,205852,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,line,Accumulated other comprehensive losses,-2464,-2760,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,line,Deferred compensation and benefit plan trust,-240,-240,,,,,,CommonStockHeldInTrust
+balance,year,line,"Treasury stock, at cost (2025 - 448,260,458 shares; 2024 - 673,664,306 shares)",-51929,-74037,,,,,,TreasuryStockCommonValue
+balance,year,total,Total Chevron Corporation Stockholders’ Equity,186450,152318,,,,,,StockholdersEquity
+balance,year,line,Noncontrolling interests,5726,839,,,,,,MinorityInterest
+balance,year,total,Total Equity,192176,153157,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,year,total,Total Liabilities and Equity,324012,256938,,,,,,LiabilitiesAndStockholdersEquity
 cash,year,title,Consolidated Statement of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/R7.htm,,,,,,,
 cash,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-cash,year,head,Operating Activities,,,,,,,,
-cash,year,line,Net Income (Loss),12485,17749,21411,,,,,
-cash,year,head,Adjustments,,,,,,,,
-cash,year,line,"Depreciation, depletion and amortization",20132,17282,17326,,,,,
-cash,year,line,Dry hole expense,325,429,436,,,,,
-cash,year,line,Distributions more (less) than income from equity affiliates,2282,-366,-885,,,,,
-cash,year,line,Net before-tax gains on asset retirements and sales,-462,-1685,-138,,,,,
-cash,year,line,Net foreign currency effects,585,-629,578,,,,,
-cash,year,line,Deferred income tax provision,986,1240,298,,,,,
-cash,year,line,Net decrease (increase) in operating working capital,-1008,1211,-3185,,,,,
-cash,year,line,Decrease (increase) in long-term receivables,-132,114,150,,,,,
-cash,year,line,Net decrease (increase) in other deferred charges,-508,-1225,-300,,,,,
-cash,year,line,Cash contributions to employee pension plans,-588,-844,-1120,,,,,
-cash,year,line,Other,-158,-1784,1038,,,,,
-cash,year,total,Net Cash Provided by Operating Activities,33939,31492,35609,,,,,
-cash,year,head,Investing Activities,,,,,,,,
-cash,year,line,"Acquisition of businesses, net of cash received",1056,0,55,,,,,
-cash,year,line,Acquisition of Hess Corporation common stock,-2225,0,0,,,,,
-cash,year,line,Capital expenditures,-17347,-16448,-15829,,,,,
-cash,year,line,Proceeds and deposits related to asset sales and returns of investment,1826,7704,669,,,,,
-cash,year,line,Net maturities of (investments in) time deposits,1,-4,0,,,,,
-cash,year,line,Net sales (purchases) of marketable securities,0,45,175,,,,,
-cash,year,line,Net repayment (borrowing) of loans by equity affiliates,778,-233,-302,,,,,
-cash,year,total,Net Cash Used for Investing Activities,-15911,-8936,-15232,,,,,
-cash,year,head,Financing Activities,,,,,,,,
-cash,year,line,Net borrowings (repayments) of short-term obligations,-1061,4868,135,,,,,
-cash,year,line,Proceeds from issuances of long-term debt,11402,478,150,,,,,
-cash,year,line,Repayments of long-term debt and other financing obligations,-4475,-1778,-4340,,,,,
-cash,year,line,Cash dividends - common stock,-12751,-11801,-11336,,,,,
-cash,year,line,Net contributions from (distributions to) noncontrolling interests,-323,-195,-40,,,,,
-cash,year,line,Net sales (purchases) of treasury shares,-11855,-15044,-14678,,,,,
-cash,year,total,Net Cash Provided by (Used for) Financing Activities,-19063,-23472,-30109,,,,,
-cash,year,line,"Effect of Exchange Rate Changes on Cash, Cash Equivalents and Restricted Cash",58,-97,-114,,,,,
-cash,year,total,"Net Change in Cash, Cash Equivalents and Restricted Cash",-977,-1013,-9846,,,,,
-cash,year,line,"Cash, Cash Equivalents and Restricted Cash at January 1",8262,9275,19121,,,,,
-cash,year,line,"Cash, Cash Equivalents and Restricted Cash at December 31",7285,8262,9275,,,,,
+cash,year,head,Operating Activities,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Net Income (Loss),12485,17749,21411,,,,,ProfitLoss
+cash,year,head,Adjustments,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,"Depreciation, depletion and amortization",20132,17282,17326,,,,,DepreciationDepletionAndAmortization
+cash,year,line,Dry hole expense,325,429,436,,,,,cvx_DryHoleExpense
+cash,year,line,Distributions more (less) than income from equity affiliates,2282,-366,-885,,,,,IncomeLossFromEquityMethodInvestmentsNetOfDividendsOrDistributions
+cash,year,line,Net before-tax gains on asset retirements and sales,-462,-1685,-138,,,,,GainLossOnSaleOfPropertyPlantEquipment
+cash,year,line,Net foreign currency effects,585,-629,578,,,,,ForeignCurrencyTransactionGainLossUnrealized
+cash,year,line,Deferred income tax provision,986,1240,298,,,,,DeferredIncomeTaxesAndTaxCredits
+cash,year,line,Net decrease (increase) in operating working capital,-1008,1211,-3185,,,,,cvx_IncreaseDecreaseInOperatingWorkingCapital
+cash,year,line,Decrease (increase) in long-term receivables,-132,114,150,,,,,IncreaseDecreaseInLongTermReceivablesCurrent
+cash,year,line,Net decrease (increase) in other deferred charges,-508,-1225,-300,,,,,IncreaseDecreaseInDeferredCharges
+cash,year,line,Cash contributions to employee pension plans,-588,-844,-1120,,,,,PensionContributions
+cash,year,line,Other,-158,-1784,1038,,,,,OtherNoncashIncomeExpense
+cash,year,total,Net Cash Provided by Operating Activities,33939,31492,35609,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,Investing Activities,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,year,line,"Acquisition of businesses, net of cash received",1056,0,55,,,,,PaymentsToAcquireBusinessesNetOfCashAcquired
+cash,year,line,Acquisition of Hess Corporation common stock,-2225,0,0,,,,,cvx_PaymentsToAcquireCommonStockDuringAcquisition
+cash,year,line,Capital expenditures,-17347,-16448,-15829,,,,,PaymentsToAcquireProductiveAssets
+cash,year,line,Proceeds and deposits related to asset sales and returns of investment,1826,7704,669,,,,,ProceedsFromSaleOfProductiveAssets
+cash,year,line,Net maturities of (investments in) time deposits,1,-4,0,,,,,cvx_IncreaseDecreaseInTimeDepositsInvestingActivities
+cash,year,line,Net sales (purchases) of marketable securities,0,45,175,,,,,PaymentsForProceedsFromInvestments
+cash,year,line,Net repayment (borrowing) of loans by equity affiliates,778,-233,-302,,,,,ProceedsFromPaymentsForLongTermLoansForRelatedParties
+cash,year,total,Net Cash Used for Investing Activities,-15911,-8936,-15232,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,Financing Activities,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,Net borrowings (repayments) of short-term obligations,-1061,4868,135,,,,,ProceedsFromRepaymentsOfShortTermDebt
+cash,year,line,Proceeds from issuances of long-term debt,11402,478,150,,,,,ProceedsFromIssuanceOfLongTermDebt
+cash,year,line,Repayments of long-term debt and other financing obligations,-4475,-1778,-4340,,,,,RepaymentsOfLongTermDebtAndCapitalSecurities
+cash,year,line,Cash dividends - common stock,-12751,-11801,-11336,,,,,PaymentsOfDividendsCommonStock
+cash,year,line,Net contributions from (distributions to) noncontrolling interests,-323,-195,-40,,,,,ProceedsFromPaymentsToMinorityShareholders
+cash,year,line,Net sales (purchases) of treasury shares,-11855,-15044,-14678,,,,,ProceedsFromRepurchaseOfEquity
+cash,year,total,Net Cash Provided by (Used for) Financing Activities,-19063,-23472,-30109,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,line,"Effect of Exchange Rate Changes on Cash, Cash Equivalents and Restricted Cash",58,-97,-114,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,total,"Net Change in Cash, Cash Equivalents and Restricted Cash",-977,-1013,-9846,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,"Cash, Cash Equivalents and Restricted Cash at January 1",8262,9275,19121,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,"Cash, Cash Equivalents and Restricted Cash at December 31",7285,8262,9275,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
 report,quarter,10-Q,for the period to 2026-09-30,https://www.sec.gov/Archives/edgar/data/93410/000009341026000200/cvx-20260930.htm,filed 2026-11-05,,,,,,
 income,quarter,title,"CONSOLIDATED STATEMENT OF INCOME (Unaudited) - USD ($) shares in Thousands, $ in Millions",https://www.sec.gov/Archives/edgar/data/93410/000009341026000200/R2.htm,,,,,,,
 income,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-income,quarter,head,Revenues and Other Income,,,,,,,,
-income,quarter,line,Sales and other operating revenues,65237,48169,179992,138645,,,,
-income,quarter,line,Income (loss) from equity affiliates,2097,981,4967,2337,,,,
-income,quarter,line,Other income (loss),464,576,1501,1176,,,,
-income,quarter,total,Total Revenues and Other Income,67798,49726,186460,142158,,,,
-income,quarter,head,Costs and Other Deductions,,,,,,,,
-income,quarter,line,Purchased crude oil and products,36534,27398,101406,82866,,,,
-income,quarter,line,Operating expenses,8250,7534,23377,20616,,,,
-income,quarter,line,"Selling, general and administrative expenses",1227,1524,3607,3634,,,,
-income,quarter,line,Exploration expenses,259,288,720,727,,,,
-income,quarter,line,"Depreciation, depletion and amortization",6272,5781,18162,14248,,,,
-income,quarter,line,Taxes other than on income,1310,1347,3837,3903,,,,
-income,quarter,line,Interest and debt expense,304,370,1001,856,,,,
-income,quarter,line,Other components of net periodic benefit costs,17,70,95,164,,,,
-income,quarter,total,Total Costs and Other Deductions,54173,44312,152205,127014,,,,
-income,quarter,total,Income (Loss) Before Income Tax Expense,13625,5414,34255,15144,,,,
-income,quarter,line,Income Tax Expense (Benefit),3577,1801,9700,5504,,,,
-income,quarter,total,Net Income (Loss),10048,3613,24555,9640,,,,
-income,quarter,line,Less: Net income (loss) attributable to noncontrolling interests,124,74,349,111,,,,
-income,quarter,total,Net Income (Loss) Attributable to Chevron Corporation,9924,3539,24206,9529,,,,
-income,quarter,head,Net Income (Loss) Attributable to Chevron Corporation,,,,,,,,
-income,quarter,line,Basic (in dollars per share),5.07,1.83,12.29,5.29,,,,
-income,quarter,line,Diluted (in dollars per share),5.06,1.82,12.26,5.27,,,,
-income,quarter,head,Weighted Average Number of Shares Outstanding (000s),,,,,,,,
-income,quarter,line,Basic (in shares),1956743,1938922,1968833,1801623,,,,
-income,quarter,line,Diluted (in shares),1962905,1946035,1974547,1808004,,,,
+income,quarter,head,Revenues and Other Income,,,,,,,,RevenuesAbstract
+income,quarter,line,Sales and other operating revenues,65237,48169,179992,138645,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,line,Income (loss) from equity affiliates,2097,981,4967,2337,,,,cvx_EquityMethodInvestmentIncome
+income,quarter,line,Other income (loss),464,576,1501,1176,,,,cvx_NonoperatingIncomeLoss
+income,quarter,total,Total Revenues and Other Income,67798,49726,186460,142158,,,,Revenues
+income,quarter,head,Costs and Other Deductions,,,,,,,,CostsAndExpensesAbstract
+income,quarter,line,Purchased crude oil and products,36534,27398,101406,82866,,,,CostOfGoodsAndServicesSold
+income,quarter,line,Operating expenses,8250,7534,23377,20616,,,,OperatingCostsAndExpenses
+income,quarter,line,"Selling, general and administrative expenses",1227,1524,3607,3634,,,,SellingGeneralAndAdministrativeExpense
+income,quarter,line,Exploration expenses,259,288,720,727,,,,ExplorationExpense
+income,quarter,line,"Depreciation, depletion and amortization",6272,5781,18162,14248,,,,DepreciationDepletionAndAmortization
+income,quarter,line,Taxes other than on income,1310,1347,3837,3903,,,,TaxesOther
+income,quarter,line,Interest and debt expense,304,370,1001,856,,,,InterestExpenseDebt
+income,quarter,line,Other components of net periodic benefit costs,17,70,95,164,,,,NetPeriodicDefinedBenefitsExpenseReversalOfExpenseExcludingServiceCostComponent
+income,quarter,total,Total Costs and Other Deductions,54173,44312,152205,127014,,,,CostsAndExpenses
+income,quarter,total,Income (Loss) Before Income Tax Expense,13625,5414,34255,15144,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments
+income,quarter,line,Income Tax Expense (Benefit),3577,1801,9700,5504,,,,IncomeTaxExpenseBenefit
+income,quarter,total,Net Income (Loss),10048,3613,24555,9640,,,,ProfitLoss
+income,quarter,line,Less: Net income (loss) attributable to noncontrolling interests,124,74,349,111,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,quarter,total,Net Income (Loss) Attributable to Chevron Corporation,9924,3539,24206,9529,,,,NetIncomeLoss
+income,quarter,head,Net Income (Loss) Attributable to Chevron Corporation,,,,,,,,EarningsPerShareReconciliationAbstract
+income,quarter,line,Basic (in dollars per share),5.07,1.83,12.29,5.29,,,,EarningsPerShareBasic
+income,quarter,line,Diluted (in dollars per share),5.06,1.82,12.26,5.27,,,,EarningsPerShareDiluted
+income,quarter,head,Weighted Average Number of Shares Outstanding (000s),,,,,,,,WeightedAverageNumberOfSharesOutstandingAbstract
+income,quarter,line,Basic (in shares),1956743,1938922,1968833,1801623,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,quarter,line,Diluted (in shares),1962905,1946035,1974547,1808004,,,,WeightedAverageNumberOfDilutedSharesOutstanding
 balance,quarter,title,CONSOLIDATED BALANCE SHEET (Unaudited) - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/93410/000009341026000200/R4.htm,,,,,,,
 balance,quarter,dates,,"at Sep. 30, 2026","at Dec. 31, 2025",,,,,,
-balance,quarter,head,Assets,,,,,,,,
-balance,quarter,line,Cash and cash equivalents,12804,6293,,,,,,
-balance,quarter,line,Time deposits,0,4,,,,,,
-balance,quarter,line,Accounts and notes receivable (less allowance: 2026 - $184; 2025 - $176),26104,18075,,,,,,
-balance,quarter,head,Inventories:,,,,,,,,
-balance,quarter,line,Crude oil and products,7593,6640,,,,,,
-balance,quarter,line,Chemicals,713,571,,,,,,
-balance,quarter,line,"Materials, supplies and other",3087,2500,,,,,,
-balance,quarter,total,Total inventories,11393,9711,,,,,,
-balance,quarter,line,Prepaid expenses and other current assets,5828,4469,,,,,,
-balance,quarter,total,Total Current Assets,56129,38552,,,,,,
-balance,quarter,line,Long-term receivables (less allowance: 2026 - $216; 2025 - $216),892,1035,,,,,,
-balance,quarter,line,Investments and advances,42265,43867,,,,,,
-balance,quarter,line,"Properties, plant and equipment, at cost",435874,434955,,,,,,
-balance,quarter,line,"Less: Accumulated depreciation, depletion and amortization",224177,215226,,,,,,
-balance,quarter,total,"Properties, plant and equipment, net",211697,219729,,,,,,
-balance,quarter,line,Deferred charges and other assets,17321,16236,,,,,,
-balance,quarter,line,Goodwill,4568,4568,,,,,,
-balance,quarter,line,Assets held for sale,914,25,,,,,,
-balance,quarter,total,Total Assets,333786,324012,,,,,,
-balance,quarter,head,Liabilities and Equity,,,,,,,,
-balance,quarter,line,Short-term debt,731,977,,,,,,
-balance,quarter,line,Accounts payable,26862,19280,,,,,,
-balance,quarter,line,Accrued liabilities,10480,10763,,,,,,
-balance,quarter,line,Federal and other taxes on income,2237,844,,,,,,
-balance,quarter,line,Other taxes payable,1517,1523,,,,,,
-balance,quarter,total,Total Current Liabilities,41827,33387,,,,,,
-balance,quarter,line,Long-term debt,32803,39781,,,,,,
-balance,quarter,line,Deferred credits and other noncurrent obligations,24668,24543,,,,,,
-balance,quarter,line,Noncurrent deferred income taxes,30693,30014,,,,,,
-balance,quarter,line,Noncurrent employee benefit plans,3818,4111,,,,,,
-balance,quarter,total,Total Liabilities,133809,131836,,,,,,
-balance,quarter,line,"Preferred stock (authorized 100,000,000 shares; $1.00 par value; none issued)",0,0,,,,,,
-balance,quarter,line,"Common stock (authorized 6,000,000,000 shares, $0.75 par value; 2,442,676,580 shares issued at September 30, 2026 and December 31, 2025)",1832,1832,,,,,,
-balance,quarter,line,Capital in excess of par value,34100,33886,,,,,,
-balance,quarter,line,Retained earnings,219027,205365,,,,,,
-balance,quarter,line,Accumulated other comprehensive losses,-1984,-2464,,,,,,
-balance,quarter,line,Deferred compensation and benefit plan trust,-240,-240,,,,,,
-balance,quarter,line,"Treasury stock, at cost (477,254,894 and 448,260,458 shares at September 30, 2026 and December 31, 2025, respectively)",-58408,-51929,,,,,,
-balance,quarter,total,Total Chevron Corporation Stockholders’ Equity,194327,186450,,,,,,
-balance,quarter,line,Noncontrolling interests,5650,5726,,,,,,
-balance,quarter,total,Total Equity,199977,192176,,,,,,
-balance,quarter,total,Total Liabilities and Equity,333786,324012,,,,,,
+balance,quarter,head,Assets,,,,,,,,AssetsAbstract
+balance,quarter,line,Cash and cash equivalents,12804,6293,,,,,,cvx_CashAndCashEquivalentsExcludingTimeDeposits
+balance,quarter,line,Time deposits,0,4,,,,,,TimeDepositsAtCarryingValue
+balance,quarter,line,Accounts and notes receivable (less allowance: 2026 - $184; 2025 - $176),26104,18075,,,,,,AccountsNotesAndLoansReceivableNetCurrent
+balance,quarter,head,Inventories:,,,,,,,,InventoryNetAbstract
+balance,quarter,line,Crude oil and products,7593,6640,,,,,,InventoryFinishedGoodsAndWorkInProcess
+balance,quarter,line,Chemicals,713,571,,,,,,EnergyRelatedInventoryChemicals
+balance,quarter,line,"Materials, supplies and other",3087,2500,,,,,,OtherInventorySupplies
+balance,quarter,total,Total inventories,11393,9711,,,,,,InventoryNet
+balance,quarter,line,Prepaid expenses and other current assets,5828,4469,,,,,,PrepaidExpenseCurrent
+balance,quarter,total,Total Current Assets,56129,38552,,,,,,AssetsCurrent
+balance,quarter,line,Long-term receivables (less allowance: 2026 - $216; 2025 - $216),892,1035,,,,,,AccountsReceivableExcludingAccruedInterestAfterAllowanceForCreditLossNoncurrent
+balance,quarter,line,Investments and advances,42265,43867,,,,,,InvestmentsInAffiliatesSubsidiariesAssociatesAndJointVentures
+balance,quarter,line,"Properties, plant and equipment, at cost",435874,434955,,,,,,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetBeforeAccumulatedDepreciationAndAmortization
+balance,quarter,line,"Less: Accumulated depreciation, depletion and amortization",224177,215226,,,,,,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAccumulatedDepreciationAndAmortization
+balance,quarter,total,"Properties, plant and equipment, net",211697,219729,,,,,,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization
+balance,quarter,line,Deferred charges and other assets,17321,16236,,,,,,OtherAssetsNoncurrent
+balance,quarter,line,Goodwill,4568,4568,,,,,,Goodwill
+balance,quarter,line,Assets held for sale,914,25,,,,,,DisposalGroupIncludingDiscontinuedOperationPropertyPlantAndEquipment
+balance,quarter,total,Total Assets,333786,324012,,,,,,Assets
+balance,quarter,head,Liabilities and Equity,,,,,,,,LiabilitiesAndStockholdersEquityAbstract
+balance,quarter,line,Short-term debt,731,977,,,,,,ShortTermBorrowings
+balance,quarter,line,Accounts payable,26862,19280,,,,,,AccountsPayableCurrent
+balance,quarter,line,Accrued liabilities,10480,10763,,,,,,AccruedLiabilitiesCurrent
+balance,quarter,line,Federal and other taxes on income,2237,844,,,,,,AccruedIncomeTaxesCurrent
+balance,quarter,line,Other taxes payable,1517,1523,,,,,,AccrualForTaxesOtherThanIncomeTaxesCurrent
+balance,quarter,total,Total Current Liabilities,41827,33387,,,,,,LiabilitiesCurrent
+balance,quarter,line,Long-term debt,32803,39781,,,,,,LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities
+balance,quarter,line,Deferred credits and other noncurrent obligations,24668,24543,,,,,,cvx_ContractWithCustomerLiabilityAndOtherNoncurrentLiability
+balance,quarter,line,Noncurrent deferred income taxes,30693,30014,,,,,,DeferredIncomeTaxLiabilitiesNet
+balance,quarter,line,Noncurrent employee benefit plans,3818,4111,,,,,,PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent
+balance,quarter,total,Total Liabilities,133809,131836,,,,,,Liabilities
+balance,quarter,line,"Preferred stock (authorized 100,000,000 shares; $1.00 par value; none issued)",0,0,,,,,,PreferredStockValue
+balance,quarter,line,"Common stock (authorized 6,000,000,000 shares, $0.75 par value; 2,442,676,580 shares issued at September 30, 2026 and December 31, 2025)",1832,1832,,,,,,CommonStockValue
+balance,quarter,line,Capital in excess of par value,34100,33886,,,,,,AdditionalPaidInCapitalCommonStock
+balance,quarter,line,Retained earnings,219027,205365,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,line,Accumulated other comprehensive losses,-1984,-2464,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,quarter,line,Deferred compensation and benefit plan trust,-240,-240,,,,,,CommonStockHeldInTrust
+balance,quarter,line,"Treasury stock, at cost (477,254,894 and 448,260,458 shares at September 30, 2026 and December 31, 2025, respectively)",-58408,-51929,,,,,,TreasuryStockCommonValue
+balance,quarter,total,Total Chevron Corporation Stockholders’ Equity,194327,186450,,,,,,StockholdersEquity
+balance,quarter,line,Noncontrolling interests,5650,5726,,,,,,MinorityInterest
+balance,quarter,total,Total Equity,199977,192176,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,quarter,total,Total Liabilities and Equity,333786,324012,,,,,,LiabilitiesAndStockholdersEquity
 cash,quarter,title,CONSOLIDATED STATEMENT OF CASH FLOWS (Unaudited) - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/93410/000009341026000200/R6.htm,,,,,,,
 cash,quarter,dates,,"9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,,,
-cash,quarter,head,Operating Activities,,,,,,,,
-cash,quarter,line,Net Income (Loss),24555,9640,,,,,,
-cash,quarter,head,Adjustments,,,,,,,,
-cash,quarter,line,"Depreciation, depletion and amortization",18162,14248,,,,,,
-cash,quarter,line,Dry hole expense,203,245,,,,,,
-cash,quarter,line,Distributions more (less) than income from equity affiliates,797,1802,,,,,,
-cash,quarter,line,Net before-tax losses (gains) on asset retirements and sales,-361,-302,,,,,,
-cash,quarter,line,Net foreign currency effects,267,444,,,,,,
-cash,quarter,line,Deferred income tax provision,170,709,,,,,,
-cash,quarter,line,Net decrease (increase) in operating working capital,-2218,-2685,,,,,,
-cash,quarter,line,Decrease (increase) in long-term receivables,143,-85,,,,,,
-cash,quarter,line,Net decrease (increase) in other deferred charges,36,-380,,,,,,
-cash,quarter,line,Cash contributions to employee pension plans,-538,-538,,,,,,
-cash,quarter,line,Other,-55,52,,,,,,
-cash,quarter,total,Net Cash Provided by Operating Activities,41161,23150,,,,,,
-cash,quarter,head,Investing Activities,,,,,,,,
-cash,quarter,line,"Acquisition of businesses, net of cash received",0,1056,,,,,,
-cash,quarter,line,Acquisition of Hess Corporation common stock,0,-2225,,,,,,
-cash,quarter,line,Capital expenditures,-12612,-12083,,,,,,
-cash,quarter,line,Proceeds and deposits related to asset sales and returns of investment,1065,1473,,,,,,
-cash,quarter,line,Net maturities of (investments in) time deposits,3,2,,,,,,
-cash,quarter,line,Net repayment (borrowing) of loans by equity affiliates,1971,798,,,,,,
-cash,quarter,total,Net Cash Used for Investing Activities,-9573,-10979,,,,,,
-cash,quarter,head,Financing Activities,,,,,,,,
-cash,quarter,line,Net borrowings (repayments) of short-term obligations,-4305,-819,,,,,,
-cash,quarter,line,Proceeds from issuances of long-term debt,99,11166,,,,,,
-cash,quarter,line,Repayments of long-term debt and other financing obligations,-3088,-3557,,,,,,
-cash,quarter,line,Cash dividends - common stock,-10512,-9347,,,,,,
-cash,quarter,line,Net contributions from (distributions to) noncontrolling interests,-417,-220,,,,,,
-cash,quarter,line,Net sales (purchases) of treasury shares,-6708,-8914,,,,,,
-cash,quarter,total,Net Cash Provided by (Used for) Financing Activities,-24931,-11691,,,,,,
-cash,quarter,line,"Effect of Exchange Rate Changes on Cash, Cash Equivalents and Restricted Cash",-23,41,,,,,,
-cash,quarter,total,"Net Change in Cash, Cash Equivalents and Restricted Cash",6634,521,,,,,,
-cash,quarter,line,"Cash, Cash Equivalents and Restricted Cash at January 1",7285,8262,,,,,,
-cash,quarter,line,"Cash, Cash Equivalents and Restricted Cash at September 30",13919,8783,,,,,,
+cash,quarter,head,Operating Activities,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Net Income (Loss),24555,9640,,,,,,ProfitLoss
+cash,quarter,head,Adjustments,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,"Depreciation, depletion and amortization",18162,14248,,,,,,DepreciationDepletionAndAmortization
+cash,quarter,line,Dry hole expense,203,245,,,,,,cvx_DryHoleExpense
+cash,quarter,line,Distributions more (less) than income from equity affiliates,797,1802,,,,,,IncomeLossFromEquityMethodInvestmentsNetOfDividendsOrDistributions
+cash,quarter,line,Net before-tax losses (gains) on asset retirements and sales,-361,-302,,,,,,GainLossOnSaleOfPropertyPlantEquipment
+cash,quarter,line,Net foreign currency effects,267,444,,,,,,ForeignCurrencyTransactionGainLossUnrealized
+cash,quarter,line,Deferred income tax provision,170,709,,,,,,DeferredIncomeTaxesAndTaxCredits
+cash,quarter,line,Net decrease (increase) in operating working capital,-2218,-2685,,,,,,cvx_IncreaseDecreaseInOperatingWorkingCapital
+cash,quarter,line,Decrease (increase) in long-term receivables,143,-85,,,,,,IncreaseDecreaseInLongTermReceivablesCurrent
+cash,quarter,line,Net decrease (increase) in other deferred charges,36,-380,,,,,,IncreaseDecreaseInDeferredCharges
+cash,quarter,line,Cash contributions to employee pension plans,-538,-538,,,,,,PensionContributions
+cash,quarter,line,Other,-55,52,,,,,,OtherNoncashIncomeExpense
+cash,quarter,total,Net Cash Provided by Operating Activities,41161,23150,,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,Investing Activities,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,quarter,line,"Acquisition of businesses, net of cash received",0,1056,,,,,,PaymentsToAcquireBusinessesNetOfCashAcquired
+cash,quarter,line,Acquisition of Hess Corporation common stock,0,-2225,,,,,,cvx_PaymentsToAcquireCommonStockDuringAcquisition
+cash,quarter,line,Capital expenditures,-12612,-12083,,,,,,PaymentsToAcquireProductiveAssets
+cash,quarter,line,Proceeds and deposits related to asset sales and returns of investment,1065,1473,,,,,,ProceedsFromSaleOfProductiveAssets
+cash,quarter,line,Net maturities of (investments in) time deposits,3,2,,,,,,cvx_IncreaseDecreaseInTimeDepositsInvestingActivities
+cash,quarter,line,Net repayment (borrowing) of loans by equity affiliates,1971,798,,,,,,ProceedsFromPaymentsForLongTermLoansForRelatedParties
+cash,quarter,total,Net Cash Used for Investing Activities,-9573,-10979,,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,Financing Activities,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,Net borrowings (repayments) of short-term obligations,-4305,-819,,,,,,ProceedsFromRepaymentsOfShortTermDebt
+cash,quarter,line,Proceeds from issuances of long-term debt,99,11166,,,,,,ProceedsFromIssuanceOfLongTermDebt
+cash,quarter,line,Repayments of long-term debt and other financing obligations,-3088,-3557,,,,,,RepaymentsOfLongTermDebtAndCapitalSecurities
+cash,quarter,line,Cash dividends - common stock,-10512,-9347,,,,,,PaymentsOfDividendsCommonStock
+cash,quarter,line,Net contributions from (distributions to) noncontrolling interests,-417,-220,,,,,,ProceedsFromPaymentsToMinorityShareholders
+cash,quarter,line,Net sales (purchases) of treasury shares,-6708,-8914,,,,,,ProceedsFromRepurchaseOfEquity
+cash,quarter,total,Net Cash Provided by (Used for) Financing Activities,-24931,-11691,,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,line,"Effect of Exchange Rate Changes on Cash, Cash Equivalents and Restricted Cash",-23,41,,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,total,"Net Change in Cash, Cash Equivalents and Restricted Cash",6634,521,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,"Cash, Cash Equivalents and Restricted Cash at January 1",7285,8262,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,"Cash, Cash Equivalents and Restricted Cash at September 30",13919,8783,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents

@@ -1,241 +1,241 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2025-12-31,https://www.sec.gov/Archives/edgar/data/92380/000009238026000004/luv-20251231.htm,filed 2026-02-05,,,,,,
 income,year,title,Consolidated Statement of Income - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/92380/000009238026000004/R5.htm,,,,,,,
 income,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-income,year,head,OPERATING REVENUES:,,,,,,,,
-income,year,line,Total operating revenues,28063,27483,26091,,,,,
-income,year,head,OPERATING EXPENSES:,,,,,,,,
-income,year,line,"Salaries, wages, and benefits",12963,12240,11152,,,,,
-income,year,line,Fuel and oil,5240,5812,6217,,,,,
-income,year,line,Maintenance materials and repairs,1227,1353,1188,,,,,
-income,year,line,Landing fees and airport rentals,2178,1962,1789,,,,,
-income,year,line,Depreciation and amortization,1560,1657,1522,,,,,
-income,year,line,Other operating expenses,4467,4138,3999,,,,,
-income,year,total,Total operating expenses,27635,27162,25867,,,,,
-income,year,total,OPERATING INCOME,428,321,224,,,,,
-income,year,head,NON-OPERATING EXPENSES (INCOME):,,,,,,,,
-income,year,line,Interest expense,167,249,259,,,,,
-income,year,line,Capitalized interest,-54,-35,-23,,,,,
-income,year,line,Interest income,-205,-497,-583,,,,,
-income,year,line,"Other (gains) losses, net",-43,6,-62,,,,,
-income,year,total,Total non-operating expenses (income),-135,-277,-409,,,,,
-income,year,total,INCOME BEFORE INCOME TAXES,563,598,633,,,,,
-income,year,line,PROVISION FOR INCOME TAXES,122,133,168,,,,,
-income,year,total,NET INCOME,441,465,465,,,,,
-income,year,line,"NET INCOME PER SHARE, BASIC (in USD per share)",0.82,0.78,0.78,,,,,
-income,year,line,"NET INCOME PER SHARE, DILUTED (in USD per share)",0.79,0.76,0.76,,,,,
-income,year,head,Passenger,,,,,,,,
-income,year,head,OPERATING REVENUES:,,,,,,,,
-income,year,line,Total operating revenues,25535,24980,23637,,,,,
-income,year,head,Freight,,,,,,,,
-income,year,head,OPERATING REVENUES:,,,,,,,,
-income,year,line,Total operating revenues,171,175,175,,,,,
-income,year,head,Other,,,,,,,,
-income,year,head,OPERATING REVENUES:,,,,,,,,
-income,year,line,Total operating revenues,2357,2328,2279,,,,,
+income,year,head,OPERATING REVENUES:,,,,,,,,RevenuesAbstract
+income,year,line,Total operating revenues,28063,27483,26091,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,OPERATING EXPENSES:,,,,,,,,CostsAndExpensesAbstract
+income,year,line,"Salaries, wages, and benefits",12963,12240,11152,,,,,LaborAndRelatedExpense
+income,year,line,Fuel and oil,5240,5812,6217,,,,,FuelCosts
+income,year,line,Maintenance materials and repairs,1227,1353,1188,,,,,AircraftMaintenanceMaterialsAndRepairs
+income,year,line,Landing fees and airport rentals,2178,1962,1789,,,,,LandingFeesAndOtherRentals
+income,year,line,Depreciation and amortization,1560,1657,1522,,,,,DepreciationAndAmortization
+income,year,line,Other operating expenses,4467,4138,3999,,,,,OtherCostAndExpenseOperating
+income,year,total,Total operating expenses,27635,27162,25867,,,,,OperatingCostsAndExpenses
+income,year,total,OPERATING INCOME,428,321,224,,,,,OperatingIncomeLoss
+income,year,head,NON-OPERATING EXPENSES (INCOME):,,,,,,,,NonoperatingIncomeExpenseAbstract
+income,year,line,Interest expense,167,249,259,,,,,InterestExpenseNonoperating
+income,year,line,Capitalized interest,-54,-35,-23,,,,,InterestCostsCapitalizedAdjustment
+income,year,line,Interest income,-205,-497,-583,,,,,InvestmentIncomeInterest
+income,year,line,"Other (gains) losses, net",-43,6,-62,,,,,OtherNonoperatingIncomeExpense
+income,year,total,Total non-operating expenses (income),-135,-277,-409,,,,,NonoperatingIncomeExpense
+income,year,total,INCOME BEFORE INCOME TAXES,563,598,633,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,PROVISION FOR INCOME TAXES,122,133,168,,,,,IncomeTaxExpenseBenefit
+income,year,total,NET INCOME,441,465,465,,,,,NetIncomeLoss
+income,year,line,"NET INCOME PER SHARE, BASIC (in USD per share)",0.82,0.78,0.78,,,,,EarningsPerShareBasic
+income,year,line,"NET INCOME PER SHARE, DILUTED (in USD per share)",0.79,0.76,0.76,,,,,EarningsPerShareDiluted
+income,year,head,Passenger,,,,,,,,srt_ProductOrServiceAxis=us-gaap_PassengerMember
+income,year,head,OPERATING REVENUES:,,,,,,,,RevenuesAbstract
+income,year,line,Total operating revenues,25535,24980,23637,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,Freight,,,,,,,,srt_ProductOrServiceAxis=us-gaap_CargoAndFreightMember
+income,year,head,OPERATING REVENUES:,,,,,,,,RevenuesAbstract
+income,year,line,Total operating revenues,171,175,175,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,Other,,,,,,,,srt_ProductOrServiceAxis=us-gaap_ProductAndServiceOtherMember
+income,year,head,OPERATING REVENUES:,,,,,,,,RevenuesAbstract
+income,year,line,Total operating revenues,2357,2328,2279,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
 balance,year,title,Consolidated Balance Sheet - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/92380/000009238026000004/R3.htm,,,,,,,
 balance,year,dates,,"at Dec. 31, 2025","at Dec. 31, 2024",,,,,,
-balance,year,head,Current assets:,,,,,,,,
-balance,year,line,Cash and cash equivalents,3231,7509,,,,,,
-balance,year,line,Short-term investments,0,1216,,,,,,
-balance,year,line,Accounts and other receivables,1149,1110,,,,,,
-balance,year,line,"Inventories of parts and supplies, at cost",775,800,,,,,,
-balance,year,line,Prepaid expenses and other current assets,490,639,,,,,,
-balance,year,total,Total current assets,5645,11274,,,,,,
-balance,year,head,"Property and equipment, at cost:",,,,,,,,
-balance,year,line,Flight equipment,26293,25202,,,,,,
-balance,year,line,Ground property and equipment,9163,8244,,,,,,
-balance,year,line,Deposits on flight equipment purchase contracts,401,413,,,,,,
-balance,year,line,Assets constructed for others,88,88,,,,,,
-balance,year,total,"Property and equipment, at cost",35945,33947,,,,,,
-balance,year,line,Less allowance for depreciation and amortization,15700,14891,,,,,,
-balance,year,total,"Property and equipment, net",20245,19056,,,,,,
-balance,year,line,Goodwill,970,970,,,,,,
-balance,year,line,Operating lease right-of-use assets,1089,1369,,,,,,
-balance,year,line,Other assets,1112,1081,,,,,,
-balance,year,total,Total assets,29061,33750,,,,,,
-balance,year,head,Current liabilities:,,,,,,,,
-balance,year,line,Accounts payable,1991,1818,,,,,,
-balance,year,line,Accrued liabilities,2349,2206,,,,,,
-balance,year,line,Current operating lease liabilities,312,328,,,,,,
-balance,year,line,Air traffic liability,5945,6294,,,,,,
-balance,year,line,Current maturities of long-term debt,324,1630,,,,,,
-balance,year,total,Total current liabilities,10921,12276,,,,,,
-balance,year,line,Long-term debt less current maturities,4577,5069,,,,,,
-balance,year,line,Air traffic liability - noncurrent,1219,1948,,,,,,
-balance,year,line,Deferred income taxes,2289,2167,,,,,,
-balance,year,line,Noncurrent operating lease liabilities,768,1031,,,,,,
-balance,year,line,Other noncurrent liabilities,1306,909,,,,,,
-balance,year,head,Stockholders' equity:,,,,,,,,
-balance,year,line,"Common stock, $1.00 par value: 2,000,000,000 shares authorized; 888,111,634 shares issued in 2025 and 2024",888,888,,,,,,
-balance,year,line,Capital in excess of par value,4322,4199,,,,,,
-balance,year,line,Retained earnings,16388,16332,,,,,,
-balance,year,line,Accumulated other comprehensive loss,-24,-25,,,,,,
-balance,year,line,"Treasury stock, at cost: 372,530,238 and 294,797,959 shares in 2025 and 2024, respectively",-13593,-11044,,,,,,
-balance,year,total,Total stockholders' equity,7981,10350,,,,,,
-balance,year,total,Total liabilities and stockholders' equity,29061,33750,,,,,,
+balance,year,head,Current assets:,,,,,,,,AssetsCurrentAbstract
+balance,year,line,Cash and cash equivalents,3231,7509,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,year,line,Short-term investments,0,1216,,,,,,ShortTermInvestments
+balance,year,line,Accounts and other receivables,1149,1110,,,,,,AccountsAndOtherReceivablesNetCurrent
+balance,year,line,"Inventories of parts and supplies, at cost",775,800,,,,,,AirlineRelatedInventory
+balance,year,line,Prepaid expenses and other current assets,490,639,,,,,,PrepaidExpenseAndOtherAssetsCurrent
+balance,year,total,Total current assets,5645,11274,,,,,,AssetsCurrent
+balance,year,head,"Property and equipment, at cost:",,,,,,,,PropertyPlantAndEquipmentNetAbstract
+balance,year,line,Flight equipment,26293,25202,,,,,,FlightEquipmentGross
+balance,year,line,Ground property and equipment,9163,8244,,,,,,PropertyPlantAndEquipmentOther
+balance,year,line,Deposits on flight equipment purchase contracts,401,413,,,,,,DepositsOnFlightEquipment
+balance,year,line,Assets constructed for others,88,88,,,,,,luv_AssetsConstructedForOthers
+balance,year,total,"Property and equipment, at cost",35945,33947,,,,,,PropertyPlantAndEquipmentGross
+balance,year,line,Less allowance for depreciation and amortization,15700,14891,,,,,,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment
+balance,year,total,"Property and equipment, net",20245,19056,,,,,,PropertyPlantAndEquipmentNet
+balance,year,line,Goodwill,970,970,,,,,,Goodwill
+balance,year,line,Operating lease right-of-use assets,1089,1369,,,,,,OperatingLeaseRightOfUseAsset
+balance,year,line,Other assets,1112,1081,,,,,,OtherAssetsNoncurrent
+balance,year,total,Total assets,29061,33750,,,,,,Assets
+balance,year,head,Current liabilities:,,,,,,,,LiabilitiesCurrentAbstract
+balance,year,line,Accounts payable,1991,1818,,,,,,AccountsPayableCurrent
+balance,year,line,Accrued liabilities,2349,2206,,,,,,AccruedLiabilitiesCurrent
+balance,year,line,Current operating lease liabilities,312,328,,,,,,OperatingLeaseLiabilityCurrent
+balance,year,line,Air traffic liability,5945,6294,,,,,,ContractWithCustomerLiabilityCurrent
+balance,year,line,Current maturities of long-term debt,324,1630,,,,,,LongTermDebtAndCapitalLeaseObligationsCurrent
+balance,year,total,Total current liabilities,10921,12276,,,,,,LiabilitiesCurrent
+balance,year,line,Long-term debt less current maturities,4577,5069,,,,,,LongTermDebtAndCapitalLeaseObligations
+balance,year,line,Air traffic liability - noncurrent,1219,1948,,,,,,ContractWithCustomerLiabilityNoncurrent
+balance,year,line,Deferred income taxes,2289,2167,,,,,,DeferredIncomeTaxLiabilitiesNet
+balance,year,line,Noncurrent operating lease liabilities,768,1031,,,,,,OperatingLeaseLiabilityNoncurrent
+balance,year,line,Other noncurrent liabilities,1306,909,,,,,,OtherLiabilitiesNoncurrent
+balance,year,head,Stockholders' equity:,,,,,,,,StockholdersEquityAbstract
+balance,year,line,"Common stock, $1.00 par value: 2,000,000,000 shares authorized; 888,111,634 shares issued in 2025 and 2024",888,888,,,,,,CommonStockValue
+balance,year,line,Capital in excess of par value,4322,4199,,,,,,AdditionalPaidInCapitalCommonStock
+balance,year,line,Retained earnings,16388,16332,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,line,Accumulated other comprehensive loss,-24,-25,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,line,"Treasury stock, at cost: 372,530,238 and 294,797,959 shares in 2025 and 2024, respectively",-13593,-11044,,,,,,TreasuryStockCommonValue
+balance,year,total,Total stockholders' equity,7981,10350,,,,,,StockholdersEquity
+balance,year,total,Total liabilities and stockholders' equity,29061,33750,,,,,,LiabilitiesAndStockholdersEquity
 cash,year,title,Consolidated Statement of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/92380/000009238026000004/R10.htm,,,,,,,
 cash,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-cash,year,head,CASH FLOWS FROM OPERATING ACTIVITIES:,,,,,,,,
-cash,year,line,Net income,441,465,465,,,,,
-cash,year,head,Adjustments to reconcile net income to cash provided by operating activities:,,,,,,,,
-cash,year,line,Depreciation and amortization,1560,1657,1522,,,,,
-cash,year,line,Impairment of long-lived assets,8,0,0,,,,,
-cash,year,line,Unrealized mark-to-market adjustment on forward contract,-8,0,0,,,,,
-cash,year,line,Deferred income taxes,122,132,159,,,,,
-cash,year,line,Gain on sale-leaseback transactions,-3,-92,0,,,,,
-cash,year,head,Changes in certain assets and liabilities:,,,,,,,,
-cash,year,line,Accounts and other receivables,51,19,-89,,,,,
-cash,year,line,Other assets,407,-8,60,,,,,
-cash,year,line,Accounts payable and accrued liabilities,218,-1363,1386,,,,,
-cash,year,line,Air traffic liability,-1078,-37,29,,,,,
-cash,year,line,Other liabilities,-11,-197,-137,,,,,
-cash,year,line,Cash collateral provided to derivative counterparties,-22,-28,-56,,,,,
-cash,year,line,"Other, net",157,-86,-175,,,,,
-cash,year,total,Net cash provided by operating activities,1842,462,3164,,,,,
-cash,year,head,CASH FLOWS FROM INVESTING ACTIVITIES:,,,,,,,,
-cash,year,line,"Capital expenditures, net",-2673,-2054,-3520,,,,,
-cash,year,line,Proceeds from sale-leaseback transactions,24,871,0,,,,,
-cash,year,line,Purchases of short-term investments,-470,-5014,-6970,,,,,
-cash,year,line,Proceeds from sales of short-term and other investments,1693,5995,7591,,,,,
-cash,year,line,"Other, net",-3,-59,-33,,,,,
-cash,year,total,Net cash used in investing activities,-1429,-261,-2932,,,,,
-cash,year,head,CASH FLOWS FROM FINANCING ACTIVITIES:,,,,,,,,
-cash,year,line,Proceeds from issuance of long-term debt,1500,0,0,,,,,
-cash,year,line,Payroll Support Program stock warrants repurchase,0,-6,0,,,,,
-cash,year,line,Proceeds from Employee stock plans,59,60,48,,,,,
-cash,year,line,Repurchase of common stock,-2550,-250,0,,,,,
-cash,year,line,Payments of long-term debt and finance lease obligations,-3275,-1337,-85,,,,,
-cash,year,line,Payments of cash dividends,-399,-430,-428,,,,,
-cash,year,line,Proceeds of terminated interest rate derivative instruments,0,0,23,,,,,
-cash,year,line,"Other, net",-26,-17,6,,,,,
-cash,year,total,Net cash used in financing activities,-4691,-1980,-436,,,,,
-cash,year,total,NET CHANGE IN CASH AND CASH EQUIVALENTS,-4278,-1779,-204,,,,,
-cash,year,line,CASH AND CASH EQUIVALENTS AT BEGINNING OF PERIOD,7509,9288,9492,,,,,
-cash,year,line,CASH AND CASH EQUIVALENTS AT END OF PERIOD,3231,7509,9288,,,,,
-cash,year,head,CASH PAYMENTS FOR:,,,,,,,,
-cash,year,line,"Interest, net of amount capitalized",108,220,228,,,,,
-cash,year,head,SUPPLEMENTAL DISCLOSURE OF NON-CASH TRANSACTIONS:,,,,,,,,
-cash,year,line,Right-of-use assets acquired or modified under operating leases,48,377,82,,,,,
-cash,year,line,Flight and ground equipment acquired or modified under finance leases,6,15,0,,,,,
+cash,year,head,CASH FLOWS FROM OPERATING ACTIVITIES:,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Net income,441,465,465,,,,,NetIncomeLoss
+cash,year,head,Adjustments to reconcile net income to cash provided by operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Depreciation and amortization,1560,1657,1522,,,,,DepreciationAndAmortization
+cash,year,line,Impairment of long-lived assets,8,0,0,,,,,GainLossOnSalesOfAssetsAndAssetImpairmentCharges
+cash,year,line,Unrealized mark-to-market adjustment on forward contract,-8,0,0,,,,,UnrealizedGainLossOnDerivatives
+cash,year,line,Deferred income taxes,122,132,159,,,,,IncreaseDecreaseInDeferredIncomeTaxes
+cash,year,line,Gain on sale-leaseback transactions,-3,-92,0,,,,,SaleAndLeasebackTransactionGainLossNet
+cash,year,head,Changes in certain assets and liabilities:,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,Accounts and other receivables,51,19,-89,,,,,IncreaseDecreaseInAccountsAndOtherReceivables
+cash,year,line,Other assets,407,-8,60,,,,,IncreaseDecreaseInOtherOperatingAssets
+cash,year,line,Accounts payable and accrued liabilities,218,-1363,1386,,,,,IncreaseDecreaseInAccountsPayableAndAccruedLiabilities
+cash,year,line,Air traffic liability,-1078,-37,29,,,,,IncreaseDecreaseInContractWithCustomerLiability
+cash,year,line,Other liabilities,-11,-197,-137,,,,,IncreaseDecreaseInOtherOperatingLiabilities
+cash,year,line,Cash collateral provided to derivative counterparties,-22,-28,-56,,,,,IncreaseDecreaseCashCollateralFromCounterparties
+cash,year,line,"Other, net",157,-86,-175,,,,,OtherOperatingActivitiesCashFlowStatement
+cash,year,total,Net cash provided by operating activities,1842,462,3164,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,CASH FLOWS FROM INVESTING ACTIVITIES:,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,year,line,"Capital expenditures, net",-2673,-2054,-3520,,,,,PaymentsToAcquireProductiveAssets
+cash,year,line,Proceeds from sale-leaseback transactions,24,871,0,,,,,luv_SaleLeasebackCashProceedsInvesting
+cash,year,line,Purchases of short-term investments,-470,-5014,-6970,,,,,PaymentsToAcquireShortTermInvestments
+cash,year,line,Proceeds from sales of short-term and other investments,1693,5995,7591,,,,,ProceedsFromSaleOfShortTermInvestments
+cash,year,line,"Other, net",-3,-59,-33,,,,,luv_ProceedsFromPaymentsForOtherInvestingActivities
+cash,year,total,Net cash used in investing activities,-1429,-261,-2932,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,CASH FLOWS FROM FINANCING ACTIVITIES:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,Proceeds from issuance of long-term debt,1500,0,0,,,,,ProceedsFromIssuanceOfDebt
+cash,year,line,Payroll Support Program stock warrants repurchase,0,-6,0,,,,,luv_PayrollSupportProgramWarrantsRepurchased
+cash,year,line,Proceeds from Employee stock plans,59,60,48,,,,,ProceedsFromStockPlans
+cash,year,line,Repurchase of common stock,-2550,-250,0,,,,,PaymentsForRepurchaseOfCommonStock
+cash,year,line,Payments of long-term debt and finance lease obligations,-3275,-1337,-85,,,,,luv_RepaymentsOfOtherLongTermDebtAndFinanceLeaseObligations
+cash,year,line,Payments of cash dividends,-399,-430,-428,,,,,PaymentsOfDividends
+cash,year,line,Proceeds of terminated interest rate derivative instruments,0,0,23,,,,,luv_ProceedsOfTerminatedInterestRateDerivativeInstruments
+cash,year,line,"Other, net",-26,-17,6,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,year,total,Net cash used in financing activities,-4691,-1980,-436,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,total,NET CHANGE IN CASH AND CASH EQUIVALENTS,-4278,-1779,-204,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,CASH AND CASH EQUIVALENTS AT BEGINNING OF PERIOD,7509,9288,9492,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,CASH AND CASH EQUIVALENTS AT END OF PERIOD,3231,7509,9288,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,head,CASH PAYMENTS FOR:,,,,,,,,SupplementalCashFlowInformationAbstract
+cash,year,line,"Interest, net of amount capitalized",108,220,228,,,,,InterestPaidNet
+cash,year,head,SUPPLEMENTAL DISCLOSURE OF NON-CASH TRANSACTIONS:,,,,,,,,CashFlowNoncashInvestingAndFinancingActivitiesDisclosureAbstract
+cash,year,line,Right-of-use assets acquired or modified under operating leases,48,377,82,,,,,RightOfUseAssetObtainedInExchangeForOperatingLeaseLiability
+cash,year,line,Flight and ground equipment acquired or modified under finance leases,6,15,0,,,,,RightOfUseAssetObtainedInExchangeForFinanceLeaseLiability
 report,quarter,10-Q,for the period to 2026-09-30,https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/luv-20260930.htm,filed 2026-10-22,,,,,,
 income,quarter,title,"Condensed Consolidated Statement of Comprehensive Income - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/R3.htm,,,,,,,
 income,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-income,quarter,head,OPERATING REVENUES:,,,,,,,,
-income,quarter,line,Total operating revenues,8422.0,6949.0,24104.0,20621.0,,,,
-income,quarter,head,OPERATING EXPENSES:,,,,,,,,
-income,quarter,line,"Salaries, wages, and benefits",3542.0,3219.0,10338.0,9583.0,,,,
-income,quarter,line,Aircraft fuel and related taxes,2152.0,1331.0,5723.0,3907.0,,,,
-income,quarter,line,Maintenance materials and repairs,303.0,299.0,855.0,921.0,,,,
-income,quarter,line,Landing fees and airport rentals,623.0,548.0,1831.0,1638.0,,,,
-income,quarter,line,Depreciation and amortization,398.0,394.0,1198.0,1189.0,,,,
-income,quarter,line,Other operating expenses,1026.0,1123.0,3166.0,3346.0,,,,
-income,quarter,total,Total operating expenses,8043.0,6914.0,23110.0,20584.0,,,,
-income,quarter,total,OPERATING INCOME,379.0,35.0,994.0,37.0,,,,
-income,quarter,head,NON-OPERATING EXPENSES (INCOME):,,,,,,,,
-income,quarter,line,Interest expense,70.0,35.0,188.0,120.0,,,,
-income,quarter,line,Capitalized interest,-13.0,-13.0,-38.0,-38.0,,,,
-income,quarter,line,Interest income,-33.0,-34.0,-90.0,-172.0,,,,
-income,quarter,line,"Other gains, net",-1.0,-21.0,-13.0,-28.0,,,,
-income,quarter,total,Total non-operating expenses (income),24.0,-33.0,47.0,-118.0,,,,
-income,quarter,total,INCOME BEFORE INCOME TAXES,355.0,68.0,946.0,155.0,,,,
-income,quarter,line,PROVISION FOR INCOME TAXES,85.0,14.0,216.0,37.0,,,,
-income,quarter,total,NET INCOME,270.0,54.0,730.0,118.0,,,,
-income,quarter,line,"NET INCOME PER SHARE, BASIC (in dollars per share)",0.55,0.10,1.48,0.21,,,,
-income,quarter,line,"NET INCOME PER SHARE, DILUTED (in dollars per share)",0.55,0.10,1.47,0.21,,,,
-income,quarter,line,COMPREHENSIVE INCOME,300.0,83.0,806.0,137.0,,,,
-income,quarter,head,WEIGHTED AVERAGE SHARES OUTSTANDING,,,,,,,,
-income,quarter,line,Basic (in shares),489,523,492,548,,,,
-income,quarter,line,Diluted (in shares),494,526,497,551,,,,
-income,quarter,head,Passenger,,,,,,,,
-income,quarter,head,OPERATING REVENUES:,,,,,,,,
-income,quarter,line,Total operating revenues,7754.0,6313.0,22091.0,18751.0,,,,
-income,quarter,head,Freight,,,,,,,,
-income,quarter,head,OPERATING REVENUES:,,,,,,,,
-income,quarter,line,Total operating revenues,48.0,42.0,141.0,127.0,,,,
-income,quarter,head,Other,,,,,,,,
-income,quarter,head,OPERATING REVENUES:,,,,,,,,
-income,quarter,line,Total operating revenues,621.0,594.0,1872.0,1743.0,,,,
+income,quarter,head,OPERATING REVENUES:,,,,,,,,RevenuesAbstract
+income,quarter,line,Total operating revenues,8422.0,6949.0,24104.0,20621.0,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,head,OPERATING EXPENSES:,,,,,,,,CostsAndExpensesAbstract
+income,quarter,line,"Salaries, wages, and benefits",3542.0,3219.0,10338.0,9583.0,,,,LaborAndRelatedExpense
+income,quarter,line,Aircraft fuel and related taxes,2152.0,1331.0,5723.0,3907.0,,,,FuelCosts
+income,quarter,line,Maintenance materials and repairs,303.0,299.0,855.0,921.0,,,,AircraftMaintenanceMaterialsAndRepairs
+income,quarter,line,Landing fees and airport rentals,623.0,548.0,1831.0,1638.0,,,,LandingFeesAndOtherRentals
+income,quarter,line,Depreciation and amortization,398.0,394.0,1198.0,1189.0,,,,DepreciationAndAmortization
+income,quarter,line,Other operating expenses,1026.0,1123.0,3166.0,3346.0,,,,OtherCostAndExpenseOperating
+income,quarter,total,Total operating expenses,8043.0,6914.0,23110.0,20584.0,,,,OperatingCostsAndExpenses
+income,quarter,total,OPERATING INCOME,379.0,35.0,994.0,37.0,,,,OperatingIncomeLoss
+income,quarter,head,NON-OPERATING EXPENSES (INCOME):,,,,,,,,NonoperatingIncomeExpenseAbstract
+income,quarter,line,Interest expense,70.0,35.0,188.0,120.0,,,,InterestExpenseNonoperating
+income,quarter,line,Capitalized interest,-13.0,-13.0,-38.0,-38.0,,,,InterestCostsCapitalizedAdjustment
+income,quarter,line,Interest income,-33.0,-34.0,-90.0,-172.0,,,,InvestmentIncomeInterest
+income,quarter,line,"Other gains, net",-1.0,-21.0,-13.0,-28.0,,,,OtherNonoperatingIncomeExpense
+income,quarter,total,Total non-operating expenses (income),24.0,-33.0,47.0,-118.0,,,,NonoperatingIncomeExpense
+income,quarter,total,INCOME BEFORE INCOME TAXES,355.0,68.0,946.0,155.0,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,quarter,line,PROVISION FOR INCOME TAXES,85.0,14.0,216.0,37.0,,,,IncomeTaxExpenseBenefit
+income,quarter,total,NET INCOME,270.0,54.0,730.0,118.0,,,,NetIncomeLoss
+income,quarter,line,"NET INCOME PER SHARE, BASIC (in dollars per share)",0.55,0.10,1.48,0.21,,,,EarningsPerShareBasic
+income,quarter,line,"NET INCOME PER SHARE, DILUTED (in dollars per share)",0.55,0.10,1.47,0.21,,,,EarningsPerShareDiluted
+income,quarter,line,COMPREHENSIVE INCOME,300.0,83.0,806.0,137.0,,,,ComprehensiveIncomeNetOfTax
+income,quarter,head,WEIGHTED AVERAGE SHARES OUTSTANDING,,,,,,,,EarningsPerShareReconciliationAbstract
+income,quarter,line,Basic (in shares),489,523,492,548,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,quarter,line,Diluted (in shares),494,526,497,551,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,quarter,head,Passenger,,,,,,,,srt_ProductOrServiceAxis=us-gaap_PassengerMember
+income,quarter,head,OPERATING REVENUES:,,,,,,,,RevenuesAbstract
+income,quarter,line,Total operating revenues,7754.0,6313.0,22091.0,18751.0,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,head,Freight,,,,,,,,srt_ProductOrServiceAxis=us-gaap_CargoAndFreightMember
+income,quarter,head,OPERATING REVENUES:,,,,,,,,RevenuesAbstract
+income,quarter,line,Total operating revenues,48.0,42.0,141.0,127.0,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,head,Other,,,,,,,,srt_ProductOrServiceAxis=us-gaap_ProductAndServiceOtherMember
+income,quarter,head,OPERATING REVENUES:,,,,,,,,RevenuesAbstract
+income,quarter,line,Total operating revenues,621.0,594.0,1872.0,1743.0,,,,RevenueFromContractWithCustomerExcludingAssessedTax
 balance,quarter,title,Condensed Consolidated Balance Sheet - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/R2.htm,,,,,,,
 balance,quarter,dates,,"at Sep. 30, 2026","at Dec. 31, 2025",,,,,,
-balance,quarter,head,Current assets:,,,,,,,,
-balance,quarter,line,Cash and cash equivalents,3624,3231,,,,,,
-balance,quarter,line,Accounts and other receivables,1313,1149,,,,,,
-balance,quarter,line,"Inventories of parts and supplies, at cost",997,775,,,,,,
-balance,quarter,line,Prepaid expenses and other current assets,572,490,,,,,,
-balance,quarter,total,Total current assets,6506,5645,,,,,,
-balance,quarter,head,"Property and equipment, at cost:",,,,,,,,
-balance,quarter,line,Flight equipment,26144,26293,,,,,,
-balance,quarter,line,Ground property and equipment,9686,9163,,,,,,
-balance,quarter,line,Deposits on flight equipment purchase contracts,723,401,,,,,,
-balance,quarter,line,Assets constructed for others,88,88,,,,,,
-balance,quarter,total,"Property and equipment, at cost",36642,35945,,,,,,
-balance,quarter,line,Less allowance for depreciation and amortization,15654,15700,,,,,,
-balance,quarter,total,"Property and equipment, net",20988,20245,,,,,,
-balance,quarter,line,Goodwill,970,970,,,,,,
-balance,quarter,line,Operating lease right-of-use assets,994,1089,,,,,,
-balance,quarter,line,Other assets,1081,1112,,,,,,
-balance,quarter,total,Total assets,30539,29061,,,,,,
-balance,quarter,head,Current liabilities:,,,,,,,,
-balance,quarter,line,Accounts payable,1847,1991,,,,,,
-balance,quarter,line,Accrued liabilities,2382,2349,,,,,,
-balance,quarter,line,Current operating lease liabilities,278,312,,,,,,
-balance,quarter,line,Air traffic liability,7078,5945,,,,,,
-balance,quarter,line,Current maturities of long-term debt,2153,324,,,,,,
-balance,quarter,total,Total current liabilities,13738,10921,,,,,,
-balance,quarter,line,Long-term debt less current maturities,3734,4577,,,,,,
-balance,quarter,line,Air traffic liability - noncurrent,1199,1219,,,,,,
-balance,quarter,line,Deferred income taxes,2513,2289,,,,,,
-balance,quarter,line,Noncurrent operating lease liabilities,706,768,,,,,,
-balance,quarter,line,Other noncurrent liabilities,1320,1306,,,,,,
-balance,quarter,head,Stockholders' equity:,,,,,,,,
-balance,quarter,line,Common stock,888,888,,,,,,
-balance,quarter,line,Capital in excess of par value,4326,4322,,,,,,
-balance,quarter,line,Retained earnings,16853,16388,,,,,,
-balance,quarter,line,Accumulated other comprehensive income (loss),51,-24,,,,,,
-balance,quarter,line,"Treasury stock, at cost",-14790,-13593,,,,,,
-balance,quarter,total,Total stockholders' equity,7329,7981,,,,,,
-balance,quarter,total,Total liabilities and stockholders' equity,30539,29061,,,,,,
+balance,quarter,head,Current assets:,,,,,,,,AssetsCurrentAbstract
+balance,quarter,line,Cash and cash equivalents,3624,3231,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,quarter,line,Accounts and other receivables,1313,1149,,,,,,AccountsAndOtherReceivablesNetCurrent
+balance,quarter,line,"Inventories of parts and supplies, at cost",997,775,,,,,,AirlineRelatedInventory
+balance,quarter,line,Prepaid expenses and other current assets,572,490,,,,,,PrepaidExpenseAndOtherAssetsCurrent
+balance,quarter,total,Total current assets,6506,5645,,,,,,AssetsCurrent
+balance,quarter,head,"Property and equipment, at cost:",,,,,,,,PropertyPlantAndEquipmentNetAbstract
+balance,quarter,line,Flight equipment,26144,26293,,,,,,FlightEquipmentGross
+balance,quarter,line,Ground property and equipment,9686,9163,,,,,,PropertyPlantAndEquipmentOther
+balance,quarter,line,Deposits on flight equipment purchase contracts,723,401,,,,,,DepositsOnFlightEquipment
+balance,quarter,line,Assets constructed for others,88,88,,,,,,luv_AssetsConstructedForOthers
+balance,quarter,total,"Property and equipment, at cost",36642,35945,,,,,,PropertyPlantAndEquipmentGross
+balance,quarter,line,Less allowance for depreciation and amortization,15654,15700,,,,,,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment
+balance,quarter,total,"Property and equipment, net",20988,20245,,,,,,PropertyPlantAndEquipmentNet
+balance,quarter,line,Goodwill,970,970,,,,,,Goodwill
+balance,quarter,line,Operating lease right-of-use assets,994,1089,,,,,,OperatingLeaseRightOfUseAsset
+balance,quarter,line,Other assets,1081,1112,,,,,,OtherAssetsNoncurrent
+balance,quarter,total,Total assets,30539,29061,,,,,,Assets
+balance,quarter,head,Current liabilities:,,,,,,,,LiabilitiesCurrentAbstract
+balance,quarter,line,Accounts payable,1847,1991,,,,,,AccountsPayableCurrent
+balance,quarter,line,Accrued liabilities,2382,2349,,,,,,AccruedLiabilitiesCurrent
+balance,quarter,line,Current operating lease liabilities,278,312,,,,,,OperatingLeaseLiabilityCurrent
+balance,quarter,line,Air traffic liability,7078,5945,,,,,,ContractWithCustomerLiabilityCurrent
+balance,quarter,line,Current maturities of long-term debt,2153,324,,,,,,LongTermDebtAndCapitalLeaseObligationsCurrent
+balance,quarter,total,Total current liabilities,13738,10921,,,,,,LiabilitiesCurrent
+balance,quarter,line,Long-term debt less current maturities,3734,4577,,,,,,LongTermDebtAndCapitalLeaseObligations
+balance,quarter,line,Air traffic liability - noncurrent,1199,1219,,,,,,ContractWithCustomerLiabilityNoncurrent
+balance,quarter,line,Deferred income taxes,2513,2289,,,,,,DeferredIncomeTaxLiabilitiesNet
+balance,quarter,line,Noncurrent operating lease liabilities,706,768,,,,,,OperatingLeaseLiabilityNoncurrent
+balance,quarter,line,Other noncurrent liabilities,1320,1306,,,,,,OtherLiabilitiesNoncurrent
+balance,quarter,head,Stockholders' equity:,,,,,,,,StockholdersEquityAbstract
+balance,quarter,line,Common stock,888,888,,,,,,CommonStockValue
+balance,quarter,line,Capital in excess of par value,4326,4322,,,,,,AdditionalPaidInCapitalCommonStock
+balance,quarter,line,Retained earnings,16853,16388,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,line,Accumulated other comprehensive income (loss),51,-24,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,quarter,line,"Treasury stock, at cost",-14790,-13593,,,,,,TreasuryStockCommonValue
+balance,quarter,total,Total stockholders' equity,7329,7981,,,,,,StockholdersEquity
+balance,quarter,total,Total liabilities and stockholders' equity,30539,29061,,,,,,LiabilitiesAndStockholdersEquity
 cash,quarter,title,Condensed Consolidated Statement of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/R6.htm,,,,,,,
 cash,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-cash,quarter,head,CASH FLOWS FROM OPERATING ACTIVITIES:,,,,,,,,
-cash,quarter,line,Net income,270,54,730,118,,,,
-cash,quarter,head,Adjustments to reconcile net income to net cash provided by operating activities:,,,,,,,,
-cash,quarter,line,Depreciation and amortization,398,394,1198,1189,,,,
-cash,quarter,line,Impairment of long-lived assets,30,0,30,8,,,,
-cash,quarter,line,Deferred income taxes,83,14,201,37,,,,
-cash,quarter,line,Gain on sale of property and equipment,-96,-13,-272,-28,,,,
-cash,quarter,line,Gain on sale-leaseback transactions,-118,0,-118,-3,,,,
-cash,quarter,head,Changes in certain assets and liabilities:,,,,,,,,
-cash,quarter,line,Accounts and other receivables,-95,-83,-151,64,,,,
-cash,quarter,line,Other assets,-41,3,-156,359,,,,
-cash,quarter,line,Accounts payable and accrued liabilities,41,11,-14,-209,,,,
-cash,quarter,line,Air traffic liability,92,-172,1113,-117,,,,
-cash,quarter,line,Other liabilities,-86,16,-216,-19,,,,
-cash,quarter,line,Cash collateral provided to derivative counterparties,0,0,0,-22,,,,
-cash,quarter,line,"Other, net",33,63,115,170,,,,
-cash,quarter,total,Net cash provided by operating activities,513,287,2460,1547,,,,
-cash,quarter,head,CASH FLOWS FROM INVESTING ACTIVITIES:,,,,,,,,
-cash,quarter,line,Capital expenditures,-1006,-735,-2454,-1922,,,,
-cash,quarter,line,Proceeds from sale of property and equipment,285,57,735,108,,,,
-cash,quarter,line,Proceeds from sale-leaseback transactions,212,0,212,23,,,,
-cash,quarter,line,Purchases of short-term investments,0,-100,0,-470,,,,
-cash,quarter,line,Proceeds from sales of short-term and other investments,0,350,0,1577,,,,
-cash,quarter,line,"Other, net",0,0,-6,-3,,,,
-cash,quarter,total,Net cash used in investing activities,-509,-428,-1513,-687,,,,
-cash,quarter,head,CASH FLOWS FROM FINANCING ACTIVITIES:,,,,,,,,
-cash,quarter,line,Proceeds from issuance of long-term debt,0,0,1500,0,,,,
-cash,quarter,line,Proceeds from Employee stock plans,14,14,46,46,,,,
-cash,quarter,line,Repurchase of common stock,0,-250,-1250,-2500,,,,
-cash,quarter,line,Payments of long-term debt and finance lease obligations,-5,-6,-442,-2603,,,,
-cash,quarter,line,Payments of cash dividends,-176,-189,-357,-399,,,,
-cash,quarter,line,"Other, net",-4,-1,-51,-11,,,,
-cash,quarter,total,Net cash used in financing activities,-171,-432,-554,-5467,,,,
-cash,quarter,total,NET CHANGE IN CASH AND CASH EQUIVALENTS,-167,-573,393,-4607,,,,
-cash,quarter,line,CASH AND CASH EQUIVALENTS AT BEGINNING OF PERIOD,3791,3475,3231,7509,,,,
-cash,quarter,line,CASH AND CASH EQUIVALENTS AT END OF PERIOD,3624,2902,3624,2902,,,,
-cash,quarter,head,CASH PAYMENTS FOR:,,,,,,,,
-cash,quarter,line,"Interest, net of amount capitalized",17,3,110,67,,,,
-cash,quarter,head,SUPPLEMENTAL DISCLOSURE OF NON-CASH TRANSACTIONS:,,,,,,,,
-cash,quarter,line,Right-of-use assets acquired or modified under operating leases,116,4,133,38,,,,
-cash,quarter,line,Flight and ground equipment acquired or modified under finance leases,0,6,0,6,,,,
+cash,quarter,head,CASH FLOWS FROM OPERATING ACTIVITIES:,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Net income,270,54,730,118,,,,NetIncomeLoss
+cash,quarter,head,Adjustments to reconcile net income to net cash provided by operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Depreciation and amortization,398,394,1198,1189,,,,DepreciationAndAmortization
+cash,quarter,line,Impairment of long-lived assets,30,0,30,8,,,,AssetImpairmentCharges
+cash,quarter,line,Deferred income taxes,83,14,201,37,,,,IncreaseDecreaseInDeferredIncomeTaxes
+cash,quarter,line,Gain on sale of property and equipment,-96,-13,-272,-28,,,,GainLossOnSaleOfPropertyPlantEquipment
+cash,quarter,line,Gain on sale-leaseback transactions,-118,0,-118,-3,,,,SaleAndLeasebackTransactionGainLossNet
+cash,quarter,head,Changes in certain assets and liabilities:,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,quarter,line,Accounts and other receivables,-95,-83,-151,64,,,,IncreaseDecreaseInAccountsAndOtherReceivables
+cash,quarter,line,Other assets,-41,3,-156,359,,,,IncreaseDecreaseInOtherOperatingAssets
+cash,quarter,line,Accounts payable and accrued liabilities,41,11,-14,-209,,,,IncreaseDecreaseInAccountsPayableAndAccruedLiabilities
+cash,quarter,line,Air traffic liability,92,-172,1113,-117,,,,IncreaseDecreaseInContractWithCustomerLiability
+cash,quarter,line,Other liabilities,-86,16,-216,-19,,,,IncreaseDecreaseInOtherOperatingLiabilities
+cash,quarter,line,Cash collateral provided to derivative counterparties,0,0,0,-22,,,,IncreaseDecreaseCashCollateralFromCounterparties
+cash,quarter,line,"Other, net",33,63,115,170,,,,OtherOperatingActivitiesCashFlowStatement
+cash,quarter,total,Net cash provided by operating activities,513,287,2460,1547,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,CASH FLOWS FROM INVESTING ACTIVITIES:,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,quarter,line,Capital expenditures,-1006,-735,-2454,-1922,,,,PaymentsToAcquireProductiveAssets
+cash,quarter,line,Proceeds from sale of property and equipment,285,57,735,108,,,,ProceedsFromSaleOfPropertyPlantAndEquipment
+cash,quarter,line,Proceeds from sale-leaseback transactions,212,0,212,23,,,,luv_SaleLeasebackCashProceedsInvesting
+cash,quarter,line,Purchases of short-term investments,0,-100,0,-470,,,,PaymentsToAcquireShortTermInvestments
+cash,quarter,line,Proceeds from sales of short-term and other investments,0,350,0,1577,,,,ProceedsFromSaleOfShortTermInvestments
+cash,quarter,line,"Other, net",0,0,-6,-3,,,,luv_ProceedsFromPaymentsForOtherInvestingActivities
+cash,quarter,total,Net cash used in investing activities,-509,-428,-1513,-687,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,CASH FLOWS FROM FINANCING ACTIVITIES:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,Proceeds from issuance of long-term debt,0,0,1500,0,,,,ProceedsFromIssuanceOfDebt
+cash,quarter,line,Proceeds from Employee stock plans,14,14,46,46,,,,ProceedsFromStockPlans
+cash,quarter,line,Repurchase of common stock,0,-250,-1250,-2500,,,,PaymentsForRepurchaseOfCommonStock
+cash,quarter,line,Payments of long-term debt and finance lease obligations,-5,-6,-442,-2603,,,,luv_RepaymentsOfOtherLongTermDebtAndFinanceLeaseObligations
+cash,quarter,line,Payments of cash dividends,-176,-189,-357,-399,,,,PaymentsOfDividends
+cash,quarter,line,"Other, net",-4,-1,-51,-11,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,quarter,total,Net cash used in financing activities,-171,-432,-554,-5467,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,total,NET CHANGE IN CASH AND CASH EQUIVALENTS,-167,-573,393,-4607,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,CASH AND CASH EQUIVALENTS AT BEGINNING OF PERIOD,3791,3475,3231,7509,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,CASH AND CASH EQUIVALENTS AT END OF PERIOD,3624,2902,3624,2902,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,head,CASH PAYMENTS FOR:,,,,,,,,SupplementalCashFlowInformationAbstract
+cash,quarter,line,"Interest, net of amount capitalized",17,3,110,67,,,,InterestPaidNet
+cash,quarter,head,SUPPLEMENTAL DISCLOSURE OF NON-CASH TRANSACTIONS:,,,,,,,,CashFlowNoncashInvestingAndFinancingActivitiesDisclosureAbstract
+cash,quarter,line,Right-of-use assets acquired or modified under operating leases,116,4,133,38,,,,RightOfUseAssetObtainedInExchangeForOperatingLeaseLiability
+cash,quarter,line,Flight and ground equipment acquired or modified under finance leases,0,6,0,6,,,,RightOfUseAssetObtainedInExchangeForFinanceLeaseLiability

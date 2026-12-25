@@ -1,235 +1,235 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2025-12-31,https://www.sec.gov/Archives/edgar/data/1090012/000119312526056485/dvn-20251231.htm,filed 2026-02-18,,,,,,
 income,year,title,Consolidated Statements of Comprehensive Earnings - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1090012/000119312526056485/R2.htm,,,,,,,
 income,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-income,year,line,"Oil, gas and NGL sales",16786,15919,15140,,,,,
-income,year,line,"Oil, gas and NGL derivatives",402,21,118,,,,,
-income,year,total,Total revenues,17188,15940,15258,,,,,
-income,year,line,Production expenses,3567,3183,2928,,,,,
-income,year,line,Exploration expenses,43,28,20,,,,,
-income,year,line,"Depreciation, depletion and amortization",3595,3255,2554,,,,,
-income,year,line,Asset impairment,254,0,0,,,,,
-income,year,line,Asset dispositions,-343,11,-30,,,,,
-income,year,line,General and administrative expenses,492,500,408,,,,,
-income,year,line,"Financing costs, net",455,363,308,,,,,
-income,year,line,"Other, net",24,96,38,,,,,
-income,year,total,Total expenses,13722,12228,10635,,,,,
-income,year,total,Earnings before income taxes,3466,3712,4623,,,,,
-income,year,line,Income tax expense,785,770,841,,,,,
-income,year,total,Net earnings,2681,2942,3782,,,,,
-income,year,line,Net earnings attributable to noncontrolling interests,39,51,35,,,,,
-income,year,total,Net earnings attributable to Devon,2642,2891,3747,,,,,
-income,year,head,Net earnings per share:,,,,,,,,
-income,year,line,Basic net earnings per share,4.18,4.58,5.86,,,,,
-income,year,line,Diluted net earnings per share,4.17,4.56,5.84,,,,,
-income,year,head,Comprehensive earnings (loss):,,,,,,,,
-income,year,line,Net earnings,2681,2942,3782,,,,,
-income,year,head,"Other comprehensive earnings (loss), net of tax:",,,,,,,,
-income,year,line,Pension and postretirement plans,0,2,-8,,,,,
-income,year,total,"Other comprehensive earnings (loss), net of tax",0,2,-8,,,,,
-income,year,total,Comprehensive earnings:,2681,2944,3774,,,,,
-income,year,line,Comprehensive earnings attributable to noncontrolling interests,39,51,35,,,,,
-income,year,total,Comprehensive earnings attributable to Devon,2642,2893,3739,,,,,
-income,year,head,"Oil, Gas and NGL Sales",,,,,,,,
-income,year,line,"Oil, gas and NGL sales",11223,11176,10791,,,,,
-income,year,head,Marketing and Midstream Revenues,,,,,,,,
-income,year,line,"Oil, gas and NGL sales",5563,4743,4349,,,,,
-income,year,head,Marketing and Midstream Expenses,,,,,,,,
-income,year,line,Marketing and midstream expenses,5635,4792,4409,,,,,
+income,year,line,"Oil, gas and NGL sales",16786,15919,15140,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,line,"Oil, gas and NGL derivatives",402,21,118,,,,,GainLossOnOilAndGasHedgingActivity
+income,year,total,Total revenues,17188,15940,15258,,,,,Revenues
+income,year,line,Production expenses,3567,3183,2928,,,,,ResultsOfOperationsProductionOrLiftingCosts
+income,year,line,Exploration expenses,43,28,20,,,,,ExplorationExpense
+income,year,line,"Depreciation, depletion and amortization",3595,3255,2554,,,,,DepreciationDepletionAndAmortization
+income,year,line,Asset impairment,254,0,0,,,,,AssetImpairmentCharges
+income,year,line,Asset dispositions,-343,11,-30,,,,,GainLossOnDispositionOfAssets1
+income,year,line,General and administrative expenses,492,500,408,,,,,GeneralAndAdministrativeExpense
+income,year,line,"Financing costs, net",455,363,308,,,,,InterestIncomeExpenseNonoperatingNet
+income,year,line,"Other, net",24,96,38,,,,,dvn_OperatingAndNonoperatingOtherIncomeExpense
+income,year,total,Total expenses,13722,12228,10635,,,,,dvn_TotalExpenses
+income,year,total,Earnings before income taxes,3466,3712,4623,,,,,dvn_IncomeLossFromContinuingOperationsBeforeNoncontrollingInterest
+income,year,line,Income tax expense,785,770,841,,,,,IncomeTaxExpenseBenefit
+income,year,total,Net earnings,2681,2942,3782,,,,,ProfitLoss
+income,year,line,Net earnings attributable to noncontrolling interests,39,51,35,,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,year,total,Net earnings attributable to Devon,2642,2891,3747,,,,,NetIncomeLoss
+income,year,head,Net earnings per share:,,,,,,,,EarningsPerShareAbstract
+income,year,line,Basic net earnings per share,4.18,4.58,5.86,,,,,EarningsPerShareBasic
+income,year,line,Diluted net earnings per share,4.17,4.56,5.84,,,,,EarningsPerShareDiluted
+income,year,head,Comprehensive earnings (loss):,,,,,,,,ComprehensiveIncomeNetOfTaxAbstract
+income,year,line,Net earnings,2681,2942,3782,,,,,ProfitLoss
+income,year,head,"Other comprehensive earnings (loss), net of tax:",,,,,,,,OtherComprehensiveIncomeLossNetOfTaxPeriodIncreaseDecreaseAbstract
+income,year,line,Pension and postretirement plans,0,2,-8,,,,,OtherComprehensiveIncomeLossPensionAndOtherPostretirementBenefitPlansAdjustmentNetOfTax
+income,year,total,"Other comprehensive earnings (loss), net of tax",0,2,-8,,,,,OtherComprehensiveIncomeLossNetOfTax
+income,year,total,Comprehensive earnings:,2681,2944,3774,,,,,ComprehensiveIncomeNetOfTaxIncludingPortionAttributableToNoncontrollingInterest
+income,year,line,Comprehensive earnings attributable to noncontrolling interests,39,51,35,,,,,ComprehensiveIncomeNetOfTaxAttributableToNoncontrollingInterest
+income,year,total,Comprehensive earnings attributable to Devon,2642,2893,3739,,,,,ComprehensiveIncomeNetOfTax
+income,year,head,"Oil, Gas and NGL Sales",,,,,,,,srt_ProductOrServiceAxis=dvn_OilGasAndNGLSalesMember
+income,year,line,"Oil, gas and NGL sales",11223,11176,10791,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,Marketing and Midstream Revenues,,,,,,,,srt_ProductOrServiceAxis=dvn_MarketingAndMidstreamRevenuesMember
+income,year,line,"Oil, gas and NGL sales",5563,4743,4349,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,Marketing and Midstream Expenses,,,,,,,,srt_ProductOrServiceAxis=dvn_MarketingAndMidstreamExpensesMember
+income,year,line,Marketing and midstream expenses,5635,4792,4409,,,,,CostOfGoodsAndServicesSold
 balance,year,title,Consolidated Balance Sheets - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1090012/000119312526056485/R3.htm,,,,,,,
 balance,year,dates,,"at Dec. 31, 2025","at Dec. 31, 2024",,,,,,
-balance,year,head,ASSETS,,,,,,,,
-balance,year,line,"Cash, cash equivalents and restricted cash",1434,846,,,,,,
-balance,year,line,Accounts receivable,1792,1972,,,,,,
-balance,year,line,Inventory,336,294,,,,,,
-balance,year,line,Other current assets,444,315,,,,,,
-balance,year,total,Total current assets,4006,3427,,,,,,
-balance,year,line,"Oil and gas property and equipment, based on successful efforts accounting, net",23731,23198,,,,,,
-balance,year,line,"Other property and equipment, net",1688,1813,,,,,,
-balance,year,total,"Property and equipment, net",25419,25011,,,,,,
-balance,year,line,Goodwill,753,753,,,,,,
-balance,year,line,Right-of-use assets,299,303,,,,,,
-balance,year,line,Investments,727,727,,,,,,
-balance,year,line,Other long-term assets,395,268,,,,,,
-balance,year,total,Total assets,31599,30489,,,,,,
-balance,year,head,LIABILITIES AND EQUITY,,,,,,,,
-balance,year,line,Accounts payable,790,806,,,,,,
-balance,year,line,Revenues and royalties payable,1491,1432,,,,,,
-balance,year,line,Short-term debt,998,485,,,,,,
-balance,year,line,Other current liabilities,807,586,,,,,,
-balance,year,total,Total current liabilities,4086,3309,,,,,,
-balance,year,line,Long-term debt,7391,8398,,,,,,
-balance,year,line,Lease liabilities,197,320,,,,,,
-balance,year,line,Asset retirement obligations,863,770,,,,,,
-balance,year,line,Other long-term liabilities,907,840,,,,,,
-balance,year,line,Deferred income taxes,2627,2148,,,,,,
-balance,year,head,Stockholders' equity:,,,,,,,,
-balance,year,line,"Common stock, $0.10 par value. Authorized 1.0 billion shares; issued million and 651 million shares in 2025 and 2024, respectively",62,65,,,,,,
-balance,year,line,Additional paid-in capital,5388,6387,,,,,,
-balance,year,line,Retained earnings,10200,8166,,,,,,
-balance,year,line,Accumulated other comprehensive loss,-122,-122,,,,,,
-balance,year,total,Total stockholders’ equity attributable to Devon,15528,14496,,,,,,
-balance,year,line,Noncontrolling interests,0,208,,,,,,
-balance,year,total,Total equity,15528,14704,,,,,,
-balance,year,total,Total liabilities and equity,31599,30489,,,,,,
+balance,year,head,ASSETS,,,,,,,,AssetsAbstract
+balance,year,line,"Cash, cash equivalents and restricted cash",1434,846,,,,,,RestrictedCashAndCashEquivalents
+balance,year,line,Accounts receivable,1792,1972,,,,,,AccountsReceivableNetCurrent
+balance,year,line,Inventory,336,294,,,,,,InventoryNet
+balance,year,line,Other current assets,444,315,,,,,,OtherAssetsCurrent
+balance,year,total,Total current assets,4006,3427,,,,,,AssetsCurrent
+balance,year,line,"Oil and gas property and equipment, based on successful efforts accounting, net",23731,23198,,,,,,OilAndGasPropertySuccessfulEffortMethodNet
+balance,year,line,"Other property and equipment, net",1688,1813,,,,,,PropertyPlantAndEquipmentOtherNet
+balance,year,total,"Property and equipment, net",25419,25011,,,,,,PropertyPlantAndEquipmentNet
+balance,year,line,Goodwill,753,753,,,,,,Goodwill
+balance,year,line,Right-of-use assets,299,303,,,,,,dvn_RightOfUseAssetsNoncurrent
+balance,year,line,Investments,727,727,,,,,,Investments
+balance,year,line,Other long-term assets,395,268,,,,,,OtherAssetsNoncurrent
+balance,year,total,Total assets,31599,30489,,,,,,Assets
+balance,year,head,LIABILITIES AND EQUITY,,,,,,,,LiabilitiesAndStockholdersEquityAbstract
+balance,year,line,Accounts payable,790,806,,,,,,AccountsPayableTradeCurrent
+balance,year,line,Revenues and royalties payable,1491,1432,,,,,,OilAndGasSalesPayableCurrent
+balance,year,line,Short-term debt,998,485,,,,,,ShortTermBorrowings
+balance,year,line,Other current liabilities,807,586,,,,,,OtherLiabilitiesCurrent
+balance,year,total,Total current liabilities,4086,3309,,,,,,LiabilitiesCurrent
+balance,year,line,Long-term debt,7391,8398,,,,,,LongTermDebtNoncurrent
+balance,year,line,Lease liabilities,197,320,,,,,,dvn_LeaseLiabilitiesNoncurrent
+balance,year,line,Asset retirement obligations,863,770,,,,,,AssetRetirementObligationsNoncurrent
+balance,year,line,Other long-term liabilities,907,840,,,,,,OtherLiabilitiesNoncurrent
+balance,year,line,Deferred income taxes,2627,2148,,,,,,DeferredIncomeTaxesAndOtherTaxLiabilitiesNoncurrent
+balance,year,head,Stockholders' equity:,,,,,,,,StockholdersEquityAbstract
+balance,year,line,"Common stock, $0.10 par value. Authorized 1.0 billion shares; issued million and 651 million shares in 2025 and 2024, respectively",62,65,,,,,,CommonStockValue
+balance,year,line,Additional paid-in capital,5388,6387,,,,,,AdditionalPaidInCapital
+balance,year,line,Retained earnings,10200,8166,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,line,Accumulated other comprehensive loss,-122,-122,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,total,Total stockholders’ equity attributable to Devon,15528,14496,,,,,,StockholdersEquity
+balance,year,line,Noncontrolling interests,0,208,,,,,,MinorityInterest
+balance,year,total,Total equity,15528,14704,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,year,total,Total liabilities and equity,31599,30489,,,,,,LiabilitiesAndStockholdersEquity
 cash,year,title,Consolidated Statements of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1090012/000119312526056485/R5.htm,,,,,,,
 cash,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-cash,year,head,Cash flows from operating activities:,,,,,,,,
-cash,year,line,Net earnings,2681,2942,3782,,,,,
-cash,year,head,Adjustments to reconcile net earnings to net cash from operating activities:,,,,,,,,
-cash,year,line,"Depreciation, depletion and amortization",3595,3255,2554,,,,,
-cash,year,line,Asset impairments,254,0,0,,,,,
-cash,year,line,Leasehold impairments,11,5,5,,,,,
-cash,year,line,Accretion (amortization) of liabilities,16,8,-16,,,,,
-cash,year,line,Total gains on commodity derivatives,-402,-21,-118,,,,,
-cash,year,line,Cash settlements on commodity derivatives,232,197,47,,,,,
-cash,year,line,{Gains} losses on asset dispositions,-343,11,-30,,,,,
-cash,year,line,Deferred income tax expense,484,311,376,,,,,
-cash,year,line,Share-based compensation,99,99,93,,,,,
-cash,year,line,Other,-67,10,-5,,,,,
-cash,year,line,"Changes in assets and liabilities, net",151,-217,-144,,,,,
-cash,year,total,Net cash from operating activities,6711,6600,6544,,,,,
-cash,year,head,Cash flows from investing activities:,,,,,,,,
-cash,year,line,Capital expenditures,-3592,-3645,-3883,,,,,
-cash,year,line,Acquisitions of property and equipment,-322,-3808,-64,,,,,
-cash,year,line,"Divestitures of property, equipment and investments",545,24,26,,,,,
-cash,year,line,Grayson Mill acquired cash,0,147,0,,,,,
-cash,year,line,Distributions from investments,38,68,32,,,,,
-cash,year,line,Contributions to investments and other,-62,-118,-53,,,,,
-cash,year,total,Net cash from investing activities,-3393,-7332,-3942,,,,,
-cash,year,head,Cash flows from financing activities:,,,,,,,,
-cash,year,line,"Borrowings of long-term debt, net of issuance costs",0,3219,0,,,,,
-cash,year,line,Repayments of long-term debt,-485,-472,-242,,,,,
-cash,year,line,Repurchases of common stock,-1050,-1057,-979,,,,,
-cash,year,line,Dividends paid on common stock,-619,-937,-1858,,,,,
-cash,year,line,Contributions from noncontrolling interests,14,52,37,,,,,
-cash,year,line,Distributions to noncontrolling interests,-23,-51,-45,,,,,
-cash,year,line,Acquisition of noncontrolling interests,-260,0,0,,,,,
-cash,year,line,Repayment of finance lease,-282,0,0,,,,,
-cash,year,line,Shares exchanged for tax withholdings and other,-25,-48,-97,,,,,
-cash,year,total,Net cash from financing activities,-2730,706,-3184,,,,,
-cash,year,line,Effect of exchange rate changes on cash,0,-3,3,,,,,
-cash,year,total,"Net change in cash, cash equivalents and restricted cash",588,-29,-579,,,,,
-cash,year,line,"Cash, cash equivalents and restricted cash at beginning of period",846,875,1454,,,,,
-cash,year,line,"Cash, cash equivalents and restricted cash at end of period",1434,846,875,,,,,
-cash,year,head,"Reconciliation of cash, cash equivalents and restricted cash:",,,,,,,,
-cash,year,line,Cash and cash equivalents,1384,811,853,,,,,
-cash,year,line,Restricted cash,50,35,22,,,,,
-cash,year,total,"Total cash, cash equivalents and restricted cash",1434,846,875,,,,,
+cash,year,head,Cash flows from operating activities:,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesContinuingOperationsAbstract
+cash,year,line,Net earnings,2681,2942,3782,,,,,ProfitLoss
+cash,year,head,Adjustments to reconcile net earnings to net cash from operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,"Depreciation, depletion and amortization",3595,3255,2554,,,,,DepreciationDepletionAndAmortization
+cash,year,line,Asset impairments,254,0,0,,,,,ImpairmentOfLongLivedAssetsHeldForUse
+cash,year,line,Leasehold impairments,11,5,5,,,,,ImpairmentOfLeasehold
+cash,year,line,Accretion (amortization) of liabilities,16,8,-16,,,,,AmortizationOfDebtDiscountPremium
+cash,year,line,Total gains on commodity derivatives,-402,-21,-118,,,,,GainLossOnOilAndGasHedgingActivity
+cash,year,line,Cash settlements on commodity derivatives,232,197,47,,,,,dvn_CashSettlementsOnCommodityDerivatives
+cash,year,line,{Gains} losses on asset dispositions,-343,11,-30,,,,,GainLossOnSaleOfPropertyPlantEquipment
+cash,year,line,Deferred income tax expense,484,311,376,,,,,DeferredIncomeTaxExpenseBenefit
+cash,year,line,Share-based compensation,99,99,93,,,,,ShareBasedCompensation
+cash,year,line,Other,-67,10,-5,,,,,OtherOperatingActivitiesCashFlowStatement
+cash,year,line,"Changes in assets and liabilities, net",151,-217,-144,,,,,IncreaseDecreaseInOperatingCapital
+cash,year,total,Net cash from operating activities,6711,6600,6544,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,Cash flows from investing activities:,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesContinuingOperationsAbstract
+cash,year,line,Capital expenditures,-3592,-3645,-3883,,,,,PaymentsToAcquireProductiveAssets
+cash,year,line,Acquisitions of property and equipment,-322,-3808,-64,,,,,dvn_PaymentsToPropertyAndEquipmentAcquisition
+cash,year,line,"Divestitures of property, equipment and investments",545,24,26,,,,,ProceedsFromSaleOfPropertyPlantAndEquipment
+cash,year,line,Grayson Mill acquired cash,0,147,0,,,,,CashAcquiredFromAcquisition
+cash,year,line,Distributions from investments,38,68,32,,,,,ProceedsFromSaleOfEquityMethodInvestments
+cash,year,line,Contributions to investments and other,-62,-118,-53,,,,,PaymentsToAcquireInvestments
+cash,year,total,Net cash from investing activities,-3393,-7332,-3942,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,Cash flows from financing activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesContinuingOperationsAbstract
+cash,year,line,"Borrowings of long-term debt, net of issuance costs",0,3219,0,,,,,ProceedsFromIssuanceOfLongTermDebt
+cash,year,line,Repayments of long-term debt,-485,-472,-242,,,,,RepaymentsOfLongTermDebt
+cash,year,line,Repurchases of common stock,-1050,-1057,-979,,,,,PaymentsForRepurchaseOfCommonStock
+cash,year,line,Dividends paid on common stock,-619,-937,-1858,,,,,PaymentsOfOrdinaryDividends
+cash,year,line,Contributions from noncontrolling interests,14,52,37,,,,,ProceedsFromMinorityShareholders
+cash,year,line,Distributions to noncontrolling interests,-23,-51,-45,,,,,PaymentsToMinorityShareholders
+cash,year,line,Acquisition of noncontrolling interests,-260,0,0,,,,,PaymentsForRepurchaseOfRedeemableNoncontrollingInterest
+cash,year,line,Repayment of finance lease,-282,0,0,,,,,PaymentsOfDebtExtinguishmentCosts
+cash,year,line,Shares exchanged for tax withholdings and other,-25,-48,-97,,,,,PaymentsRelatedToTaxWithholdingForShareBasedCompensation
+cash,year,total,Net cash from financing activities,-2730,706,-3184,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,line,Effect of exchange rate changes on cash,0,-3,3,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,total,"Net change in cash, cash equivalents and restricted cash",588,-29,-579,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,"Cash, cash equivalents and restricted cash at beginning of period",846,875,1454,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,"Cash, cash equivalents and restricted cash at end of period",1434,846,875,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,head,"Reconciliation of cash, cash equivalents and restricted cash:",,,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsAbstract
+cash,year,line,Cash and cash equivalents,1384,811,853,,,,,CashAndCashEquivalentsAtCarryingValue
+cash,year,line,Restricted cash,50,35,22,,,,,RestrictedCash
+cash,year,total,"Total cash, cash equivalents and restricted cash",1434,846,875,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
 report,quarter,10-Q,for the period to 2026-09-30,https://www.sec.gov/Archives/edgar/data/1090012/000119312526451216/dvn-20260930.htm,filed 2026-11-06,,,,,,
 income,quarter,title,Consolidated Statements of Comprehensive Earnings (Unaudited) - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1090012/000119312526451216/R2.htm,,,,,,,
 income,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-income,quarter,line,"Oil, gas and NGL sales",7774,4251,19285,12849,,,,
-income,quarter,line,"Oil, gas and NGL derivatives",-914,80,-1201,218,,,,
-income,quarter,total,Total revenues,6860,4331,18084,13067,,,,
-income,quarter,line,Production expenses,1651,895,3938,2706,,,,
-income,quarter,line,Exploration expenses,14,8,55,38,,,,
-income,quarter,line,"Depreciation, depletion and amortization",1684,879,4004,2705,,,,
-income,quarter,line,Asset impairments,0,0,0,254,,,,
-income,quarter,line,Asset dispositions,0,-37,-24,-342,,,,
-income,quarter,line,General and administrative expenses,180,114,480,357,,,,
-income,quarter,line,"Financing costs, net",147,109,381,348,,,,
-income,quarter,line,Restructuring and transaction costs,69,9,334,36,,,,
-income,quarter,line,"Other, net",8,-11,-162,0,,,,
-income,quarter,total,Total expenses,5608,3419,14282,10348,,,,
-income,quarter,total,Earnings before income taxes,1252,912,3802,2719,,,,
-income,quarter,line,Income tax expense,244,219,763,600,,,,
-income,quarter,total,Net earnings,1008,693,3039,2119,,,,
-income,quarter,line,Net earnings attributable to noncontrolling interests,0,6,0,39,,,,
-income,quarter,total,Net earnings attributable to Devon,1008,687,3039,2080,,,,
-income,quarter,head,Net earnings per share:,,,,,,,,
-income,quarter,line,Basic net earnings per share,0.88,1.09,3.37,3.27,,,,
-income,quarter,line,Diluted net earnings per share,0.88,1.09,3.36,3.27,,,,
-income,quarter,head,Comprehensive earnings:,,,,,,,,
-income,quarter,line,Net earnings,1008,693,3039,2119,,,,
-income,quarter,head,"Other comprehensive earnings, net of tax:",,,,,,,,
-income,quarter,line,Pension and postretirement plans,1,1,3,3,,,,
-income,quarter,total,"Other comprehensive earnings (loss), net of tax",1,1,3,3,,,,
-income,quarter,total,Comprehensive earnings:,1009,694,3042,2122,,,,
-income,quarter,line,Comprehensive earnings attributable to noncontrolling interests,0,6,0,39,,,,
-income,quarter,total,Comprehensive earnings attributable to Devon,1009,688,3042,2083,,,,
-income,quarter,head,"Oil, Gas and NGL Sales",,,,,,,,
-income,quarter,line,"Oil, gas and NGL sales",5939,2809,14022,8645,,,,
-income,quarter,head,Marketing and Midstream Revenues,,,,,,,,
-income,quarter,line,"Oil, gas and NGL sales",1835,1442,5263,4204,,,,
-income,quarter,head,Marketing and Midstream Expenses,,,,,,,,
-income,quarter,line,Marketing and midstream expenses,1855,1453,5276,4246,,,,
+income,quarter,line,"Oil, gas and NGL sales",7774,4251,19285,12849,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,line,"Oil, gas and NGL derivatives",-914,80,-1201,218,,,,GainLossOnOilAndGasHedgingActivity
+income,quarter,total,Total revenues,6860,4331,18084,13067,,,,Revenues
+income,quarter,line,Production expenses,1651,895,3938,2706,,,,ResultsOfOperationsProductionOrLiftingCosts
+income,quarter,line,Exploration expenses,14,8,55,38,,,,ExplorationExpense
+income,quarter,line,"Depreciation, depletion and amortization",1684,879,4004,2705,,,,DepreciationDepletionAndAmortization
+income,quarter,line,Asset impairments,0,0,0,254,,,,ImpairmentOfLongLivedAssetsHeldForUse
+income,quarter,line,Asset dispositions,0,-37,-24,-342,,,,GainLossOnDispositionOfAssets1
+income,quarter,line,General and administrative expenses,180,114,480,357,,,,GeneralAndAdministrativeExpense
+income,quarter,line,"Financing costs, net",147,109,381,348,,,,InterestIncomeExpenseNonoperatingNet
+income,quarter,line,Restructuring and transaction costs,69,9,334,36,,,,RestructuringCosts
+income,quarter,line,"Other, net",8,-11,-162,0,,,,dvn_OperatingAndNonoperatingOtherIncomeExpense
+income,quarter,total,Total expenses,5608,3419,14282,10348,,,,dvn_TotalExpenses
+income,quarter,total,Earnings before income taxes,1252,912,3802,2719,,,,dvn_IncomeLossFromContinuingOperationsBeforeNoncontrollingInterest
+income,quarter,line,Income tax expense,244,219,763,600,,,,IncomeTaxExpenseBenefit
+income,quarter,total,Net earnings,1008,693,3039,2119,,,,ProfitLoss
+income,quarter,line,Net earnings attributable to noncontrolling interests,0,6,0,39,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,quarter,total,Net earnings attributable to Devon,1008,687,3039,2080,,,,NetIncomeLoss
+income,quarter,head,Net earnings per share:,,,,,,,,EarningsPerShareAbstract
+income,quarter,line,Basic net earnings per share,0.88,1.09,3.37,3.27,,,,EarningsPerShareBasic
+income,quarter,line,Diluted net earnings per share,0.88,1.09,3.36,3.27,,,,EarningsPerShareDiluted
+income,quarter,head,Comprehensive earnings:,,,,,,,,ComprehensiveIncomeNetOfTaxAbstract
+income,quarter,line,Net earnings,1008,693,3039,2119,,,,ProfitLoss
+income,quarter,head,"Other comprehensive earnings, net of tax:",,,,,,,,OtherComprehensiveIncomeLossNetOfTaxPeriodIncreaseDecreaseAbstract
+income,quarter,line,Pension and postretirement plans,1,1,3,3,,,,OtherComprehensiveIncomeLossPensionAndOtherPostretirementBenefitPlansAdjustmentNetOfTax
+income,quarter,total,"Other comprehensive earnings (loss), net of tax",1,1,3,3,,,,OtherComprehensiveIncomeLossNetOfTax
+income,quarter,total,Comprehensive earnings:,1009,694,3042,2122,,,,ComprehensiveIncomeNetOfTaxIncludingPortionAttributableToNoncontrollingInterest
+income,quarter,line,Comprehensive earnings attributable to noncontrolling interests,0,6,0,39,,,,ComprehensiveIncomeNetOfTaxAttributableToNoncontrollingInterest
+income,quarter,total,Comprehensive earnings attributable to Devon,1009,688,3042,2083,,,,ComprehensiveIncomeNetOfTax
+income,quarter,head,"Oil, Gas and NGL Sales",,,,,,,,srt_ProductOrServiceAxis=dvn_OilGasAndNGLSalesMember
+income,quarter,line,"Oil, gas and NGL sales",5939,2809,14022,8645,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,head,Marketing and Midstream Revenues,,,,,,,,srt_ProductOrServiceAxis=dvn_MarketingAndMidstreamRevenuesMember
+income,quarter,line,"Oil, gas and NGL sales",1835,1442,5263,4204,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,head,Marketing and Midstream Expenses,,,,,,,,srt_ProductOrServiceAxis=dvn_MarketingAndMidstreamExpensesMember
+income,quarter,line,Marketing and midstream expenses,1855,1453,5276,4246,,,,CostOfGoodsAndServicesSold
 balance,quarter,title,Consolidated Balance Sheets (Unaudited) - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1090012/000119312526451216/R3.htm,,,,,,,
 balance,quarter,dates,,"at Sep. 30, 2026","at Dec. 31, 2025",,,,,,
-balance,quarter,head,ASSETS,,,,,,,,
-balance,quarter,line,"Cash, cash equivalents and restricted cash",413,1434,,,,,,
-balance,quarter,line,Accounts receivable,3539,1792,,,,,,
-balance,quarter,line,Inventory,382,336,,,,,,
-balance,quarter,line,Other current assets,490,444,,,,,,
-balance,quarter,total,Total current assets,4824,4006,,,,,,
-balance,quarter,line,"Oil and gas property and equipment, based on successful efforts accounting, net",60970,23731,,,,,,
-balance,quarter,line,"Other property and equipment, net",2212,1688,,,,,,
-balance,quarter,total,"Total property and equipment, net",63182,25419,,,,,,
-balance,quarter,line,Goodwill,753,753,,,,,,
-balance,quarter,line,Right-of-use assets,566,299,,,,,,
-balance,quarter,line,Investments,1074,727,,,,,,
-balance,quarter,line,Other long-term assets,415,395,,,,,,
-balance,quarter,total,Total assets,70814,31599,,,,,,
-balance,quarter,head,LIABILITIES AND EQUITY,,,,,,,,
-balance,quarter,line,Accounts payable,1637,790,,,,,,
-balance,quarter,line,Revenues and royalties payable,2375,1491,,,,,,
-balance,quarter,line,Short-term debt,822,998,,,,,,
-balance,quarter,line,Other current liabilities,2015,807,,,,,,
-balance,quarter,total,Total current liabilities,6849,4086,,,,,,
-balance,quarter,line,Long-term debt,9814,7391,,,,,,
-balance,quarter,line,Lease liabilities,404,197,,,,,,
-balance,quarter,line,Asset retirement obligations,1188,863,,,,,,
-balance,quarter,line,Other long-term liabilities,931,907,,,,,,
-balance,quarter,line,Deferred income taxes,9615,2627,,,,,,
-balance,quarter,head,Commitments and contingencies (Note 18),,,,,,,,
-balance,quarter,head,Stockholders' equity:,,,,,,,,
-balance,quarter,line,"Common stock, $0.10 par value. Authorized 2.0 billion shares; issued 1,141 million and 622 million shares in 2026 and 2025, respectively",114,62,,,,,,
-balance,quarter,line,Additional paid-in capital,29673,5388,,,,,,
-balance,quarter,line,Retained earnings,12352,10200,,,,,,
-balance,quarter,line,Accumulated other comprehensive loss,-119,-122,,,,,,
-balance,quarter,line,"Treasury stock, at cost, 0.1 million shares in 2026",-7,0,,,,,,
-balance,quarter,total,Total stockholders' equity,42013,15528,,,,,,
-balance,quarter,total,Total liabilities and equity,70814,31599,,,,,,
+balance,quarter,head,ASSETS,,,,,,,,AssetsAbstract
+balance,quarter,line,"Cash, cash equivalents and restricted cash",413,1434,,,,,,RestrictedCashAndCashEquivalents
+balance,quarter,line,Accounts receivable,3539,1792,,,,,,AccountsReceivableNetCurrent
+balance,quarter,line,Inventory,382,336,,,,,,InventoryNet
+balance,quarter,line,Other current assets,490,444,,,,,,OtherAssetsCurrent
+balance,quarter,total,Total current assets,4824,4006,,,,,,AssetsCurrent
+balance,quarter,line,"Oil and gas property and equipment, based on successful efforts accounting, net",60970,23731,,,,,,OilAndGasPropertySuccessfulEffortMethodNet
+balance,quarter,line,"Other property and equipment, net",2212,1688,,,,,,PropertyPlantAndEquipmentOtherNet
+balance,quarter,total,"Total property and equipment, net",63182,25419,,,,,,PropertyPlantAndEquipmentNet
+balance,quarter,line,Goodwill,753,753,,,,,,Goodwill
+balance,quarter,line,Right-of-use assets,566,299,,,,,,dvn_RightOfUseAssetsNoncurrent
+balance,quarter,line,Investments,1074,727,,,,,,Investments
+balance,quarter,line,Other long-term assets,415,395,,,,,,OtherAssetsNoncurrent
+balance,quarter,total,Total assets,70814,31599,,,,,,Assets
+balance,quarter,head,LIABILITIES AND EQUITY,,,,,,,,LiabilitiesAndStockholdersEquityAbstract
+balance,quarter,line,Accounts payable,1637,790,,,,,,AccountsPayableTradeCurrent
+balance,quarter,line,Revenues and royalties payable,2375,1491,,,,,,OilAndGasSalesPayableCurrent
+balance,quarter,line,Short-term debt,822,998,,,,,,ShortTermBorrowings
+balance,quarter,line,Other current liabilities,2015,807,,,,,,OtherLiabilitiesCurrent
+balance,quarter,total,Total current liabilities,6849,4086,,,,,,LiabilitiesCurrent
+balance,quarter,line,Long-term debt,9814,7391,,,,,,LongTermDebtNoncurrent
+balance,quarter,line,Lease liabilities,404,197,,,,,,dvn_LeaseLiabilitiesNoncurrent
+balance,quarter,line,Asset retirement obligations,1188,863,,,,,,AssetRetirementObligationsNoncurrent
+balance,quarter,line,Other long-term liabilities,931,907,,,,,,OtherLiabilitiesNoncurrent
+balance,quarter,line,Deferred income taxes,9615,2627,,,,,,DeferredIncomeTaxesAndOtherTaxLiabilitiesNoncurrent
+balance,quarter,head,Commitments and contingencies (Note 18),,,,,,,,CommitmentsAndContingencies
+balance,quarter,head,Stockholders' equity:,,,,,,,,StockholdersEquityAbstract
+balance,quarter,line,"Common stock, $0.10 par value. Authorized 2.0 billion shares; issued 1,141 million and 622 million shares in 2026 and 2025, respectively",114,62,,,,,,CommonStockValue
+balance,quarter,line,Additional paid-in capital,29673,5388,,,,,,AdditionalPaidInCapital
+balance,quarter,line,Retained earnings,12352,10200,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,line,Accumulated other comprehensive loss,-119,-122,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,quarter,line,"Treasury stock, at cost, 0.1 million shares in 2026",-7,0,,,,,,TreasuryStockValue
+balance,quarter,total,Total stockholders' equity,42013,15528,,,,,,StockholdersEquity
+balance,quarter,total,Total liabilities and equity,70814,31599,,,,,,LiabilitiesAndStockholdersEquity
 cash,quarter,title,Consolidated Statements of Cash Flows (Unaudited) - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1090012/000119312526451216/R5.htm,,,,,,,
 cash,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-cash,quarter,head,Cash flows from operating activities:,,,,,,,,
-cash,quarter,line,Net earnings,1008,693,3039,2119,,,,
-cash,quarter,head,Adjustments to reconcile net earnings to net cash from operating activities:,,,,,,,,
-cash,quarter,line,"Depreciation, depletion and amortization",1684,879,4004,2705,,,,
-cash,quarter,line,Asset impairments,0,0,0,254,,,,
-cash,quarter,line,Leasehold impairments,7,1,19,13,,,,
-cash,quarter,line,Accretion of liabilities,8,4,19,13,,,,
-cash,quarter,line,Total (gains) losses on commodity derivatives,914,-80,1201,-218,,,,
-cash,quarter,line,Cash settlements on commodity derivatives,-185,50,-358,107,,,,
-cash,quarter,line,Gains on asset dispositions,0,-37,-24,-342,,,,
-cash,quarter,line,Deferred income tax expense (benefit),-32,263,297,322,,,,
-cash,quarter,line,Share-based compensation,51,24,144,77,,,,
-cash,quarter,line,Other,10,-45,-172,-62,,,,
-cash,quarter,line,"Changes in assets and liabilities, net",-657,-62,-32,189,,,,
-cash,quarter,total,Net cash from operating activities,2808,1690,8137,5177,,,,
-cash,quarter,head,Cash flows from investing activities:,,,,,,,,
-cash,quarter,line,Cash acquired in Merger,0,0,581,0,,,,
-cash,quarter,line,Capital expenditures,-1464,-870,-3621,-2760,,,,
-cash,quarter,line,Acquisitions of property and equipment,-320,-197,-3239,-221,,,,
-cash,quarter,line,"Divestitures of property, equipment and investments",6,38,96,543,,,,
-cash,quarter,line,Distributions from investments,10,7,32,27,,,,
-cash,quarter,line,Contributions to investments and other,-95,-2,-107,-12,,,,
-cash,quarter,total,Net cash from investing activities,-1863,-1024,-6258,-2423,,,,
-cash,quarter,head,Cash flows from financing activities:,,,,,,,,
-cash,quarter,line,Repayments of long-term debt,-750,-485,-1250,-485,,,,
-cash,quarter,line,Repurchases of common stock,-414,-250,-680,-800,,,,
-cash,quarter,line,Dividends paid on common stock,-366,-151,-887,-470,,,,
-cash,quarter,line,Contributions from noncontrolling interests,0,0,0,14,,,,
-cash,quarter,line,Distributions to noncontrolling interests,0,0,0,-23,,,,
-cash,quarter,line,Acquisition of noncontrolling interests,0,-260,0,-260,,,,
-cash,quarter,line,Repayment of finance lease,-3,0,-8,-274,,,,
-cash,quarter,line,Shares exchanged for tax withholdings and other,-9,-1,-80,-25,,,,
-cash,quarter,total,Net cash from financing activities,-1542,-1147,-2905,-2323,,,,
-cash,quarter,line,Effect of exchange rate changes on cash,1,0,5,1,,,,
-cash,quarter,total,"Net change in cash, cash equivalents and restricted cash",-596,-481,-1021,432,,,,
-cash,quarter,line,"Cash, cash equivalents and restricted cash at beginning of period",1009,1759,1434,846,,,,
-cash,quarter,line,"Cash, cash equivalents and restricted cash at end of period",413,1278,413,1278,,,,
-cash,quarter,head,"Reconciliation of cash, cash equivalents and restricted cash:",,,,,,,,
-cash,quarter,line,Cash and cash equivalents,352,1229,352,1229,,,,
-cash,quarter,line,Restricted cash,61,49,61,49,,,,
-cash,quarter,total,"Total cash, cash equivalents and restricted cash",413,1278,413,1278,,,,
+cash,quarter,head,Cash flows from operating activities:,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesContinuingOperationsAbstract
+cash,quarter,line,Net earnings,1008,693,3039,2119,,,,ProfitLoss
+cash,quarter,head,Adjustments to reconcile net earnings to net cash from operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,"Depreciation, depletion and amortization",1684,879,4004,2705,,,,DepreciationDepletionAndAmortization
+cash,quarter,line,Asset impairments,0,0,0,254,,,,ImpairmentOfLongLivedAssetsHeldForUse
+cash,quarter,line,Leasehold impairments,7,1,19,13,,,,ImpairmentOfLeasehold
+cash,quarter,line,Accretion of liabilities,8,4,19,13,,,,AmortizationOfDebtDiscountPremium
+cash,quarter,line,Total (gains) losses on commodity derivatives,914,-80,1201,-218,,,,GainLossOnOilAndGasHedgingActivity
+cash,quarter,line,Cash settlements on commodity derivatives,-185,50,-358,107,,,,dvn_CashSettlementsOnCommodityDerivatives
+cash,quarter,line,Gains on asset dispositions,0,-37,-24,-342,,,,GainLossOnSaleOfPropertyPlantEquipment
+cash,quarter,line,Deferred income tax expense (benefit),-32,263,297,322,,,,DeferredIncomeTaxExpenseBenefit
+cash,quarter,line,Share-based compensation,51,24,144,77,,,,ShareBasedCompensation
+cash,quarter,line,Other,10,-45,-172,-62,,,,OtherOperatingActivitiesCashFlowStatement
+cash,quarter,line,"Changes in assets and liabilities, net",-657,-62,-32,189,,,,IncreaseDecreaseInOperatingCapital
+cash,quarter,total,Net cash from operating activities,2808,1690,8137,5177,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,Cash flows from investing activities:,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesContinuingOperationsAbstract
+cash,quarter,line,Cash acquired in Merger,0,0,581,0,,,,dvn_CashAcquiredFromCoterraAcquisition
+cash,quarter,line,Capital expenditures,-1464,-870,-3621,-2760,,,,PaymentsToAcquireProductiveAssets
+cash,quarter,line,Acquisitions of property and equipment,-320,-197,-3239,-221,,,,dvn_PaymentsToPropertyAndEquipmentAcquisition
+cash,quarter,line,"Divestitures of property, equipment and investments",6,38,96,543,,,,ProceedsFromSaleOfPropertyPlantAndEquipment
+cash,quarter,line,Distributions from investments,10,7,32,27,,,,ProceedsFromSaleOfEquityMethodInvestments
+cash,quarter,line,Contributions to investments and other,-95,-2,-107,-12,,,,PaymentsToAcquireInvestments
+cash,quarter,total,Net cash from investing activities,-1863,-1024,-6258,-2423,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,Cash flows from financing activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesContinuingOperationsAbstract
+cash,quarter,line,Repayments of long-term debt,-750,-485,-1250,-485,,,,RepaymentsOfLongTermDebt
+cash,quarter,line,Repurchases of common stock,-414,-250,-680,-800,,,,PaymentsForRepurchaseOfCommonStock
+cash,quarter,line,Dividends paid on common stock,-366,-151,-887,-470,,,,PaymentsOfOrdinaryDividends
+cash,quarter,line,Contributions from noncontrolling interests,0,0,0,14,,,,ProceedsFromMinorityShareholders
+cash,quarter,line,Distributions to noncontrolling interests,0,0,0,-23,,,,PaymentsToMinorityShareholders
+cash,quarter,line,Acquisition of noncontrolling interests,0,-260,0,-260,,,,PaymentsForRepurchaseOfRedeemableNoncontrollingInterest
+cash,quarter,line,Repayment of finance lease,-3,0,-8,-274,,,,PaymentsOfDebtExtinguishmentCosts
+cash,quarter,line,Shares exchanged for tax withholdings and other,-9,-1,-80,-25,,,,dvn_TaxWithholdingForShareBasedCompensation
+cash,quarter,total,Net cash from financing activities,-1542,-1147,-2905,-2323,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,line,Effect of exchange rate changes on cash,1,0,5,1,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,total,"Net change in cash, cash equivalents and restricted cash",-596,-481,-1021,432,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,"Cash, cash equivalents and restricted cash at beginning of period",1009,1759,1434,846,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,"Cash, cash equivalents and restricted cash at end of period",413,1278,413,1278,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,head,"Reconciliation of cash, cash equivalents and restricted cash:",,,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsAbstract
+cash,quarter,line,Cash and cash equivalents,352,1229,352,1229,,,,CashAndCashEquivalentsAtCarryingValue
+cash,quarter,line,Restricted cash,61,49,61,49,,,,RestrictedCash
+cash,quarter,total,"Total cash, cash equivalents and restricted cash",413,1278,413,1278,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents

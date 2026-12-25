@@ -1,260 +1,260 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2025-12-31,https://www.sec.gov/Archives/edgar/data/51143/000005114326000010/ibm-20251231.htm,filed 2026-02-24,,,,,,
 income,year,title,CONSOLIDATED INCOME STATEMENT - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/51143/000005114326000010/R3.htm,,,,,,,
 income,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-income,year,line,Revenue,67535,62753,61860,,,,,
-income,year,line,Cost,28239,27201,27560,,,,,
-income,year,total,Gross profit,39297,35551,34300,,,,,
-income,year,head,Expense and other (income),,,,,,,,
-income,year,line,"Selling, general and administrative",20123,19688,19003,,,,,
-income,year,line,Research and development,8316,7479,6775,,,,,
-income,year,line,Intellectual property and custom development income,-964,-996,-860,,,,,
-income,year,line,Other (income) and expense,-442,1871,-914,,,,,
-income,year,line,Interest expense,1935,1712,1607,,,,,
-income,year,total,Total expense and other (income),28968,29754,25610,,,,,
-income,year,total,Income from continuing operations before income taxes,10328,5797,8690,,,,,
-income,year,line,Provision for/(benefit from) income taxes,-242,-218,1176,,,,,
-income,year,total,Income from continuing operations,10571,6015,7514,,,,,
-income,year,line,"Income/(loss) from discontinued operations, net of tax",22,8,-12,,,,,
-income,year,total,Net income,10593,6023,7502,,,,,
-income,year,head,Assuming dilution,,,,,,,,
-income,year,line,Continuing operations (in dollars per share),11.14,6.42,8.15,,,,,
-income,year,line,Discontinued operations (in dollars per share),0.02,0.01,-0.01,,,,,
-income,year,total,Total (in dollars per share),11.17,6.43,8.14,,,,,
-income,year,head,Basic,,,,,,,,
-income,year,line,Continuing operations (in dollars per share),11.34,6.53,8.25,,,,,
-income,year,line,Discontinued operations (in dollars per share),0.02,0.01,-0.01,,,,,
-income,year,total,Total (in dollars per share),11.36,6.53,8.23,,,,,
-income,year,head,Weighted-average number of common shares outstanding,,,,,,,,
-income,year,line,Assuming dilution (in shares),948675228,937161224,922073828,,,,,
-income,year,line,Basic (in shares),932293927,921767834,911210319,,,,,
-income,year,head,Services,,,,,,,,
-income,year,line,Revenue,30714,29813,30378,,,,,
-income,year,line,Cost,20975,20529,21051,,,,,
-income,year,head,Sales,,,,,,,,
-income,year,line,Revenue,36085,32231,30745,,,,,
-income,year,line,Cost,6861,6303,6127,,,,,
-income,year,head,Financing,,,,,,,,
-income,year,line,Revenue,737,709,737,,,,,
-income,year,line,Cost,403,369,382,,,,,
+income,year,line,Revenue,67535,62753,61860,,,,,Revenues
+income,year,line,Cost,28239,27201,27560,,,,,CostOfRevenue
+income,year,total,Gross profit,39297,35551,34300,,,,,GrossProfit
+income,year,head,Expense and other (income),,,,,,,,ibm_ExpenseAndOtherIncomeAbstract
+income,year,line,"Selling, general and administrative",20123,19688,19003,,,,,SellingGeneralAndAdministrativeExpense
+income,year,line,Research and development,8316,7479,6775,,,,,ResearchAndDevelopmentExpense
+income,year,line,Intellectual property and custom development income,-964,-996,-860,,,,,ibm_IntellectualPropertyAndCustomDevelopmentIncome
+income,year,line,Other (income) and expense,-442,1871,-914,,,,,ibm_OtherExpenseAndIncome
+income,year,line,Interest expense,1935,1712,1607,,,,,InterestExpense
+income,year,total,Total expense and other (income),28968,29754,25610,,,,,ibm_ExpenseAndIncomeOther
+income,year,total,Income from continuing operations before income taxes,10328,5797,8690,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,Provision for/(benefit from) income taxes,-242,-218,1176,,,,,IncomeTaxExpenseBenefit
+income,year,total,Income from continuing operations,10571,6015,7514,,,,,IncomeLossFromContinuingOperations
+income,year,line,"Income/(loss) from discontinued operations, net of tax",22,8,-12,,,,,IncomeLossFromDiscontinuedOperationsNetOfTaxAttributableToReportingEntity
+income,year,total,Net income,10593,6023,7502,,,,,NetIncomeLoss
+income,year,head,Assuming dilution,,,,,,,,EarningsPerShareDilutedAbstract
+income,year,line,Continuing operations (in dollars per share),11.14,6.42,8.15,,,,,IncomeLossFromContinuingOperationsPerDilutedShare
+income,year,line,Discontinued operations (in dollars per share),0.02,0.01,-0.01,,,,,IncomeLossFromDiscontinuedOperationsNetOfTaxPerDilutedShare
+income,year,total,Total (in dollars per share),11.17,6.43,8.14,,,,,EarningsPerShareDiluted
+income,year,head,Basic,,,,,,,,EarningsPerShareBasicAbstract
+income,year,line,Continuing operations (in dollars per share),11.34,6.53,8.25,,,,,IncomeLossFromContinuingOperationsPerBasicShare
+income,year,line,Discontinued operations (in dollars per share),0.02,0.01,-0.01,,,,,IncomeLossFromDiscontinuedOperationsNetOfTaxPerBasicShare
+income,year,total,Total (in dollars per share),11.36,6.53,8.23,,,,,EarningsPerShareBasic
+income,year,head,Weighted-average number of common shares outstanding,,,,,,,,WeightedAverageNumberOfSharesOutstandingAbstract
+income,year,line,Assuming dilution (in shares),948675228,937161224,922073828,,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,year,line,Basic (in shares),932293927,921767834,911210319,,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,year,head,Services,,,,,,,,srt_ProductOrServiceAxis=us-gaap_TechnologyServiceMember
+income,year,line,Revenue,30714,29813,30378,,,,,Revenues
+income,year,line,Cost,20975,20529,21051,,,,,CostOfRevenue
+income,year,head,Sales,,,,,,,,srt_ProductOrServiceAxis=us-gaap_ProductMember
+income,year,line,Revenue,36085,32231,30745,,,,,Revenues
+income,year,line,Cost,6861,6303,6127,,,,,CostOfRevenue
+income,year,head,Financing,,,,,,,,srt_ProductOrServiceAxis=us-gaap_FinancialServiceMember
+income,year,line,Revenue,737,709,737,,,,,Revenues
+income,year,line,Cost,403,369,382,,,,,CostOfRevenue
 balance,year,title,CONSOLIDATED BALANCE SHEET - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/51143/000005114326000010/R5.htm,,,,,,,
 balance,year,dates,,"at Dec. 31, 2025","at Dec. 31, 2024",,,,,,
-balance,year,head,Current assets,,,,,,,,
-balance,year,line,Cash and cash equivalents,13587,13947,,,,,,
-balance,year,line,Restricted cash,54,214,,,,,,
-balance,year,line,Marketable securities,830,644,,,,,,
-balance,year,line,Notes and accounts receivable—trade (net of allowances of $99 in 2025 and $114 in 2024),8112,6804,,,,,,
-balance,year,head,Short-term financing receivables,,,,,,,,
-balance,year,line,Held for investment (net of allowances of $106 in 2025 and $109 in 2024),7344,6259,,,,,,
-balance,year,line,Held for sale,1131,900,,,,,,
-balance,year,line,Other accounts receivable (net of allowances of $37 in 2025 and $31 in 2024),1052,947,,,,,,
-balance,year,line,Inventory,1220,1289,,,,,,
-balance,year,line,Deferred costs,1084,959,,,,,,
-balance,year,line,Prepaid expenses and other current assets,2530,2520,,,,,,
-balance,year,total,Total current assets,36944,34482,,,,,,
-balance,year,line,"Property, plant and equipment",17874,17691,,,,,,
-balance,year,line,Less: Accumulated depreciation,11975,11959,,,,,,
-balance,year,total,"Property, plant and equipment—net",5899,5731,,,,,,
-balance,year,line,Operating right-of-use assets—net,3129,3197,,,,,,
-balance,year,line,Long-term financing receivables (net of allowances of $34 in 2025 and $19 in 2024),7708,5353,,,,,,
-balance,year,line,Prepaid pension assets,7544,7492,,,,,,
-balance,year,line,Deferred costs,825,788,,,,,,
-balance,year,line,Deferred taxes,8610,6978,,,,,,
-balance,year,line,Goodwill,67717,60706,,,,,,
-balance,year,line,Intangible assets—net,11391,10660,,,,,,
-balance,year,line,Investments and sundry assets,2112,1787,,,,,,
-balance,year,total,Total assets,151880,137175,,,,,,
-balance,year,head,Current liabilities,,,,,,,,
-balance,year,line,Taxes,2347,2033,,,,,,
-balance,year,line,Short-term debt,6424,5089,,,,,,
-balance,year,line,Accounts payable,4756,4032,,,,,,
-balance,year,line,Compensation and benefits,4114,3605,,,,,,
-balance,year,line,Deferred income,16101,13907,,,,,,
-balance,year,line,Operating lease liabilities,800,768,,,,,,
-balance,year,line,Other accrued expenses and liabilities,4116,3709,,,,,,
-balance,year,total,Total current liabilities,38658,33142,,,,,,
-balance,year,line,Long-term debt,54836,49884,,,,,,
-balance,year,line,Retirement and nonpension postretirement benefit obligations,9018,9432,,,,,,
-balance,year,line,Deferred income,4271,3622,,,,,,
-balance,year,line,Operating lease liabilities,2547,2655,,,,,,
-balance,year,line,Other liabilities,9810,11048,,,,,,
-balance,year,total,Total liabilities,119139,109783,,,,,,
-balance,year,head,Commitments and Contingencies,,,,,,,,
-balance,year,head,IBM stockholders' equity,,,,,,,,
-balance,year,line,Common stock and additional paid-in capital,63318,61380,,,,,,
-balance,year,line,Retained earnings,155648,151163,,,,,,
-balance,year,line,"Treasury stock, at cost (shares: 2025—1,353,666,394; 2024—1,352,874,243)",-170605,-169968,,,,,,
-balance,year,line,Accumulated other comprehensive income/(loss),-15713,-15269,,,,,,
-balance,year,total,Total IBM stockholders' equity,32648,27307,,,,,,
-balance,year,line,Noncontrolling interests,93,86,,,,,,
-balance,year,total,Total equity,32740,27393,,,,,,
-balance,year,total,Total liabilities and equity,151880,137175,,,,,,
+balance,year,head,Current assets,,,,,,,,AssetsCurrentAbstract
+balance,year,line,Cash and cash equivalents,13587,13947,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,year,line,Restricted cash,54,214,,,,,,RestrictedCash
+balance,year,line,Marketable securities,830,644,,,,,,DebtSecuritiesAvailableForSaleExcludingAccruedInterestCurrent
+balance,year,line,Notes and accounts receivable—trade (net of allowances of $99 in 2025 and $114 in 2024),8112,6804,,,,,,AccountsReceivableNetCurrent
+balance,year,head,Short-term financing receivables,,,,,,,,AccountsNotesAndLoansReceivableNetCurrentAbstract
+balance,year,line,Held for investment (net of allowances of $106 in 2025 and $109 in 2024),7344,6259,,,,,,ibm_NotesAndLoansReceivableAndNetInvestmentInLeaseHeldForInvestmentNetCurrent
+balance,year,line,Held for sale,1131,900,,,,,,TradeAndLoansReceivablesHeldForSaleNetNotPartOfDisposalGroup
+balance,year,line,Other accounts receivable (net of allowances of $37 in 2025 and $31 in 2024),1052,947,,,,,,OtherReceivablesNetCurrent
+balance,year,line,Inventory,1220,1289,,,,,,InventoryNet
+balance,year,line,Deferred costs,1084,959,,,,,,CapitalizedContractCostNetCurrent
+balance,year,line,Prepaid expenses and other current assets,2530,2520,,,,,,PrepaidExpenseAndOtherAssetsCurrent
+balance,year,total,Total current assets,36944,34482,,,,,,AssetsCurrent
+balance,year,line,"Property, plant and equipment",17874,17691,,,,,,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetBeforeAccumulatedDepreciationAndAmortization
+balance,year,line,Less: Accumulated depreciation,11975,11959,,,,,,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAccumulatedDepreciationAndAmortization
+balance,year,total,"Property, plant and equipment—net",5899,5731,,,,,,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization
+balance,year,line,Operating right-of-use assets—net,3129,3197,,,,,,OperatingLeaseRightOfUseAsset
+balance,year,line,Long-term financing receivables (net of allowances of $34 in 2025 and $19 in 2024),7708,5353,,,,,,NotesAndLoansReceivableNetNoncurrent
+balance,year,line,Prepaid pension assets,7544,7492,,,,,,DefinedBenefitPlanAssetsForPlanBenefitsNoncurrent
+balance,year,line,Deferred costs,825,788,,,,,,CapitalizedContractCostNetNoncurrent
+balance,year,line,Deferred taxes,8610,6978,,,,,,DeferredIncomeTaxAssetsNet
+balance,year,line,Goodwill,67717,60706,,,,,,Goodwill
+balance,year,line,Intangible assets—net,11391,10660,,,,,,FiniteLivedIntangibleAssetsNet
+balance,year,line,Investments and sundry assets,2112,1787,,,,,,InvestmentsAndOtherNoncurrentAssets
+balance,year,total,Total assets,151880,137175,,,,,,Assets
+balance,year,head,Current liabilities,,,,,,,,LiabilitiesCurrentAbstract
+balance,year,line,Taxes,2347,2033,,,,,,TaxesPayableCurrent
+balance,year,line,Short-term debt,6424,5089,,,,,,ShortTermBorrowings
+balance,year,line,Accounts payable,4756,4032,,,,,,AccountsPayableCurrent
+balance,year,line,Compensation and benefits,4114,3605,,,,,,EmployeeRelatedLiabilitiesCurrent
+balance,year,line,Deferred income,16101,13907,,,,,,DeferredRevenueCurrent
+balance,year,line,Operating lease liabilities,800,768,,,,,,OperatingLeaseLiabilityCurrent
+balance,year,line,Other accrued expenses and liabilities,4116,3709,,,,,,ibm_AccruedLiabilitiesAndOtherLiabilitiesCurrent
+balance,year,total,Total current liabilities,38658,33142,,,,,,LiabilitiesCurrent
+balance,year,line,Long-term debt,54836,49884,,,,,,LongTermDebtNoncurrent
+balance,year,line,Retirement and nonpension postretirement benefit obligations,9018,9432,,,,,,PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent
+balance,year,line,Deferred income,4271,3622,,,,,,DeferredRevenueNoncurrent
+balance,year,line,Operating lease liabilities,2547,2655,,,,,,OperatingLeaseLiabilityNoncurrent
+balance,year,line,Other liabilities,9810,11048,,,,,,OtherLiabilitiesNoncurrent
+balance,year,total,Total liabilities,119139,109783,,,,,,Liabilities
+balance,year,head,Commitments and Contingencies,,,,,,,,CommitmentsAndContingencies
+balance,year,head,IBM stockholders' equity,,,,,,,,StockholdersEquityAbstract
+balance,year,line,Common stock and additional paid-in capital,63318,61380,,,,,,CommonStocksIncludingAdditionalPaidInCapital
+balance,year,line,Retained earnings,155648,151163,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,line,"Treasury stock, at cost (shares: 2025—1,353,666,394; 2024—1,352,874,243)",-170605,-169968,,,,,,TreasuryStockCommonValue
+balance,year,line,Accumulated other comprehensive income/(loss),-15713,-15269,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,total,Total IBM stockholders' equity,32648,27307,,,,,,StockholdersEquity
+balance,year,line,Noncontrolling interests,93,86,,,,,,MinorityInterest
+balance,year,total,Total equity,32740,27393,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,year,total,Total liabilities and equity,151880,137175,,,,,,LiabilitiesAndStockholdersEquity
 cash,year,title,CONSOLIDATED STATEMENT OF CASH FLOWS - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/51143/000005114326000010/R7.htm,,,,,,,
 cash,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-cash,year,head,Cash flows from operating activities,,,,,,,,
-cash,year,line,Net income,10593,6023,7502,,,,,
-cash,year,head,Adjustments to reconcile net income to cash provided by operating activities,,,,,,,,
-cash,year,line,Pension settlement charges,0,3113,0,,,,,
-cash,year,line,Depreciation,2284,2168,2109,,,,,
-cash,year,line,Amortization of capitalized software and acquired intangible assets,2737,2499,2287,,,,,
-cash,year,line,Stock-based compensation,1715,1311,1133,,,,,
-cash,year,line,Deferred taxes,-957,-2330,-1114,,,,,
-cash,year,line,"Net (gain)/loss on divestitures, asset sales and other",-39,-652,-170,,,,,
-cash,year,head,"Change in operating assets and liabilities, net of acquisitions/divestitures",,,,,,,,
-cash,year,line,Receivables (including financing receivables),-4278,-374,725,,,,,
-cash,year,line,Retirement related,-50,265,-462,,,,,
-cash,year,line,Inventory,70,-166,390,,,,,
-cash,year,line,Other assets/other liabilities,495,1601,1466,,,,,
-cash,year,line,Accounts payable,624,-13,65,,,,,
-cash,year,total,Net cash provided by operating activities,13193,13445,13931,,,,,
-cash,year,head,Cash flows from investing activities,,,,,,,,
-cash,year,line,"Payments for property, plant and equipment",-1091,-1048,-1245,,,,,
-cash,year,line,"Proceeds from disposition of property, plant and equipment/other",121,557,321,,,,,
-cash,year,line,Investment in software,-647,-637,-565,,,,,
-cash,year,line,Purchases of marketable securities and other investments,-10095,-7762,-11143,,,,,
-cash,year,line,Proceeds from disposition of marketable securities and other investments,9704,6544,10647,,,,,
-cash,year,line,"Acquisition of businesses, net of cash acquired",-8294,-3289,-5082,,,,,
-cash,year,line,"Divestiture of businesses, net of cash transferred",-1,698,-4,,,,,
-cash,year,total,Net cash provided by/(used in) investing activities,-10302,-4937,-7070,,,,,
-cash,year,head,Cash flows from financing activities,,,,,,,,
-cash,year,line,Proceeds from new debt,8391,5705,9586,,,,,
-cash,year,line,Payments to settle debt,-5489,-6615,-5082,,,,,
-cash,year,line,Short-term borrowings/(repayments) less than 90 days—net,-29,30,-7,,,,,
-cash,year,line,Common stock repurchases for tax withholdings,-1018,-651,-402,,,,,
-cash,year,line,Proceeds from issuance of shares,710,745,414,,,,,
-cash,year,line,Financing—other,-139,-145,-239,,,,,
-cash,year,line,Cash dividends paid,-6255,-6147,-6040,,,,,
-cash,year,total,Net cash provided by/(used in) financing activities,-3829,-7079,-1769,,,,,
-cash,year,line,"Effect of exchange rate changes on cash, cash equivalents and restricted cash",418,-359,9,,,,,
-cash,year,total,"Net change in cash, cash equivalents and restricted cash",-520,1071,5101,,,,,
-cash,year,line,"Cash, cash equivalents and restricted cash at January 1",14160,13089,7988,,,,,
-cash,year,line,"Cash, cash equivalents and restricted cash at December 31",13640,14160,13089,,,,,
-cash,year,head,Supplemental data,,,,,,,,
-cash,year,line,Income taxes paid—net of refunds received,1948,1723,1564,,,,,
-cash,year,line,Interest paid on debt,2042,1978,1668,,,,,
+cash,year,head,Cash flows from operating activities,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Net income,10593,6023,7502,,,,,NetIncomeLoss
+cash,year,head,Adjustments to reconcile net income to cash provided by operating activities,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Pension settlement charges,0,3113,0,,,,,ibm_PensionSettlementCharge
+cash,year,line,Depreciation,2284,2168,2109,,,,,Depreciation
+cash,year,line,Amortization of capitalized software and acquired intangible assets,2737,2499,2287,,,,,AmortizationOfIntangibleAssets
+cash,year,line,Stock-based compensation,1715,1311,1133,,,,,ShareBasedCompensation
+cash,year,line,Deferred taxes,-957,-2330,-1114,,,,,DeferredIncomeTaxExpenseBenefit
+cash,year,line,"Net (gain)/loss on divestitures, asset sales and other",-39,-652,-170,,,,,ibm_NetGainLossOnDivestituresAssetSalesAndOther
+cash,year,head,"Change in operating assets and liabilities, net of acquisitions/divestitures",,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,Receivables (including financing receivables),-4278,-374,725,,,,,IncreaseDecreaseInReceivables
+cash,year,line,Retirement related,-50,265,-462,,,,,ibm_IncreaseDecreaseInRetirementRelatedAssetsAndLiabilities
+cash,year,line,Inventory,70,-166,390,,,,,IncreaseDecreaseInInventories
+cash,year,line,Other assets/other liabilities,495,1601,1466,,,,,IncreaseDecreaseInOtherOperatingCapitalNet
+cash,year,line,Accounts payable,624,-13,65,,,,,IncreaseDecreaseInAccountsPayable
+cash,year,total,Net cash provided by operating activities,13193,13445,13931,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,Cash flows from investing activities,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,year,line,"Payments for property, plant and equipment",-1091,-1048,-1245,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,year,line,"Proceeds from disposition of property, plant and equipment/other",121,557,321,,,,,ProceedsFromSaleOfProductiveAssets
+cash,year,line,Investment in software,-647,-637,-565,,,,,ibm_PaymentsToAcquireAndDevelopSoftware
+cash,year,line,Purchases of marketable securities and other investments,-10095,-7762,-11143,,,,,PaymentsToAcquireInvestments
+cash,year,line,Proceeds from disposition of marketable securities and other investments,9704,6544,10647,,,,,ProceedsFromSaleMaturityAndCollectionsOfInvestments
+cash,year,line,"Acquisition of businesses, net of cash acquired",-8294,-3289,-5082,,,,,PaymentsToAcquireBusinessesNetOfCashAcquired
+cash,year,line,"Divestiture of businesses, net of cash transferred",-1,698,-4,,,,,ProceedsFromDivestitureOfBusinessesNetOfCashDivested
+cash,year,total,Net cash provided by/(used in) investing activities,-10302,-4937,-7070,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,Cash flows from financing activities,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,Proceeds from new debt,8391,5705,9586,,,,,ProceedsFromIssuanceOfLongTermDebtAndCapitalSecuritiesNet
+cash,year,line,Payments to settle debt,-5489,-6615,-5082,,,,,RepaymentsOfLongTermDebtAndCapitalSecurities
+cash,year,line,Short-term borrowings/(repayments) less than 90 days—net,-29,30,-7,,,,,ProceedsFromRepaymentsOfShortTermDebtMaturingInThreeMonthsOrLess
+cash,year,line,Common stock repurchases for tax withholdings,-1018,-651,-402,,,,,PaymentsRelatedToTaxWithholdingForShareBasedCompensation
+cash,year,line,Proceeds from issuance of shares,710,745,414,,,,,ProceedsFromIssuanceOrSaleOfEquity
+cash,year,line,Financing—other,-139,-145,-239,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,year,line,Cash dividends paid,-6255,-6147,-6040,,,,,PaymentsOfDividendsCommonStock
+cash,year,total,Net cash provided by/(used in) financing activities,-3829,-7079,-1769,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,line,"Effect of exchange rate changes on cash, cash equivalents and restricted cash",418,-359,9,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,total,"Net change in cash, cash equivalents and restricted cash",-520,1071,5101,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,"Cash, cash equivalents and restricted cash at January 1",14160,13089,7988,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,"Cash, cash equivalents and restricted cash at December 31",13640,14160,13089,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,head,Supplemental data,,,,,,,,SupplementalCashFlowInformationAbstract
+cash,year,line,Income taxes paid—net of refunds received,1948,1723,1564,,,,,IncomeTaxesPaidNet
+cash,year,line,Interest paid on debt,2042,1978,1668,,,,,InterestPaidNet
 report,quarter,10-Q,for the period to 2026-09-30,https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm,filed 2026-10-22,,,,,,
 income,quarter,title,CONSOLIDATED INCOME STATEMENT - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/R2.htm,,,,,,,
 income,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-income,quarter,line,Revenue,17103,16331,50182,47849,,,,
-income,quarter,line,Cost,7389,6970,21611,20481,,,,
-income,quarter,total,Gross profit,9714,9360,28571,27369,,,,
-income,quarter,head,Expense and other (income):,,,,,,,,
-income,quarter,line,"Selling, general and administrative",4620,4748,14691,14661,,,,
-income,quarter,line,Research and development,2378,2082,6863,6129,,,,
-income,quarter,line,Intellectual property and custom development income,-164,-219,-501,-687,,,,
-income,quarter,line,Other (income) and expense,-109,-173,-296,-376,,,,
-income,quarter,line,Interest expense,491,492,1451,1457,,,,
-income,quarter,total,Total expense and other (income),7217,6931,22208,21184,,,,
-income,quarter,total,Income from continuing operations before income taxes,2497,2430,6363,6185,,,,
-income,quarter,line,Provision for/(benefit from) income taxes,298,686,782,1193,,,,
-income,quarter,total,Income from continuing operations,2199,1744,5581,4992,,,,
-income,quarter,line,"Income/(loss) from discontinued operations, net of tax",-10,0,-10,1,,,,
-income,quarter,total,Net income,2190,1744,5571,4993,,,,
-income,quarter,head,Assuming dilution:,,,,,,,,
-income,quarter,line,Continuing operations (in dollars per share),2.31,1.84,5.86,5.27,,,,
-income,quarter,line,Discontinued operations (in dollars per share),-0.01,0.00,-0.01,0.00,,,,
-income,quarter,total,Total (in dollars per share),2.30,1.84,5.85,5.27,,,,
-income,quarter,head,Basic:,,,,,,,,
-income,quarter,line,Continuing operations (in dollars per share),2.33,1.87,5.93,5.36,,,,
-income,quarter,line,Discontinued operations (in dollars per share),-0.01,0.00,-0.01,0.00,,,,
-income,quarter,total,Total (in dollars per share),2.32,1.87,5.92,5.36,,,,
-income,quarter,head,Weighted-average number of common shares outstanding:,,,,,,,,
-income,quarter,line,Assuming dilution (in shares),953523487,948931026,952972693,947420391,,,,
-income,quarter,line,Basic (in shares),944400458,933861791,941375371,930891930,,,,
-income,quarter,head,Services,,,,,,,,
-income,quarter,line,Revenue,8000,7724,23615,22686,,,,
-income,quarter,line,Cost,5441,5224,15979,15506,,,,
-income,quarter,head,Sales,,,,,,,,
-income,quarter,line,Revenue,8912,8407,25970,24606,,,,
-income,quarter,line,Cost,1834,1637,5287,4672,,,,
-income,quarter,head,Financing,,,,,,,,
-income,quarter,line,Revenue,192,200,598,557,,,,
-income,quarter,line,Cost,114,109,345,303,,,,
+income,quarter,line,Revenue,17103,16331,50182,47849,,,,Revenues
+income,quarter,line,Cost,7389,6970,21611,20481,,,,CostOfRevenue
+income,quarter,total,Gross profit,9714,9360,28571,27369,,,,GrossProfit
+income,quarter,head,Expense and other (income):,,,,,,,,ibm_ExpenseAndOtherIncomeAbstract
+income,quarter,line,"Selling, general and administrative",4620,4748,14691,14661,,,,SellingGeneralAndAdministrativeExpense
+income,quarter,line,Research and development,2378,2082,6863,6129,,,,ResearchAndDevelopmentExpense
+income,quarter,line,Intellectual property and custom development income,-164,-219,-501,-687,,,,ibm_IntellectualPropertyAndCustomDevelopmentIncome
+income,quarter,line,Other (income) and expense,-109,-173,-296,-376,,,,ibm_OtherExpenseAndIncome
+income,quarter,line,Interest expense,491,492,1451,1457,,,,InterestExpense
+income,quarter,total,Total expense and other (income),7217,6931,22208,21184,,,,ibm_ExpenseAndIncomeOther
+income,quarter,total,Income from continuing operations before income taxes,2497,2430,6363,6185,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,quarter,line,Provision for/(benefit from) income taxes,298,686,782,1193,,,,IncomeTaxExpenseBenefit
+income,quarter,total,Income from continuing operations,2199,1744,5581,4992,,,,IncomeLossFromContinuingOperations
+income,quarter,line,"Income/(loss) from discontinued operations, net of tax",-10,0,-10,1,,,,IncomeLossFromDiscontinuedOperationsNetOfTaxAttributableToReportingEntity
+income,quarter,total,Net income,2190,1744,5571,4993,,,,NetIncomeLoss
+income,quarter,head,Assuming dilution:,,,,,,,,EarningsPerShareDilutedAbstract
+income,quarter,line,Continuing operations (in dollars per share),2.31,1.84,5.86,5.27,,,,IncomeLossFromContinuingOperationsPerDilutedShare
+income,quarter,line,Discontinued operations (in dollars per share),-0.01,0.00,-0.01,0.00,,,,IncomeLossFromDiscontinuedOperationsNetOfTaxPerDilutedShare
+income,quarter,total,Total (in dollars per share),2.30,1.84,5.85,5.27,,,,EarningsPerShareDiluted
+income,quarter,head,Basic:,,,,,,,,EarningsPerShareBasicAbstract
+income,quarter,line,Continuing operations (in dollars per share),2.33,1.87,5.93,5.36,,,,IncomeLossFromContinuingOperationsPerBasicShare
+income,quarter,line,Discontinued operations (in dollars per share),-0.01,0.00,-0.01,0.00,,,,IncomeLossFromDiscontinuedOperationsNetOfTaxPerBasicShare
+income,quarter,total,Total (in dollars per share),2.32,1.87,5.92,5.36,,,,EarningsPerShareBasic
+income,quarter,head,Weighted-average number of common shares outstanding:,,,,,,,,WeightedAverageNumberOfSharesOutstandingAbstract
+income,quarter,line,Assuming dilution (in shares),953523487,948931026,952972693,947420391,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,quarter,line,Basic (in shares),944400458,933861791,941375371,930891930,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,quarter,head,Services,,,,,,,,srt_ProductOrServiceAxis=us-gaap_TechnologyServiceMember
+income,quarter,line,Revenue,8000,7724,23615,22686,,,,Revenues
+income,quarter,line,Cost,5441,5224,15979,15506,,,,CostOfRevenue
+income,quarter,head,Sales,,,,,,,,srt_ProductOrServiceAxis=us-gaap_ProductMember
+income,quarter,line,Revenue,8912,8407,25970,24606,,,,Revenues
+income,quarter,line,Cost,1834,1637,5287,4672,,,,CostOfRevenue
+income,quarter,head,Financing,,,,,,,,srt_ProductOrServiceAxis=us-gaap_FinancialServiceMember
+income,quarter,line,Revenue,192,200,598,557,,,,Revenues
+income,quarter,line,Cost,114,109,345,303,,,,CostOfRevenue
 balance,quarter,title,CONSOLIDATED BALANCE SHEET - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/R4.htm,,,,,,,
 balance,quarter,dates,,"at Sep. 30, 2026","at Dec. 31, 2025",,,,,,
-balance,quarter,head,Current assets:,,,,,,,,
-balance,quarter,line,Cash and cash equivalents,9233,13587,,,,,,
-balance,quarter,line,Restricted cash,48,54,,,,,,
-balance,quarter,line,Marketable securities,1825,830,,,,,,
-balance,quarter,line,Notes and accounts receivable — trade (net of allowances of $115 in 2026 and $99 in 2025),5794,8112,,,,,,
-balance,quarter,head,Short-term financing receivables:,,,,,,,,
-balance,quarter,line,Held for investment (net of allowances of $92 in 2026 and $106 in 2025),5638,7344,,,,,,
-balance,quarter,line,Held for sale,774,1131,,,,,,
-balance,quarter,line,Other accounts receivable (net of allowances of $29 in 2026 and $37 in 2025),1673,1052,,,,,,
-balance,quarter,head,"Inventory, at lower of average cost or net realizable value:",,,,,,,,
-balance,quarter,line,Finished goods,320,230,,,,,,
-balance,quarter,line,Work in process and raw materials,1625,990,,,,,,
-balance,quarter,total,Total inventory,1945,1220,,,,,,
-balance,quarter,line,Deferred costs,1177,1084,,,,,,
-balance,quarter,line,Prepaid expenses and other current assets,3083,2530,,,,,,
-balance,quarter,total,Total current assets,31192,36944,,,,,,
-balance,quarter,line,"Property, plant and equipment",17692,17874,,,,,,
-balance,quarter,line,Less: Accumulated depreciation,11649,11975,,,,,,
-balance,quarter,total,"Property, plant and equipment — net",6043,5899,,,,,,
-balance,quarter,line,Operating right-of-use assets — net,3114,3129,,,,,,
-balance,quarter,line,Long-term financing receivables (net of allowances of $28 in 2026 and $34 in 2025),6844,7708,,,,,,
-balance,quarter,line,Prepaid pension assets,7715,7544,,,,,,
-balance,quarter,line,Deferred costs,808,825,,,,,,
-balance,quarter,line,Deferred taxes,8827,8610,,,,,,
-balance,quarter,line,Goodwill,74916,67717,,,,,,
-balance,quarter,line,Intangible assets — net,13603,11391,,,,,,
-balance,quarter,line,Investments and sundry assets,1950,2112,,,,,,
-balance,quarter,total,Total assets,155011,151880,,,,,,
-balance,quarter,head,Current liabilities:,,,,,,,,
-balance,quarter,line,Taxes,1867,2347,,,,,,
-balance,quarter,line,Short-term debt,7013,6424,,,,,,
-balance,quarter,line,Accounts payable,4491,4756,,,,,,
-balance,quarter,line,Compensation and benefits,3668,4114,,,,,,
-balance,quarter,line,Deferred income,15164,16101,,,,,,
-balance,quarter,line,Operating lease liabilities,749,800,,,,,,
-balance,quarter,line,Other accrued expenses and liabilities,3534,4116,,,,,,
-balance,quarter,total,Total current liabilities,36485,38658,,,,,,
-balance,quarter,line,Long-term debt,56804,54836,,,,,,
-balance,quarter,line,Retirement and nonpension postretirement benefit obligations,8452,9018,,,,,,
-balance,quarter,line,Deferred income,4318,4271,,,,,,
-balance,quarter,line,Operating lease liabilities,2574,2547,,,,,,
-balance,quarter,line,Other liabilities,10172,9810,,,,,,
-balance,quarter,total,Total liabilities,118805,119139,,,,,,
-balance,quarter,head,IBM stockholders’ equity:,,,,,,,,
-balance,quarter,line,Common stock,65137,63318,,,,,,
-balance,quarter,line,Retained earnings,156576,155648,,,,,,
-balance,quarter,line,Treasury stock - at cost,-171191,-170605,,,,,,
-balance,quarter,line,Accumulated other comprehensive income/(loss),-14985,-15713,,,,,,
-balance,quarter,total,Total IBM stockholders’ equity,35537,32648,,,,,,
-balance,quarter,line,Noncontrolling interests,669,93,,,,,,
-balance,quarter,total,Total equity,36206,32740,,,,,,
-balance,quarter,total,Total liabilities and equity,155011,151880,,,,,,
+balance,quarter,head,Current assets:,,,,,,,,AssetsCurrentAbstract
+balance,quarter,line,Cash and cash equivalents,9233,13587,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,quarter,line,Restricted cash,48,54,,,,,,RestrictedCash
+balance,quarter,line,Marketable securities,1825,830,,,,,,DebtSecuritiesAvailableForSaleExcludingAccruedInterestCurrent
+balance,quarter,line,Notes and accounts receivable — trade (net of allowances of $115 in 2026 and $99 in 2025),5794,8112,,,,,,AccountsReceivableNetCurrent
+balance,quarter,head,Short-term financing receivables:,,,,,,,,AccountsNotesAndLoansReceivableNetCurrentAbstract
+balance,quarter,line,Held for investment (net of allowances of $92 in 2026 and $106 in 2025),5638,7344,,,,,,ibm_NotesAndLoansReceivableAndNetInvestmentInLeaseHeldForInvestmentNetCurrent
+balance,quarter,line,Held for sale,774,1131,,,,,,TradeAndLoansReceivablesHeldForSaleNetNotPartOfDisposalGroup
+balance,quarter,line,Other accounts receivable (net of allowances of $29 in 2026 and $37 in 2025),1673,1052,,,,,,OtherReceivablesNetCurrent
+balance,quarter,head,"Inventory, at lower of average cost or net realizable value:",,,,,,,,InventoryNetAbstract
+balance,quarter,line,Finished goods,320,230,,,,,,InventoryFinishedGoodsNetOfReserves
+balance,quarter,line,Work in process and raw materials,1625,990,,,,,,InventoryWorkInProcessAndRawMaterialsNetOfReserves
+balance,quarter,total,Total inventory,1945,1220,,,,,,InventoryNet
+balance,quarter,line,Deferred costs,1177,1084,,,,,,CapitalizedContractCostNetCurrent
+balance,quarter,line,Prepaid expenses and other current assets,3083,2530,,,,,,PrepaidExpenseAndOtherAssetsCurrent
+balance,quarter,total,Total current assets,31192,36944,,,,,,AssetsCurrent
+balance,quarter,line,"Property, plant and equipment",17692,17874,,,,,,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetBeforeAccumulatedDepreciationAndAmortization
+balance,quarter,line,Less: Accumulated depreciation,11649,11975,,,,,,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAccumulatedDepreciationAndAmortization
+balance,quarter,total,"Property, plant and equipment — net",6043,5899,,,,,,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization
+balance,quarter,line,Operating right-of-use assets — net,3114,3129,,,,,,OperatingLeaseRightOfUseAsset
+balance,quarter,line,Long-term financing receivables (net of allowances of $28 in 2026 and $34 in 2025),6844,7708,,,,,,ibm_NotesReceivableAndNetInvestmentInLeaseNoncurrent
+balance,quarter,line,Prepaid pension assets,7715,7544,,,,,,DefinedBenefitPlanAssetsForPlanBenefitsNoncurrent
+balance,quarter,line,Deferred costs,808,825,,,,,,CapitalizedContractCostNetNoncurrent
+balance,quarter,line,Deferred taxes,8827,8610,,,,,,DeferredIncomeTaxAssetsNet
+balance,quarter,line,Goodwill,74916,67717,,,,,,Goodwill
+balance,quarter,line,Intangible assets — net,13603,11391,,,,,,FiniteLivedIntangibleAssetsNet
+balance,quarter,line,Investments and sundry assets,1950,2112,,,,,,InvestmentsAndOtherNoncurrentAssets
+balance,quarter,total,Total assets,155011,151880,,,,,,Assets
+balance,quarter,head,Current liabilities:,,,,,,,,LiabilitiesCurrentAbstract
+balance,quarter,line,Taxes,1867,2347,,,,,,TaxesPayableCurrent
+balance,quarter,line,Short-term debt,7013,6424,,,,,,ShortTermBorrowings
+balance,quarter,line,Accounts payable,4491,4756,,,,,,AccountsPayableCurrent
+balance,quarter,line,Compensation and benefits,3668,4114,,,,,,EmployeeRelatedLiabilitiesCurrent
+balance,quarter,line,Deferred income,15164,16101,,,,,,DeferredRevenueCurrent
+balance,quarter,line,Operating lease liabilities,749,800,,,,,,OperatingLeaseLiabilityCurrent
+balance,quarter,line,Other accrued expenses and liabilities,3534,4116,,,,,,ibm_AccruedLiabilitiesAndOtherLiabilitiesCurrent
+balance,quarter,total,Total current liabilities,36485,38658,,,,,,LiabilitiesCurrent
+balance,quarter,line,Long-term debt,56804,54836,,,,,,LongTermDebtNoncurrent
+balance,quarter,line,Retirement and nonpension postretirement benefit obligations,8452,9018,,,,,,PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent
+balance,quarter,line,Deferred income,4318,4271,,,,,,DeferredRevenueNoncurrent
+balance,quarter,line,Operating lease liabilities,2574,2547,,,,,,OperatingLeaseLiabilityNoncurrent
+balance,quarter,line,Other liabilities,10172,9810,,,,,,OtherLiabilitiesNoncurrent
+balance,quarter,total,Total liabilities,118805,119139,,,,,,Liabilities
+balance,quarter,head,IBM stockholders’ equity:,,,,,,,,StockholdersEquityAbstract
+balance,quarter,line,Common stock,65137,63318,,,,,,CommonStocksIncludingAdditionalPaidInCapital
+balance,quarter,line,Retained earnings,156576,155648,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,line,Treasury stock - at cost,-171191,-170605,,,,,,TreasuryStockCommonValue
+balance,quarter,line,Accumulated other comprehensive income/(loss),-14985,-15713,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,quarter,total,Total IBM stockholders’ equity,35537,32648,,,,,,StockholdersEquity
+balance,quarter,line,Noncontrolling interests,669,93,,,,,,MinorityInterest
+balance,quarter,total,Total equity,36206,32740,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,quarter,total,Total liabilities and equity,155011,151880,,,,,,LiabilitiesAndStockholdersEquity
 cash,quarter,title,CONSOLIDATED STATEMENT OF CASH FLOWS - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/R6.htm,,,,,,,
 cash,quarter,dates,,"9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,,,
-cash,quarter,head,Cash flows from operating activities:,,,,,,,,
-cash,quarter,line,Net income,5571,4993,,,,,,
-cash,quarter,head,Adjustments to reconcile net income to cash provided by operating activities:,,,,,,,,
-cash,quarter,line,Depreciation,1638,1698,,,,,,
-cash,quarter,line,Amortization of capitalized software and acquired intangible assets,2363,2027,,,,,,
-cash,quarter,line,Stock-based compensation,1539,1285,,,,,,
-cash,quarter,line,"Net (gain)/loss on divestitures, asset sales and other",-124,-46,,,,,,
-cash,quarter,line,"Changes in operating assets and liabilities, net of acquisitions/divestitures",804,-804,,,,,,
-cash,quarter,total,Net cash provided by operating activities,11791,9153,,,,,,
-cash,quarter,head,Cash flows from investing activities:,,,,,,,,
-cash,quarter,line,"Payments for property, plant and equipment",-793,-709,,,,,,
-cash,quarter,line,"Proceeds from disposition of property, plant and equipment/other",60,118,,,,,,
-cash,quarter,line,Investment in software,-467,-476,,,,,,
-cash,quarter,line,Purchases of marketable securities and other investments,-4769,-8910,,,,,,
-cash,quarter,line,Proceeds from disposition of marketable securities and other investments,3763,6162,,,,,,
-cash,quarter,line,"Acquisition of businesses, net of cash acquired",-11364,-7903,,,,,,
-cash,quarter,line,"Divestiture of businesses, net of cash transferred",30,-1,,,,,,
-cash,quarter,total,Net cash provided by/(used in) investing activities,-13539,-11719,,,,,,
-cash,quarter,head,Cash flows from financing activities:,,,,,,,,
-cash,quarter,line,Proceeds from new debt,9415,8391,,,,,,
-cash,quarter,line,Payments to settle debt,-7261,-3679,,,,,,
-cash,quarter,line,Short-term borrowings/(repayments) less than 90 days — net,3,-29,,,,,,
-cash,quarter,line,Common stock repurchases for tax withholdings,-817,-851,,,,,,
-cash,quarter,line,Proceeds from issuance of shares,562,535,,,,,,
-cash,quarter,line,Noncontrolling interest transactions,557,-15,,,,,,
-cash,quarter,line,Financing — other,-98,-93,,,,,,
-cash,quarter,line,Cash dividends paid,-4762,-4681,,,,,,
-cash,quarter,total,Net cash provided by/(used in) financing activities,-2402,-423,,,,,,
-cash,quarter,line,"Effect of exchange rate changes on cash, cash equivalents and restricted cash",-209,429,,,,,,
-cash,quarter,total,"Net change in cash, cash equivalents and restricted cash",-4359,-2561,,,,,,
-cash,quarter,line,"Cash, cash equivalents and restricted cash at January 1",13640,14160,,,,,,
-cash,quarter,line,"Cash, cash equivalents and restricted cash at September 30",9282,11600,,,,,,
+cash,quarter,head,Cash flows from operating activities:,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Net income,5571,4993,,,,,,NetIncomeLoss
+cash,quarter,head,Adjustments to reconcile net income to cash provided by operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Depreciation,1638,1698,,,,,,Depreciation
+cash,quarter,line,Amortization of capitalized software and acquired intangible assets,2363,2027,,,,,,AmortizationOfIntangibleAssets
+cash,quarter,line,Stock-based compensation,1539,1285,,,,,,ShareBasedCompensation
+cash,quarter,line,"Net (gain)/loss on divestitures, asset sales and other",-124,-46,,,,,,ibm_NetGainLossOnDivestituresAssetSalesAndOther
+cash,quarter,line,"Changes in operating assets and liabilities, net of acquisitions/divestitures",804,-804,,,,,,IncreaseDecreaseInOperatingCapital
+cash,quarter,total,Net cash provided by operating activities,11791,9153,,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,Cash flows from investing activities:,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,quarter,line,"Payments for property, plant and equipment",-793,-709,,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,quarter,line,"Proceeds from disposition of property, plant and equipment/other",60,118,,,,,,ProceedsFromSaleOfProductiveAssets
+cash,quarter,line,Investment in software,-467,-476,,,,,,ibm_PaymentsToAcquireAndDevelopSoftware
+cash,quarter,line,Purchases of marketable securities and other investments,-4769,-8910,,,,,,PaymentsToAcquireInvestments
+cash,quarter,line,Proceeds from disposition of marketable securities and other investments,3763,6162,,,,,,ProceedsFromSaleMaturityAndCollectionsOfInvestments
+cash,quarter,line,"Acquisition of businesses, net of cash acquired",-11364,-7903,,,,,,PaymentsToAcquireBusinessesNetOfCashAcquired
+cash,quarter,line,"Divestiture of businesses, net of cash transferred",30,-1,,,,,,ProceedsFromDivestitureOfBusinessesNetOfCashDivested
+cash,quarter,total,Net cash provided by/(used in) investing activities,-13539,-11719,,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,Cash flows from financing activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,Proceeds from new debt,9415,8391,,,,,,ProceedsFromIssuanceOfLongTermDebtAndCapitalSecuritiesNet
+cash,quarter,line,Payments to settle debt,-7261,-3679,,,,,,RepaymentsOfLongTermDebtAndCapitalSecurities
+cash,quarter,line,Short-term borrowings/(repayments) less than 90 days — net,3,-29,,,,,,ProceedsFromRepaymentsOfShortTermDebtMaturingInThreeMonthsOrLess
+cash,quarter,line,Common stock repurchases for tax withholdings,-817,-851,,,,,,PaymentsRelatedToTaxWithholdingForShareBasedCompensation
+cash,quarter,line,Proceeds from issuance of shares,562,535,,,,,,ProceedsFromIssuanceOrSaleOfEquity
+cash,quarter,line,Noncontrolling interest transactions,557,-15,,,,,,ProceedsFromPaymentsToMinorityShareholders
+cash,quarter,line,Financing — other,-98,-93,,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,quarter,line,Cash dividends paid,-4762,-4681,,,,,,PaymentsOfDividendsCommonStock
+cash,quarter,total,Net cash provided by/(used in) financing activities,-2402,-423,,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,line,"Effect of exchange rate changes on cash, cash equivalents and restricted cash",-209,429,,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,total,"Net change in cash, cash equivalents and restricted cash",-4359,-2561,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,"Cash, cash equivalents and restricted cash at January 1",13640,14160,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,"Cash, cash equivalents and restricted cash at September 30",9282,11600,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents

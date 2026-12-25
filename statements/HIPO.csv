@@ -1,207 +1,207 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2025-12-31,https://www.sec.gov/Archives/edgar/data/1828105/000182810526000008/hippo-20251231.htm,filed 2026-03-05,,,,,,
 income,year,title,Condensed Consolidated Statements of Operations and Comprehensive Loss - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1828105/000182810526000008/R5.htm,,,,,,,
 income,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-income,year,head,Revenue:,,,,,,,,
-income,year,line,Net earned premium,380.1,272.5,107.5,,,,,
-income,year,line,"Commission income, net",51.3,63.6,63.4,,,,,
-income,year,line,Service and fee income,11.8,11.6,15.7,,,,,
-income,year,line,Net investment income,25.4,24.4,23.1,,,,,
-income,year,total,"Total revenue, net",468.6,372.1,209.7,,,,,
-income,year,head,Expenses:,,,,,,,,
-income,year,line,Losses and loss adjustment expenses,229.9,209.0,181.7,,,,,
-income,year,line,Insurance related expenses,131.3,88.8,79.1,,,,,
-income,year,line,Technology and development expenses,32.5,30.7,47.0,,,,,
-income,year,line,Sales and marketing expenses,33.5,51.2,80.1,,,,,
-income,year,line,General and administrative expenses,67.1,70.7,79.6,,,,,
-income,year,line,Impairment and restructuring charges,5.0,3.6,5.5,,,,,
-income,year,line,Gain on sale of business,-95.0,-54.4,0.0,,,,,
-income,year,line,"Interest and other (income) expense, net",1.0,-0.1,-0.8,,,,,
-income,year,total,Total expenses,405.3,399.5,472.2,,,,,
-income,year,total,Income (loss) before income taxes,63.3,-27.4,-262.5,,,,,
-income,year,line,Income tax expense,0.7,1.2,0.5,,,,,
-income,year,total,Net income (loss),62.6,-28.6,-263.0,,,,,
-income,year,line,"Net income attributable to noncontrolling interests, net of tax",4.9,11.9,10.1,,,,,
-income,year,total,Net income (loss) attributable to Hippo,57.7,-40.5,-273.1,,,,,
-income,year,head,Other comprehensive income (loss):,,,,,,,,
-income,year,line,"Change in net unrealized gain on investments, net of tax",,0.2,4.1,,,,,
-income,year,total,Comprehensive income (loss) attributable to Hippo,,-40.3,-269.0,,,,,
-income,year,head,Per share data:,,,,,,,,
-income,year,line,Net income (loss) per share attributable to Hippo - basic (in dollars per share),2.28,-1.64,-11.58,,,,,
-income,year,line,Net income (loss) per share attributable to Hippo - diluted (in dollars per share),2.22,-1.64,-11.58,,,,,
-income,year,line,Weighted average shares common shares outstanding - basic (in shares),25253520,24699913,23578922,,,,,
-income,year,line,Weighted average shares common shares outstanding - diluted (in shares),26011391,24699913,23578922,,,,,
+income,year,head,Revenue:,,,,,,,,RevenuesAbstract
+income,year,line,Net earned premium,380.1,272.5,107.5,,,,,PremiumsEarnedNet
+income,year,line,"Commission income, net",51.3,63.6,63.4,,,,,hippo_InsuranceCommissionRevenue
+income,year,line,Service and fee income,11.8,11.6,15.7,,,,,hippo_ServiceAndFeeIncome
+income,year,line,Net investment income,25.4,24.4,23.1,,,,,NetInvestmentIncome
+income,year,total,"Total revenue, net",468.6,372.1,209.7,,,,,Revenues
+income,year,head,Expenses:,,,,,,,,BenefitsLossesAndExpensesAbstract
+income,year,line,Losses and loss adjustment expenses,229.9,209.0,181.7,,,,,LiabilityForUnpaidClaimsAndClaimsAdjustmentExpenseIncurredClaims1
+income,year,line,Insurance related expenses,131.3,88.8,79.1,,,,,LiabilityForFuturePolicyBenefitsPeriodExpense
+income,year,line,Technology and development expenses,32.5,30.7,47.0,,,,,hippo_TechnologyAndDevelopmentExpense
+income,year,line,Sales and marketing expenses,33.5,51.2,80.1,,,,,SellingAndMarketingExpense
+income,year,line,General and administrative expenses,67.1,70.7,79.6,,,,,GeneralAndAdministrativeExpense
+income,year,line,Impairment and restructuring charges,5.0,3.6,5.5,,,,,RestructuringCostsAndAssetImpairmentCharges
+income,year,line,Gain on sale of business,-95.0,-54.4,0.0,,,,,GainLossOnSaleOfBusiness
+income,year,line,"Interest and other (income) expense, net",1.0,-0.1,-0.8,,,,,OtherOperatingIncomeExpenseNet
+income,year,total,Total expenses,405.3,399.5,472.2,,,,,BenefitsLossesAndExpenses
+income,year,total,Income (loss) before income taxes,63.3,-27.4,-262.5,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,Income tax expense,0.7,1.2,0.5,,,,,IncomeTaxExpenseBenefit
+income,year,total,Net income (loss),62.6,-28.6,-263.0,,,,,ProfitLoss
+income,year,line,"Net income attributable to noncontrolling interests, net of tax",4.9,11.9,10.1,,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,year,total,Net income (loss) attributable to Hippo,57.7,-40.5,-273.1,,,,,NetIncomeLoss
+income,year,head,Other comprehensive income (loss):,,,,,,,,StatementOfIncomeAndComprehensiveIncomeAbstract
+income,year,line,"Change in net unrealized gain on investments, net of tax",,0.2,4.1,,,,,OtherComprehensiveIncomeAvailableforsaleSecuritiesAdjustmentNetOfTaxPortionAttributableToParent
+income,year,total,Comprehensive income (loss) attributable to Hippo,,-40.3,-269.0,,,,,ComprehensiveIncomeNetOfTax
+income,year,head,Per share data:,,,,,,,,EarningsPerShareAbstract
+income,year,line,Net income (loss) per share attributable to Hippo - basic (in dollars per share),2.28,-1.64,-11.58,,,,,EarningsPerShareBasic
+income,year,line,Net income (loss) per share attributable to Hippo - diluted (in dollars per share),2.22,-1.64,-11.58,,,,,EarningsPerShareDiluted
+income,year,line,Weighted average shares common shares outstanding - basic (in shares),25253520,24699913,23578922,,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,year,line,Weighted average shares common shares outstanding - diluted (in shares),26011391,24699913,23578922,,,,,WeightedAverageNumberOfDilutedSharesOutstanding
 balance,year,title,Condensed Consolidated Balance Sheets - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1828105/000182810526000008/R3.htm,,,,,,,
 balance,year,dates,,"at Dec. 31, 2025","at Dec. 31, 2024",,,,,,
-balance,year,head,Investments:,,,,,,,,
-balance,year,line,"Fixed maturities available-for-sale, at fair value (amortized cost: $291.7 and $208.3)",293.4,205.7,,,,,,
-balance,year,line,"Short-term investments, at fair value (amortized cost: $152.5 and $167.6)",152.5,167.6,,,,,,
-balance,year,total,Total investments,445.9,373.3,,,,,,
-balance,year,line,Cash and cash equivalents,218.3,197.6,,,,,,
-balance,year,line,Restricted cash,31.8,35.2,,,,,,
-balance,year,line,"Accounts receivable, net of allowance of $0.2 and $0.6",250.1,167.0,,,,,,
-balance,year,line,Reinsurance recoverable on paid and unpaid losses and loss adjustment expenses,346.6,285.3,,,,,,
-balance,year,line,Prepaid reinsurance premiums,353.7,274.2,,,,,,
-balance,year,line,Ceding commissions receivable,98.7,79.5,,,,,,
-balance,year,line,Capitalized internal use software,43.0,48.1,,,,,,
-balance,year,line,Intangible assets,13.8,17.0,,,,,,
-balance,year,line,Other assets,103.6,66.2,,,,,,
-balance,year,total,Total assets,1905.5,1543.4,,,,,,
-balance,year,head,Liabilities:,,,,,,,,
-balance,year,line,Losses and loss adjustment expense reserve,420.4,350.0,,,,,,
-balance,year,line,Unearned premiums,579.7,457.9,,,,,,
-balance,year,line,Reinsurance premiums payable,304.4,248.6,,,,,,
-balance,year,line,Provision for commission,36.3,34.3,,,,,,
-balance,year,line,Surplus note,47.9,0.0,,,,,,
-balance,year,line,Accrued expenses and other liabilities,80.7,87.4,,,,,,
-balance,year,total,Total liabilities,1469.4,1178.2,,,,,,
-balance,year,head,Commitments and contingencies (Note 13),,,,,,,,
-balance,year,head,Stockholders’ equity:,,,,,,,,
-balance,year,line,"Common stock, $0.0001 par value; 80,000,000 shares authorized as of both December 31, 2025 and 2024; 25,699,704 and 24,866,803 shares issued and outstanding as of December 31, 2025 and 2024, respectively",0.0,0.0,,,,,,
-balance,year,line,Additional paid-in capital,1651.5,1639.7,,,,,,
-balance,year,line,Accumulated other comprehensive income (loss),1.8,-2.7,,,,,,
-balance,year,line,Accumulated deficit,-1217.2,-1274.9,,,,,,
-balance,year,total,Total Hippo stockholders’ equity,436.1,362.1,,,,,,
-balance,year,line,Noncontrolling interest,0.0,3.1,,,,,,
-balance,year,total,Total stockholders’ equity,436.1,365.2,,,,,,
-balance,year,total,Total liabilities and stockholders’ equity,1905.5,1543.4,,,,,,
-balance,year,line,"Common stock, shares outstanding (in shares)",25699704,24866803,,,,,,
-balance,year,line,"Common stock, shares issued (in shares)",25699704,24866803,,,,,,
+balance,year,head,Investments:,,,,,,,,InvestmentsAbstract
+balance,year,line,"Fixed maturities available-for-sale, at fair value (amortized cost: $291.7 and $208.3)",293.4,205.7,,,,,,DebtSecuritiesAvailableForSaleExcludingAccruedInterestNoncurrent
+balance,year,line,"Short-term investments, at fair value (amortized cost: $152.5 and $167.6)",152.5,167.6,,,,,,DebtSecuritiesAvailableForSaleExcludingAccruedInterestCurrent
+balance,year,total,Total investments,445.9,373.3,,,,,,AvailableForSaleSecuritiesDebtSecurities
+balance,year,line,Cash and cash equivalents,218.3,197.6,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,year,line,Restricted cash,31.8,35.2,,,,,,RestrictedCashAndCashEquivalents
+balance,year,line,"Accounts receivable, net of allowance of $0.2 and $0.6",250.1,167.0,,,,,,AccountsReceivableNet
+balance,year,line,Reinsurance recoverable on paid and unpaid losses and loss adjustment expenses,346.6,285.3,,,,,,ReinsuranceRecoverablesOnPaidAndUnpaidLosses
+balance,year,line,Prepaid reinsurance premiums,353.7,274.2,,,,,,PrepaidReinsurancePremiums
+balance,year,line,Ceding commissions receivable,98.7,79.5,,,,,,hippo_CedingCommissionsReceivable
+balance,year,line,Capitalized internal use software,43.0,48.1,,,,,,CapitalizedComputerSoftwareNet
+balance,year,line,Intangible assets,13.8,17.0,,,,,,IntangibleAssetsNetExcludingGoodwill
+balance,year,line,Other assets,103.6,66.2,,,,,,OtherAssets
+balance,year,total,Total assets,1905.5,1543.4,,,,,,Assets
+balance,year,head,Liabilities:,,,,,,,,LiabilitiesAbstract
+balance,year,line,Losses and loss adjustment expense reserve,420.4,350.0,,,,,,LiabilityForClaimsAndClaimsAdjustmentExpense
+balance,year,line,Unearned premiums,579.7,457.9,,,,,,UnearnedPremiums
+balance,year,line,Reinsurance premiums payable,304.4,248.6,,,,,,ReinsurancePayable
+balance,year,line,Provision for commission,36.3,34.3,,,,,,hippo_ProvisionForCommission
+balance,year,line,Surplus note,47.9,0.0,,,,,,SurplusNotes
+balance,year,line,Accrued expenses and other liabilities,80.7,87.4,,,,,,AccruedLiabilitiesAndOtherLiabilities
+balance,year,total,Total liabilities,1469.4,1178.2,,,,,,Liabilities
+balance,year,head,Commitments and contingencies (Note 13),,,,,,,,CommitmentsAndContingencies
+balance,year,head,Stockholders’ equity:,,,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterestAbstract
+balance,year,line,"Common stock, $0.0001 par value; 80,000,000 shares authorized as of both December 31, 2025 and 2024; 25,699,704 and 24,866,803 shares issued and outstanding as of December 31, 2025 and 2024, respectively",0.0,0.0,,,,,,CommonStockValue
+balance,year,line,Additional paid-in capital,1651.5,1639.7,,,,,,AdditionalPaidInCapital
+balance,year,line,Accumulated other comprehensive income (loss),1.8,-2.7,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,line,Accumulated deficit,-1217.2,-1274.9,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,total,Total Hippo stockholders’ equity,436.1,362.1,,,,,,StockholdersEquity
+balance,year,line,Noncontrolling interest,0.0,3.1,,,,,,MinorityInterest
+balance,year,total,Total stockholders’ equity,436.1,365.2,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,year,total,Total liabilities and stockholders’ equity,1905.5,1543.4,,,,,,LiabilitiesAndStockholdersEquity
+balance,year,line,"Common stock, shares outstanding (in shares)",25699704,24866803,,,,,,CommonStockSharesOutstanding
+balance,year,line,"Common stock, shares issued (in shares)",25699704,24866803,,,,,,CommonStockSharesIssued
 cash,year,title,Consolidated Statements of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1828105/000182810526000008/R7.htm,,,,,,,
 cash,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-cash,year,head,Cash flows from operating activities:,,,,,,,,
-cash,year,line,Net income (loss),62.6,-28.6,-263.0,,,,,
-cash,year,head,Adjustments to reconcile net loss to net cash used in operating activities:,,,,,,,,
-cash,year,line,Depreciation and amortization,20.4,23.2,19.8,,,,,
-cash,year,line,Stock–based compensation expense,29.3,38.2,57.5,,,,,
-cash,year,line,Fair value adjustments,-0.6,1.7,4.5,,,,,
-cash,year,line,Impairment and restructuring charges,5.0,3.3,2.9,,,,,
-cash,year,line,Gain on sale of business,-95.0,-54.4,0.0,,,,,
-cash,year,line,Other non-cash items,-8.3,-6.2,-7.4,,,,,
-cash,year,head,Changes in assets and liabilities:,,,,,,,,
-cash,year,line,"Accounts receivable, net",-85.4,-21.9,-38.0,,,,,
-cash,year,line,Reinsurance recoverables,-61.3,-4.0,5.0,,,,,
-cash,year,line,Ceding commissions receivable,-19.2,-5.7,-28.0,,,,,
-cash,year,line,Prepaid reinsurance premiums,-79.5,61.4,-25.7,,,,,
-cash,year,line,Other assets,-16.2,-6.4,6.2,,,,,
-cash,year,line,Provision for commission,2.0,9.7,19.7,,,,,
-cash,year,line,Accrued expenses and other liabilities,7.4,-17.5,-5.5,,,,,
-cash,year,line,Losses and loss adjustment expense reserves,70.4,27.5,28.7,,,,,
-cash,year,line,Unearned premiums,121.8,38.7,77.9,,,,,
-cash,year,line,Reinsurance premiums payable,55.8,-11.5,53.0,,,,,
-cash,year,total,Net cash provided by (used in) operating activities,9.2,47.5,-92.4,,,,,
-cash,year,head,Cash flows from investing activities:,,,,,,,,
-cash,year,line,Capitalized internal use software costs,-13.2,-11.7,-17.1,,,,,
-cash,year,line,Purchases of property and equipment,-0.1,-0.3,-29.6,,,,,
-cash,year,line,Purchases of fixed maturities,-138.4,-97.7,-55.3,,,,,
-cash,year,line,Maturities of fixed maturities,51.6,49.1,15.6,,,,,
-cash,year,line,Sales of fixed maturities,2.9,1.4,3.2,,,,,
-cash,year,line,Purchases of short-term investments,-287.6,-270.1,-354.3,,,,,
-cash,year,line,Maturities of short-term investments,299.4,286.2,471.6,,,,,
-cash,year,line,Sales of short-term investments,8.4,0.2,26.7,,,,,
-cash,year,line,"Proceeds from sale of business, net",65.8,67.2,0.0,,,,,
-cash,year,line,Other,0.0,6.0,-3.2,,,,,
-cash,year,total,Net cash provided by (used in) investing activities,-11.2,30.3,57.6,,,,,
-cash,year,head,Cash flows from financing activities:,,,,,,,,
-cash,year,line,"Proceeds from surplus note, net",47.9,0.0,0.0,,,,,
-cash,year,line,Taxes paid related to net share settlement of equity awards,-9.4,-9.9,-4.7,,,,,
-cash,year,line,Proceeds from issuance of common stock,3.8,6.7,2.8,,,,,
-cash,year,line,Share repurchases under program,-14.5,-15.6,-1.8,,,,,
-cash,year,line,Payments of contingent consideration,-0.4,-0.9,-1.3,,,,,
-cash,year,line,Acquisitions of noncontrolling interests,0.0,-0.2,-3.2,,,,,
-cash,year,line,Distributions to noncontrolling interests and other,-8.1,-20.2,-6.4,,,,,
-cash,year,total,Net cash used in financing activities,19.3,-40.1,-14.6,,,,,
-cash,year,total,"Net increase (decrease) in cash, cash equivalents, and restricted cash",17.3,37.7,-49.4,,,,,
-cash,year,line,"Cash, cash equivalents, and restricted cash at the beginning of the period",232.8,195.1,244.5,,,,,
-cash,year,line,"Cash, cash equivalents, and restricted cash at the end of the period",250.1,232.8,195.1,,,,,
+cash,year,head,Cash flows from operating activities:,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Net income (loss),62.6,-28.6,-263.0,,,,,ProfitLoss
+cash,year,head,Adjustments to reconcile net loss to net cash used in operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Depreciation and amortization,20.4,23.2,19.8,,,,,DepreciationDepletionAndAmortization
+cash,year,line,Stock–based compensation expense,29.3,38.2,57.5,,,,,ShareBasedCompensation
+cash,year,line,Fair value adjustments,-0.6,1.7,4.5,,,,,LiabilitiesFairValueAdjustment
+cash,year,line,Impairment and restructuring charges,5.0,3.3,2.9,,,,,hippo_RestructuringCostsAndAssetImpairmentChargesNoncash
+cash,year,line,Gain on sale of business,-95.0,-54.4,0.0,,,,,GainLossOnSaleOfBusiness
+cash,year,line,Other non-cash items,-8.3,-6.2,-7.4,,,,,OtherNoncashIncomeExpense
+cash,year,head,Changes in assets and liabilities:,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,"Accounts receivable, net",-85.4,-21.9,-38.0,,,,,IncreaseDecreaseInAccountsReceivable
+cash,year,line,Reinsurance recoverables,-61.3,-4.0,5.0,,,,,IncreaseDecreaseInReinsuranceRecoverable
+cash,year,line,Ceding commissions receivable,-19.2,-5.7,-28.0,,,,,hippo_IncreaseDecreaseInCedingCommissionsReceivable
+cash,year,line,Prepaid reinsurance premiums,-79.5,61.4,-25.7,,,,,IncreaseDecreaseInPrepaidReinsurancePremiums
+cash,year,line,Other assets,-16.2,-6.4,6.2,,,,,IncreaseDecreaseInOtherOperatingAssets
+cash,year,line,Provision for commission,2.0,9.7,19.7,,,,,hippo_IncreaseDecreaseInProvisionForCommission
+cash,year,line,Accrued expenses and other liabilities,7.4,-17.5,-5.5,,,,,IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities
+cash,year,line,Losses and loss adjustment expense reserves,70.4,27.5,28.7,,,,,IncreaseDecreaseInLiabilityForClaimsAndClaimsAdjustmentExpenseReserve
+cash,year,line,Unearned premiums,121.8,38.7,77.9,,,,,IncreaseDecreaseInUnearnedPremiums
+cash,year,line,Reinsurance premiums payable,55.8,-11.5,53.0,,,,,IncreaseDecreaseInReinsurancePayables
+cash,year,total,Net cash provided by (used in) operating activities,9.2,47.5,-92.4,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,Cash flows from investing activities:,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,year,line,Capitalized internal use software costs,-13.2,-11.7,-17.1,,,,,PaymentsForSoftware
+cash,year,line,Purchases of property and equipment,-0.1,-0.3,-29.6,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,year,line,Purchases of fixed maturities,-138.4,-97.7,-55.3,,,,,PaymentsToAcquireAvailableForSaleSecuritiesDebt
+cash,year,line,Maturities of fixed maturities,51.6,49.1,15.6,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities
+cash,year,line,Sales of fixed maturities,2.9,1.4,3.2,,,,,ProceedsFromSaleOfAvailableForSaleSecuritiesDebt
+cash,year,line,Purchases of short-term investments,-287.6,-270.1,-354.3,,,,,PaymentsToAcquireShortTermInvestments
+cash,year,line,Maturities of short-term investments,299.4,286.2,471.6,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfShorttermInvestments
+cash,year,line,Sales of short-term investments,8.4,0.2,26.7,,,,,ProceedsFromSaleOfShortTermInvestments
+cash,year,line,"Proceeds from sale of business, net",65.8,67.2,0.0,,,,,ProceedsFromDivestitureOfBusinessesNetOfCashDivested
+cash,year,line,Other,0.0,6.0,-3.2,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,year,total,Net cash provided by (used in) investing activities,-11.2,30.3,57.6,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,Cash flows from financing activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,"Proceeds from surplus note, net",47.9,0.0,0.0,,,,,ProceedsFromIssuanceOfUnsecuredDebt
+cash,year,line,Taxes paid related to net share settlement of equity awards,-9.4,-9.9,-4.7,,,,,PaymentsRelatedToTaxWithholdingForShareBasedCompensation
+cash,year,line,Proceeds from issuance of common stock,3.8,6.7,2.8,,,,,ProceedsFromIssuanceOfCommonStock
+cash,year,line,Share repurchases under program,-14.5,-15.6,-1.8,,,,,PaymentsForRepurchaseOfCommonStock
+cash,year,line,Payments of contingent consideration,-0.4,-0.9,-1.3,,,,,PaymentForContingentConsiderationLiabilityFinancingActivities
+cash,year,line,Acquisitions of noncontrolling interests,0.0,-0.2,-3.2,,,,,PaymentsToMinorityShareholders
+cash,year,line,Distributions to noncontrolling interests and other,-8.1,-20.2,-6.4,,,,,hippo_PaymentsOfOrdinaryDividendsNoncontrollingInterestAndOther
+cash,year,total,Net cash used in financing activities,19.3,-40.1,-14.6,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,total,"Net increase (decrease) in cash, cash equivalents, and restricted cash",17.3,37.7,-49.4,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,"Cash, cash equivalents, and restricted cash at the beginning of the period",232.8,195.1,244.5,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,"Cash, cash equivalents, and restricted cash at the end of the period",250.1,232.8,195.1,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
 report,quarter,10-Q,for the period to 2026-09-30,https://www.sec.gov/Archives/edgar/data/1828105/000182810526000051/hippo-20260930.htm,filed 2026-10-29,,,,,,
 income,quarter,title,Unaudited Interim Condensed Consolidated Statements of Operations and Comprehensive Income (Loss) - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1828105/000182810526000051/R4.htm,,,,,,,
 income,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-income,quarter,head,Revenue:,,,,,,,,
-income,quarter,line,Net earned premium,128.3,99.7,345.9,281.0,,,,
-income,quarter,line,"Commission income, net",15.6,10.5,44.0,39.6,,,,
-income,quarter,line,Service and fee income,4.1,3.1,11.0,8.8,,,,
-income,quarter,line,Net investment income,8.0,7.3,21.3,18.8,,,,
-income,quarter,total,Total revenue,156.0,120.6,422.2,348.2,,,,
-income,quarter,head,Expenses:,,,,,,,,
-income,quarter,line,Losses and loss adjustment expenses,72.7,47.5,180.0,184.4,,,,
-income,quarter,line,Insurance related expenses,39.3,32.9,112.9,95.9,,,,
-income,quarter,line,Technology and development expenses,11.0,8.0,30.5,24.2,,,,
-income,quarter,line,Sales and marketing expenses,5.9,8.0,18.5,26.1,,,,
-income,quarter,line,General and administrative expenses,17.0,16.5,51.4,50.4,,,,
-income,quarter,line,Impairment and restructuring charges,0.0,3.8,0.0,5.0,,,,
-income,quarter,line,Gain on sale of business,0.0,-95.0,0.0,-95.0,,,,
-income,quarter,line,"Interest and other expense, net",1.2,0.8,1.8,0.7,,,,
-income,quarter,total,Total expenses,147.1,22.5,395.1,291.7,,,,
-income,quarter,total,Income before income taxes,8.9,98.1,27.1,56.5,,,,
-income,quarter,line,Income tax expense (benefit),0.1,0.0,1.1,-0.1,,,,
-income,quarter,total,Net income,8.8,98.1,26.0,56.6,,,,
-income,quarter,line,"Net income attributable to noncontrolling interests, net of tax",0.0,0.0,0.0,4.9,,,,
-income,quarter,total,Net income attributable to Hippo,8.8,98.1,26.0,51.7,,,,
-income,quarter,head,Other comprehensive (loss) income:,,,,,,,,
-income,quarter,line,"Change in net unrealized (loss) gain on investments, net of tax",-12.5,1.3,-16.3,4.1,,,,
-income,quarter,total,Comprehensive (loss) income attributable to Hippo,-3.7,99.4,9.7,55.8,,,,
-income,quarter,head,Per share data:,,,,,,,,
-income,quarter,line,Net income per share attributable to Hippo - basic (in dollars per share),0.33,3.90,0.99,2.04,,,,
-income,quarter,line,Net income per share attributable to Hippo - diluted (in dollars per share),0.33,3.77,0.98,1.97,,,,
-income,quarter,line,Weighted-average shares used in computing net loss per share attributable to Hippo - basic (in shares),26499520,25183389,26183300,25362467,,,,
-income,quarter,line,Weighted-average shares used in computing net loss per share attributable to Hippo - diluted (in shares),27030298,26025069,26628602,26186034,,,,
+income,quarter,head,Revenue:,,,,,,,,RevenuesAbstract
+income,quarter,line,Net earned premium,128.3,99.7,345.9,281.0,,,,PremiumsEarnedNet
+income,quarter,line,"Commission income, net",15.6,10.5,44.0,39.6,,,,hippo_InsuranceCommissionRevenue
+income,quarter,line,Service and fee income,4.1,3.1,11.0,8.8,,,,hippo_ServiceAndFeeIncome
+income,quarter,line,Net investment income,8.0,7.3,21.3,18.8,,,,NetInvestmentIncome
+income,quarter,total,Total revenue,156.0,120.6,422.2,348.2,,,,Revenues
+income,quarter,head,Expenses:,,,,,,,,BenefitsLossesAndExpensesAbstract
+income,quarter,line,Losses and loss adjustment expenses,72.7,47.5,180.0,184.4,,,,LiabilityForUnpaidClaimsAndClaimsAdjustmentExpenseIncurredClaims1
+income,quarter,line,Insurance related expenses,39.3,32.9,112.9,95.9,,,,LiabilityForFuturePolicyBenefitsPeriodExpense
+income,quarter,line,Technology and development expenses,11.0,8.0,30.5,24.2,,,,hippo_TechnologyAndDevelopmentExpense
+income,quarter,line,Sales and marketing expenses,5.9,8.0,18.5,26.1,,,,SellingAndMarketingExpense
+income,quarter,line,General and administrative expenses,17.0,16.5,51.4,50.4,,,,GeneralAndAdministrativeExpense
+income,quarter,line,Impairment and restructuring charges,0.0,3.8,0.0,5.0,,,,RestructuringCostsAndAssetImpairmentCharges
+income,quarter,line,Gain on sale of business,0.0,-95.0,0.0,-95.0,,,,GainLossOnSaleOfBusiness
+income,quarter,line,"Interest and other expense, net",1.2,0.8,1.8,0.7,,,,OtherOperatingIncomeExpenseNet
+income,quarter,total,Total expenses,147.1,22.5,395.1,291.7,,,,BenefitsLossesAndExpenses
+income,quarter,total,Income before income taxes,8.9,98.1,27.1,56.5,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,quarter,line,Income tax expense (benefit),0.1,0.0,1.1,-0.1,,,,IncomeTaxExpenseBenefit
+income,quarter,total,Net income,8.8,98.1,26.0,56.6,,,,ProfitLoss
+income,quarter,line,"Net income attributable to noncontrolling interests, net of tax",0.0,0.0,0.0,4.9,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,quarter,total,Net income attributable to Hippo,8.8,98.1,26.0,51.7,,,,NetIncomeLoss
+income,quarter,head,Other comprehensive (loss) income:,,,,,,,,StatementOfIncomeAndComprehensiveIncomeAbstract
+income,quarter,line,"Change in net unrealized (loss) gain on investments, net of tax",-12.5,1.3,-16.3,4.1,,,,OtherComprehensiveIncomeAvailableforsaleSecuritiesAdjustmentNetOfTaxPortionAttributableToParent
+income,quarter,total,Comprehensive (loss) income attributable to Hippo,-3.7,99.4,9.7,55.8,,,,ComprehensiveIncomeNetOfTax
+income,quarter,head,Per share data:,,,,,,,,EarningsPerShareAbstract
+income,quarter,line,Net income per share attributable to Hippo - basic (in dollars per share),0.33,3.90,0.99,2.04,,,,EarningsPerShareBasic
+income,quarter,line,Net income per share attributable to Hippo - diluted (in dollars per share),0.33,3.77,0.98,1.97,,,,EarningsPerShareDiluted
+income,quarter,line,Weighted-average shares used in computing net loss per share attributable to Hippo - basic (in shares),26499520,25183389,26183300,25362467,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,quarter,line,Weighted-average shares used in computing net loss per share attributable to Hippo - diluted (in shares),27030298,26025069,26628602,26186034,,,,WeightedAverageNumberOfDilutedSharesOutstanding
 balance,quarter,title,Unaudited Interim Condensed Consolidated Balance Sheets - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1828105/000182810526000051/R2.htm,,,,,,,
 balance,quarter,dates,,"at Sep. 30, 2026","at Dec. 31, 2025",,,,,,
-balance,quarter,head,Investments:,,,,,,,,
-balance,quarter,line,"Fixed maturities available-for-sale, at fair value (amortized cost: $450.7 million and $291.7 million, respectively)",436.3,293.4,,,,,,
-balance,quarter,line,"Short-term investments, at fair value (amortized cost: $62.8 million and $152.5 million, respectively)",62.8,152.5,,,,,,
-balance,quarter,total,Total investments,499.1,445.9,,,,,,
-balance,quarter,line,Cash and cash equivalents,311.8,218.3,,,,,,
-balance,quarter,line,Restricted cash,15.0,31.8,,,,,,
-balance,quarter,line,"Accounts receivable, net of allowance of $0.3 million and $0.2 million, respectively",420.6,250.1,,,,,,
-balance,quarter,line,Reinsurance recoverable on paid and unpaid losses and LAE,547.5,346.6,,,,,,
-balance,quarter,line,Prepaid reinsurance premiums,554.2,353.7,,,,,,
-balance,quarter,line,Ceding commissions receivable,254.4,98.7,,,,,,
-balance,quarter,line,Capitalized internal use software,40.9,43.0,,,,,,
-balance,quarter,line,Intangible assets,13.1,13.8,,,,,,
-balance,quarter,line,Other assets,95.6,103.6,,,,,,
-balance,quarter,total,Total assets,2752.2,1905.5,,,,,,
-balance,quarter,head,Liabilities:,,,,,,,,
-balance,quarter,line,Loss and loss adjustment expense reserve,642.7,420.4,,,,,,
-balance,quarter,line,Unearned premiums,867.9,579.7,,,,,,
-balance,quarter,line,Reinsurance premiums payable,590.4,304.4,,,,,,
-balance,quarter,line,Provision for commission,50.6,36.3,,,,,,
-balance,quarter,line,Surplus note,47.9,47.9,,,,,,
-balance,quarter,line,Accrued expenses and other liabilities,83.7,80.7,,,,,,
-balance,quarter,total,Total liabilities,2283.2,1469.4,,,,,,
-balance,quarter,head,Commitments and contingencies (Note 12),,,,,,,,
-balance,quarter,head,Stockholders’ equity:,,,,,,,,
-balance,quarter,line,"Common stock, $0.0001 par value per share; 80,000,000 shares authorized as of September 30, 2026 and December 31, 2025; 26,621,710 and 25,699,704 shares issued and outstanding as of September 30, 2026 and December 31, 2025, respectively",0.0,0.0,,,,,,
-balance,quarter,line,Additional paid-in capital,1674.7,1651.5,,,,,,
-balance,quarter,line,Accumulated other comprehensive (loss) income,-14.5,1.8,,,,,,
-balance,quarter,line,Accumulated deficit,-1191.2,-1217.2,,,,,,
-balance,quarter,total,Total stockholders’ equity,469.0,436.1,,,,,,
-balance,quarter,total,Total liabilities and stockholders’ equity,2752.2,1905.5,,,,,,
+balance,quarter,head,Investments:,,,,,,,,InvestmentsAbstract
+balance,quarter,line,"Fixed maturities available-for-sale, at fair value (amortized cost: $450.7 million and $291.7 million, respectively)",436.3,293.4,,,,,,DebtSecuritiesAvailableForSaleExcludingAccruedInterestNoncurrent
+balance,quarter,line,"Short-term investments, at fair value (amortized cost: $62.8 million and $152.5 million, respectively)",62.8,152.5,,,,,,DebtSecuritiesAvailableForSaleExcludingAccruedInterestCurrent
+balance,quarter,total,Total investments,499.1,445.9,,,,,,AvailableForSaleSecuritiesDebtSecurities
+balance,quarter,line,Cash and cash equivalents,311.8,218.3,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,quarter,line,Restricted cash,15.0,31.8,,,,,,RestrictedCashAndCashEquivalents
+balance,quarter,line,"Accounts receivable, net of allowance of $0.3 million and $0.2 million, respectively",420.6,250.1,,,,,,AccountsReceivableNet
+balance,quarter,line,Reinsurance recoverable on paid and unpaid losses and LAE,547.5,346.6,,,,,,ReinsuranceRecoverablesOnPaidAndUnpaidLosses
+balance,quarter,line,Prepaid reinsurance premiums,554.2,353.7,,,,,,PrepaidReinsurancePremiums
+balance,quarter,line,Ceding commissions receivable,254.4,98.7,,,,,,hippo_CedingCommissionsReceivable
+balance,quarter,line,Capitalized internal use software,40.9,43.0,,,,,,CapitalizedComputerSoftwareNet
+balance,quarter,line,Intangible assets,13.1,13.8,,,,,,IntangibleAssetsNetExcludingGoodwill
+balance,quarter,line,Other assets,95.6,103.6,,,,,,OtherAssets
+balance,quarter,total,Total assets,2752.2,1905.5,,,,,,Assets
+balance,quarter,head,Liabilities:,,,,,,,,LiabilitiesAbstract
+balance,quarter,line,Loss and loss adjustment expense reserve,642.7,420.4,,,,,,LiabilityForClaimsAndClaimsAdjustmentExpense
+balance,quarter,line,Unearned premiums,867.9,579.7,,,,,,UnearnedPremiums
+balance,quarter,line,Reinsurance premiums payable,590.4,304.4,,,,,,ReinsurancePayable
+balance,quarter,line,Provision for commission,50.6,36.3,,,,,,hippo_ProvisionForCommission
+balance,quarter,line,Surplus note,47.9,47.9,,,,,,SurplusNotes
+balance,quarter,line,Accrued expenses and other liabilities,83.7,80.7,,,,,,AccruedLiabilitiesAndOtherLiabilities
+balance,quarter,total,Total liabilities,2283.2,1469.4,,,,,,Liabilities
+balance,quarter,head,Commitments and contingencies (Note 12),,,,,,,,CommitmentsAndContingencies
+balance,quarter,head,Stockholders’ equity:,,,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterestAbstract
+balance,quarter,line,"Common stock, $0.0001 par value per share; 80,000,000 shares authorized as of September 30, 2026 and December 31, 2025; 26,621,710 and 25,699,704 shares issued and outstanding as of September 30, 2026 and December 31, 2025, respectively",0.0,0.0,,,,,,CommonStockValue
+balance,quarter,line,Additional paid-in capital,1674.7,1651.5,,,,,,AdditionalPaidInCapital
+balance,quarter,line,Accumulated other comprehensive (loss) income,-14.5,1.8,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,quarter,line,Accumulated deficit,-1191.2,-1217.2,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,total,Total stockholders’ equity,469.0,436.1,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,quarter,total,Total liabilities and stockholders’ equity,2752.2,1905.5,,,,,,LiabilitiesAndStockholdersEquity
 cash,quarter,title,Unaudited Interim Condensed Consolidated Statements of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1828105/000182810526000051/R6.htm,,,,,,,
 cash,quarter,dates,,"9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,,,
-cash,quarter,head,Cash flows from operating activities:,,,,,,,,
-cash,quarter,line,Net cash provided by operating activities,124.2,6.0,,,,,,
-cash,quarter,head,Cash flows from investing activities:,,,,,,,,
-cash,quarter,line,Capitalized internal use software costs,-9.5,-9.7,,,,,,
-cash,quarter,line,Purchases of property and equipment,-0.6,-0.1,,,,,,
-cash,quarter,line,Purchases of fixed maturities,-228.5,-72.6,,,,,,
-cash,quarter,line,Maturities of fixed maturities,47.5,31.5,,,,,,
-cash,quarter,line,Sales of fixed maturities,22.4,1.2,,,,,,
-cash,quarter,line,Purchases of short-term investments,-150.8,-227.0,,,,,,
-cash,quarter,line,Maturities of short-term investments,151.5,220.3,,,,,,
-cash,quarter,line,Sales of short-term investments,91.5,5.1,,,,,,
-cash,quarter,line,Proceeds from deferred consideration,25.0,0.0,,,,,,
-cash,quarter,line,"Proceeds from sale of business, net of cash disposed",0.0,65.8,,,,,,
-cash,quarter,total,Net cash (used in) provided by investing activities,-51.5,14.5,,,,,,
-cash,quarter,head,Cash flows from financing activities:,,,,,,,,
-cash,quarter,line,Taxes paid related to net share settlement of equity awards,0.0,-9.4,,,,,,
-cash,quarter,line,Proceeds from issuance of common stock,2.5,2.8,,,,,,
-cash,quarter,line,Distributions to noncontrolling interests,0.0,-6.4,,,,,,
-cash,quarter,line,Other,1.5,-1.5,,,,,,
-cash,quarter,total,Net cash provided by financing activities,4.0,18.9,,,,,,
-cash,quarter,total,"Net increase in cash, cash equivalents, and restricted cash",76.7,39.4,,,,,,
-cash,quarter,line,"Cash, cash equivalents, and restricted cash at the beginning of the period",250.1,232.8,,,,,,
-cash,quarter,line,"Cash, cash equivalents, and restricted cash at the end of the period",326.8,272.2,,,,,,
-cash,quarter,line,Proceeds from surplus note,0.0,47.9,,,,,,
-cash,quarter,line,Share repurchases under program,0.0,-14.5,,,,,,
+cash,quarter,head,Cash flows from operating activities:,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Net cash provided by operating activities,124.2,6.0,,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,Cash flows from investing activities:,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,quarter,line,Capitalized internal use software costs,-9.5,-9.7,,,,,,PaymentsForSoftware
+cash,quarter,line,Purchases of property and equipment,-0.6,-0.1,,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,quarter,line,Purchases of fixed maturities,-228.5,-72.6,,,,,,PaymentsToAcquireAvailableForSaleSecuritiesDebt
+cash,quarter,line,Maturities of fixed maturities,47.5,31.5,,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities
+cash,quarter,line,Sales of fixed maturities,22.4,1.2,,,,,,ProceedsFromSaleOfAvailableForSaleSecuritiesDebt
+cash,quarter,line,Purchases of short-term investments,-150.8,-227.0,,,,,,PaymentsToAcquireShortTermInvestments
+cash,quarter,line,Maturities of short-term investments,151.5,220.3,,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfShorttermInvestments
+cash,quarter,line,Sales of short-term investments,91.5,5.1,,,,,,ProceedsFromSaleOfShortTermInvestments
+cash,quarter,line,Proceeds from deferred consideration,25.0,0.0,,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,quarter,line,"Proceeds from sale of business, net of cash disposed",0.0,65.8,,,,,,ProceedsFromDivestitureOfBusinessesNetOfCashDivested
+cash,quarter,total,Net cash (used in) provided by investing activities,-51.5,14.5,,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,Cash flows from financing activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,Taxes paid related to net share settlement of equity awards,0.0,-9.4,,,,,,PaymentsRelatedToTaxWithholdingForShareBasedCompensation
+cash,quarter,line,Proceeds from issuance of common stock,2.5,2.8,,,,,,ProceedsFromIssuanceOfCommonStock
+cash,quarter,line,Distributions to noncontrolling interests,0.0,-6.4,,,,,,PaymentsOfOrdinaryDividends
+cash,quarter,line,Other,1.5,-1.5,,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,quarter,total,Net cash provided by financing activities,4.0,18.9,,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,total,"Net increase in cash, cash equivalents, and restricted cash",76.7,39.4,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,"Cash, cash equivalents, and restricted cash at the beginning of the period",250.1,232.8,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,"Cash, cash equivalents, and restricted cash at the end of the period",326.8,272.2,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,Proceeds from surplus note,0.0,47.9,,,,,,ProceedsFromIssuanceOfUnsecuredDebt
+cash,quarter,line,Share repurchases under program,0.0,-14.5,,,,,,PaymentsForRepurchaseOfCommonStock

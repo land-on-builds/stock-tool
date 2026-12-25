@@ -1,301 +1,301 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2025-12-31,https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/cb-20251231.htm,filed 2026-02-27,,,,,,
 income,year,title,Consolidated Statements Of Operations and Comprehensive Income - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/R5.htm,,,,,,,
 income,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-income,year,head,Revenues,,,,,,,,
-income,year,line,Net premiums written,54842,51468,47361,,,,,
-income,year,line,Increase in unearned premiums,-1828,-1622,-1649,,,,,
-income,year,total,Net premiums earned,53014,49846,45712,,,,,
-income,year,line,Net investment income,6465,5930,4937,,,,,
-income,year,line,Net realized gains (losses),211,117,-607,,,,,
-income,year,line,Market risk benefits gains (losses),-288,-140,-307,,,,,
-income,year,total,Total revenues,59402,55753,49735,,,,,
-income,year,head,Expenses,,,,,,,,
-income,year,line,Losses and loss expenses,26700,26022,24100,,,,,
-income,year,line,"Policy benefits (includes remeasurement gains (losses) of $59, $(2), and $19)",5460,4714,3628,,,,,
-income,year,line,Policy acquisition costs,9847,9102,8259,,,,,
-income,year,line,Administrative expenses,4504,4380,4007,,,,,
-income,year,line,Interest expense,764,741,672,,,,,
-income,year,line,Other (income) expense,-1297,-1023,-836,,,,,
-income,year,line,Amortization of purchased intangibles,301,323,310,,,,,
-income,year,line,Integration expenses and severance,79,39,69,,,,,
-income,year,total,Total expenses,46358,44298,40209,,,,,
-income,year,total,Income before income tax,13044,11455,9526,,,,,
-income,year,line,Income tax expense,2422,1815,511,,,,,
-income,year,total,Net income,10622,9640,9015,,,,,
-income,year,line,Net income (loss) attributable to noncontrolling interests,312,368,-13,,,,,
-income,year,total,Net income attributable to Chubb,10310,9272,9028,,,,,
-income,year,head,Other comprehensive income (loss):,,,,,,,,
-income,year,line,Unrealized appreciation (depreciation),2655,-251,3448,,,,,
-income,year,line,Current discount rate on future policy benefits,235,-701,84,,,,,
-income,year,line,Instrument-specific credit risk on market risk benefits,-8,7,2,,,,,
-income,year,line,Cumulative foreign currency translation adjustment,1047,-1177,-13,,,,,
-income,year,line,"Other, including postretirement benefit liability adjustment",49,257,157,,,,,
-income,year,total,"Other comprehensive income (loss), before income tax",3978,-1865,3678,,,,,
-income,year,line,Income tax expense related to OCI items,-149,-117,-317,,,,,
-income,year,total,Other comprehensive income (loss),3829,-1982,3361,,,,,
-income,year,total,Comprehensive income,14451,7658,12376,,,,,
-income,year,line,Comprehensive income (loss) attributable to noncontrolling interests,472,221,-28,,,,,
-income,year,total,Comprehensive income attributable to Chubb,13979,7437,12404,,,,,
-income,year,head,Earnings per share,,,,,,,,
-income,year,line,Basic earnings per share attributable to Chubb,25.93,22.94,21.97,,,,,
-income,year,line,Diluted earnings per share attributable to Chubb,25.68,22.70,21.80,,,,,
+income,year,head,Revenues,,,,,,,,RevenuesAbstract
+income,year,line,Net premiums written,54842,51468,47361,,,,,PremiumsWrittenNet
+income,year,line,Increase in unearned premiums,-1828,-1622,-1649,,,,,IncreaseDecreaseInUnearnedPremiumsNet
+income,year,total,Net premiums earned,53014,49846,45712,,,,,PremiumsEarnedNet
+income,year,line,Net investment income,6465,5930,4937,,,,,NetInvestmentIncome
+income,year,line,Net realized gains (losses),211,117,-607,,,,,RealizedInvestmentGainsLosses
+income,year,line,Market risk benefits gains (losses),-288,-140,-307,,,,,MarketRiskBenefitChangeInFairValueGainLoss
+income,year,total,Total revenues,59402,55753,49735,,,,,Revenues
+income,year,head,Expenses,,,,,,,,BenefitsLossesAndExpensesAbstract
+income,year,line,Losses and loss expenses,26700,26022,24100,,,,,PolicyholderBenefitsAndClaimsIncurredNet
+income,year,line,"Policy benefits (includes remeasurement gains (losses) of $59, $(2), and $19)",5460,4714,3628,,,,,LiabilityForFuturePolicyBenefitsPeriodExpense
+income,year,line,Policy acquisition costs,9847,9102,8259,,,,,DeferredPolicyAcquisitionCostAmortizationExpense
+income,year,line,Administrative expenses,4504,4380,4007,,,,,GeneralAndAdministrativeExpense
+income,year,line,Interest expense,764,741,672,,,,,InterestExpense
+income,year,line,Other (income) expense,-1297,-1023,-836,,,,,OtherOperatingIncomeExpenseNet
+income,year,line,Amortization of purchased intangibles,301,323,310,,,,,AmortizationOfIntangibleAssets
+income,year,line,Integration expenses and severance,79,39,69,,,,,BusinessCombinationIntegrationRelatedCosts
+income,year,total,Total expenses,46358,44298,40209,,,,,BenefitsLossesAndExpenses
+income,year,total,Income before income tax,13044,11455,9526,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,Income tax expense,2422,1815,511,,,,,IncomeTaxExpenseBenefit
+income,year,total,Net income,10622,9640,9015,,,,,ProfitLoss
+income,year,line,Net income (loss) attributable to noncontrolling interests,312,368,-13,,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,year,total,Net income attributable to Chubb,10310,9272,9028,,,,,NetIncomeLoss
+income,year,head,Other comprehensive income (loss):,,,,,,,,OtherComprehensiveIncomeLossNetOfTaxPeriodIncreaseDecreaseAbstract
+income,year,line,Unrealized appreciation (depreciation),2655,-251,3448,,,,,OtherComprehensiveIncomeLossAvailableForSaleSecuritiesAdjustmentBeforeTax
+income,year,line,Current discount rate on future policy benefits,235,-701,84,,,,,OciLiabilityForFuturePolicyBenefitGainLossAfterReclassificationAdjustmentBeforeTax
+income,year,line,Instrument-specific credit risk on market risk benefits,-8,7,2,,,,,OciMarketRiskBenefitInstrumentSpecificCreditRiskGainLossAfterAdjustmentsBeforeTax
+income,year,line,Cumulative foreign currency translation adjustment,1047,-1177,-13,,,,,OtherComprehensiveIncomeLossForeignCurrencyTransactionAndTranslationAdjustmentBeforeTax
+income,year,line,"Other, including postretirement benefit liability adjustment",49,257,157,,,,,cb_OtherComprehensiveIncomeLossDefinedBenefitPlanAndOtherAfterReclassificationAdjustmentBeforeTax
+income,year,total,"Other comprehensive income (loss), before income tax",3978,-1865,3678,,,,,OtherComprehensiveIncomeLossBeforeTax
+income,year,line,Income tax expense related to OCI items,-149,-117,-317,,,,,OtherComprehensiveIncomeLossTax
+income,year,total,Other comprehensive income (loss),3829,-1982,3361,,,,,OtherComprehensiveIncomeLossNetOfTax
+income,year,total,Comprehensive income,14451,7658,12376,,,,,ComprehensiveIncomeNetOfTaxIncludingPortionAttributableToNoncontrollingInterest
+income,year,line,Comprehensive income (loss) attributable to noncontrolling interests,472,221,-28,,,,,ComprehensiveIncomeNetOfTaxAttributableToNoncontrollingInterest
+income,year,total,Comprehensive income attributable to Chubb,13979,7437,12404,,,,,ComprehensiveIncomeNetOfTax
+income,year,head,Earnings per share,,,,,,,,EarningsPerShareAbstract
+income,year,line,Basic earnings per share attributable to Chubb,25.93,22.94,21.97,,,,,EarningsPerShareBasic
+income,year,line,Diluted earnings per share attributable to Chubb,25.68,22.70,21.80,,,,,EarningsPerShareDiluted
 balance,year,title,Consolidated Balance Sheets - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/R3.htm,,,,,,,
 balance,year,dates,,"at Dec. 31, 2025","at Dec. 31, 2024",,,,,,
-balance,year,head,Assets,,,,,,,,
-balance,year,line,"Short-term investments, at fair value (amortized cost – $4,840 and $5,143) (includes variable interest entities (VIE) balances of $105 and $57)",4840,5142,,,,,,
-balance,year,line,"Fixed maturities available-for-sale, at fair value, net of valuation allowance – $52 and $70 (amortized cost – $124,726 and $115,083)",122680,110363,,,,,,
-balance,year,line,"Private debt held-for-investment, at amortized cost, net of valuation allowance – $3 and $4",2411,2628,,,,,,
-balance,year,line,"Equity securities, at fair value (includes VIE balances of $2,275 and $1,289)",10801,9151,,,,,,
-balance,year,line,Private equities (includes VIE balances of $22 and $22),17239,14769,,,,,,
-balance,year,line,"Other investments (includes VIE balances of $5,818 and $4,538)",10749,8597,,,,,,
-balance,year,total,Total investments,168720,150650,,,,,,
-balance,year,line,"Cash, including restricted cash $198 and $261 (includes VIE balances of $168 and $114)",2470,2549,,,,,,
-balance,year,line,Securities lending collateral,2500,1445,,,,,,
-balance,year,line,Accrued investment income,1305,1160,,,,,,
-balance,year,line,"Insurance and reinsurance balances receivable, net of valuation allowance – $62 and $59",15944,14426,,,,,,
-balance,year,line,"Reinsurance recoverable on losses and loss expenses, net of valuation allowance – $320 and $310",20338,19777,,,,,,
-balance,year,line,Reinsurance recoverable on policy benefits,286,289,,,,,,
-balance,year,line,Deferred policy acquisition costs,10008,8358,,,,,,
-balance,year,line,Value of business acquired,2975,3223,,,,,,
-balance,year,line,Goodwill,20207,19579,,,,,,
-balance,year,line,Other intangible assets,6241,6377,,,,,,
-balance,year,line,Deferred tax assets,1312,1603,,,,,,
-balance,year,line,Prepaid reinsurance premiums,3874,3378,,,,,,
-balance,year,line,Separate account assets,6925,6231,,,,,,
-balance,year,line,Other assets (includes VIE balances of $58 and $26),9222,7503,,,,,,
-balance,year,total,Total assets,272327,246548,,,,,,
-balance,year,head,Liabilities,,,,,,,,
-balance,year,line,Unpaid losses and loss expenses,88018,84004,,,,,,
-balance,year,line,Unearned premiums,26279,23504,,,,,,
-balance,year,line,Future policy benefits,18420,16121,,,,,,
-balance,year,line,Market risk benefits,659,607,,,,,,
-balance,year,line,Policyholders' account balances,8576,8016,,,,,,
-balance,year,line,Separate account liabilities,6925,6231,,,,,,
-balance,year,line,Insurance and reinsurance balances payable,8349,8121,,,,,,
-balance,year,line,Repurchase agreements (includes VIE balances of $956 and $815),3324,2731,,,,,,
-balance,year,line,Securities lending payable,2500,1445,,,,,,
-balance,year,line,"Accounts payable, accrued expenses, and other liabilities (includes VIE balances of $159 and $183)",10108,10192,,,,,,
-balance,year,line,Deferred tax liabilities,1741,1584,,,,,,
-balance,year,line,Short-term debt,1499,800,,,,,,
-balance,year,line,Long-term debt,15728,14379,,,,,,
-balance,year,line,Hybrid debt,422,419,,,,,,
-balance,year,total,Total liabilities,192548,178154,,,,,,
-balance,year,head,Commitments and contingencies (refer to Note 14),,,,,,,,
-balance,year,head,Shareholders' equity,,,,,,,,
-balance,year,line,"Common Shares (CHF 0.50 par value; 412,107,421 and 419,625,986 shares issued; 391,101,227 and 400,703,663 shares outstanding)",231,235,,,,,,
-balance,year,line,"Common Shares in treasury (21,006,194 and 18,922,323 shares)",-4699,-3524,,,,,,
-balance,year,line,Additional paid-in capital,13250,14393,,,,,,
-balance,year,line,Retained earnings,69950,61561,,,,,,
-balance,year,line,Accumulated other comprehensive income (loss) (AOCI),-4975,-8644,,,,,,
-balance,year,total,Total Chubb shareholders' equity,73757,64021,,,,,,
-balance,year,line,"Noncontrolling interests (includes VIE balances of $5,133 and $3,459)",6022,4373,,,,,,
-balance,year,total,Total shareholders’ equity,79779,68394,,,,,,
-balance,year,total,Total liabilities and shareholders’ equity,272327,246548,,,,,,
+balance,year,head,Assets,,,,,,,,AssetsAbstract
+balance,year,line,"Short-term investments, at fair value (amortized cost – $4,840 and $5,143) (includes variable interest entities (VIE) balances of $105 and $57)",4840,5142,,,,,,OtherShortTermInvestments
+balance,year,line,"Fixed maturities available-for-sale, at fair value, net of valuation allowance – $52 and $70 (amortized cost – $124,726 and $115,083)",122680,110363,,,,,,AvailableForSaleSecuritiesDebtSecurities
+balance,year,line,"Private debt held-for-investment, at amortized cost, net of valuation allowance – $3 and $4",2411,2628,,,,,,FinancingReceivableExcludingAccruedInterestAfterAllowanceForCreditLoss
+balance,year,line,"Equity securities, at fair value (includes VIE balances of $2,275 and $1,289)",10801,9151,,,,,,EquitySecuritiesFvNi
+balance,year,line,Private equities (includes VIE balances of $22 and $22),17239,14769,,,,,,AlternativeInvestment
+balance,year,line,"Other investments (includes VIE balances of $5,818 and $4,538)",10749,8597,,,,,,OtherLongTermInvestments
+balance,year,total,Total investments,168720,150650,,,,,,Investments
+balance,year,line,"Cash, including restricted cash $198 and $261 (includes VIE balances of $168 and $114)",2470,2549,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+balance,year,line,Securities lending collateral,2500,1445,,,,,,cb_Securitieslendingcollateral
+balance,year,line,Accrued investment income,1305,1160,,,,,,AccruedInvestmentIncomeReceivable
+balance,year,line,"Insurance and reinsurance balances receivable, net of valuation allowance – $62 and $59",15944,14426,,,,,,PremiumsReceivableAtCarryingValue
+balance,year,line,"Reinsurance recoverable on losses and loss expenses, net of valuation allowance – $320 and $310",20338,19777,,,,,,ReinsuranceRecoverablesOnPaidAndUnpaidLosses
+balance,year,line,Reinsurance recoverable on policy benefits,286,289,,,,,,LiabilityForFuturePolicyBenefitReinsuranceRecoverableAfterAllowance
+balance,year,line,Deferred policy acquisition costs,10008,8358,,,,,,DeferredPolicyAcquisitionCosts
+balance,year,line,Value of business acquired,2975,3223,,,,,,ValueOfBusinessAcquiredVOBA
+balance,year,line,Goodwill,20207,19579,,,,,,Goodwill
+balance,year,line,Other intangible assets,6241,6377,,,,,,IntangibleAssetsNetExcludingGoodwill
+balance,year,line,Deferred tax assets,1312,1603,,,,,,DeferredIncomeTaxAssetsNet
+balance,year,line,Prepaid reinsurance premiums,3874,3378,,,,,,PrepaidReinsurancePremiums
+balance,year,line,Separate account assets,6925,6231,,,,,,SeparateAccountAssets
+balance,year,line,Other assets (includes VIE balances of $58 and $26),9222,7503,,,,,,OtherAssets
+balance,year,total,Total assets,272327,246548,,,,,,Assets
+balance,year,head,Liabilities,,,,,,,,LiabilitiesAbstract
+balance,year,line,Unpaid losses and loss expenses,88018,84004,,,,,,LiabilityForClaimsAndClaimsAdjustmentExpense
+balance,year,line,Unearned premiums,26279,23504,,,,,,UnearnedPremiums
+balance,year,line,Future policy benefits,18420,16121,,,,,,LiabilityForFuturePolicyBenefits
+balance,year,line,Market risk benefits,659,607,,,,,,MarketRiskBenefitLiabilityAmount
+balance,year,line,Policyholders' account balances,8576,8016,,,,,,PolicyholderFunds
+balance,year,line,Separate account liabilities,6925,6231,,,,,,SeparateAccountsLiability
+balance,year,line,Insurance and reinsurance balances payable,8349,8121,,,,,,ReinsurancePayable
+balance,year,line,Repurchase agreements (includes VIE balances of $956 and $815),3324,2731,,,,,,SecuredDebtRepurchaseAgreements
+balance,year,line,Securities lending payable,2500,1445,,,,,,ObligationToReturnSecuritiesReceivedAsCollateral
+balance,year,line,"Accounts payable, accrued expenses, and other liabilities (includes VIE balances of $159 and $183)",10108,10192,,,,,,AccountsPayableAndAccruedLiabilitiesCurrentAndNoncurrent
+balance,year,line,Deferred tax liabilities,1741,1584,,,,,,DeferredIncomeTaxLiabilitiesNet
+balance,year,line,Short-term debt,1499,800,,,,,,ShortTermBorrowings
+balance,year,line,Long-term debt,15728,14379,,,,,,LongTermDebt
+balance,year,line,Hybrid debt,422,419,,,,,,OtherBorrowings
+balance,year,total,Total liabilities,192548,178154,,,,,,Liabilities
+balance,year,head,Commitments and contingencies (refer to Note 14),,,,,,,,CommitmentsAndContingencies
+balance,year,head,Shareholders' equity,,,,,,,,StockholdersEquityAbstract
+balance,year,line,"Common Shares (CHF 0.50 par value; 412,107,421 and 419,625,986 shares issued; 391,101,227 and 400,703,663 shares outstanding)",231,235,,,,,,CommonStockValue
+balance,year,line,"Common Shares in treasury (21,006,194 and 18,922,323 shares)",-4699,-3524,,,,,,TreasuryStockValue
+balance,year,line,Additional paid-in capital,13250,14393,,,,,,AdditionalPaidInCapitalCommonStock
+balance,year,line,Retained earnings,69950,61561,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,line,Accumulated other comprehensive income (loss) (AOCI),-4975,-8644,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,total,Total Chubb shareholders' equity,73757,64021,,,,,,StockholdersEquity
+balance,year,line,"Noncontrolling interests (includes VIE balances of $5,133 and $3,459)",6022,4373,,,,,,MinorityInterest
+balance,year,total,Total shareholders’ equity,79779,68394,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,year,total,Total liabilities and shareholders’ equity,272327,246548,,,,,,LiabilitiesAndStockholdersEquity
 cash,year,title,Consolidated Statements Of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/R8.htm,,,,,,,
 cash,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-cash,year,head,Adjustments to reconcile net income to net cash flows from operating activities,,,,,,,,
-cash,year,line,Net Realized Gains Losses,-211,-117,607,,,,,
-cash,year,line,"Market Risk Benefit, Change in Fair Value, Gain (Loss)",288,140,307,,,,,
-cash,year,line,"Accretion (Amortization) of Discounts and Premiums, Investments",-409,-367,-148,,,,,
-cash,year,line,Amortization of purchased intangibles,301,323,310,,,,,
-cash,year,line,Deferred income taxes,330,96,-1124,,,,,
-cash,year,line,Equity in net income of subsidiaries and affiliates,-1143,-967,-867,,,,,
-cash,year,line,Unpaid losses and loss expenses,2706,4567,3470,,,,,
-cash,year,line,Unearned premiums,2098,1805,1377,,,,,
-cash,year,line,Future policy benefits,2186,1841,848,,,,,
-cash,year,line,Insurance and reinsurance balances payable,131,-105,-155,,,,,
-cash,year,line,"Accounts payable, accrued expenses, and other liabilities",53,342,-735,,,,,
-cash,year,line,Income taxes,-160,69,128,,,,,
-cash,year,line,Insurance and reinsurance balances receivable,-1167,-1278,-1072,,,,,
-cash,year,line,Reinsurance recoverable,-169,-30,-498,,,,,
-cash,year,line,Deferred policy acquisition costs,-1566,-1429,-1100,,,,,
-cash,year,line,Net sales of investments by consolidated investment products,-1090,278,450,,,,,
-cash,year,line,Other,16,1374,1819,,,,,
-cash,year,total,"Net Cash Provided by (Used) in Operating Activities, Total",12816,16182,12632,,,,,
-cash,year,head,Cash flows from investing activities,,,,,,,,
-cash,year,line,Purchases of fixed maturities available-for-sale,-34157,-33759,-28672,,,,,
-cash,year,line,Purchases of fixed maturities held-to-maturity,0,,-208,,,,,
-cash,year,line,Purchases of equity securities,-2799,-4333,-1395,,,,,
-cash,year,line,Sales of fixed maturities available-for-sale,12231,12815,14593,,,,,
-cash,year,line,Sales of equity securities,2807,2996,1084,,,,,
-cash,year,line,Maturities and redemptions of fixed maturities available-for-sale,12675,10810,7026,,,,,
-cash,year,line,Maturities and redemptions of fixed maturities held-to-maturity,0,,708,,,,,
-cash,year,line,Net change in short-term investments,462,-763,1169,,,,,
-cash,year,line,Net derivative instruments settlements,-185,-93,-153,,,,,
-cash,year,line,Private equity contributions,-3014,-1070,-2024,,,,,
-cash,year,line,Private equity distributions,1721,1397,1164,,,,,
-cash,year,line,"Acquisition of subsidiaries (net of cash acquired of $32, nil, and $560)",-289,-538,-34,,,,,
-cash,year,line,Cash And Cash Equivalents Increase (Decrease) Due To Consolidation And Deconsolidation Of Investment Products,0,27,-17,,,,,
-cash,year,line,Other,-712,-1412,-889,,,,,
-cash,year,total,"Cash Provided by (Used in) Investing Activity, Including Discontinued Operation",-11260,-13923,-7648,,,,,
-cash,year,head,Cash flows from financing activities,,,,,,,,
-cash,year,line,Dividends paid on Common Shares,-1505,-1436,-1394,,,,,
-cash,year,line,Common Shares repurchased,-3694,-1801,-2411,,,,,
-cash,year,line,Proceeds from issuance of long-term debt,2424,2408,0,,,,,
-cash,year,line,Repayments of Long-term Debt,-800,-1437,-475,,,,,
-cash,year,line,Proceeds from share-based compensation plans,327,356,212,,,,,
-cash,year,line,Policyholder contract deposits,853,1024,645,,,,,
-cash,year,line,Policyholder contract withdrawals,-594,-709,-458,,,,,
-cash,year,line,Third-party capital invested into consolidated investment products,2556,1614,126,,,,,
-cash,year,line,Third-party capital distributed by consolidated investment products,-1753,-1621,-745,,,,,
-cash,year,line,Proceeds from issuance of repurchase agreements,6297,4505,4984,,,,,
-cash,year,line,Repayment of repurchase agreements,-5693,-4822,-4728,,,,,
-cash,year,line,Tax withholding payments for share-based compensation plans,-268,-262,-245,,,,,
-cash,year,total,Net cash flows (used for) from financing activities,-1850,-2181,-4489,,,,,
-cash,year,line,Effect of foreign currency rate changes on cash and restricted cash,215,-150,-1,,,,,
-cash,year,total,"Cash, Cash Equivalents, Restricted Cash and Restricted Cash Equivalents, Period Increase (Decrease), Including Exchange Rate Effect",-79,-72,494,,,,,
-cash,year,line,Cash and restricted cash - beginning of year,2549,2621,2127,,,,,
-cash,year,line,Cash and restricted cash - end of year,2470,2549,2621,,,,,
-cash,year,head,Supplemental cash flow information,,,,,,,,
-cash,year,line,Interest paid,650,599,553,,,,,
-cash,year,line,Net income,10622,9640,9015,,,,,
+cash,year,head,Adjustments to reconcile net income to net cash flows from operating activities,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Net Realized Gains Losses,-211,-117,607,,,,,RealizedInvestmentGainsLosses
+cash,year,line,"Market Risk Benefit, Change in Fair Value, Gain (Loss)",288,140,307,,,,,MarketRiskBenefitChangeInFairValueGainLoss
+cash,year,line,"Accretion (Amortization) of Discounts and Premiums, Investments",-409,-367,-148,,,,,AccretionAmortizationOfDiscountsAndPremiumsInvestments
+cash,year,line,Amortization of purchased intangibles,301,323,310,,,,,PresentValueOfFutureInsuranceProfitsAmortizationExpense1
+cash,year,line,Deferred income taxes,330,96,-1124,,,,,IncreaseDecreaseInDeferredIncomeTaxes
+cash,year,line,Equity in net income of subsidiaries and affiliates,-1143,-967,-867,,,,,IncomeLossFromEquityMethodInvestments
+cash,year,line,Unpaid losses and loss expenses,2706,4567,3470,,,,,IncreaseDecreaseInLiabilityForClaimsAndClaimsAdjustmentExpenseReserve
+cash,year,line,Unearned premiums,2098,1805,1377,,,,,IncreaseDecreaseInUnearnedPremiums
+cash,year,line,Future policy benefits,2186,1841,848,,,,,IncreaseDecreaseInFuturePolicyBenefitReserves
+cash,year,line,Insurance and reinsurance balances payable,131,-105,-155,,,,,IncreaseDecreaseInReinsurancePayables
+cash,year,line,"Accounts payable, accrued expenses, and other liabilities",53,342,-735,,,,,IncreaseDecreaseInAccountsPayableAndAccruedLiabilities
+cash,year,line,Income taxes,-160,69,128,,,,,IncreaseDecreaseInAccruedIncomeTaxesPayable
+cash,year,line,Insurance and reinsurance balances receivable,-1167,-1278,-1072,,,,,IncreaseDecreaseInPremiumsReceivable
+cash,year,line,Reinsurance recoverable,-169,-30,-498,,,,,IncreaseDecreaseInReinsuranceRecoverable
+cash,year,line,Deferred policy acquisition costs,-1566,-1429,-1100,,,,,IncreaseDecreaseInDeferredPolicyAcquisitionCosts
+cash,year,line,Net sales of investments by consolidated investment products,-1090,278,450,,,,,cb_SalesPurchaseOfInvestmentsByConsolidatedInvestmentProducts
+cash,year,line,Other,16,1374,1819,,,,,IncreaseDecreaseInOtherOperatingCapitalNet
+cash,year,total,"Net Cash Provided by (Used) in Operating Activities, Total",12816,16182,12632,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,Cash flows from investing activities,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,year,line,Purchases of fixed maturities available-for-sale,-34157,-33759,-28672,,,,,PaymentsToAcquireAvailableForSaleSecuritiesDebt
+cash,year,line,Purchases of fixed maturities held-to-maturity,0,,-208,,,,,PaymentsToAcquireHeldToMaturitySecurities
+cash,year,line,Purchases of equity securities,-2799,-4333,-1395,,,,,PaymentsToAcquireEquitySecuritiesFvNi
+cash,year,line,Sales of fixed maturities available-for-sale,12231,12815,14593,,,,,ProceedsFromSaleOfAvailableForSaleSecuritiesDebt
+cash,year,line,Sales of equity securities,2807,2996,1084,,,,,ProceedsFromSaleOfEquitySecuritiesFvNi
+cash,year,line,Maturities and redemptions of fixed maturities available-for-sale,12675,10810,7026,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities
+cash,year,line,Maturities and redemptions of fixed maturities held-to-maturity,0,,708,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfHeldToMaturitySecurities
+cash,year,line,Net change in short-term investments,462,-763,1169,,,,,PaymentsForProceedsFromShortTermInvestments
+cash,year,line,Net derivative instruments settlements,-185,-93,-153,,,,,PaymentsForProceedsFromDerivativeInstrumentInvestingActivities
+cash,year,line,Private equity contributions,-3014,-1070,-2024,,,,,PaymentsToAcquireLimitedPartnershipInterests
+cash,year,line,Private equity distributions,1721,1397,1164,,,,,ProceedsFromLimitedPartnershipInvestments
+cash,year,line,"Acquisition of subsidiaries (net of cash acquired of $32, nil, and $560)",-289,-538,-34,,,,,PaymentsToAcquireBusinessesNetOfCashAcquired
+cash,year,line,Cash And Cash Equivalents Increase (Decrease) Due To Consolidation And Deconsolidation Of Investment Products,0,27,-17,,,,,cb_CashAndCashEquivalentsIncreaseDecreaseDueToConsolidationAndDeconsolidationOfInvestmentProducts
+cash,year,line,Other,-712,-1412,-889,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,year,total,"Cash Provided by (Used in) Investing Activity, Including Discontinued Operation",-11260,-13923,-7648,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,Cash flows from financing activities,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,Dividends paid on Common Shares,-1505,-1436,-1394,,,,,PaymentsOfDividendsCommonStock
+cash,year,line,Common Shares repurchased,-3694,-1801,-2411,,,,,PaymentsForRepurchaseOfCommonStock
+cash,year,line,Proceeds from issuance of long-term debt,2424,2408,0,,,,,ProceedsFromIssuanceOfLongTermDebt
+cash,year,line,Repayments of Long-term Debt,-800,-1437,-475,,,,,RepaymentsOfLongTermDebt
+cash,year,line,Proceeds from share-based compensation plans,327,356,212,,,,,ProceedsFromIssuanceOfSharesUnderIncentiveAndShareBasedCompensationPlansIncludingStockOptions
+cash,year,line,Policyholder contract deposits,853,1024,645,,,,,AdditionsToContractHoldersFunds
+cash,year,line,Policyholder contract withdrawals,-594,-709,-458,,,,,WithdrawalFromContractHoldersFunds
+cash,year,line,Third-party capital invested into consolidated investment products,2556,1614,126,,,,,cb_ThirdPartyCapitalInvestedIntoConsolidatedInvestmentProducts
+cash,year,line,Third-party capital distributed by consolidated investment products,-1753,-1621,-745,,,,,cb_ThirdPartyCapitalDistributedByConsolidatedInvestmentProducts
+cash,year,line,Proceeds from issuance of repurchase agreements,6297,4505,4984,,,,,ProceedsFromShortTermDebt
+cash,year,line,Repayment of repurchase agreements,-5693,-4822,-4728,,,,,RepaymentsOfShortTermDebt
+cash,year,line,Tax withholding payments for share-based compensation plans,-268,-262,-245,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,year,total,Net cash flows (used for) from financing activities,-1850,-2181,-4489,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,line,Effect of foreign currency rate changes on cash and restricted cash,215,-150,-1,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,total,"Cash, Cash Equivalents, Restricted Cash and Restricted Cash Equivalents, Period Increase (Decrease), Including Exchange Rate Effect",-79,-72,494,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,Cash and restricted cash - beginning of year,2549,2621,2127,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,Cash and restricted cash - end of year,2470,2549,2621,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,head,Supplemental cash flow information,,,,,,,,SupplementalCashFlowInformationAbstract
+cash,year,line,Interest paid,650,599,553,,,,,InterestPaidNet
+cash,year,line,Net income,10622,9640,9015,,,,,ProfitLoss
 report,quarter,10-Q,for the period to 2026-09-30,https://www.sec.gov/Archives/edgar/data/896159/000089615926000021/cb-20260930.htm,filed 2026-10-28,,,,,,
 income,quarter,title,Consolidated Statements Of Operations and Comprehensive Income (Unaudited) - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/896159/000089615926000021/R4.htm,,,,,,,
 income,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-income,quarter,head,Revenues,,,,,,,,
-income,quarter,line,Net premiums written,15143,14866,43853,41708,,,,
-income,quarter,line,Increase in unearned premiums,-219,-507,-1583,-2224,,,,
-income,quarter,total,Net premiums earned,14924,14359,42270,39484,,,,
-income,quarter,line,Net investment income,1791,1648,5260,4777,,,,
-income,quarter,line,Net realized gains (losses),-455,283,-700,327,,,,
-income,quarter,line,Market risk benefits gains (losses),-65,-142,-46,-251,,,,
-income,quarter,total,Total revenues,16195,16148,46784,44337,,,,
-income,quarter,head,Expenses,,,,,,,,
-income,quarter,line,Losses and loss expenses,7526,6951,20348,20419,,,,
-income,quarter,line,"Policy benefits (includes remeasurement gains (losses) of $(9), $66, $(11), and $61)",1477,1372,4877,4005,,,,
-income,quarter,line,Policy acquisition costs,2739,2563,7967,7291,,,,
-income,quarter,line,Administrative expenses,1126,1138,3443,3343,,,,
-income,quarter,line,Interest expense,204,197,602,559,,,,
-income,quarter,line,Other (income) expense,-364,-43,-721,-781,,,,
-income,quarter,line,Amortization of purchased intangibles,74,75,221,224,,,,
-income,quarter,line,Integration expenses and severance,11,1,28,3,,,,
-income,quarter,total,Total expenses,12793,12254,36765,35063,,,,
-income,quarter,total,Income before income tax,3402,3894,10019,9274,,,,
-income,quarter,line,Income tax expense,666,787,2054,1825,,,,
-income,quarter,total,Net income,2736,3107,7965,7449,,,,
-income,quarter,line,Net income (loss) attributable to noncontrolling interests,-108,306,-53,349,,,,
-income,quarter,total,Net income attributable to Chubb,2844,2801,8018,7100,,,,
-income,quarter,head,Other comprehensive income (loss):,,,,,,,,
-income,quarter,line,Unrealized appreciation (depreciation),-4836,868,-6305,2755,,,,
-income,quarter,line,Current discount rate on future policy benefits,300,305,541,53,,,,
-income,quarter,line,Instrument-specific credit risk on market risk benefits,0,-9,13,-4,,,,
-income,quarter,line,Cumulative foreign currency translation adjustment,655,128,1025,1283,,,,
-income,quarter,line,"Other, including postretirement benefit liability adjustment",7,-6,40,-127,,,,
-income,quarter,total,"Other comprehensive income (loss), before income tax",-3874,1286,-4686,3960,,,,
-income,quarter,line,Income tax (expense) benefit related to OCI items,357,-40,472,-116,,,,
-income,quarter,total,Other comprehensive income (loss),-3517,1246,-4214,3844,,,,
-income,quarter,total,Comprehensive income (loss),-781,4353,3751,11293,,,,
-income,quarter,line,Comprehensive income (loss) attributable to noncontrolling interests,-65,386,241,441,,,,
-income,quarter,total,Comprehensive income (loss) attributable to Chubb,-716,3967,3510,10852,,,,
-income,quarter,head,Earnings per share,,,,,,,,
-income,quarter,line,Basic earnings per share attributable to Chubb,7.38,7.05,20.68,17.78,,,,
-income,quarter,line,Diluted earnings per share attributable to Chubb,7.30,6.99,20.46,17.61,,,,
+income,quarter,head,Revenues,,,,,,,,RevenuesAbstract
+income,quarter,line,Net premiums written,15143,14866,43853,41708,,,,PremiumsWrittenNet
+income,quarter,line,Increase in unearned premiums,-219,-507,-1583,-2224,,,,IncreaseDecreaseInUnearnedPremiumsNet
+income,quarter,total,Net premiums earned,14924,14359,42270,39484,,,,PremiumsEarnedNet
+income,quarter,line,Net investment income,1791,1648,5260,4777,,,,NetInvestmentIncome
+income,quarter,line,Net realized gains (losses),-455,283,-700,327,,,,RealizedInvestmentGainsLosses
+income,quarter,line,Market risk benefits gains (losses),-65,-142,-46,-251,,,,MarketRiskBenefitChangeInFairValueGainLoss
+income,quarter,total,Total revenues,16195,16148,46784,44337,,,,Revenues
+income,quarter,head,Expenses,,,,,,,,BenefitsLossesAndExpensesAbstract
+income,quarter,line,Losses and loss expenses,7526,6951,20348,20419,,,,PolicyholderBenefitsAndClaimsIncurredNet
+income,quarter,line,"Policy benefits (includes remeasurement gains (losses) of $(9), $66, $(11), and $61)",1477,1372,4877,4005,,,,LiabilityForFuturePolicyBenefitsPeriodExpense
+income,quarter,line,Policy acquisition costs,2739,2563,7967,7291,,,,DeferredPolicyAcquisitionCostAmortizationExpense
+income,quarter,line,Administrative expenses,1126,1138,3443,3343,,,,GeneralAndAdministrativeExpense
+income,quarter,line,Interest expense,204,197,602,559,,,,InterestExpense
+income,quarter,line,Other (income) expense,-364,-43,-721,-781,,,,OtherOperatingIncomeExpenseNet
+income,quarter,line,Amortization of purchased intangibles,74,75,221,224,,,,AmortizationOfIntangibleAssets
+income,quarter,line,Integration expenses and severance,11,1,28,3,,,,BusinessCombinationIntegrationRelatedCosts
+income,quarter,total,Total expenses,12793,12254,36765,35063,,,,BenefitsLossesAndExpenses
+income,quarter,total,Income before income tax,3402,3894,10019,9274,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,quarter,line,Income tax expense,666,787,2054,1825,,,,IncomeTaxExpenseBenefit
+income,quarter,total,Net income,2736,3107,7965,7449,,,,ProfitLoss
+income,quarter,line,Net income (loss) attributable to noncontrolling interests,-108,306,-53,349,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,quarter,total,Net income attributable to Chubb,2844,2801,8018,7100,,,,NetIncomeLoss
+income,quarter,head,Other comprehensive income (loss):,,,,,,,,OtherComprehensiveIncomeLossBeforeTaxPeriodIncreaseDecreaseAbstract
+income,quarter,line,Unrealized appreciation (depreciation),-4836,868,-6305,2755,,,,OtherComprehensiveIncomeLossAvailableForSaleSecuritiesAdjustmentBeforeTax
+income,quarter,line,Current discount rate on future policy benefits,300,305,541,53,,,,OciLiabilityForFuturePolicyBenefitGainLossAfterReclassificationAdjustmentBeforeTax
+income,quarter,line,Instrument-specific credit risk on market risk benefits,0,-9,13,-4,,,,OciMarketRiskBenefitInstrumentSpecificCreditRiskGainLossAfterAdjustmentsBeforeTax
+income,quarter,line,Cumulative foreign currency translation adjustment,655,128,1025,1283,,,,OtherComprehensiveIncomeLossForeignCurrencyTransactionAndTranslationAdjustmentBeforeTax
+income,quarter,line,"Other, including postretirement benefit liability adjustment",7,-6,40,-127,,,,cb_OtherComprehensiveIncomeLossDefinedBenefitPlanAndOtherAfterReclassificationAdjustmentBeforeTax
+income,quarter,total,"Other comprehensive income (loss), before income tax",-3874,1286,-4686,3960,,,,OtherComprehensiveIncomeLossBeforeTax
+income,quarter,line,Income tax (expense) benefit related to OCI items,357,-40,472,-116,,,,OtherComprehensiveIncomeLossTax
+income,quarter,total,Other comprehensive income (loss),-3517,1246,-4214,3844,,,,OtherComprehensiveIncomeLossNetOfTax
+income,quarter,total,Comprehensive income (loss),-781,4353,3751,11293,,,,ComprehensiveIncomeNetOfTaxIncludingPortionAttributableToNoncontrollingInterest
+income,quarter,line,Comprehensive income (loss) attributable to noncontrolling interests,-65,386,241,441,,,,ComprehensiveIncomeNetOfTaxAttributableToNoncontrollingInterest
+income,quarter,total,Comprehensive income (loss) attributable to Chubb,-716,3967,3510,10852,,,,ComprehensiveIncomeNetOfTax
+income,quarter,head,Earnings per share,,,,,,,,EarningsPerShareAbstract
+income,quarter,line,Basic earnings per share attributable to Chubb,7.38,7.05,20.68,17.78,,,,EarningsPerShareBasic
+income,quarter,line,Diluted earnings per share attributable to Chubb,7.30,6.99,20.46,17.61,,,,EarningsPerShareDiluted
 balance,quarter,title,Consolidated Balance Sheets (Unaudited) - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/896159/000089615926000021/R2.htm,,,,,,,
 balance,quarter,dates,,"at Sep. 30, 2026","at Dec. 31, 2025",,,,,,
-balance,quarter,head,Assets,,,,,,,,
-balance,quarter,line,"Short-term investments, at fair value (amortized cost – $5,295 and $4,840) (includes variable interest entities (VIE) balances of $255 and $105)",5293,4840,,,,,,
-balance,quarter,line,"Fixed maturities available-for-sale, at fair value, net of valuation allowance – $53 and $52 (amortized cost – $134,146 and $124,726)",125804,122680,,,,,,
-balance,quarter,line,"Private debt held-for-investment, at amortized cost, net of valuation allowance – $2 and $3",2261,2411,,,,,,
-balance,quarter,line,"Equity securities, at fair value (includes VIE balances of $2,349 and $2,275)",10760,10801,,,,,,
-balance,quarter,line,Private equities (includes VIE balances of $48 and $22),17528,17239,,,,,,
-balance,quarter,line,"Other investments (includes VIE balances of $4,609 and $5,818)",10861,10749,,,,,,
-balance,quarter,total,Total investments,172507,168720,,,,,,
-balance,quarter,line,"Cash, including restricted cash $250 and $198 (includes VIE balances of $313 and $168)",3010,2470,,,,,,
-balance,quarter,line,Securities lending collateral,2295,2500,,,,,,
-balance,quarter,line,Accrued investment income,1559,1305,,,,,,
-balance,quarter,line,"Insurance and reinsurance balances receivable, net of valuation allowance – $75 and $62",18188,15944,,,,,,
-balance,quarter,line,"Reinsurance recoverable on losses and loss expenses, net of valuation allowance – $332 and $320",20611,20338,,,,,,
-balance,quarter,line,Reinsurance recoverable on policy benefits,306,286,,,,,,
-balance,quarter,line,Deferred policy acquisition costs,11422,10008,,,,,,
-balance,quarter,line,Value of business acquired,3011,2975,,,,,,
-balance,quarter,line,Goodwill,20546,20207,,,,,,
-balance,quarter,line,Other intangible assets,6119,6241,,,,,,
-balance,quarter,line,Deferred tax assets,1455,1312,,,,,,
-balance,quarter,line,Prepaid reinsurance premiums,4484,3874,,,,,,
-balance,quarter,line,Separate account assets,7340,6925,,,,,,
-balance,quarter,line,Other assets (includes VIE balances of $59 and $58),10656,9222,,,,,,
-balance,quarter,total,Total assets,283509,272327,,,,,,
-balance,quarter,head,Liabilities,,,,,,,,
-balance,quarter,line,Unpaid losses and loss expenses,91829,88018,,,,,,
-balance,quarter,line,Unearned premiums,28608,26279,,,,,,
-balance,quarter,line,Future policy benefits,21133,18420,,,,,,
-balance,quarter,line,Market risk benefits,530,659,,,,,,
-balance,quarter,line,Policyholders' account balances,9445,8576,,,,,,
-balance,quarter,line,Separate account liabilities,7340,6925,,,,,,
-balance,quarter,line,Insurance and reinsurance balances payable,8837,8349,,,,,,
-balance,quarter,line,Repurchase agreements (includes VIE balances of $782 and $956),3225,3324,,,,,,
-balance,quarter,line,Securities lending payable,2295,2500,,,,,,
-balance,quarter,line,"Accounts payable, accrued expenses, and other liabilities (includes VIE balances of $103 and $159)",10817,10108,,,,,,
-balance,quarter,line,Deferred tax liabilities,1852,1741,,,,,,
-balance,quarter,line,Short-term debt,668,1499,,,,,,
-balance,quarter,line,Long-term debt,17990,15728,,,,,,
-balance,quarter,line,Hybrid debt,428,422,,,,,,
-balance,quarter,total,Total liabilities,204997,192548,,,,,,
-balance,quarter,head,Commitments and contingencies (refer to Note 12),,,,,,,,
-balance,quarter,head,Shareholders’ equity,,,,,,,,
-balance,quarter,line,"Common Shares (CHF 0.50 par value; 400,120,847 and 412,107,421 shares issued; 382,530,069 and 391,101,227 shares outstanding)",224,231,,,,,,
-balance,quarter,line,"Common Shares in treasury (17,590,778 and 21,006,194 shares)",-4419,-4699,,,,,,
-balance,quarter,line,Additional paid-in capital,12386,13250,,,,,,
-balance,quarter,line,Retained earnings,74519,69950,,,,,,
-balance,quarter,line,Accumulated other comprehensive income (loss) (AOCI),-9483,-4975,,,,,,
-balance,quarter,total,Total Chubb shareholders’ equity,73227,73757,,,,,,
-balance,quarter,line,"Noncontrolling interests (includes VIE balances of $4,468 and $5,133)",5285,6022,,,,,,
-balance,quarter,total,Total shareholders' equity,78512,79779,,,,,,
-balance,quarter,total,Total liabilities and shareholders’ equity,283509,272327,,,,,,
+balance,quarter,head,Assets,,,,,,,,AssetsAbstract
+balance,quarter,line,"Short-term investments, at fair value (amortized cost – $5,295 and $4,840) (includes variable interest entities (VIE) balances of $255 and $105)",5293,4840,,,,,,OtherShortTermInvestments
+balance,quarter,line,"Fixed maturities available-for-sale, at fair value, net of valuation allowance – $53 and $52 (amortized cost – $134,146 and $124,726)",125804,122680,,,,,,AvailableForSaleSecuritiesDebtSecurities
+balance,quarter,line,"Private debt held-for-investment, at amortized cost, net of valuation allowance – $2 and $3",2261,2411,,,,,,FinancingReceivableExcludingAccruedInterestAfterAllowanceForCreditLoss
+balance,quarter,line,"Equity securities, at fair value (includes VIE balances of $2,349 and $2,275)",10760,10801,,,,,,EquitySecuritiesFvNi
+balance,quarter,line,Private equities (includes VIE balances of $48 and $22),17528,17239,,,,,,AlternativeInvestment
+balance,quarter,line,"Other investments (includes VIE balances of $4,609 and $5,818)",10861,10749,,,,,,OtherLongTermInvestments
+balance,quarter,total,Total investments,172507,168720,,,,,,Investments
+balance,quarter,line,"Cash, including restricted cash $250 and $198 (includes VIE balances of $313 and $168)",3010,2470,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+balance,quarter,line,Securities lending collateral,2295,2500,,,,,,cb_Securitieslendingcollateral
+balance,quarter,line,Accrued investment income,1559,1305,,,,,,AccruedInvestmentIncomeReceivable
+balance,quarter,line,"Insurance and reinsurance balances receivable, net of valuation allowance – $75 and $62",18188,15944,,,,,,PremiumsReceivableAtCarryingValue
+balance,quarter,line,"Reinsurance recoverable on losses and loss expenses, net of valuation allowance – $332 and $320",20611,20338,,,,,,ReinsuranceRecoverablesOnPaidAndUnpaidLosses
+balance,quarter,line,Reinsurance recoverable on policy benefits,306,286,,,,,,LiabilityForFuturePolicyBenefitReinsuranceRecoverableAfterAllowance
+balance,quarter,line,Deferred policy acquisition costs,11422,10008,,,,,,DeferredPolicyAcquisitionCosts
+balance,quarter,line,Value of business acquired,3011,2975,,,,,,ValueOfBusinessAcquiredVOBA
+balance,quarter,line,Goodwill,20546,20207,,,,,,Goodwill
+balance,quarter,line,Other intangible assets,6119,6241,,,,,,IntangibleAssetsNetExcludingGoodwill
+balance,quarter,line,Deferred tax assets,1455,1312,,,,,,DeferredIncomeTaxAssetsNet
+balance,quarter,line,Prepaid reinsurance premiums,4484,3874,,,,,,PrepaidReinsurancePremiums
+balance,quarter,line,Separate account assets,7340,6925,,,,,,SeparateAccountAssets
+balance,quarter,line,Other assets (includes VIE balances of $59 and $58),10656,9222,,,,,,OtherAssets
+balance,quarter,total,Total assets,283509,272327,,,,,,Assets
+balance,quarter,head,Liabilities,,,,,,,,LiabilitiesAbstract
+balance,quarter,line,Unpaid losses and loss expenses,91829,88018,,,,,,LiabilityForClaimsAndClaimsAdjustmentExpense
+balance,quarter,line,Unearned premiums,28608,26279,,,,,,UnearnedPremiums
+balance,quarter,line,Future policy benefits,21133,18420,,,,,,LiabilityForFuturePolicyBenefits
+balance,quarter,line,Market risk benefits,530,659,,,,,,MarketRiskBenefitLiabilityAmount
+balance,quarter,line,Policyholders' account balances,9445,8576,,,,,,PolicyholderFunds
+balance,quarter,line,Separate account liabilities,7340,6925,,,,,,SeparateAccountsLiability
+balance,quarter,line,Insurance and reinsurance balances payable,8837,8349,,,,,,ReinsurancePayable
+balance,quarter,line,Repurchase agreements (includes VIE balances of $782 and $956),3225,3324,,,,,,SecuredDebtRepurchaseAgreements
+balance,quarter,line,Securities lending payable,2295,2500,,,,,,ObligationToReturnSecuritiesReceivedAsCollateral
+balance,quarter,line,"Accounts payable, accrued expenses, and other liabilities (includes VIE balances of $103 and $159)",10817,10108,,,,,,AccountsPayableAndAccruedLiabilitiesCurrentAndNoncurrent
+balance,quarter,line,Deferred tax liabilities,1852,1741,,,,,,DeferredIncomeTaxLiabilitiesNet
+balance,quarter,line,Short-term debt,668,1499,,,,,,ShortTermBorrowings
+balance,quarter,line,Long-term debt,17990,15728,,,,,,LongTermDebt
+balance,quarter,line,Hybrid debt,428,422,,,,,,OtherBorrowings
+balance,quarter,total,Total liabilities,204997,192548,,,,,,Liabilities
+balance,quarter,head,Commitments and contingencies (refer to Note 12),,,,,,,,CommitmentsAndContingencies
+balance,quarter,head,Shareholders’ equity,,,,,,,,StockholdersEquityAbstract
+balance,quarter,line,"Common Shares (CHF 0.50 par value; 400,120,847 and 412,107,421 shares issued; 382,530,069 and 391,101,227 shares outstanding)",224,231,,,,,,CommonStockValue
+balance,quarter,line,"Common Shares in treasury (17,590,778 and 21,006,194 shares)",-4419,-4699,,,,,,TreasuryStockValue
+balance,quarter,line,Additional paid-in capital,12386,13250,,,,,,AdditionalPaidInCapitalCommonStock
+balance,quarter,line,Retained earnings,74519,69950,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,line,Accumulated other comprehensive income (loss) (AOCI),-9483,-4975,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,quarter,total,Total Chubb shareholders’ equity,73227,73757,,,,,,StockholdersEquity
+balance,quarter,line,"Noncontrolling interests (includes VIE balances of $4,468 and $5,133)",5285,6022,,,,,,MinorityInterest
+balance,quarter,total,Total shareholders' equity,78512,79779,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,quarter,total,Total liabilities and shareholders’ equity,283509,272327,,,,,,LiabilitiesAndStockholdersEquity
 cash,quarter,title,Consolidated Statements Of Cash Flows (Unaudited) - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/896159/000089615926000021/R6.htm,,,,,,,
 cash,quarter,dates,,"9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,,,
-cash,quarter,head,Cash flows from operating activities,,,,,,,,
-cash,quarter,line,Net income,7965,7449,,,,,,
-cash,quarter,head,Adjustments to reconcile net income to net cash flows from operating activities,,,,,,,,
-cash,quarter,line,Net realized (gains) losses,700,-327,,,,,,
-cash,quarter,line,Market risk benefits gains (losses),-46,-251,,,,,,
-cash,quarter,line,Amortization of premiums (discounts) on fixed maturities,-322,-303,,,,,,
-cash,quarter,line,Amortization of purchased intangibles,221,224,,,,,,
-cash,quarter,line,Equity in net income (loss) of partially-owned entities,-662,-779,,,,,,
-cash,quarter,line,Deferred income taxes,350,208,,,,,,
-cash,quarter,line,Unpaid losses and loss expenses,3409,3098,,,,,,
-cash,quarter,line,Unearned premiums,2059,2803,,,,,,
-cash,quarter,line,Future policy benefits,2505,1646,,,,,,
-cash,quarter,line,Insurance and reinsurance balances payable,393,251,,,,,,
-cash,quarter,line,"Accounts payable, accrued expenses, and other liabilities",-374,-599,,,,,,
-cash,quarter,line,Income taxes,130,-112,,,,,,
-cash,quarter,line,Insurance and reinsurance balances receivable,-2088,-1553,,,,,,
-cash,quarter,line,Reinsurance recoverable,-162,-72,,,,,,
-cash,quarter,line,Deferred policy acquisition costs,-1182,-1260,,,,,,
-cash,quarter,line,Net sales (purchases) of investments by consolidated investment products,919,-985,,,,,,
-cash,quarter,line,Other,-159,-1184,,,,,,
-cash,quarter,total,Net cash flows from operating activities,13748,8756,,,,,,
-cash,quarter,head,Cash flows from investing activities,,,,,,,,
-cash,quarter,line,Purchases of fixed maturities available-for-sale,-30234,-24708,,,,,,
-cash,quarter,line,Purchases of equity securities,-2454,-2164,,,,,,
-cash,quarter,line,Sales of fixed maturities available-for-sale,10838,8187,,,,,,
-cash,quarter,line,Sales of equity securities,2400,2211,,,,,,
-cash,quarter,line,Maturities and redemptions of fixed maturities available-for-sale,10859,8775,,,,,,
-cash,quarter,line,Net change in short-term investments,-128,939,,,,,,
-cash,quarter,line,Net derivative instruments settlements,-420,-113,,,,,,
-cash,quarter,line,Private equity contributions,-900,-2163,,,,,,
-cash,quarter,line,Private equity distributions,1081,1020,,,,,,
-cash,quarter,line,Acquisition of subsidiaries (net of cash acquired of nil and $32),-25,-289,,,,,,
-cash,quarter,line,Other,-912,-623,,,,,,
-cash,quarter,total,Net cash flows used for investing activities,-9895,-8928,,,,,,
-cash,quarter,head,Cash flows from financing activities,,,,,,,,
-cash,quarter,line,Dividends paid on Common Shares,-1157,-1121,,,,,,
-cash,quarter,line,Common Shares repurchased,-3276,-2523,,,,,,
-cash,quarter,line,Proceeds from issuance of long-term debt,2909,2424,,,,,,
-cash,quarter,line,Repayment of long-term debt,-1500,-800,,,,,,
-cash,quarter,line,Proceeds from share-based compensation plans,252,210,,,,,,
-cash,quarter,line,Policyholder contract deposits,1094,684,,,,,,
-cash,quarter,line,Policyholder contract withdrawals,-611,-465,,,,,,
-cash,quarter,line,Third-party capital invested into consolidated investment products,1017,2148,,,,,,
-cash,quarter,line,Third-party capital distributed by consolidated investment products,-1606,-1100,,,,,,
-cash,quarter,line,Proceeds from issuance of repurchase agreements,-5493,-4359,,,,,,
-cash,quarter,line,Repayment of repurchase agreements,-5747,-3778,,,,,,
-cash,quarter,line,Other,-258,-227,,,,,,
-cash,quarter,total,Net cash flows used for financing activities,-3390,-189,,,,,,
-cash,quarter,line,Effect of foreign currency rate changes on cash and restricted cash,77,266,,,,,,
-cash,quarter,total,Net increase (decrease) in cash and restricted cash,540,-95,,,,,,
-cash,quarter,line,Cash and restricted cash - beginning of period,2470,2549,,,,,,
-cash,quarter,line,Cash and restricted cash - end of period,3010,2454,,,,,,
-cash,quarter,head,Supplemental cash flow information,,,,,,,,
-cash,quarter,line,Interest paid,539,454,,,,,,
+cash,quarter,head,Cash flows from operating activities,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesContinuingOperationsAbstract
+cash,quarter,line,Net income,7965,7449,,,,,,ProfitLoss
+cash,quarter,head,Adjustments to reconcile net income to net cash flows from operating activities,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Net realized (gains) losses,700,-327,,,,,,RealizedInvestmentGainsLosses
+cash,quarter,line,Market risk benefits gains (losses),-46,-251,,,,,,MarketRiskBenefitChangeInFairValueGainLoss
+cash,quarter,line,Amortization of premiums (discounts) on fixed maturities,-322,-303,,,,,,AccretionAmortizationOfDiscountsAndPremiumsInvestments
+cash,quarter,line,Amortization of purchased intangibles,221,224,,,,,,AmortizationOfIntangibleAssets
+cash,quarter,line,Equity in net income (loss) of partially-owned entities,-662,-779,,,,,,IncomeLossFromEquityMethodInvestments
+cash,quarter,line,Deferred income taxes,350,208,,,,,,IncreaseDecreaseInDeferredIncomeTaxes
+cash,quarter,line,Unpaid losses and loss expenses,3409,3098,,,,,,IncreaseDecreaseInLiabilityForClaimsAndClaimsAdjustmentExpenseReserve
+cash,quarter,line,Unearned premiums,2059,2803,,,,,,IncreaseDecreaseInUnearnedPremiums
+cash,quarter,line,Future policy benefits,2505,1646,,,,,,IncreaseDecreaseInFuturePolicyBenefitReserves
+cash,quarter,line,Insurance and reinsurance balances payable,393,251,,,,,,IncreaseDecreaseInReinsurancePayables
+cash,quarter,line,"Accounts payable, accrued expenses, and other liabilities",-374,-599,,,,,,IncreaseDecreaseInAccountsPayableAndAccruedLiabilities
+cash,quarter,line,Income taxes,130,-112,,,,,,IncreaseDecreaseInAccruedIncomeTaxesPayable
+cash,quarter,line,Insurance and reinsurance balances receivable,-2088,-1553,,,,,,IncreaseDecreaseInPremiumsReceivable
+cash,quarter,line,Reinsurance recoverable,-162,-72,,,,,,IncreaseDecreaseInReinsuranceRecoverable
+cash,quarter,line,Deferred policy acquisition costs,-1182,-1260,,,,,,IncreaseDecreaseInDeferredPolicyAcquisitionCosts
+cash,quarter,line,Net sales (purchases) of investments by consolidated investment products,919,-985,,,,,,cb_SalesPurchaseOfInvestmentsByConsolidatedInvestmentsProducts
+cash,quarter,line,Other,-159,-1184,,,,,,IncreaseDecreaseInOtherOperatingCapitalNet
+cash,quarter,total,Net cash flows from operating activities,13748,8756,,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,Cash flows from investing activities,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,quarter,line,Purchases of fixed maturities available-for-sale,-30234,-24708,,,,,,PaymentsToAcquireAvailableForSaleSecuritiesDebt
+cash,quarter,line,Purchases of equity securities,-2454,-2164,,,,,,PaymentsToAcquireEquitySecuritiesFvNi
+cash,quarter,line,Sales of fixed maturities available-for-sale,10838,8187,,,,,,ProceedsFromSaleOfAvailableForSaleSecuritiesDebt
+cash,quarter,line,Sales of equity securities,2400,2211,,,,,,ProceedsFromSaleOfEquitySecuritiesFvNi
+cash,quarter,line,Maturities and redemptions of fixed maturities available-for-sale,10859,8775,,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities
+cash,quarter,line,Net change in short-term investments,-128,939,,,,,,PaymentsForProceedsFromShortTermInvestments
+cash,quarter,line,Net derivative instruments settlements,-420,-113,,,,,,PaymentsForProceedsFromDerivativeInstrumentInvestingActivities
+cash,quarter,line,Private equity contributions,-900,-2163,,,,,,PaymentsToAcquireLimitedPartnershipInterests
+cash,quarter,line,Private equity distributions,1081,1020,,,,,,ProceedsFromLimitedPartnershipInvestments
+cash,quarter,line,Acquisition of subsidiaries (net of cash acquired of nil and $32),-25,-289,,,,,,PaymentsToAcquireBusinessesNetOfCashAcquired
+cash,quarter,line,Other,-912,-623,,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,quarter,total,Net cash flows used for investing activities,-9895,-8928,,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,Cash flows from financing activities,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,Dividends paid on Common Shares,-1157,-1121,,,,,,PaymentsOfDividendsCommonStock
+cash,quarter,line,Common Shares repurchased,-3276,-2523,,,,,,PaymentsForRepurchaseOfCommonStock
+cash,quarter,line,Proceeds from issuance of long-term debt,2909,2424,,,,,,ProceedsFromIssuanceOfLongTermDebt
+cash,quarter,line,Repayment of long-term debt,-1500,-800,,,,,,RepaymentsOfLongTermDebt
+cash,quarter,line,Proceeds from share-based compensation plans,252,210,,,,,,ProceedsFromIssuanceOfSharesUnderIncentiveAndShareBasedCompensationPlansIncludingStockOptions
+cash,quarter,line,Policyholder contract deposits,1094,684,,,,,,AdditionsToContractHoldersFunds
+cash,quarter,line,Policyholder contract withdrawals,-611,-465,,,,,,WithdrawalFromContractHoldersFunds
+cash,quarter,line,Third-party capital invested into consolidated investment products,1017,2148,,,,,,cb_ThirdPartyCapitalInvestedIntoConsolidatedInvestmentProducts
+cash,quarter,line,Third-party capital distributed by consolidated investment products,-1606,-1100,,,,,,cb_ThirdPartyCapitalDistributedByConsolidatedInvestmentProducts
+cash,quarter,line,Proceeds from issuance of repurchase agreements,-5493,-4359,,,,,,ProceedsFromShortTermDebt
+cash,quarter,line,Repayment of repurchase agreements,-5747,-3778,,,,,,RepaymentsOfShortTermDebt
+cash,quarter,line,Other,-258,-227,,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,quarter,total,Net cash flows used for financing activities,-3390,-189,,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,line,Effect of foreign currency rate changes on cash and restricted cash,77,266,,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,total,Net increase (decrease) in cash and restricted cash,540,-95,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,Cash and restricted cash - beginning of period,2470,2549,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,Cash and restricted cash - end of period,3010,2454,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,head,Supplemental cash flow information,,,,,,,,SupplementalCashFlowInformationAbstract
+cash,quarter,line,Interest paid,539,454,,,,,,InterestPaidNet

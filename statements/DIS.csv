@@ -1,107 +1,107 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2026-10-03,https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm,filed 2026-11-17,,,,,,
 income,year,title,"CONSOLIDATED STATEMENTS OF INCOME - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/R3.htm,,,,,,,
 income,year,dates,,"12 months to Oct. 03, 2026","12 months to Sep. 27, 2025","12 months to Sep. 28, 2024",,,,,
-income,year,line,Revenues,102344,94425,91361,,,,,
-income,year,line,"Selling, general, administrative and other",-16812,-16501,-15759,,,,,
-income,year,line,Depreciation and amortization,-5605,-5326,-4990,,,,,
-income,year,total,Total costs and expenses,-85847,-80593,-79447,,,,,
-income,year,line,Restructuring and impairment charges,-1456,-819,-3595,,,,,
-income,year,line,"Other expense, net",0,0,-65,,,,,
-income,year,line,"Interest expense, net",-1157,-1305,-1260,,,,,
-income,year,line,Equity in the income of investees,328,295,575,,,,,
-income,year,total,Income before income taxes,14212,12003,7569,,,,,
-income,year,line,Income taxes,-3564,1428,-1796,,,,,
-income,year,total,Net income,10648,13431,5773,,,,,
-income,year,line,Net income attributable to noncontrolling and redeemable noncontrolling interests,-749,-1027,-801,,,,,
-income,year,total,Net income attributable to The Walt Disney Company (Disney),9899,12404,4972,,,,,
-income,year,head,Earnings per share attributable to Disney,,,,,,,,
-income,year,line,Diluted,5.63,6.85,2.72,,,,,
-income,year,line,Basic,5.64,6.88,2.72,,,,,
-income,year,head,Weighted average number of common and common equivalent shares outstanding:,,,,,,,,
-income,year,line,Diluted (shares),1759,1811,1831,,,,,
-income,year,line,Basic (shares),1754,1804,1825,,,,,
-income,year,head,Service,,,,,,,,
-income,year,line,Revenues,91854,84588,81841,,,,,
-income,year,line,Cost of Product and Service Sold,-57187,-52677,-52509,,,,,
-income,year,head,Product,,,,,,,,
-income,year,line,Revenues,10490,9837,9520,,,,,
-income,year,line,Cost of Product and Service Sold,-6243,-6089,-6189,,,,,
+income,year,line,Revenues,102344,94425,91361,,,,,Revenues
+income,year,line,"Selling, general, administrative and other",-16812,-16501,-15759,,,,,SellingGeneralAndAdministrativeExpense
+income,year,line,Depreciation and amortization,-5605,-5326,-4990,,,,,DepreciationDepletionAndAmortization
+income,year,total,Total costs and expenses,-85847,-80593,-79447,,,,,CostsAndExpenses
+income,year,line,Restructuring and impairment charges,-1456,-819,-3595,,,,,RestructuringSettlementAndImpairmentProvisions
+income,year,line,"Other expense, net",0,0,-65,,,,,NonoperatingIncomeExpense
+income,year,line,"Interest expense, net",-1157,-1305,-1260,,,,,InterestIncomeExpenseNonoperatingNet
+income,year,line,Equity in the income of investees,328,295,575,,,,,IncomeLossFromEquityMethodInvestments
+income,year,total,Income before income taxes,14212,12003,7569,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,Income taxes,-3564,1428,-1796,,,,,IncomeTaxExpenseBenefit
+income,year,total,Net income,10648,13431,5773,,,,,ProfitLoss
+income,year,line,Net income attributable to noncontrolling and redeemable noncontrolling interests,-749,-1027,-801,,,,,IncomeLossFromContinuingOperationsAttributableToNoncontrollingEntity
+income,year,total,Net income attributable to The Walt Disney Company (Disney),9899,12404,4972,,,,,NetIncomeLoss
+income,year,head,Earnings per share attributable to Disney,,,,,,,,EarningsPerShareAbstract
+income,year,line,Diluted,5.63,6.85,2.72,,,,,EarningsPerShareDiluted
+income,year,line,Basic,5.64,6.88,2.72,,,,,EarningsPerShareBasic
+income,year,head,Weighted average number of common and common equivalent shares outstanding:,,,,,,,,WeightedAverageNumberOfSharesOutstandingAbstract
+income,year,line,Diluted (shares),1759,1811,1831,,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,year,line,Basic (shares),1754,1804,1825,,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,year,head,Service,,,,,,,,srt_ProductOrServiceAxis=us-gaap_ServiceMember
+income,year,line,Revenues,91854,84588,81841,,,,,Revenues
+income,year,line,Cost of Product and Service Sold,-57187,-52677,-52509,,,,,CostOfGoodsAndServicesSold
+income,year,head,Product,,,,,,,,srt_ProductOrServiceAxis=us-gaap_ProductMember
+income,year,line,Revenues,10490,9837,9520,,,,,Revenues
+income,year,line,Cost of Product and Service Sold,-6243,-6089,-6189,,,,,CostOfGoodsAndServicesSold
 balance,year,title,CONSOLIDATED BALANCE SHEETS - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/R5.htm,,,,,,,
 balance,year,dates,,"at Oct. 03, 2026","at Sep. 27, 2025",,,,,,
-balance,year,head,Current assets,,,,,,,,
-balance,year,line,Cash and cash equivalents,6679,5695,,,,,,
-balance,year,line,"Receivables, net",13389,13217,,,,,,
-balance,year,line,Inventories,2190,2134,,,,,,
-balance,year,line,Content advances,2199,2063,,,,,,
-balance,year,line,Other current assets,1402,1158,,,,,,
-balance,year,total,Total current assets,25859,24267,,,,,,
-balance,year,line,Produced and licensed content costs,30537,31327,,,,,,
-balance,year,line,Investments,6266,8097,,,,,,
-balance,year,line,"Attractions, buildings and equipment",86151,82041,,,,,,
-balance,year,line,Accumulated depreciation,-47921,-48889,,,,,,
-balance,year,total,"Parks, resorts and other property, before projects in progress and land, Total",38230,33152,,,,,,
-balance,year,line,Projects in progress,6266,6911,,,,,,
-balance,year,line,Land,1214,1192,,,,,,
-balance,year,total,"Parks, resorts and other property",45710,41255,,,,,,
-balance,year,line,"Intangible assets, net",9473,9272,,,,,,
-balance,year,line,Goodwill,74700,73294,,,,,,
-balance,year,line,Other assets,13593,10002,,,,,,
-balance,year,total,Total assets,206138,197514,,,,,,
-balance,year,head,Current liabilities,,,,,,,,
-balance,year,line,Accounts payable and other accrued liabilities,20347,21203,,,,,,
-balance,year,line,Current portion of borrowings,7331,6711,,,,,,
-balance,year,line,Deferred revenue and other,7229,6248,,,,,,
-balance,year,total,Total current liabilities,34907,34162,,,,,,
-balance,year,line,Borrowings,37142,35315,,,,,,
-balance,year,line,Deferred income taxes,5146,3524,,,,,,
-balance,year,line,Other long-term liabilities,10238,9901,,,,,,
-balance,year,head,Commitments and contingencies,,,,,,,,
-balance,year,head,Equity,,,,,,,,
-balance,year,line,Preferred stock,0,0,,,,,,
-balance,year,line,"Common stock, $0.01 par value, Authorized – 4.6 billion shares, Issued – 1.9 billion shares",63049,59814,,,,,,
-balance,year,line,Retained earnings,67651,60410,,,,,,
-balance,year,line,Accumulated other comprehensive loss,-2581,-2914,,,,,,
-balance,year,line,"Treasury stock, at cost, 165 million shares at October 3, 2026 and 79 million shares at September 27, 2025",-16519,-7441,,,,,,
-balance,year,total,Total Disney Shareholders’ equity,111600,109869,,,,,,
-balance,year,line,Noncontrolling interests,7105,4743,,,,,,
-balance,year,total,Total equity,118705,114612,,,,,,
-balance,year,total,Total liabilities and equity,206138,197514,,,,,,
+balance,year,head,Current assets,,,,,,,,AssetsCurrentAbstract
+balance,year,line,Cash and cash equivalents,6679,5695,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,year,line,"Receivables, net",13389,13217,,,,,,ReceivablesNetCurrent
+balance,year,line,Inventories,2190,2134,,,,,,InventoryNet
+balance,year,line,Content advances,2199,2063,,,,,,dis_LicensedContentCostsAndAdvances
+balance,year,line,Other current assets,1402,1158,,,,,,OtherAssetsCurrent
+balance,year,total,Total current assets,25859,24267,,,,,,AssetsCurrent
+balance,year,line,Produced and licensed content costs,30537,31327,,,,,,dis_ProducedAndLicensedContentCosts
+balance,year,line,Investments,6266,8097,,,,,,LongTermInvestments
+balance,year,line,"Attractions, buildings and equipment",86151,82041,,,,,,dis_ParksResortsAndOtherPropertyGrossExcludingProjectsAndLand
+balance,year,line,Accumulated depreciation,-47921,-48889,,,,,,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment
+balance,year,total,"Parks, resorts and other property, before projects in progress and land, Total",38230,33152,,,,,,dis_ParksResortsAndOtherPropertyAtCostExcludingProjectsAndLand
+balance,year,line,Projects in progress,6266,6911,,,,,,ConstructionInProgressGross
+balance,year,line,Land,1214,1192,,,,,,Land
+balance,year,total,"Parks, resorts and other property",45710,41255,,,,,,PropertyPlantAndEquipmentNet
+balance,year,line,"Intangible assets, net",9473,9272,,,,,,IntangibleAssetsNetExcludingGoodwill
+balance,year,line,Goodwill,74700,73294,,,,,,Goodwill
+balance,year,line,Other assets,13593,10002,,,,,,OtherAssetsNoncurrent
+balance,year,total,Total assets,206138,197514,,,,,,Assets
+balance,year,head,Current liabilities,,,,,,,,LiabilitiesCurrentAbstract
+balance,year,line,Accounts payable and other accrued liabilities,20347,21203,,,,,,AccountsPayableAndAccruedLiabilitiesCurrent
+balance,year,line,Current portion of borrowings,7331,6711,,,,,,LongTermDebtCurrent
+balance,year,line,Deferred revenue and other,7229,6248,,,,,,DeferredRevenueCurrent
+balance,year,total,Total current liabilities,34907,34162,,,,,,LiabilitiesCurrent
+balance,year,line,Borrowings,37142,35315,,,,,,LongTermDebtNoncurrent
+balance,year,line,Deferred income taxes,5146,3524,,,,,,DeferredTaxAndOtherLiabilitiesNoncurrent
+balance,year,line,Other long-term liabilities,10238,9901,,,,,,OtherLiabilitiesNoncurrent
+balance,year,head,Commitments and contingencies,,,,,,,,CommitmentsAndContingencies
+balance,year,head,Equity,,,,,,,,StockholdersEquityAbstract
+balance,year,line,Preferred stock,0,0,,,,,,PreferredStockValue
+balance,year,line,"Common stock, $0.01 par value, Authorized – 4.6 billion shares, Issued – 1.9 billion shares",63049,59814,,,,,,CommonStocksIncludingAdditionalPaidInCapital
+balance,year,line,Retained earnings,67651,60410,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,line,Accumulated other comprehensive loss,-2581,-2914,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,line,"Treasury stock, at cost, 165 million shares at October 3, 2026 and 79 million shares at September 27, 2025",-16519,-7441,,,,,,TreasuryStockValue
+balance,year,total,Total Disney Shareholders’ equity,111600,109869,,,,,,StockholdersEquity
+balance,year,line,Noncontrolling interests,7105,4743,,,,,,MinorityInterest
+balance,year,total,Total equity,118705,114612,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,year,total,Total liabilities and equity,206138,197514,,,,,,LiabilitiesAndStockholdersEquity
 cash,year,title,CONSOLIDATED STATEMENTS OF CASH FLOWS - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/R7.htm,,,,,,,
 cash,year,dates,,"12 months to Oct. 03, 2026","12 months to Sep. 27, 2025","12 months to Sep. 28, 2024",,,,,
-cash,year,line,Net income,10648,13431,5773,,,,,
-cash,year,head,OPERATING ACTIVITIES,,,,,,,,
-cash,year,line,Depreciation and amortization,5605,5326,4990,,,,,
-cash,year,line,"Impairments of goodwill, produced and licensed content and other assets",1012,871,3511,,,,,
-cash,year,line,Deferred income taxes,872,-2739,-821,,,,,
-cash,year,line,Equity in the income of investees,-328,-295,-575,,,,,
-cash,year,line,Cash distributions received from equity investees,206,145,437,,,,,
-cash,year,line,Net change in produced and licensed content costs and advances,781,577,1046,,,,,
-cash,year,line,Equity-based compensation,1645,1363,1366,,,,,
-cash,year,line,"Other, net",-27,-148,-143,,,,,
-cash,year,head,Changes in operating assets and liabilities,,,,,,,,
-cash,year,line,Receivables,163,-283,-565,,,,,
-cash,year,line,Inventories,-111,-114,-42,,,,,
-cash,year,line,Other assets,-891,-42,265,,,,,
-cash,year,line,Accounts payable and other liabilities,972,237,156,,,,,
-cash,year,line,Income taxes,-1277,-228,-1427,,,,,
-cash,year,total,Cash provided by operations,19270,18101,13971,,,,,
-cash,year,head,INVESTING ACTIVITIES,,,,,,,,
-cash,year,line,"Investments in parks, resorts and other property",-8698,-8024,-5412,,,,,
-cash,year,line,Proceeds from sales of investments,1280,4,105,,,,,
-cash,year,line,"Acquisitions and purchase of investments, net",-548,-98,-1506,,,,,
-cash,year,line,"Other, net",73,75,-68,,,,,
-cash,year,total,Cash used in investing activities,-7893,-8043,-6881,,,,,
-cash,year,head,FINANCING ACTIVITIES,,,,,,,,
-cash,year,line,"Commercial paper borrowings (payments), net",2164,-943,1532,,,,,
-cash,year,line,Borrowings,5075,1057,132,,,,,
-cash,year,line,Reduction of borrowings,-4861,-3735,-3064,,,,,
-cash,year,line,Dividends,-2634,-1803,-1366,,,,,
-cash,year,line,Repurchases of common stock,-9000,-3500,-2992,,,,,
-cash,year,line,Acquisition of redeemable noncontrolling interests,0,-439,-8610,,,,,
-cash,year,line,"Other, net",-1043,-1003,-920,,,,,
-cash,year,total,Cash used in financing activities,-10299,-10366,-15288,,,,,
-cash,year,line,"Effect of Exchange Rate on Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Including Discontinued Operation",-34,5,65,,,,,
-cash,year,total,"Change in Cash, Cash Equivalents and Restricted Cash",1044,-303,-8133,,,,,
-cash,year,line,"Cash, cash equivalents and restricted cash, beginning of year",5799,6102,14235,,,,,
-cash,year,line,"Cash, cash equivalents and restricted cash, end of year",6843,5799,6102,,,,,
+cash,year,line,Net income,10648,13431,5773,,,,,ProfitLoss
+cash,year,head,OPERATING ACTIVITIES,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Depreciation and amortization,5605,5326,4990,,,,,DepreciationDepletionAndAmortization
+cash,year,line,"Impairments of goodwill, produced and licensed content and other assets",1012,871,3511,,,,,GoodwillAndIntangibleAssetImpairment
+cash,year,line,Deferred income taxes,872,-2739,-821,,,,,DeferredIncomeTaxesAndTaxCredits
+cash,year,line,Equity in the income of investees,-328,-295,-575,,,,,IncomeLossFromEquityMethodInvestments
+cash,year,line,Cash distributions received from equity investees,206,145,437,,,,,EquityMethodInvestmentDividendsOrDistributions
+cash,year,line,Net change in produced and licensed content costs and advances,781,577,1046,,,,,IncreaseDecreaseInFilmCosts1
+cash,year,line,Equity-based compensation,1645,1363,1366,,,,,ShareBasedCompensation
+cash,year,line,"Other, net",-27,-148,-143,,,,,OtherOperatingActivitiesCashFlowStatement
+cash,year,head,Changes in operating assets and liabilities,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,Receivables,163,-283,-565,,,,,IncreaseDecreaseInReceivables
+cash,year,line,Inventories,-111,-114,-42,,,,,IncreaseDecreaseInInventories
+cash,year,line,Other assets,-891,-42,265,,,,,IncreaseDecreaseInOtherOperatingAssets
+cash,year,line,Accounts payable and other liabilities,972,237,156,,,,,IncreaseDecreaseInAccountsPayableAndAccruedLiabilities
+cash,year,line,Income taxes,-1277,-228,-1427,,,,,IncreaseDecreaseInAccruedIncomeTaxesPayable
+cash,year,total,Cash provided by operations,19270,18101,13971,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,INVESTING ACTIVITIES,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,year,line,"Investments in parks, resorts and other property",-8698,-8024,-5412,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,year,line,Proceeds from sales of investments,1280,4,105,,,,,PaymentsForProceedsFromInvestments
+cash,year,line,"Acquisitions and purchase of investments, net",-548,-98,-1506,,,,,PaymentsToAcquireEquityMethodInvestments
+cash,year,line,"Other, net",73,75,-68,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,year,total,Cash used in investing activities,-7893,-8043,-6881,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,FINANCING ACTIVITIES,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,"Commercial paper borrowings (payments), net",2164,-943,1532,,,,,ProceedsFromRepaymentsOfCommercialPaper
+cash,year,line,Borrowings,5075,1057,132,,,,,ProceedsFromIssuanceOfLongTermDebt
+cash,year,line,Reduction of borrowings,-4861,-3735,-3064,,,,,RepaymentsOfLongTermDebt
+cash,year,line,Dividends,-2634,-1803,-1366,,,,,PaymentsOfDividendsCommonStock
+cash,year,line,Repurchases of common stock,-9000,-3500,-2992,,,,,PaymentsForRepurchaseOfCommonStock
+cash,year,line,Acquisition of redeemable noncontrolling interests,0,-439,-8610,,,,,dis_PaymentsforPurchaseofNoncontrollingandRedeemableNoncontrollingInterest
+cash,year,line,"Other, net",-1043,-1003,-920,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,year,total,Cash used in financing activities,-10299,-10366,-15288,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,line,"Effect of Exchange Rate on Cash, Cash Equivalent, Restricted Cash, and Restricted Cash Equivalent, Including Discontinued Operation",-34,5,65,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsIncludingDisposalGroupAndDiscontinuedOperations
+cash,year,total,"Change in Cash, Cash Equivalents and Restricted Cash",1044,-303,-8133,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,"Cash, cash equivalents and restricted cash, beginning of year",5799,6102,14235,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,"Cash, cash equivalents and restricted cash, end of year",6843,5799,6102,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents

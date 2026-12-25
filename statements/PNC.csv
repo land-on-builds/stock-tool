@@ -1,305 +1,305 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2025-12-31,https://www.sec.gov/Archives/edgar/data/713676/000071367626000020/pnc-20251231.htm,filed 2026-02-20,,,,,,
 income,year,title,"Consolidated Income Statement - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/713676/000071367626000020/R3.htm,,,,,,,
 income,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-income,year,head,Interest Income,,,,,,,,
-income,year,line,Loans,18472,19346,18299,,,,,
-income,year,line,Investment securities,4674,4123,3545,,,,,
-income,year,line,Other,2161,2915,2464,,,,,
-income,year,total,Total interest income,25307,26384,24308,,,,,
-income,year,head,Interest Expense,,,,,,,,
-income,year,line,Deposits,7497,8401,6609,,,,,
-income,year,line,Borrowed funds,3400,4484,3783,,,,,
-income,year,total,Total interest expense,10897,12885,10392,,,,,
-income,year,total,Net interest income,14410,13499,13916,,,,,
-income,year,head,Noninterest Income,,,,,,,,
-income,year,line,Asset management and brokerage,1597,1485,1412,,,,,
-income,year,line,Capital markets and advisory,1548,1250,952,,,,,
-income,year,line,Card and cash management,2899,2770,2733,,,,,
-income,year,line,Lending and deposit services,1310,1259,1233,,,,,
-income,year,line,Residential and commercial mortgage,571,581,625,,,,,
-income,year,head,Other income,,,,,,,,
-income,year,line,Gain on Visa shares exchange program,0,754,0,,,,,
-income,year,line,Securities gains (losses),-9,-500,-2,,,,,
-income,year,line,Other,773,457,621,,,,,
-income,year,total,Total other income,764,711,619,,,,,
-income,year,total,Total noninterest income,8689,8056,7574,,,,,
-income,year,total,Total revenue,23099,21555,21490,,,,,
-income,year,line,Provision For Credit Losses,779,789,742,,,,,
-income,year,head,Noninterest Expense,,,,,,,,
-income,year,line,Personnel,7782,7302,7428,,,,,
-income,year,line,Occupancy,962,954,982,,,,,
-income,year,line,Equipment,1606,1527,1411,,,,,
-income,year,line,Marketing,378,362,350,,,,,
-income,year,line,Other,3106,3379,3841,,,,,
-income,year,total,Total noninterest expense,13834,13524,14012,,,,,
-income,year,total,Income before income taxes and noncontrolling interests,8486,7242,6736,,,,,
-income,year,line,Income taxes,1489,1289,1089,,,,,
-income,year,total,Net income,6997,5953,5647,,,,,
-income,year,line,Less: Net income attributable to noncontrolling interests,61,64,69,,,,,
-income,year,line,Preferred stock dividends,308,352,417,,,,,
-income,year,line,Preferred stock discount accretion and redemptions,9,8,8,,,,,
-income,year,total,Net income attributable to common shareholders,6619,5529,5153,,,,,
-income,year,head,Earnings Per Common Share,,,,,,,,
-income,year,line,Basic (in dollars per share),16.60,13.76,12.80,,,,,
-income,year,line,Diluted (in dollars per share),16.59,13.74,12.79,,,,,
-income,year,head,Average Common Shares Outstanding,,,,,,,,
-income,year,line,Basic (shares),396,399,401,,,,,
-income,year,line,Diluted (shares),396,400,401,,,,,
+income,year,head,Interest Income,,,,,,,,InterestAndDividendIncomeOperatingAbstract
+income,year,line,Loans,18472,19346,18299,,,,,InterestAndFeeIncomeLoansAndLeases
+income,year,line,Investment securities,4674,4123,3545,,,,,InterestAndDividendIncomeSecurities
+income,year,line,Other,2161,2915,2464,,,,,OtherInterestAndDividendIncome
+income,year,total,Total interest income,25307,26384,24308,,,,,InterestAndDividendIncomeOperating
+income,year,head,Interest Expense,,,,,,,,InterestExpenseAbstract
+income,year,line,Deposits,7497,8401,6609,,,,,InterestExpenseDeposits
+income,year,line,Borrowed funds,3400,4484,3783,,,,,InterestExpenseBorrowings
+income,year,total,Total interest expense,10897,12885,10392,,,,,InterestExpenseOperating
+income,year,total,Net interest income,14410,13499,13916,,,,,InterestIncomeExpenseNet
+income,year,head,Noninterest Income,,,,,,,,NoninterestIncomeAbstract
+income,year,line,Asset management and brokerage,1597,1485,1412,,,,,BrokerageCommissionsRevenue
+income,year,line,Capital markets and advisory,1548,1250,952,,,,,InvestmentBankingRevenue
+income,year,line,Card and cash management,2899,2770,2733,,,,,pnc_CardAndCashManagementRevenue
+income,year,line,Lending and deposit services,1310,1259,1233,,,,,pnc_LendingAndDepositServicesRevenue
+income,year,line,Residential and commercial mortgage,571,581,625,,,,,pnc_ResidentialAndCommercialMortgageRevenue
+income,year,head,Other income,,,,,,,,NoninterestIncomeOtherAbstract
+income,year,line,Gain on Visa shares exchange program,0,754,0,,,,,pnc_GainLossOnSharesExchangeProgram
+income,year,line,Securities gains (losses),-9,-500,-2,,,,,DebtAndEquitySecuritiesGainLoss
+income,year,line,Other,773,457,621,,,,,pnc_NoninterestIncomeMiscellaneousOther
+income,year,total,Total other income,764,711,619,,,,,NoninterestIncomeOther
+income,year,total,Total noninterest income,8689,8056,7574,,,,,NoninterestIncome
+income,year,total,Total revenue,23099,21555,21490,,,,,Revenues
+income,year,line,Provision For Credit Losses,779,789,742,,,,,pnc_FinancingReceivableCreditLossAndOffBalanceSheetCreditLossLiabilityExpenseRecovery
+income,year,head,Noninterest Expense,,,,,,,,NoninterestExpenseAbstract
+income,year,line,Personnel,7782,7302,7428,,,,,LaborAndRelatedExpense
+income,year,line,Occupancy,962,954,982,,,,,OccupancyNet
+income,year,line,Equipment,1606,1527,1411,,,,,EquipmentExpense
+income,year,line,Marketing,378,362,350,,,,,MarketingAndAdvertisingExpense
+income,year,line,Other,3106,3379,3841,,,,,OtherNoninterestExpense
+income,year,total,Total noninterest expense,13834,13524,14012,,,,,NoninterestExpense
+income,year,total,Income before income taxes and noncontrolling interests,8486,7242,6736,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,Income taxes,1489,1289,1089,,,,,IncomeTaxExpenseBenefit
+income,year,total,Net income,6997,5953,5647,,,,,ProfitLoss
+income,year,line,Less: Net income attributable to noncontrolling interests,61,64,69,,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,year,line,Preferred stock dividends,308,352,417,,,,,PreferredStockDividendsIncomeStatementImpact
+income,year,line,Preferred stock discount accretion and redemptions,9,8,8,,,,,pnc_PreferredStockDiscountAccretionAndRedemptions
+income,year,total,Net income attributable to common shareholders,6619,5529,5153,,,,,pnc_NetIncomeLossAvailableToCommonStockholders
+income,year,head,Earnings Per Common Share,,,,,,,,EarningsPerShareBasicAbstract
+income,year,line,Basic (in dollars per share),16.60,13.76,12.80,,,,,EarningsPerShareBasic
+income,year,line,Diluted (in dollars per share),16.59,13.74,12.79,,,,,EarningsPerShareDiluted
+income,year,head,Average Common Shares Outstanding,,,,,,,,WeightedAverageNumberOfSharesOutstandingAbstract
+income,year,line,Basic (shares),396,399,401,,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,year,line,Diluted (shares),396,400,401,,,,,WeightedAverageNumberOfDilutedSharesOutstanding
 balance,year,title,Consolidated Balance Sheet - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/713676/000071367626000020/R5.htm,,,,,,,
 balance,year,dates,,"at Dec. 31, 2025","at Dec. 31, 2024",,,,,,
-balance,year,head,Assets,,,,,,,,
-balance,year,line,Cash and due from banks,6777,6904,,,,,,
-balance,year,line,Interest-earning deposits with banks,32936,39347,,,,,,
-balance,year,line,Loans held for sale,1939,850,,,,,,
-balance,year,line,Investment securities – available-for-sale,68135,62039,,,,,,
-balance,year,line,Investment securities – held-to-maturity,70105,77693,,,,,,
-balance,year,line,Loans,331481,316467,,,,,,
-balance,year,line,Allowance for loan and lease losses,-4410,-4486,,,,,,
-balance,year,total,Net loans,327071,311981,,,,,,
-balance,year,line,Equity investments,10790,9600,,,,,,
-balance,year,line,Mortgage servicing rights,3659,3711,,,,,,
-balance,year,line,Goodwill,10959,10932,,,,,,
-balance,year,line,Other,41201,36981,,,,,,
-balance,year,total,Total assets,573572,560038,,,,,,
-balance,year,head,Deposits,,,,,,,,
-balance,year,line,Noninterest-bearing,91748,92641,,,,,,
-balance,year,line,Interest-bearing (b),349118,334097,,,,,,
-balance,year,total,Total deposits,440866,426738,,,,,,
-balance,year,head,Borrowed funds,,,,,,,,
-balance,year,line,Federal Home Loan Bank advances,13000,22000,,,,,,
-balance,year,line,Senior debt,38642,32497,,,,,,
-balance,year,line,Subordinated debt,3016,4104,,,,,,
-balance,year,line,Other,2443,3072,,,,,,
-balance,year,total,Total borrowed funds,57101,61673,,,,,,
-balance,year,line,Allowance for unfunded lending related commitments,818,719,,,,,,
-balance,year,line,Accrued expenses and other liabilities,14151,16439,,,,,,
-balance,year,total,Total liabilities,512936,505569,,,,,,
-balance,year,head,Equity,,,,,,,,
-balance,year,line,Preferred stock,0,0,,,,,,
-balance,year,line,"Common stock ($5 par value, Authorized 800,000,000 shares, issued 543,497,966 and 543,310,646 shares)",2717,2717,,,,,,
-balance,year,line,Capital surplus,18922,18710,,,,,,
-balance,year,line,Retained earnings,63266,59282,,,,,,
-balance,year,line,Accumulated other comprehensive income (loss),-3408,-6565,,,,,,
-balance,year,line,"Common stock held in treasury at cost: 153,084,091 and 147,373,633 shares",-20912,-19719,,,,,,
-balance,year,total,Total shareholders’ equity,60585,54425,,,,,,
-balance,year,line,Noncontrolling interests,51,44,,,,,,
-balance,year,total,Total equity,60636,54469,,,,,,
-balance,year,total,Total liabilities and equity,573572,560038,,,,,,
+balance,year,head,Assets,,,,,,,,AssetsAbstract
+balance,year,line,Cash and due from banks,6777,6904,,,,,,CashAndDueFromBanks
+balance,year,line,Interest-earning deposits with banks,32936,39347,,,,,,InterestBearingDepositsInBanks
+balance,year,line,Loans held for sale,1939,850,,,,,,LoansReceivableHeldForSaleNetNotPartOfDisposalGroup
+balance,year,line,Investment securities – available-for-sale,68135,62039,,,,,,DebtSecuritiesAvailableForSaleExcludingAccruedInterest
+balance,year,line,Investment securities – held-to-maturity,70105,77693,,,,,,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss
+balance,year,line,Loans,331481,316467,,,,,,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss
+balance,year,line,Allowance for loan and lease losses,-4410,-4486,,,,,,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest
+balance,year,total,Net loans,327071,311981,,,,,,FinancingReceivableExcludingAccruedInterestAfterAllowanceForCreditLoss
+balance,year,line,Equity investments,10790,9600,,,,,,pnc_EquityInvestments
+balance,year,line,Mortgage servicing rights,3659,3711,,,,,,ServicingAssetAtFairValueAmount
+balance,year,line,Goodwill,10959,10932,,,,,,Goodwill
+balance,year,line,Other,41201,36981,,,,,,OtherAssets
+balance,year,total,Total assets,573572,560038,,,,,,Assets
+balance,year,head,Deposits,,,,,,,,DepositsAbstract
+balance,year,line,Noninterest-bearing,91748,92641,,,,,,NoninterestBearingDepositLiabilities
+balance,year,line,Interest-bearing (b),349118,334097,,,,,,InterestBearingDepositLiabilities
+balance,year,total,Total deposits,440866,426738,,,,,,Deposits
+balance,year,head,Borrowed funds,,,,,,,,pnc_BorrowedFundsAbstract
+balance,year,line,Federal Home Loan Bank advances,13000,22000,,,,,,AdvancesFromFederalHomeLoanBanks
+balance,year,line,Senior debt,38642,32497,,,,,,SeniorNotes
+balance,year,line,Subordinated debt,3016,4104,,,,,,SubordinatedDebt
+balance,year,line,Other,2443,3072,,,,,,OtherBorrowings
+balance,year,total,Total borrowed funds,57101,61673,,,,,,LongTermDebt
+balance,year,line,Allowance for unfunded lending related commitments,818,719,,,,,,OffBalanceSheetCreditLossLiability
+balance,year,line,Accrued expenses and other liabilities,14151,16439,,,,,,AccruedLiabilitiesAndOtherLiabilities
+balance,year,total,Total liabilities,512936,505569,,,,,,Liabilities
+balance,year,head,Equity,,,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterestAbstract
+balance,year,line,Preferred stock,0,0,,,,,,PreferredStockValue
+balance,year,line,"Common stock ($5 par value, Authorized 800,000,000 shares, issued 543,497,966 and 543,310,646 shares)",2717,2717,,,,,,CommonStockValue
+balance,year,line,Capital surplus,18922,18710,,,,,,AdditionalPaidInCapital
+balance,year,line,Retained earnings,63266,59282,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,line,Accumulated other comprehensive income (loss),-3408,-6565,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,line,"Common stock held in treasury at cost: 153,084,091 and 147,373,633 shares",-20912,-19719,,,,,,TreasuryStockCommonValue
+balance,year,total,Total shareholders’ equity,60585,54425,,,,,,StockholdersEquity
+balance,year,line,Noncontrolling interests,51,44,,,,,,MinorityInterest
+balance,year,total,Total equity,60636,54469,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,year,total,Total liabilities and equity,573572,560038,,,,,,LiabilitiesAndStockholdersEquity
 cash,year,title,Consolidated Statement of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/713676/000071367626000020/R9.htm,,,,,,,
 cash,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-cash,year,head,Operating Activities,,,,,,,,
-cash,year,line,Net income,6997,5953,5647,,,,,
-cash,year,head,Adjustments to reconcile net income to net cash provided (used) by operating activities,,,,,,,,
-cash,year,line,Provision For Credit Losses,779,789,742,,,,,
-cash,year,line,"Depreciation, amortization and accretion",381,259,217,,,,,
-cash,year,line,Deferred income taxes (benefit),-40,-30,-252,,,,,
-cash,year,line,Net losses on sales of securities,9,500,2,,,,,
-cash,year,line,Changes in fair value of mortgage servicing rights,492,154,298,,,,,
-cash,year,line,Gain on Visa shares exchange program,0,-754,0,,,,,
-cash,year,head,Net change in,,,,,,,,
-cash,year,line,Trading securities and other short-term investments,-3966,41,-767,,,,,
-cash,year,line,Loans held for sale and related securitization activity,-1102,-151,210,,,,,
-cash,year,line,Other assets,1736,896,2312,,,,,
-cash,year,line,Accrued expenses and other liabilities,-1610,-1373,507,,,,,
-cash,year,line,"Other operating activities, net",708,1596,1195,,,,,
-cash,year,total,Net cash provided (used) by operating activities,4384,7880,10111,,,,,
-cash,year,head,Sales,,,,,,,,
-cash,year,line,Securities available-for-sale,3151,4259,36,,,,,
-cash,year,line,Loans,876,636,979,,,,,
-cash,year,head,Repayments/maturities,,,,,,,,
-cash,year,line,Securities available-for-sale,6668,6622,6916,,,,,
-cash,year,line,Securities held-to-maturity,15006,15711,7003,,,,,
-cash,year,head,Purchases,,,,,,,,
-cash,year,line,Securities available-for-sale,-15425,-30366,-3805,,,,,
-cash,year,line,Securities held-to-maturity,-6657,-1745,-1857,,,,,
-cash,year,line,Loans,-2312,-1915,-10195,,,,,
-cash,year,line,Net change in federal funds sold and resale agreements,448,-387,573,,,,,
-cash,year,line,"Other changes in loans, net",-14736,5056,12440,,,,,
-cash,year,line,"Other investing activities, net",-2636,-1103,-1985,,,,,
-cash,year,total,Net cash provided (used) by investing activities,-15617,-3232,10105,,,,,
-cash,year,head,Net change in,,,,,,,,
-cash,year,line,Noninterest-bearing deposits,-895,-8660,-23189,,,,,
-cash,year,line,Interest-bearing deposits,15021,13964,8337,,,,,
-cash,year,line,Federal funds purchased and repurchase agreements,77,-74,359,,,,,
-cash,year,line,Other borrowed funds,-377,431,-549,,,,,
-cash,year,head,Sales/issuances,,,,,,,,
-cash,year,line,Federal Home Loan Bank advances,4100,3000,6000,,,,,
-cash,year,line,Senior debt,8030,9974,10464,,,,,
-cash,year,line,Other borrowed funds,0,0,824,,,,,
-cash,year,line,Preferred stock,0,0,1484,,,,,
-cash,year,line,Common and treasury stock,70,69,72,,,,,
-cash,year,head,Repayments/maturities,,,,,,,,
-cash,year,line,Federal Home Loan Bank advances,-13100,-19000,-75,,,,,
-cash,year,line,Senior debt,-2750,-4000,-750,,,,,
-cash,year,line,Subordinated debt,-1200,-750,-1500,,,,,
-cash,year,line,Other borrowed funds,0,0,-802,,,,,
-cash,year,line,Preferred stock redemption,0,-500,-1000,,,,,
-cash,year,line,Acquisition of treasury stock,-1338,-687,-651,,,,,
-cash,year,line,Preferred stock cash dividends paid,-308,-352,-417,,,,,
-cash,year,line,Common stock cash dividends paid,-2635,-2537,-2461,,,,,
-cash,year,total,Net cash provided (used) by financing activities,4695,-9122,-3854,,,,,
-cash,year,total,"Net Increase (Decrease) In Cash, Cash Equivalents And Restricted Cash",-6538,-4474,16362,,,,,
-cash,year,line,"Cash, cash equivalents and restricted cash at beginning of period",46251,50725,34363,,,,,
-cash,year,line,"Cash, cash equivalents and restricted cash at end of period (a)",39713,46251,50725,,,,,
-cash,year,head,Supplemental Disclosures (b),,,,,,,,
-cash,year,line,Interest paid,11154,13052,9451,,,,,
-cash,year,line,Leased assets obtained in exchange for new operating lease liabilities,431,247,237,,,,,
-cash,year,head,Non-cash Investing And Financing Items,,,,,,,,
-cash,year,line,"Transfer from loans to loans held for sale, net",320,122,380,,,,,
-cash,year,line,Transfer from loans to foreclosed assets,49,40,56,,,,,
-cash,year,line,Adjustment to assets and liabilities related to partially financed investment exits,0,0,834,,,,,
+cash,year,head,Operating Activities,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Net income,6997,5953,5647,,,,,ProfitLoss
+cash,year,head,Adjustments to reconcile net income to net cash provided (used) by operating activities,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Provision For Credit Losses,779,789,742,,,,,pnc_FinancingReceivableCreditLossAndOffBalanceSheetCreditLossLiabilityExpenseRecovery
+cash,year,line,"Depreciation, amortization and accretion",381,259,217,,,,,DepreciationAndAmortization
+cash,year,line,Deferred income taxes (benefit),-40,-30,-252,,,,,DeferredIncomeTaxExpenseBenefit
+cash,year,line,Net losses on sales of securities,9,500,2,,,,,DebtSecuritiesAvailableForSaleGainLoss
+cash,year,line,Changes in fair value of mortgage servicing rights,492,154,298,,,,,pnc_MortgageServicingRightsValuationAdjustment
+cash,year,line,Gain on Visa shares exchange program,0,-754,0,,,,,pnc_GainLossOnSharesExchangeProgram
+cash,year,head,Net change in,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,Trading securities and other short-term investments,-3966,41,-767,,,,,IncreaseDecreaseInTradingSecurities
+cash,year,line,Loans held for sale and related securitization activity,-1102,-151,210,,,,,IncreaseDecreaseInLoansHeldForSale
+cash,year,line,Other assets,1736,896,2312,,,,,IncreaseDecreaseInOtherOperatingAssets
+cash,year,line,Accrued expenses and other liabilities,-1610,-1373,507,,,,,IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities
+cash,year,line,"Other operating activities, net",708,1596,1195,,,,,IncreaseDecreaseInOtherOperatingCapitalNet
+cash,year,total,Net cash provided (used) by operating activities,4384,7880,10111,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,Sales,,,,,,,,ProceedsFromInvestingActivitiesAbstract
+cash,year,line,Securities available-for-sale,3151,4259,36,,,,,pnc_ProceedsFromSaleOfDebtSecuritiesAvailableForSaleNetOfFailedSales
+cash,year,line,Loans,876,636,979,,,,,ProceedsFromSaleOfLoansHeldForInvestment
+cash,year,head,Repayments/maturities,,,,,,,,pnc_RepaymentsMaturitiesInvestingAbstract
+cash,year,line,Securities available-for-sale,6668,6622,6916,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities
+cash,year,line,Securities held-to-maturity,15006,15711,7003,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfHeldToMaturitySecurities
+cash,year,head,Purchases,,,,,,,,pnc_PurchasesInvestingAbstract
+cash,year,line,Securities available-for-sale,-15425,-30366,-3805,,,,,PaymentsToAcquireAvailableForSaleSecuritiesDebt
+cash,year,line,Securities held-to-maturity,-6657,-1745,-1857,,,,,PaymentsToAcquireHeldToMaturitySecurities
+cash,year,line,Loans,-2312,-1915,-10195,,,,,PaymentsToAcquireLoansHeldForInvestment
+cash,year,line,Net change in federal funds sold and resale agreements,448,-387,573,,,,,ProceedsFromPaymentsForFederalFundsSoldAndSecuritiesPurchasedUnderAgreementsToResellNet
+cash,year,line,"Other changes in loans, net",-14736,5056,12440,,,,,PaymentsForProceedsFromLoansReceivable
+cash,year,line,"Other investing activities, net",-2636,-1103,-1985,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,year,total,Net cash provided (used) by investing activities,-15617,-3232,10105,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,Net change in,,,,,,,,pnc_NetChangeFinancingAbstract
+cash,year,line,Noninterest-bearing deposits,-895,-8660,-23189,,,,,NetChangeNoninterestBearingDepositsDomestic
+cash,year,line,Interest-bearing deposits,15021,13964,8337,,,,,NetChangeInterestBearingDepositsDomestic
+cash,year,line,Federal funds purchased and repurchase agreements,77,-74,359,,,,,IncreaseDecreaseInFederalFundsPurchasedAndSecuritiesSoldUnderAgreementsToRepurchaseNet
+cash,year,line,Other borrowed funds,-377,431,-549,,,,,ProceedsFromRepaymentsOfShortTermDebtMaturingInThreeMonthsOrLess
+cash,year,head,Sales/issuances,,,,,,,,pnc_SalesFinancingAbstract
+cash,year,line,Federal Home Loan Bank advances,4100,3000,6000,,,,,pnc_ProceedsFromIssuanceOfFederalHomeLoanBorrowings
+cash,year,line,Senior debt,8030,9974,10464,,,,,pnc_ProceedsFromSalesIssuancesOfBankNotesAndSeniorDebt
+cash,year,line,Other borrowed funds,0,0,824,,,,,pnc_ProceedsFromSalesIssuancesOfOtherBorrowedFunds
+cash,year,line,Preferred stock,0,0,1484,,,,,ProceedsFromIssuanceOfPreferredStockAndPreferenceStock
+cash,year,line,Common and treasury stock,70,69,72,,,,,pnc_ProceedsFromIssuanceOfCommonAndTreasuryStock
+cash,year,head,Repayments/maturities,,,,,,,,pnc_RepaymentsMaturitiesFinancingAbstract
+cash,year,line,Federal Home Loan Bank advances,-13100,-19000,-75,,,,,pnc_RepaymentsMaturitiesOfFederalHomeLoanBankBorrowings
+cash,year,line,Senior debt,-2750,-4000,-750,,,,,pnc_RepaymentsMaturitiesOfSeniorDebt
+cash,year,line,Subordinated debt,-1200,-750,-1500,,,,,MaturitiesOfSubordinatedDebt
+cash,year,line,Other borrowed funds,0,0,-802,,,,,pnc_RepaymentsMaturitiesOfOtherBorrowedFunds
+cash,year,line,Preferred stock redemption,0,-500,-1000,,,,,PaymentsForRepurchaseOfRedeemableNoncontrollingInterest
+cash,year,line,Acquisition of treasury stock,-1338,-687,-651,,,,,PaymentsForRepurchaseOfCommonStock
+cash,year,line,Preferred stock cash dividends paid,-308,-352,-417,,,,,PaymentsOfDividendsPreferredStockAndPreferenceStock
+cash,year,line,Common stock cash dividends paid,-2635,-2537,-2461,,,,,PaymentsOfDividendsCommonStock
+cash,year,total,Net cash provided (used) by financing activities,4695,-9122,-3854,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,total,"Net Increase (Decrease) In Cash, Cash Equivalents And Restricted Cash",-6538,-4474,16362,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,"Cash, cash equivalents and restricted cash at beginning of period",46251,50725,34363,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,"Cash, cash equivalents and restricted cash at end of period (a)",39713,46251,50725,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,head,Supplemental Disclosures (b),,,,,,,,SupplementalCashFlowInformationAbstract
+cash,year,line,Interest paid,11154,13052,9451,,,,,InterestPaidNet
+cash,year,line,Leased assets obtained in exchange for new operating lease liabilities,431,247,237,,,,,RightOfUseAssetObtainedInExchangeForOperatingLeaseLiability
+cash,year,head,Non-cash Investing And Financing Items,,,,,,,,CashFlowNoncashInvestingAndFinancingActivitiesDisclosureAbstract
+cash,year,line,"Transfer from loans to loans held for sale, net",320,122,380,,,,,TransferOfPortfolioLoansAndLeasesToHeldForSale1
+cash,year,line,Transfer from loans to foreclosed assets,49,40,56,,,,,pnc_TransferFromLoansToForeclosedAssets
+cash,year,line,Adjustment to assets and liabilities related to partially financed investment exits,0,0,834,,,,,pnc_AdjustmentToAssetsAndLiabilitiesRelatedToPartiallyFinancedInvestmentExits
 report,quarter,10-Q,for the period to 2026-09-30,https://www.sec.gov/Archives/edgar/data/713676/000162828026069377/pnc-20260930.htm,filed 2026-11-03,,,,,,
 income,quarter,title,"Consolidated Income Statement - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/713676/000162828026069377/R2.htm,,,,,,,
 income,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-income,quarter,head,Interest Income,,,,,,,,
-income,quarter,line,Loans,5187,4751,14965,13832,,,,
-income,quarter,line,Investment securities,1356,1211,3821,3486,,,,
-income,quarter,line,Other,461,565,1356,1609,,,,
-income,quarter,total,Total interest income,7004,6527,20142,18927,,,,
-income,quarter,head,Interest Expense,,,,,,,,
-income,quarter,line,Deposits,1799,1980,5216,5633,,,,
-income,quarter,line,Borrowed funds,999,899,2652,2615,,,,
-income,quarter,total,Total interest expense,2798,2879,7868,8248,,,,
-income,quarter,total,Net interest income,4206,3648,12274,10679,,,,
-income,quarter,head,Noninterest Income,,,,,,,,
-income,quarter,line,Asset management and brokerage,447,404,1307,1186,,,,
-income,quarter,line,Capital markets and advisory,433,432,1473,1059,,,,
-income,quarter,line,Card and cash management,769,737,2279,2166,,,,
-income,quarter,line,Lending and deposit services,358,335,1044,968,,,,
-income,quarter,line,Residential and commercial mortgage,135,161,397,423,,,,
-income,quarter,head,Other income,,,,,,,,
-income,quarter,line,Gains related to Visa share exchange,11,0,459,0,,,,
-income,quarter,line,Securities gains (losses),-1,0,-112,-2,,,,
-income,quarter,line,Other,204,198,481,549,,,,
-income,quarter,total,Total other income,214,198,828,547,,,,
-income,quarter,total,Total noninterest income,2356,2267,7328,6349,,,,
-income,quarter,total,Total revenue,6562,5915,19602,17028,,,,
-income,quarter,line,Provision For Credit Losses,189,167,590,640,,,,
-income,quarter,head,Noninterest Expense,,,,,,,,
-income,quarter,line,Personnel,2031,1970,6410,5749,,,,
-income,quarter,line,Occupancy,262,235,776,715,,,,
-income,quarter,line,Equipment,435,416,1285,1194,,,,
-income,quarter,line,Marketing,106,93,303,277,,,,
-income,quarter,line,Other,917,747,2843,2296,,,,
-income,quarter,total,Total noninterest expense,3751,3461,11617,10231,,,,
-income,quarter,total,Income before income taxes and noncontrolling interests,2622,2287,7395,6157,,,,
-income,quarter,line,Income taxes,525,465,1471,1193,,,,
-income,quarter,total,Net income,2097,1822,5924,4964,,,,
-income,quarter,line,Less: Net income attributable to noncontrolling interests,16,14,43,48,,,,
-income,quarter,line,Preferred stock dividends,73,71,231,225,,,,
-income,quarter,line,Preferred stock discount accretion and redemptions,2,2,5,6,,,,
-income,quarter,total,Net income attributable to common shareholders,2006,1735,5645,4685,,,,
-income,quarter,head,Earnings Per Common Share,,,,,,,,
-income,quarter,line,Basic (in dollars per share),4.98,4.36,13.92,11.73,,,,
-income,quarter,line,Diluted (in dollars per share),4.97,4.35,13.91,11.72,,,,
-income,quarter,head,Average Common Shares Outstanding,,,,,,,,
-income,quarter,line,Basic (in shares),401,396,403,397,,,,
-income,quarter,line,Diluted (in shares),401,396,403,397,,,,
+income,quarter,head,Interest Income,,,,,,,,InterestAndDividendIncomeOperatingAbstract
+income,quarter,line,Loans,5187,4751,14965,13832,,,,InterestAndFeeIncomeLoansAndLeases
+income,quarter,line,Investment securities,1356,1211,3821,3486,,,,InterestAndDividendIncomeSecurities
+income,quarter,line,Other,461,565,1356,1609,,,,OtherInterestAndDividendIncome
+income,quarter,total,Total interest income,7004,6527,20142,18927,,,,InterestAndDividendIncomeOperating
+income,quarter,head,Interest Expense,,,,,,,,InterestExpenseAbstract
+income,quarter,line,Deposits,1799,1980,5216,5633,,,,InterestExpenseDeposits
+income,quarter,line,Borrowed funds,999,899,2652,2615,,,,InterestExpenseBorrowings
+income,quarter,total,Total interest expense,2798,2879,7868,8248,,,,InterestExpenseOperating
+income,quarter,total,Net interest income,4206,3648,12274,10679,,,,InterestIncomeExpenseNet
+income,quarter,head,Noninterest Income,,,,,,,,NoninterestIncomeAbstract
+income,quarter,line,Asset management and brokerage,447,404,1307,1186,,,,BrokerageCommissionsRevenue
+income,quarter,line,Capital markets and advisory,433,432,1473,1059,,,,InvestmentBankingRevenue
+income,quarter,line,Card and cash management,769,737,2279,2166,,,,pnc_CardAndCashManagementRevenue
+income,quarter,line,Lending and deposit services,358,335,1044,968,,,,pnc_LendingAndDepositServicesRevenue
+income,quarter,line,Residential and commercial mortgage,135,161,397,423,,,,pnc_ResidentialAndCommercialMortgageRevenue
+income,quarter,head,Other income,,,,,,,,NoninterestIncomeOtherAbstract
+income,quarter,line,Gains related to Visa share exchange,11,0,459,0,,,,pnc_GainLossOnVisaShareExchange
+income,quarter,line,Securities gains (losses),-1,0,-112,-2,,,,DebtAndEquitySecuritiesGainLoss
+income,quarter,line,Other,204,198,481,549,,,,pnc_NoninterestIncomeMiscellaneousOther
+income,quarter,total,Total other income,214,198,828,547,,,,NoninterestIncomeOther
+income,quarter,total,Total noninterest income,2356,2267,7328,6349,,,,NoninterestIncome
+income,quarter,total,Total revenue,6562,5915,19602,17028,,,,Revenues
+income,quarter,line,Provision For Credit Losses,189,167,590,640,,,,pnc_FinancingReceivableCreditLossAndOffBalanceSheetCreditLossLiabilityExpenseRecovery
+income,quarter,head,Noninterest Expense,,,,,,,,NoninterestExpenseAbstract
+income,quarter,line,Personnel,2031,1970,6410,5749,,,,LaborAndRelatedExpense
+income,quarter,line,Occupancy,262,235,776,715,,,,OccupancyNet
+income,quarter,line,Equipment,435,416,1285,1194,,,,EquipmentExpense
+income,quarter,line,Marketing,106,93,303,277,,,,MarketingAndAdvertisingExpense
+income,quarter,line,Other,917,747,2843,2296,,,,OtherNoninterestExpense
+income,quarter,total,Total noninterest expense,3751,3461,11617,10231,,,,NoninterestExpense
+income,quarter,total,Income before income taxes and noncontrolling interests,2622,2287,7395,6157,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,quarter,line,Income taxes,525,465,1471,1193,,,,IncomeTaxExpenseBenefit
+income,quarter,total,Net income,2097,1822,5924,4964,,,,ProfitLoss
+income,quarter,line,Less: Net income attributable to noncontrolling interests,16,14,43,48,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,quarter,line,Preferred stock dividends,73,71,231,225,,,,PreferredStockDividendsIncomeStatementImpact
+income,quarter,line,Preferred stock discount accretion and redemptions,2,2,5,6,,,,pnc_PreferredStockDiscountAccretionAndRedemptions
+income,quarter,total,Net income attributable to common shareholders,2006,1735,5645,4685,,,,pnc_NetIncomeLossAvailableToCommonStockholders
+income,quarter,head,Earnings Per Common Share,,,,,,,,EarningsPerShareAbstract
+income,quarter,line,Basic (in dollars per share),4.98,4.36,13.92,11.73,,,,EarningsPerShareBasic
+income,quarter,line,Diluted (in dollars per share),4.97,4.35,13.91,11.72,,,,EarningsPerShareDiluted
+income,quarter,head,Average Common Shares Outstanding,,,,,,,,WeightedAverageNumberOfSharesOutstandingAbstract
+income,quarter,line,Basic (in shares),401,396,403,397,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,quarter,line,Diluted (in shares),401,396,403,397,,,,WeightedAverageNumberOfDilutedSharesOutstanding
 balance,quarter,title,Consolidated Balance Sheet - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/713676/000162828026069377/R4.htm,,,,,,,
 balance,quarter,dates,,"at Sep. 30, 2026","at Dec. 31, 2025",,,,,,
-balance,quarter,head,Assets,,,,,,,,
-balance,quarter,line,Cash and due from banks,5755,6777,,,,,,
-balance,quarter,line,Interest-earning deposits with banks,24670,32936,,,,,,
-balance,quarter,line,Loans held for sale,2753,1939,,,,,,
-balance,quarter,line,Investment securities – available-for-sale,67175,68135,,,,,,
-balance,quarter,line,Investment securities – held-to-maturity,79195,70105,,,,,,
-balance,quarter,line,Loans,378792,331481,,,,,,
-balance,quarter,line,Allowance for loan and lease losses,-4536,-4410,,,,,,
-balance,quarter,total,Net loans,374256,327071,,,,,,
-balance,quarter,line,Equity investments,12094,10790,,,,,,
-balance,quarter,line,Mortgage servicing rights,4049,3659,,,,,,
-balance,quarter,line,Goodwill,13317,10959,,,,,,
-balance,quarter,line,Other,44552,41201,,,,,,
-balance,quarter,total,Total assets,627816,573572,,,,,,
-balance,quarter,head,Deposits,,,,,,,,
-balance,quarter,line,Noninterest-bearing,99720,91748,,,,,,
-balance,quarter,line,Interest-bearing,366642,349118,,,,,,
-balance,quarter,total,Total deposits,466362,440866,,,,,,
-balance,quarter,head,Borrowed funds,,,,,,,,
-balance,quarter,line,Federal Home Loan Bank advances,36512,13000,,,,,,
-balance,quarter,line,Senior debt,36310,38642,,,,,,
-balance,quarter,line,Subordinated debt,4239,3016,,,,,,
-balance,quarter,line,Other,2696,2443,,,,,,
-balance,quarter,total,Total borrowed funds,79757,57101,,,,,,
-balance,quarter,line,Allowance for unfunded lending related commitments,850,818,,,,,,
-balance,quarter,line,Accrued expenses and other liabilities,18437,14151,,,,,,
-balance,quarter,total,Total liabilities,565406,512936,,,,,,
-balance,quarter,head,Equity,,,,,,,,
-balance,quarter,line,Preferred stock,0,0,,,,,,
-balance,quarter,line,"Common stock ($5 par value, Authorized 800,000,000 shares, issued 557,291,841 and 543,497,966 shares)",2786,2717,,,,,,
-balance,quarter,line,Capital surplus,22059,18922,,,,,,
-balance,quarter,line,Retained earnings,66715,63266,,,,,,
-balance,quarter,line,Accumulated other comprehensive income (loss),-6472,-3408,,,,,,
-balance,quarter,line,"Common stock held in treasury at cost: 160,049,284 and 153,084,091 shares",-22735,-20912,,,,,,
-balance,quarter,total,Total shareholders’ equity,62353,60585,,,,,,
-balance,quarter,line,Noncontrolling interests,57,51,,,,,,
-balance,quarter,total,Total equity,62410,60636,,,,,,
-balance,quarter,total,Total liabilities and equity,627816,573572,,,,,,
+balance,quarter,head,Assets,,,,,,,,AssetsAbstract
+balance,quarter,line,Cash and due from banks,5755,6777,,,,,,CashAndDueFromBanks
+balance,quarter,line,Interest-earning deposits with banks,24670,32936,,,,,,InterestBearingDepositsInBanks
+balance,quarter,line,Loans held for sale,2753,1939,,,,,,LoansReceivableHeldForSaleNetNotPartOfDisposalGroup
+balance,quarter,line,Investment securities – available-for-sale,67175,68135,,,,,,DebtSecuritiesAvailableForSaleExcludingAccruedInterest
+balance,quarter,line,Investment securities – held-to-maturity,79195,70105,,,,,,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss
+balance,quarter,line,Loans,378792,331481,,,,,,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss
+balance,quarter,line,Allowance for loan and lease losses,-4536,-4410,,,,,,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest
+balance,quarter,total,Net loans,374256,327071,,,,,,FinancingReceivableExcludingAccruedInterestAfterAllowanceForCreditLoss
+balance,quarter,line,Equity investments,12094,10790,,,,,,pnc_EquityInvestments
+balance,quarter,line,Mortgage servicing rights,4049,3659,,,,,,ServicingAssetAtFairValueAmount
+balance,quarter,line,Goodwill,13317,10959,,,,,,Goodwill
+balance,quarter,line,Other,44552,41201,,,,,,OtherAssets
+balance,quarter,total,Total assets,627816,573572,,,,,,Assets
+balance,quarter,head,Deposits,,,,,,,,DepositsAbstract
+balance,quarter,line,Noninterest-bearing,99720,91748,,,,,,NoninterestBearingDepositLiabilities
+balance,quarter,line,Interest-bearing,366642,349118,,,,,,InterestBearingDepositLiabilities
+balance,quarter,total,Total deposits,466362,440866,,,,,,Deposits
+balance,quarter,head,Borrowed funds,,,,,,,,pnc_BorrowedFundsAbstract
+balance,quarter,line,Federal Home Loan Bank advances,36512,13000,,,,,,AdvancesFromFederalHomeLoanBanks
+balance,quarter,line,Senior debt,36310,38642,,,,,,SeniorNotes
+balance,quarter,line,Subordinated debt,4239,3016,,,,,,SubordinatedDebt
+balance,quarter,line,Other,2696,2443,,,,,,OtherBorrowings
+balance,quarter,total,Total borrowed funds,79757,57101,,,,,,LongTermDebt
+balance,quarter,line,Allowance for unfunded lending related commitments,850,818,,,,,,OffBalanceSheetCreditLossLiability
+balance,quarter,line,Accrued expenses and other liabilities,18437,14151,,,,,,AccruedLiabilitiesAndOtherLiabilities
+balance,quarter,total,Total liabilities,565406,512936,,,,,,Liabilities
+balance,quarter,head,Equity,,,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterestAbstract
+balance,quarter,line,Preferred stock,0,0,,,,,,PreferredStockValue
+balance,quarter,line,"Common stock ($5 par value, Authorized 800,000,000 shares, issued 557,291,841 and 543,497,966 shares)",2786,2717,,,,,,CommonStockValue
+balance,quarter,line,Capital surplus,22059,18922,,,,,,AdditionalPaidInCapital
+balance,quarter,line,Retained earnings,66715,63266,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,line,Accumulated other comprehensive income (loss),-6472,-3408,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,quarter,line,"Common stock held in treasury at cost: 160,049,284 and 153,084,091 shares",-22735,-20912,,,,,,TreasuryStockCommonValue
+balance,quarter,total,Total shareholders’ equity,62353,60585,,,,,,StockholdersEquity
+balance,quarter,line,Noncontrolling interests,57,51,,,,,,MinorityInterest
+balance,quarter,total,Total equity,62410,60636,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,quarter,total,Total liabilities and equity,627816,573572,,,,,,LiabilitiesAndStockholdersEquity
 cash,quarter,title,Consolidated Statement of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/713676/000162828026069377/R6.htm,,,,,,,
 cash,quarter,dates,,"9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,,,
-cash,quarter,head,Operating Activities,,,,,,,,
-cash,quarter,line,Net income,5924,4964,,,,,,
-cash,quarter,head,Adjustments to reconcile net income to net cash provided (used) by operating activities,,,,,,,,
-cash,quarter,line,Provision For Credit Losses,590,640,,,,,,
-cash,quarter,line,"Depreciation, amortization and accretion",300,273,,,,,,
-cash,quarter,line,Deferred income taxes (benefit),191,-68,,,,,,
-cash,quarter,line,Net losses on sales of securities,112,2,,,,,,
-cash,quarter,line,Changes in fair value of mortgage servicing rights,17,422,,,,,,
-cash,quarter,line,Gains related to Visa share exchange,-459,0,,,,,,
-cash,quarter,head,Net change in,,,,,,,,
-cash,quarter,line,Trading securities and other short-term investments,867,-3293,,,,,,
-cash,quarter,line,Loans held-for-sale and related securitization activity,367,-248,,,,,,
-cash,quarter,line,Other assets,-2234,2645,,,,,,
-cash,quarter,line,Accrued expenses and other liabilities,-177,-2089,,,,,,
-cash,quarter,line,"Other operating activities, net",1642,379,,,,,,
-cash,quarter,total,Net cash provided (used) by operating activities,7140,3627,,,,,,
-cash,quarter,head,Sales,,,,,,,,
-cash,quarter,line,Securities available-for-sale,17482,1267,,,,,,
-cash,quarter,line,Loans,616,574,,,,,,
-cash,quarter,head,Repayments/maturities,,,,,,,,
-cash,quarter,line,Securities available-for-sale,6020,5639,,,,,,
-cash,quarter,line,Securities held-to-maturity,13216,10246,,,,,,
-cash,quarter,head,Purchases,,,,,,,,
-cash,quarter,line,Securities available-for-sale,-18506,-12121,,,,,,
-cash,quarter,line,Securities held-to-maturity,-18666,-5182,,,,,,
-cash,quarter,line,Loans,-1828,-1592,,,,,,
-cash,quarter,line,Net change in federal funds sold and resale agreements,253,-857,,,,,,
-cash,quarter,line,"Other changes in loans, net",-32715,-9985,,,,,,
-cash,quarter,line,Net cash paid for acquisition,-80,0,,,,,,
-cash,quarter,line,"Other investing activities, net",-3638,-1497,,,,,,
-cash,quarter,total,Net cash provided (used) by investing activities,-37846,-13508,,,,,,
-cash,quarter,head,Net change in,,,,,,,,
-cash,quarter,line,Noninterest-bearing deposits,-1921,-1435,,,,,,
-cash,quarter,line,Interest-bearing deposits,4344,7445,,,,,,
-cash,quarter,line,Federal funds purchased and repurchase agreements,38,96,,,,,,
-cash,quarter,line,Other borrowed funds,450,770,,,,,,
-cash,quarter,head,Sales/issuances,,,,,,,,
-cash,quarter,line,Federal Home Loan Bank advances,33000,4100,,,,,,
-cash,quarter,line,Senior debt,6206,8030,,,,,,
-cash,quarter,line,Subordinated debt,1495,0,,,,,,
-cash,quarter,line,Common and treasury stock,63,61,,,,,,
-cash,quarter,head,Repayments/maturities,,,,,,,,
-cash,quarter,line,Federal Home Loan Bank advances,-10900,-10000,,,,,,
-cash,quarter,line,Senior debt,-6950,-2750,,,,,,
-cash,quarter,line,Subordinated debt,-71,-700,,,,,,
-cash,quarter,line,Acquisition of treasury stock,-1984,-932,,,,,,
-cash,quarter,line,Preferred stock cash dividends paid,-231,-225,,,,,,
-cash,quarter,line,Common stock cash dividends paid,-2196,-1959,,,,,,
-cash,quarter,line,"Other financing activities, net",75,0,,,,,,
-cash,quarter,total,Net cash provided (used) by financing activities,21418,2501,,,,,,
-cash,quarter,total,"Net Increase (Decrease) In Cash, Cash Equivalents And Restricted Cash",-9288,-7380,,,,,,
-cash,quarter,line,"Cash, cash equivalents and restricted cash at beginning of period",39713,46251,,,,,,
-cash,quarter,line,"Cash, cash equivalents and restricted cash at end of period (b)",30425,38871,,,,,,
-cash,quarter,head,Supplemental Disclosures (c),,,,,,,,
-cash,quarter,line,Interest paid,7871,8312,,,,,,
-cash,quarter,line,Leased assets obtained in exchange for new operating lease liabilities,645,229,,,,,,
-cash,quarter,head,Non-cash Investing And Financing Items,,,,,,,,
-cash,quarter,line,"Transfer from loans to loans held-for-sale, net",1432,236,,,,,,
-cash,quarter,line,Transfer from loans to foreclosed assets,43,36,,,,,,
-cash,quarter,head,"Common Stock, par value $5.00",,,,,,,,
-cash,quarter,head,Non-cash Investing And Financing Items,,,,,,,,
-cash,quarter,line,Common and Preferred stock issuances for acquisition,2943,0,,,,,,
-cash,quarter,head,Preferred Stock,,,,,,,,
-cash,quarter,head,Non-cash Investing And Financing Items,,,,,,,,
-cash,quarter,line,Common and Preferred stock issuances for acquisition,119,0,,,,,,
+cash,quarter,head,Operating Activities,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Net income,5924,4964,,,,,,ProfitLoss
+cash,quarter,head,Adjustments to reconcile net income to net cash provided (used) by operating activities,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Provision For Credit Losses,590,640,,,,,,pnc_FinancingReceivableCreditLossAndOffBalanceSheetCreditLossLiabilityExpenseRecovery
+cash,quarter,line,"Depreciation, amortization and accretion",300,273,,,,,,DepreciationAndAmortization
+cash,quarter,line,Deferred income taxes (benefit),191,-68,,,,,,DeferredIncomeTaxExpenseBenefit
+cash,quarter,line,Net losses on sales of securities,112,2,,,,,,DebtSecuritiesAvailableForSaleGainLoss
+cash,quarter,line,Changes in fair value of mortgage servicing rights,17,422,,,,,,pnc_MortgageServicingRightsValuationAdjustment
+cash,quarter,line,Gains related to Visa share exchange,-459,0,,,,,,pnc_GainLossOnVisaShareExchange
+cash,quarter,head,Net change in,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,quarter,line,Trading securities and other short-term investments,867,-3293,,,,,,IncreaseDecreaseInTradingSecurities
+cash,quarter,line,Loans held-for-sale and related securitization activity,367,-248,,,,,,IncreaseDecreaseInLoansHeldForSale
+cash,quarter,line,Other assets,-2234,2645,,,,,,IncreaseDecreaseInOtherOperatingAssets
+cash,quarter,line,Accrued expenses and other liabilities,-177,-2089,,,,,,IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities
+cash,quarter,line,"Other operating activities, net",1642,379,,,,,,IncreaseDecreaseInOtherOperatingCapitalNet
+cash,quarter,total,Net cash provided (used) by operating activities,7140,3627,,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,Sales,,,,,,,,ProceedsFromInvestingActivitiesAbstract
+cash,quarter,line,Securities available-for-sale,17482,1267,,,,,,pnc_ProceedsFromSaleOfDebtSecuritiesAvailableForSaleNetOfFailedSales
+cash,quarter,line,Loans,616,574,,,,,,ProceedsFromSaleOfLoansHeldForInvestment
+cash,quarter,head,Repayments/maturities,,,,,,,,pnc_RepaymentsMaturitiesInvestingAbstract
+cash,quarter,line,Securities available-for-sale,6020,5639,,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities
+cash,quarter,line,Securities held-to-maturity,13216,10246,,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfHeldToMaturitySecurities
+cash,quarter,head,Purchases,,,,,,,,pnc_PurchasesInvestingAbstract
+cash,quarter,line,Securities available-for-sale,-18506,-12121,,,,,,PaymentsToAcquireAvailableForSaleSecuritiesDebt
+cash,quarter,line,Securities held-to-maturity,-18666,-5182,,,,,,PaymentsToAcquireHeldToMaturitySecurities
+cash,quarter,line,Loans,-1828,-1592,,,,,,PaymentsToAcquireLoansHeldForInvestment
+cash,quarter,line,Net change in federal funds sold and resale agreements,253,-857,,,,,,ProceedsFromPaymentsForFederalFundsSoldAndSecuritiesPurchasedUnderAgreementsToResellNet
+cash,quarter,line,"Other changes in loans, net",-32715,-9985,,,,,,PaymentsForProceedsFromLoansReceivable
+cash,quarter,line,Net cash paid for acquisition,-80,0,,,,,,PaymentsToAcquireBusinessesNetOfCashAcquired
+cash,quarter,line,"Other investing activities, net",-3638,-1497,,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,quarter,total,Net cash provided (used) by investing activities,-37846,-13508,,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,Net change in,,,,,,,,pnc_NetChangeFinancingAbstract
+cash,quarter,line,Noninterest-bearing deposits,-1921,-1435,,,,,,NetChangeNoninterestBearingDepositsDomestic
+cash,quarter,line,Interest-bearing deposits,4344,7445,,,,,,NetChangeInterestBearingDepositsDomestic
+cash,quarter,line,Federal funds purchased and repurchase agreements,38,96,,,,,,IncreaseDecreaseInFederalFundsPurchasedAndSecuritiesSoldUnderAgreementsToRepurchaseNet
+cash,quarter,line,Other borrowed funds,450,770,,,,,,ProceedsFromRepaymentsOfShortTermDebtMaturingInThreeMonthsOrLess
+cash,quarter,head,Sales/issuances,,,,,,,,pnc_SalesFinancingAbstract
+cash,quarter,line,Federal Home Loan Bank advances,33000,4100,,,,,,pnc_ProceedsFromIssuanceOfFederalHomeLoanBorrowings
+cash,quarter,line,Senior debt,6206,8030,,,,,,pnc_ProceedsFromSalesIssuancesOfBankNotesAndSeniorDebt
+cash,quarter,line,Subordinated debt,1495,0,,,,,,ProceedsFromIssuanceOfSubordinatedLongTermDebt
+cash,quarter,line,Common and treasury stock,63,61,,,,,,pnc_ProceedsFromIssuanceOfCommonAndTreasuryStock
+cash,quarter,head,Repayments/maturities,,,,,,,,pnc_RepaymentsMaturitiesFinancingAbstract
+cash,quarter,line,Federal Home Loan Bank advances,-10900,-10000,,,,,,pnc_RepaymentsMaturitiesOfFederalHomeLoanBankBorrowings
+cash,quarter,line,Senior debt,-6950,-2750,,,,,,pnc_RepaymentsMaturitiesOfSeniorDebt
+cash,quarter,line,Subordinated debt,-71,-700,,,,,,MaturitiesOfSubordinatedDebt
+cash,quarter,line,Acquisition of treasury stock,-1984,-932,,,,,,PaymentsForRepurchaseOfCommonStock
+cash,quarter,line,Preferred stock cash dividends paid,-231,-225,,,,,,PaymentsOfDividendsPreferredStockAndPreferenceStock
+cash,quarter,line,Common stock cash dividends paid,-2196,-1959,,,,,,PaymentsOfDividendsCommonStock
+cash,quarter,line,"Other financing activities, net",75,0,,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,quarter,total,Net cash provided (used) by financing activities,21418,2501,,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,total,"Net Increase (Decrease) In Cash, Cash Equivalents And Restricted Cash",-9288,-7380,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,"Cash, cash equivalents and restricted cash at beginning of period",39713,46251,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,"Cash, cash equivalents and restricted cash at end of period (b)",30425,38871,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,head,Supplemental Disclosures (c),,,,,,,,SupplementalCashFlowInformationAbstract
+cash,quarter,line,Interest paid,7871,8312,,,,,,InterestPaidNet
+cash,quarter,line,Leased assets obtained in exchange for new operating lease liabilities,645,229,,,,,,RightOfUseAssetObtainedInExchangeForOperatingLeaseLiability
+cash,quarter,head,Non-cash Investing And Financing Items,,,,,,,,CashFlowNoncashInvestingAndFinancingActivitiesDisclosureAbstract
+cash,quarter,line,"Transfer from loans to loans held-for-sale, net",1432,236,,,,,,TransferOfPortfolioLoansAndLeasesToHeldForSale1
+cash,quarter,line,Transfer from loans to foreclosed assets,43,36,,,,,,pnc_TransferFromLoansToForeclosedAssets
+cash,quarter,head,"Common Stock, par value $5.00",,,,,,,,StatementClassOfStockAxis=us-gaap_CommonStockMember
+cash,quarter,head,Non-cash Investing And Financing Items,,,,,,,,CashFlowNoncashInvestingAndFinancingActivitiesDisclosureAbstract
+cash,quarter,line,Common and Preferred stock issuances for acquisition,2943,0,,,,,,StockIssued1
+cash,quarter,head,Preferred Stock,,,,,,,,StatementClassOfStockAxis=us-gaap_PreferredStockMember
+cash,quarter,head,Non-cash Investing And Financing Items,,,,,,,,CashFlowNoncashInvestingAndFinancingActivitiesDisclosureAbstract
+cash,quarter,line,Common and Preferred stock issuances for acquisition,119,0,,,,,,StockIssued1

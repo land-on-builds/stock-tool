@@ -1,241 +1,241 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2026-01-31,https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/snow-20260131.htm,filed 2026-03-20,,,,,,
 income,year,title,"CONSOLIDATED STATEMENTS OF OPERATIONS - USD ($) shares in Thousands, $ in Thousands",https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/R5.htm,,,,,,,
 income,year,dates,,"12 months to Jan. 31, 2026","12 months to Jan. 31, 2025","12 months to Jan. 31, 2024",,,,,
-income,year,line,Revenue,4683946,3626396,2806489,,,,,
-income,year,line,Cost of revenue,1537805,1214673,898558,,,,,
-income,year,total,Gross profit,3146141,2411723,1907931,,,,,
-income,year,head,Operating expenses:,,,,,,,,
-income,year,line,Sales and marketing,2062137,1672092,1391747,,,,,
-income,year,line,Research and development,1969472,1783379,1287949,,,,,
-income,year,line,General and administrative,549697,412262,323008,,,,,
-income,year,total,Total operating expenses,4581306,3867733,3002704,,,,,
-income,year,total,Operating loss,-1435165,-1456010,-1094773,,,,,
-income,year,line,Interest income,190556,209009,200663,,,,,
-income,year,line,Interest expense,-8298,-2759,0,,,,,
-income,year,line,"Other income (expense), net",-59003,-35339,44887,,,,,
-income,year,total,Loss before income taxes,-1311910,-1285099,-849223,,,,,
-income,year,line,Provision for (benefit from) income taxes,17125,4113,-11233,,,,,
-income,year,total,Net loss,-1329035,-1289212,-837990,,,,,
-income,year,line,Less: net income (loss) attributable to noncontrolling interest,2581,-3572,-1893,,,,,
-income,year,total,Net loss attributable to Snowflake Inc.,-1331616,-1285640,-836097,,,,,
-income,year,line,Net loss per share attributable to Snowflake Inc. common stockholders—basic (in dollars per share),-3.95,-3.86,-2.55,,,,,
-income,year,line,Net loss per share attributable to Snowflake Inc. common stockholders—diluted (in dollars per share),-3.95,-3.86,-2.55,,,,,
-income,year,line,Weighted-average shares used in computing net loss per share attributable to Snowflake Inc. common stockholders—basic (in shares),337493,332707,328001,,,,,
-income,year,line,Weighted-average shares used in computing net loss per share attributable to Snowflake Inc. common stockholders—diluted (in shares),337493,332707,328001,,,,,
+income,year,line,Revenue,4683946,3626396,2806489,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,line,Cost of revenue,1537805,1214673,898558,,,,,CostOfGoodsAndServicesSold
+income,year,total,Gross profit,3146141,2411723,1907931,,,,,GrossProfit
+income,year,head,Operating expenses:,,,,,,,,OperatingExpensesAbstract
+income,year,line,Sales and marketing,2062137,1672092,1391747,,,,,SellingAndMarketingExpense
+income,year,line,Research and development,1969472,1783379,1287949,,,,,ResearchAndDevelopmentExpense
+income,year,line,General and administrative,549697,412262,323008,,,,,GeneralAndAdministrativeExpense
+income,year,total,Total operating expenses,4581306,3867733,3002704,,,,,OperatingExpenses
+income,year,total,Operating loss,-1435165,-1456010,-1094773,,,,,OperatingIncomeLoss
+income,year,line,Interest income,190556,209009,200663,,,,,InvestmentIncomeNonoperating
+income,year,line,Interest expense,-8298,-2759,0,,,,,InterestExpenseNonoperating
+income,year,line,"Other income (expense), net",-59003,-35339,44887,,,,,OtherNonoperatingIncomeExpense
+income,year,total,Loss before income taxes,-1311910,-1285099,-849223,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,Provision for (benefit from) income taxes,17125,4113,-11233,,,,,IncomeTaxExpenseBenefit
+income,year,total,Net loss,-1329035,-1289212,-837990,,,,,ProfitLoss
+income,year,line,Less: net income (loss) attributable to noncontrolling interest,2581,-3572,-1893,,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,year,total,Net loss attributable to Snowflake Inc.,-1331616,-1285640,-836097,,,,,NetIncomeLoss
+income,year,line,Net loss per share attributable to Snowflake Inc. common stockholders—basic (in dollars per share),-3.95,-3.86,-2.55,,,,,EarningsPerShareBasic
+income,year,line,Net loss per share attributable to Snowflake Inc. common stockholders—diluted (in dollars per share),-3.95,-3.86,-2.55,,,,,EarningsPerShareDiluted
+income,year,line,Weighted-average shares used in computing net loss per share attributable to Snowflake Inc. common stockholders—basic (in shares),337493,332707,328001,,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,year,line,Weighted-average shares used in computing net loss per share attributable to Snowflake Inc. common stockholders—diluted (in shares),337493,332707,328001,,,,,WeightedAverageNumberOfDilutedSharesOutstanding
 balance,year,title,CONSOLIDATED BALANCE SHEETS - USD ($) $ in Thousands,https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/R3.htm,,,,,,,
 balance,year,dates,,"at Jan. 31, 2026","at Jan. 31, 2025",,,,,,
-balance,year,head,Current assets:,,,,,,,,
-balance,year,line,Cash and cash equivalents,2828163,2628798,,,,,,
-balance,year,line,Short-term investments,1201523,2008873,,,,,,
-balance,year,line,"Accounts receivable, net",1303740,922805,,,,,,
-balance,year,line,"Deferred commissions, current",214058,97662,,,,,,
-balance,year,line,Prepaid expenses and other current assets,195128,211234,,,,,,
-balance,year,total,Total current assets,5742612,5869372,,,,,,
-balance,year,line,Long-term investments,755013,656476,,,,,,
-balance,year,line,"Property and equipment, net",248611,296393,,,,,,
-balance,year,line,Operating lease right-of-use assets,274897,359439,,,,,,
-balance,year,line,Goodwill,1194367,1056559,,,,,,
-balance,year,line,"Intangible assets, net",246916,278028,,,,,,
-balance,year,line,"Deferred commissions, non-current",241759,183967,,,,,,
-balance,year,line,Other assets,428320,333704,,,,,,
-balance,year,total,Total assets,9132495,9033938,,,,,,
-balance,year,head,Current liabilities:,,,,,,,,
-balance,year,line,Accounts payable,145559,169767,,,,,,
-balance,year,line,Accrued expenses and other current liabilities,879537,515454,,,,,,
-balance,year,line,"Operating lease liabilities, current",49598,35923,,,,,,
-balance,year,line,"Deferred revenue, current",3346997,2580039,,,,,,
-balance,year,total,Total current liabilities,4421691,3301183,,,,,,
-balance,year,line,"Convertible senior notes, net",2279827,2271529,,,,,,
-balance,year,line,"Operating lease liabilities, non-current",411689,377818,,,,,,
-balance,year,line,"Deferred revenue, non-current",14440,15501,,,,,,
-balance,year,line,Other liabilities,80746,61264,,,,,,
-balance,year,total,Total liabilities,7208393,6027295,,,,,,
-balance,year,head,Commitments and contingencies (Note 11),,,,,,,,
-balance,year,head,Stockholders’ equity:,,,,,,,,
-balance,year,line,"Preferred stock; $0.0001 par value per share; 200,000 shares authorized, zero shares issued and outstanding as of each of January 31, 2026 and 2025",0,0,,,,,,
-balance,year,line,"Common stock; $0.0001 par value per share; 2,500,000 Class A shares authorized; 344,317 and 334,301 shares issued as of January 31, 2026 and 2025, respectively; 343,918 and 333,865 shares outstanding as of January 31, 2026 and 2025, respectively; zero and 185,461 Class B shares authorized as of January 31, 2026 and 2025, respectively, zero shares issued and outstanding as of each of January 31, 2026 and 2025(1)",34,34,,,,,,
-balance,year,line,"Treasury stock, at cost; 399 shares and 436 shares held as of January 31, 2026 and 2025, respectively",-54488,-59505,,,,,,
-balance,year,line,Additional paid-in capital,11469468,10355211,,,,,,
-balance,year,line,Accumulated other comprehensive income (loss),3337,-2236,,,,,,
-balance,year,line,Accumulated deficit,-9494249,-7293575,,,,,,
-balance,year,total,Total Snowflake Inc. stockholders’ equity,1924102,2999929,,,,,,
-balance,year,line,Noncontrolling interest,0,6714,,,,,,
-balance,year,total,Total stockholders’ equity,1924102,3006643,,,,,,
-balance,year,total,Total liabilities and stockholders’ equity,9132495,9033938,,,,,,
+balance,year,head,Current assets:,,,,,,,,AssetsCurrentAbstract
+balance,year,line,Cash and cash equivalents,2828163,2628798,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,year,line,Short-term investments,1201523,2008873,,,,,,AvailableForSaleSecuritiesDebtSecuritiesCurrent
+balance,year,line,"Accounts receivable, net",1303740,922805,,,,,,AccountsReceivableNetCurrent
+balance,year,line,"Deferred commissions, current",214058,97662,,,,,,CapitalizedContractCostNetCurrent
+balance,year,line,Prepaid expenses and other current assets,195128,211234,,,,,,PrepaidExpenseAndOtherAssetsCurrent
+balance,year,total,Total current assets,5742612,5869372,,,,,,AssetsCurrent
+balance,year,line,Long-term investments,755013,656476,,,,,,AvailableForSaleSecuritiesDebtSecuritiesNoncurrent
+balance,year,line,"Property and equipment, net",248611,296393,,,,,,PropertyPlantAndEquipmentNet
+balance,year,line,Operating lease right-of-use assets,274897,359439,,,,,,OperatingLeaseRightOfUseAsset
+balance,year,line,Goodwill,1194367,1056559,,,,,,Goodwill
+balance,year,line,"Intangible assets, net",246916,278028,,,,,,IntangibleAssetsNetExcludingGoodwill
+balance,year,line,"Deferred commissions, non-current",241759,183967,,,,,,CapitalizedContractCostNetNoncurrent
+balance,year,line,Other assets,428320,333704,,,,,,OtherAssetsNoncurrent
+balance,year,total,Total assets,9132495,9033938,,,,,,Assets
+balance,year,head,Current liabilities:,,,,,,,,LiabilitiesCurrentAbstract
+balance,year,line,Accounts payable,145559,169767,,,,,,AccountsPayableCurrent
+balance,year,line,Accrued expenses and other current liabilities,879537,515454,,,,,,AccruedLiabilitiesCurrent
+balance,year,line,"Operating lease liabilities, current",49598,35923,,,,,,OperatingLeaseLiabilityCurrent
+balance,year,line,"Deferred revenue, current",3346997,2580039,,,,,,ContractWithCustomerLiabilityCurrent
+balance,year,total,Total current liabilities,4421691,3301183,,,,,,LiabilitiesCurrent
+balance,year,line,"Convertible senior notes, net",2279827,2271529,,,,,,ConvertibleDebtNoncurrent
+balance,year,line,"Operating lease liabilities, non-current",411689,377818,,,,,,OperatingLeaseLiabilityNoncurrent
+balance,year,line,"Deferred revenue, non-current",14440,15501,,,,,,ContractWithCustomerLiabilityNoncurrent
+balance,year,line,Other liabilities,80746,61264,,,,,,OtherLiabilitiesNoncurrent
+balance,year,total,Total liabilities,7208393,6027295,,,,,,Liabilities
+balance,year,head,Commitments and contingencies (Note 11),,,,,,,,CommitmentsAndContingencies
+balance,year,head,Stockholders’ equity:,,,,,,,,EquityAbstract
+balance,year,line,"Preferred stock; $0.0001 par value per share; 200,000 shares authorized, zero shares issued and outstanding as of each of January 31, 2026 and 2025",0,0,,,,,,PreferredStockValue
+balance,year,line,"Common stock; $0.0001 par value per share; 2,500,000 Class A shares authorized; 344,317 and 334,301 shares issued as of January 31, 2026 and 2025, respectively; 343,918 and 333,865 shares outstanding as of January 31, 2026 and 2025, respectively; zero and 185,461 Class B shares authorized as of January 31, 2026 and 2025, respectively, zero shares issued and outstanding as of each of January 31, 2026 and 2025(1)",34,34,,,,,,CommonStockValue
+balance,year,line,"Treasury stock, at cost; 399 shares and 436 shares held as of January 31, 2026 and 2025, respectively",-54488,-59505,,,,,,TreasuryStockCommonValue
+balance,year,line,Additional paid-in capital,11469468,10355211,,,,,,AdditionalPaidInCapital
+balance,year,line,Accumulated other comprehensive income (loss),3337,-2236,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,line,Accumulated deficit,-9494249,-7293575,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,total,Total Snowflake Inc. stockholders’ equity,1924102,2999929,,,,,,StockholdersEquity
+balance,year,line,Noncontrolling interest,0,6714,,,,,,MinorityInterest
+balance,year,total,Total stockholders’ equity,1924102,3006643,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,year,total,Total liabilities and stockholders’ equity,9132495,9033938,,,,,,LiabilitiesAndStockholdersEquity
 cash,year,title,CONSOLIDATED STATEMENTS OF CASH FLOWS - USD ($) $ in Thousands,https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/R9.htm,,,,,,,
 cash,year,dates,,"12 months to Jan. 31, 2026","12 months to Jan. 31, 2025","12 months to Jan. 31, 2024",,,,,
-cash,year,head,Cash flows from operating activities:,,,,,,,,
-cash,year,line,Net income (loss),-1329035,-1289212,-837990,,,,,
-cash,year,head,Adjustments to reconcile net loss to net cash provided by operating activities:,,,,,,,,
-cash,year,line,Depreciation and amortization,220443,182508,119903,,,,,
-cash,year,line,Non-cash operating lease costs,66463,59943,52892,,,,,
-cash,year,line,Amortization of deferred commissions,140415,93128,74787,,,,,
-cash,year,line,Asset impairment related to office facility exit,108715,0,0,,,,,
-cash,year,line,"Stock-based compensation, net of amounts capitalized",1599547,1479314,1168015,,,,,
-cash,year,line,Net accretion of discounts on investments,-21813,-43434,-61525,,,,,
-cash,year,line,Net realized and unrealized losses (gains) on strategic investments in equity securities,59895,31420,-46809,,,,,
-cash,year,line,Amortization of debt issuance costs,8298,2759,0,,,,,
-cash,year,line,Deferred income tax,-2337,-7671,-26762,,,,,
-cash,year,line,"Non-cash restructuring charges (recoveries), net",-11159,1391,0,,,,,
-cash,year,line,Other,-1250,6029,14895,,,,,
-cash,year,head,"Changes in operating assets and liabilities, net of effects of business combinations:",,,,,,,,
-cash,year,line,Accounts receivable,-379969,536,-212083,,,,,
-cash,year,line,Deferred commissions,-305063,-101569,-134787,,,,,
-cash,year,line,Prepaid expenses and other assets,-44516,29850,59795,,,,,
-cash,year,line,Accounts payable,-8299,108852,19212,,,,,
-cash,year,line,Accrued expenses and other liabilities,393337,70876,171048,,,,,
-cash,year,line,Operating lease liabilities,-26949,-47711,-40498,,,,,
-cash,year,line,Deferred revenue,755219,382755,528029,,,,,
-cash,year,total,Net cash provided by operating activities,1221942,959764,848122,,,,,
-cash,year,head,Cash flows from investing activities:,,,,,,,,
-cash,year,line,Purchases of property and equipment,-101628,-46279,-35086,,,,,
-cash,year,line,Capitalized software development costs,0,-29433,-34133,,,,,
-cash,year,line,"Cash paid for business combinations, net of cash, cash equivalents, and restricted cash acquired",-178850,-30305,-275706,,,,,
-cash,year,line,Purchases of intangible assets,-3101,0,-28744,,,,,
-cash,year,line,Purchases of investments,-2040420,-2569243,-2476206,,,,,
-cash,year,line,Sales of investments,21203,64573,11266,,,,,
-cash,year,line,Maturities and redemptions of investments,2615037,2802082,3670867,,,,,
-cash,year,line,Settlement of cash flow hedges,0,-749,0,,,,,
-cash,year,total,Net cash provided by investing activities,312241,190646,832258,,,,,
-cash,year,head,Cash flows from financing activities:,,,,,,,,
-cash,year,line,Proceeds from exercise of stock options,84130,44886,57194,,,,,
-cash,year,line,Proceeds from issuance of common stock under employee stock purchase plan,88123,77053,61234,,,,,
-cash,year,line,Taxes paid related to net share settlement of equity awards,-672867,-489149,-380799,,,,,
-cash,year,line,Repurchases of common stock,-873537,-1932333,-591732,,,,,
-cash,year,line,Distributions to noncontrolling interest holders,-9295,0,0,,,,,
-cash,year,line,Payments of deferred purchase consideration for business combinations,-1944,-250,0,,,,,
-cash,year,line,Gross proceeds from issuance of convertible senior notes,0,2300000,0,,,,,
-cash,year,line,Cash paid for issuance costs on convertible senior notes,0,-31230,0,,,,,
-cash,year,line,Purchases of capped calls related to convertible senior notes,0,-195500,0,,,,,
-cash,year,total,Net cash used in financing activities,-1385390,-226523,-854103,,,,,
-cash,year,line,"Effect of exchange rate changes on cash, cash equivalents, and restricted cash",16832,-6186,-2031,,,,,
-cash,year,total,"Net increase in cash, cash equivalents, and restricted cash",165625,917701,824246,,,,,
-cash,year,line,"Cash, cash equivalents, and restricted cash—beginning of period",2698678,1780977,956731,,,,,
-cash,year,line,"Cash, cash equivalents, and restricted cash—end of period",2864303,2698678,1780977,,,,,
-cash,year,head,Supplemental disclosures of non-cash investing and financing activities,,,,,,,,
-cash,year,line,Property and equipment included in accounts payable and accrued expenses,17206,36061,17463,,,,,
-cash,year,line,Stock-based compensation included in capitalized software development costs,0,38493,48181,,,,,
-cash,year,line,Issuance of common stock in connection with business combinations,13074,87706,174284,,,,,
-cash,year,head,"Reconciliation of cash, cash equivalents, and restricted cash:",,,,,,,,
-cash,year,line,Cash and cash equivalents,2828163,2628798,1762749,,,,,
-cash,year,line,Restricted cash—included in other assets and prepaid expenses and other current assets,36140,69880,18228,,,,,
-cash,year,total,"Total cash, cash equivalents, and restricted cash",2864303,2698678,1780977,,,,,
+cash,year,head,Cash flows from operating activities:,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Net income (loss),-1329035,-1289212,-837990,,,,,ProfitLoss
+cash,year,head,Adjustments to reconcile net loss to net cash provided by operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Depreciation and amortization,220443,182508,119903,,,,,DepreciationDepletionAndAmortization
+cash,year,line,Non-cash operating lease costs,66463,59943,52892,,,,,snow_NoncashOperatingLeaseCosts
+cash,year,line,Amortization of deferred commissions,140415,93128,74787,,,,,AmortizationOfDeferredSalesCommissions
+cash,year,line,Asset impairment related to office facility exit,108715,0,0,,,,,AssetImpairmentCharges
+cash,year,line,"Stock-based compensation, net of amounts capitalized",1599547,1479314,1168015,,,,,ShareBasedCompensation
+cash,year,line,Net accretion of discounts on investments,-21813,-43434,-61525,,,,,AccretionAmortizationOfDiscountsAndPremiumsInvestments
+cash,year,line,Net realized and unrealized losses (gains) on strategic investments in equity securities,59895,31420,-46809,,,,,EquitySecuritiesFvNiGainLoss
+cash,year,line,Amortization of debt issuance costs,8298,2759,0,,,,,AmortizationOfFinancingCosts
+cash,year,line,Deferred income tax,-2337,-7671,-26762,,,,,DeferredIncomeTaxExpenseBenefit
+cash,year,line,"Non-cash restructuring charges (recoveries), net",-11159,1391,0,,,,,snow_NonCashRestructuringChargesRecoveriesNet
+cash,year,line,Other,-1250,6029,14895,,,,,OtherNoncashIncomeExpense
+cash,year,head,"Changes in operating assets and liabilities, net of effects of business combinations:",,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,Accounts receivable,-379969,536,-212083,,,,,IncreaseDecreaseInAccountsReceivable
+cash,year,line,Deferred commissions,-305063,-101569,-134787,,,,,snow_IncreaseDecreaseInCapitalizedContractCost
+cash,year,line,Prepaid expenses and other assets,-44516,29850,59795,,,,,IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets
+cash,year,line,Accounts payable,-8299,108852,19212,,,,,IncreaseDecreaseInAccountsPayable
+cash,year,line,Accrued expenses and other liabilities,393337,70876,171048,,,,,IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities
+cash,year,line,Operating lease liabilities,-26949,-47711,-40498,,,,,snow_IncreaseDecreaseInOperatingLeaseLiabilities
+cash,year,line,Deferred revenue,755219,382755,528029,,,,,IncreaseDecreaseInContractWithCustomerLiability
+cash,year,total,Net cash provided by operating activities,1221942,959764,848122,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,Cash flows from investing activities:,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,year,line,Purchases of property and equipment,-101628,-46279,-35086,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,year,line,Capitalized software development costs,0,-29433,-34133,,,,,PaymentsToDevelopSoftware
+cash,year,line,"Cash paid for business combinations, net of cash, cash equivalents, and restricted cash acquired",-178850,-30305,-275706,,,,,PaymentsToAcquireBusinessesNetOfCashAcquired
+cash,year,line,Purchases of intangible assets,-3101,0,-28744,,,,,PaymentsToAcquireIntangibleAssets
+cash,year,line,Purchases of investments,-2040420,-2569243,-2476206,,,,,PaymentsToAcquireInvestments
+cash,year,line,Sales of investments,21203,64573,11266,,,,,snow_ProceedsFromSaleOfInvestments
+cash,year,line,Maturities and redemptions of investments,2615037,2802082,3670867,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities
+cash,year,line,Settlement of cash flow hedges,0,-749,0,,,,,PaymentsForHedgeInvestingActivities
+cash,year,total,Net cash provided by investing activities,312241,190646,832258,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,Cash flows from financing activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,Proceeds from exercise of stock options,84130,44886,57194,,,,,ProceedsFromStockOptionsExercised
+cash,year,line,Proceeds from issuance of common stock under employee stock purchase plan,88123,77053,61234,,,,,ProceedsFromStockPlans
+cash,year,line,Taxes paid related to net share settlement of equity awards,-672867,-489149,-380799,,,,,PaymentsRelatedToTaxWithholdingForShareBasedCompensation
+cash,year,line,Repurchases of common stock,-873537,-1932333,-591732,,,,,PaymentsForRepurchaseOfCommonStock
+cash,year,line,Distributions to noncontrolling interest holders,-9295,0,0,,,,,PaymentsToMinorityShareholders
+cash,year,line,Payments of deferred purchase consideration for business combinations,-1944,-250,0,,,,,snow_PaymentsForDeferredConsiderationRelatedToBusinessCombinations
+cash,year,line,Gross proceeds from issuance of convertible senior notes,0,2300000,0,,,,,ProceedsFromConvertibleDebt
+cash,year,line,Cash paid for issuance costs on convertible senior notes,0,-31230,0,,,,,PaymentsOfDebtIssuanceCosts
+cash,year,line,Purchases of capped calls related to convertible senior notes,0,-195500,0,,,,,snow_PaymentForCappedCallsRelatedToConvertibleSeniorNotes
+cash,year,total,Net cash used in financing activities,-1385390,-226523,-854103,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,line,"Effect of exchange rate changes on cash, cash equivalents, and restricted cash",16832,-6186,-2031,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,total,"Net increase in cash, cash equivalents, and restricted cash",165625,917701,824246,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,"Cash, cash equivalents, and restricted cash—beginning of period",2698678,1780977,956731,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,"Cash, cash equivalents, and restricted cash—end of period",2864303,2698678,1780977,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,head,Supplemental disclosures of non-cash investing and financing activities,,,,,,,,CashFlowNoncashInvestingAndFinancingActivitiesDisclosureAbstract
+cash,year,line,Property and equipment included in accounts payable and accrued expenses,17206,36061,17463,,,,,CapitalExpendituresIncurredButNotYetPaid
+cash,year,line,Stock-based compensation included in capitalized software development costs,0,38493,48181,,,,,snow_ShareBasedPaymentArrangementAmountCapitalizedInSoftwareDevelopmentCosts
+cash,year,line,Issuance of common stock in connection with business combinations,13074,87706,174284,,,,,BusinessCombinationConsiderationTransferredEquityInterestsIssuedAndIssuable
+cash,year,head,"Reconciliation of cash, cash equivalents, and restricted cash:",,,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsAbstract
+cash,year,line,Cash and cash equivalents,2828163,2628798,1762749,,,,,CashAndCashEquivalentsAtCarryingValue
+cash,year,line,Restricted cash—included in other assets and prepaid expenses and other current assets,36140,69880,18228,,,,,RestrictedCash
+cash,year,total,"Total cash, cash equivalents, and restricted cash",2864303,2698678,1780977,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
 report,quarter,10-Q,for the period to 2026-10-31,https://www.sec.gov/Archives/edgar/data/1640147/000164014726000051/snow-20261031.htm,filed 2026-12-04,,,,,,
 income,quarter,title,"CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS - USD ($) shares in Thousands, $ in Thousands",https://www.sec.gov/Archives/edgar/data/1640147/000164014726000051/R4.htm,,,,,,,
 income,quarter,dates,,"3 months to Oct. 31, 2026","3 months to Oct. 31, 2025","9 months to Oct. 31, 2026","9 months to Oct. 31, 2025",,,,
-income,quarter,line,Revenue,1735375,1212909,4673119,3399952,,,,
-income,quarter,line,Cost of revenue,591674,390873,1566249,1111474,,,,
-income,quarter,total,Gross profit,1143701,822036,3106870,2288478,,,,
-income,quarter,head,Operating expenses:,,,,,,,,
-income,quarter,line,Sales and marketing,642599,550364,1843166,1510875,,,,
-income,quarter,line,Research and development,599011,494027,1701424,1458434,,,,
-income,quarter,line,General and administrative,126604,107118,375914,436175,,,,
-income,quarter,total,Total operating expenses,1368214,1151509,3920504,3405484,,,,
-income,quarter,total,Operating loss,-224513,-329473,-813634,-1117006,,,,
-income,quarter,line,Interest income,51840,45481,134981,148111,,,,
-income,quarter,line,"Interest Expense, Nonoperating",-3132,-2075,-7293,-6220,,,,
-income,quarter,line,"Other expense, net",-47964,-1854,-22773,-34897,,,,
-income,quarter,total,Loss before income taxes,-223769,-287921,-708719,-1010012,,,,
-income,quarter,line,Provision for income taxes,5020,3682,7361,9473,,,,
-income,quarter,total,Net loss,-228789,-291603,-716080,-1019485,,,,
-income,quarter,line,Less: net income attributable to noncontrolling interest,0,2354,0,2581,,,,
-income,quarter,total,Net loss attributable to Snowflake Inc.,-228789,-293957,-716080,-1022066,,,,
-income,quarter,line,Net loss per share attributable to Snowflake Inc. common stockholders - basic (in dollars per share),-0.65,-0.87,-2.05,-3.04,,,,
-income,quarter,line,Net loss per share attributable to Snowflake Inc. common stockholders - diluted (in dollars per share),-0.65,-0.87,-2.05,-3.04,,,,
-income,quarter,line,Weighted-average shares used in computing net loss per share attributable to Snowflake Inc. common stockholders - basic (in shares),353467,339648,349415,335875,,,,
-income,quarter,line,Weighted-average shares used in computing net loss per share attributable to Snowflake Inc. common stockholders - diluted (in shares),353467,339648,349415,335875,,,,
+income,quarter,line,Revenue,1735375,1212909,4673119,3399952,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,line,Cost of revenue,591674,390873,1566249,1111474,,,,CostOfGoodsAndServicesSold
+income,quarter,total,Gross profit,1143701,822036,3106870,2288478,,,,GrossProfit
+income,quarter,head,Operating expenses:,,,,,,,,OperatingExpensesAbstract
+income,quarter,line,Sales and marketing,642599,550364,1843166,1510875,,,,SellingAndMarketingExpense
+income,quarter,line,Research and development,599011,494027,1701424,1458434,,,,ResearchAndDevelopmentExpense
+income,quarter,line,General and administrative,126604,107118,375914,436175,,,,GeneralAndAdministrativeExpense
+income,quarter,total,Total operating expenses,1368214,1151509,3920504,3405484,,,,OperatingExpenses
+income,quarter,total,Operating loss,-224513,-329473,-813634,-1117006,,,,OperatingIncomeLoss
+income,quarter,line,Interest income,51840,45481,134981,148111,,,,InvestmentIncomeNonoperating
+income,quarter,line,"Interest Expense, Nonoperating",-3132,-2075,-7293,-6220,,,,InterestExpenseNonoperating
+income,quarter,line,"Other expense, net",-47964,-1854,-22773,-34897,,,,OtherNonoperatingIncomeExpense
+income,quarter,total,Loss before income taxes,-223769,-287921,-708719,-1010012,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,quarter,line,Provision for income taxes,5020,3682,7361,9473,,,,IncomeTaxExpenseBenefit
+income,quarter,total,Net loss,-228789,-291603,-716080,-1019485,,,,ProfitLoss
+income,quarter,line,Less: net income attributable to noncontrolling interest,0,2354,0,2581,,,,NetIncomeLossAttributableToNoncontrollingInterest
+income,quarter,total,Net loss attributable to Snowflake Inc.,-228789,-293957,-716080,-1022066,,,,NetIncomeLoss
+income,quarter,line,Net loss per share attributable to Snowflake Inc. common stockholders - basic (in dollars per share),-0.65,-0.87,-2.05,-3.04,,,,EarningsPerShareBasic
+income,quarter,line,Net loss per share attributable to Snowflake Inc. common stockholders - diluted (in dollars per share),-0.65,-0.87,-2.05,-3.04,,,,EarningsPerShareDiluted
+income,quarter,line,Weighted-average shares used in computing net loss per share attributable to Snowflake Inc. common stockholders - basic (in shares),353467,339648,349415,335875,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,quarter,line,Weighted-average shares used in computing net loss per share attributable to Snowflake Inc. common stockholders - diluted (in shares),353467,339648,349415,335875,,,,WeightedAverageNumberOfDilutedSharesOutstanding
 balance,quarter,title,CONDENSED CONSOLIDATED BALANCE SHEETS - USD ($) $ in Thousands,https://www.sec.gov/Archives/edgar/data/1640147/000164014726000051/R2.htm,,,,,,,
 balance,quarter,dates,,"at Oct. 31, 2026","at Jan. 31, 2026",,,,,,
-balance,quarter,head,Current assets:,,,,,,,,
-balance,quarter,line,Cash and cash equivalents,4850102,2828163,,,,,,
-balance,quarter,line,Short-term investments,542410,1201523,,,,,,
-balance,quarter,line,"Accounts receivable, net",1360776,1303740,,,,,,
-balance,quarter,line,"Deferred commissions, current",278404,214058,,,,,,
-balance,quarter,line,Prepaid expenses and other current assets,194958,195128,,,,,,
-balance,quarter,total,Total current assets,7226650,5742612,,,,,,
-balance,quarter,line,Long-term investments,2168843,755013,,,,,,
-balance,quarter,line,"Property and equipment, net",192623,248611,,,,,,
-balance,quarter,line,Operating lease right-of-use assets,282391,274897,,,,,,
-balance,quarter,line,Goodwill,1639003,1194367,,,,,,
-balance,quarter,line,"Intangible assets, net",384237,246916,,,,,,
-balance,quarter,line,"Deferred commissions, non-current",200034,241759,,,,,,
-balance,quarter,line,Other assets,346310,428320,,,,,,
-balance,quarter,total,Total assets,12440091,9132495,,,,,,
-balance,quarter,head,Current liabilities:,,,,,,,,
-balance,quarter,line,Accounts payable,325179,145559,,,,,,
-balance,quarter,line,"Convertible senior notes, net, current",884756,0,,,,,,
-balance,quarter,line,Accrued expenses and other current liabilities,975926,879537,,,,,,
-balance,quarter,line,"Operating lease liabilities, current",72880,49598,,,,,,
-balance,quarter,line,"Deferred revenue, current",2875890,3346997,,,,,,
-balance,quarter,total,Total current liabilities,5134631,4421691,,,,,,
-balance,quarter,line,"Convertible senior notes, net, non-current",5386516,2279827,,,,,,
-balance,quarter,line,"Operating lease liabilities, non-current",413197,411689,,,,,,
-balance,quarter,line,"Deferred revenue, non-current",28044,14440,,,,,,
-balance,quarter,line,Other liabilities,88030,80746,,,,,,
-balance,quarter,total,Total liabilities,11050418,7208393,,,,,,
-balance,quarter,head,Commitments and contingencies (Note 11),,,,,,,,
-balance,quarter,head,Stockholders’ equity:,,,,,,,,
-balance,quarter,line,"Preferred stock; $0.0001 par value per share; 200,000 shares authorized, zero shares issued and outstanding as of each of October 31, 2026 and January 31, 2026",0,0,,,,,,
-balance,quarter,line,Common stock,36,34,,,,,,
-balance,quarter,line,"Treasury stock, at cost; 371 and 399 shares held as of October 31, 2026 and January 31, 2026, respectively",-50663,-54488,,,,,,
-balance,quarter,line,Additional paid-in capital,11988175,11469468,,,,,,
-balance,quarter,line,Accumulated other comprehensive income (loss),-37543,3337,,,,,,
-balance,quarter,line,Accumulated deficit,-10510332,-9494249,,,,,,
-balance,quarter,total,Total stockholders’ equity,1389673,1924102,,,,,,
-balance,quarter,total,Total liabilities and stockholders’ equity,12440091,9132495,,,,,,
+balance,quarter,head,Current assets:,,,,,,,,AssetsCurrentAbstract
+balance,quarter,line,Cash and cash equivalents,4850102,2828163,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,quarter,line,Short-term investments,542410,1201523,,,,,,AvailableForSaleSecuritiesDebtSecuritiesCurrent
+balance,quarter,line,"Accounts receivable, net",1360776,1303740,,,,,,AccountsReceivableNetCurrent
+balance,quarter,line,"Deferred commissions, current",278404,214058,,,,,,CapitalizedContractCostNetCurrent
+balance,quarter,line,Prepaid expenses and other current assets,194958,195128,,,,,,PrepaidExpenseAndOtherAssetsCurrent
+balance,quarter,total,Total current assets,7226650,5742612,,,,,,AssetsCurrent
+balance,quarter,line,Long-term investments,2168843,755013,,,,,,AvailableForSaleSecuritiesDebtSecuritiesNoncurrent
+balance,quarter,line,"Property and equipment, net",192623,248611,,,,,,PropertyPlantAndEquipmentNet
+balance,quarter,line,Operating lease right-of-use assets,282391,274897,,,,,,OperatingLeaseRightOfUseAsset
+balance,quarter,line,Goodwill,1639003,1194367,,,,,,Goodwill
+balance,quarter,line,"Intangible assets, net",384237,246916,,,,,,IntangibleAssetsNetExcludingGoodwill
+balance,quarter,line,"Deferred commissions, non-current",200034,241759,,,,,,CapitalizedContractCostNetNoncurrent
+balance,quarter,line,Other assets,346310,428320,,,,,,OtherAssetsNoncurrent
+balance,quarter,total,Total assets,12440091,9132495,,,,,,Assets
+balance,quarter,head,Current liabilities:,,,,,,,,LiabilitiesCurrentAbstract
+balance,quarter,line,Accounts payable,325179,145559,,,,,,AccountsPayableCurrent
+balance,quarter,line,"Convertible senior notes, net, current",884756,0,,,,,,ConvertibleDebtCurrent
+balance,quarter,line,Accrued expenses and other current liabilities,975926,879537,,,,,,AccruedLiabilitiesCurrent
+balance,quarter,line,"Operating lease liabilities, current",72880,49598,,,,,,OperatingLeaseLiabilityCurrent
+balance,quarter,line,"Deferred revenue, current",2875890,3346997,,,,,,ContractWithCustomerLiabilityCurrent
+balance,quarter,total,Total current liabilities,5134631,4421691,,,,,,LiabilitiesCurrent
+balance,quarter,line,"Convertible senior notes, net, non-current",5386516,2279827,,,,,,ConvertibleDebtNoncurrent
+balance,quarter,line,"Operating lease liabilities, non-current",413197,411689,,,,,,OperatingLeaseLiabilityNoncurrent
+balance,quarter,line,"Deferred revenue, non-current",28044,14440,,,,,,ContractWithCustomerLiabilityNoncurrent
+balance,quarter,line,Other liabilities,88030,80746,,,,,,OtherLiabilitiesNoncurrent
+balance,quarter,total,Total liabilities,11050418,7208393,,,,,,Liabilities
+balance,quarter,head,Commitments and contingencies (Note 11),,,,,,,,CommitmentsAndContingencies
+balance,quarter,head,Stockholders’ equity:,,,,,,,,EquityAbstract
+balance,quarter,line,"Preferred stock; $0.0001 par value per share; 200,000 shares authorized, zero shares issued and outstanding as of each of October 31, 2026 and January 31, 2026",0,0,,,,,,PreferredStockValue
+balance,quarter,line,Common stock,36,34,,,,,,CommonStockValue
+balance,quarter,line,"Treasury stock, at cost; 371 and 399 shares held as of October 31, 2026 and January 31, 2026, respectively",-50663,-54488,,,,,,TreasuryStockCommonValue
+balance,quarter,line,Additional paid-in capital,11988175,11469468,,,,,,AdditionalPaidInCapital
+balance,quarter,line,Accumulated other comprehensive income (loss),-37543,3337,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,quarter,line,Accumulated deficit,-10510332,-9494249,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,total,Total stockholders’ equity,1389673,1924102,,,,,,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest
+balance,quarter,total,Total liabilities and stockholders’ equity,12440091,9132495,,,,,,LiabilitiesAndStockholdersEquity
 cash,quarter,title,CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS - USD ($) $ in Thousands,https://www.sec.gov/Archives/edgar/data/1640147/000164014726000051/R7.htm,,,,,,,
 cash,quarter,dates,,"9 months to Oct. 31, 2026","9 months to Oct. 31, 2025",,,,,,
-cash,quarter,head,Cash flows from operating activities:,,,,,,,,
-cash,quarter,line,Net loss,-716080,-1019485,,,,,,
-cash,quarter,head,Adjustments to reconcile net loss to net cash provided by operating activities:,,,,,,,,
-cash,quarter,line,Depreciation and amortization,202187,161519,,,,,,
-cash,quarter,line,Non-cash operating lease costs,53214,49762,,,,,,
-cash,quarter,line,Amortization of deferred commissions,181949,95412,,,,,,
-cash,quarter,line,"Stock-based compensation, net of any amounts capitalized",1265280,1195955,,,,,,
-cash,quarter,line,Net accretion of discounts on investments,-3628,-18469,,,,,,
-cash,quarter,line,Net realized and unrealized losses on strategic investments,17128,35520,,,,,,
-cash,quarter,line,Amortization of debt issuance costs,7293,6220,,,,,,
-cash,quarter,line,Asset impairment related to office facility exits,17902,108715,,,,,,
-cash,quarter,line,Deferred income tax,-8604,-3445,,,,,,
-cash,quarter,line,"Non-cash restructuring recoveries, net",0,-11159,,,,,,
-cash,quarter,line,"Other, net",9826,-2273,,,,,,
-cash,quarter,head,"Changes in operating assets and liabilities, net of effects of business combinations:",,,,,,,,
-cash,quarter,line,Accounts receivable,-39359,-12625,,,,,,
-cash,quarter,line,Deferred commissions,-204565,-181680,,,,,,
-cash,quarter,line,Prepaid expenses and other assets,6108,-2515,,,,,,
-cash,quarter,line,Accounts payable,181400,36296,,,,,,
-cash,quarter,line,Accrued expenses and other liabilities,91108,217846,,,,,,
-cash,quarter,line,Operating lease liabilities,-55209,-42387,,,,,,
-cash,quarter,line,Deferred revenue,-501316,-172419,,,,,,
-cash,quarter,total,Net cash provided by operating activities,504634,440788,,,,,,
-cash,quarter,head,Cash flows from investing activities:,,,,,,,,
-cash,quarter,line,Purchases of property and equipment,-22306,-85559,,,,,,
-cash,quarter,line,"Cash paid for business combinations, net of cash, cash equivalents and restricted cash acquired",-254449,-164230,,,,,,
-cash,quarter,line,Purchases of intangible assets,0,-1311,,,,,,
-cash,quarter,line,Purchases of investments,-2106439,-1990216,,,,,,
-cash,quarter,line,Sales of investments,263535,19397,,,,,,
-cash,quarter,line,Maturities and redemptions of investments,1077976,2114923,,,,,,
-cash,quarter,total,Net cash used in investing activities,-1041683,-106996,,,,,,
-cash,quarter,head,Cash flows from financing activities:,,,,,,,,
-cash,quarter,line,Proceeds from exercise of stock options,86531,63295,,,,,,
-cash,quarter,line,Proceeds from issuance of common stock under employee stock purchase plan,108809,88123,,,,,,
-cash,quarter,line,Taxes paid related to net share settlement of equity awards,-603495,-485221,,,,,,
-cash,quarter,line,Repurchases of common stock,-300003,-723534,,,,,,
-cash,quarter,line,Distributions to noncontrolling interest holders,0,-2145,,,,,,
-cash,quarter,line,Payments of deferred purchase consideration for business combinations,-2250,-600,,,,,,
-cash,quarter,line,Repurchase of convertible senior notes,-548359,0,,,,,,
-cash,quarter,line,Gross proceeds from issuance of convertible senior notes,4300000,0,,,,,,
-cash,quarter,line,Cash paid for issuance costs on convertible senior notes,-55200,0,,,,,,
-cash,quarter,line,Purchases of capped calls related to convertible senior notes,-439620,0,,,,,,
-cash,quarter,total,Net cash provided by (used in) financing activities,2546413,-1060082,,,,,,
-cash,quarter,line,"Effect of exchange rate changes on cash, cash equivalents, and restricted cash",-7521,12243,,,,,,
-cash,quarter,total,"Net increase (decrease) in cash, cash equivalents, and restricted cash",2001843,-714047,,,,,,
-cash,quarter,line,"Cash, cash equivalents, and restricted cash—beginning of period",2864303,2698678,,,,,,
-cash,quarter,line,"Cash, cash equivalents, and restricted cash—end of period",4866146,1984631,,,,,,
-cash,quarter,head,Supplemental disclosures of non-cash investing and financing activities:,,,,,,,,
-cash,quarter,line,Non-cash consideration for business combinations,420590,0,,,,,,
-cash,quarter,head,"Reconciliation of cash, cash equivalents, and restricted cash:",,,,,,,,
-cash,quarter,line,Cash and cash equivalents,4850102,1941657,,,,,,
-cash,quarter,line,Restricted cash—included in other assets and prepaid expenses and other current assets,16044,42974,,,,,,
-cash,quarter,total,"Total cash, cash equivalents, and restricted cash",4866146,1984631,,,,,,
+cash,quarter,head,Cash flows from operating activities:,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Net loss,-716080,-1019485,,,,,,ProfitLoss
+cash,quarter,head,Adjustments to reconcile net loss to net cash provided by operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Depreciation and amortization,202187,161519,,,,,,DepreciationDepletionAndAmortization
+cash,quarter,line,Non-cash operating lease costs,53214,49762,,,,,,snow_NoncashOperatingLeaseCosts
+cash,quarter,line,Amortization of deferred commissions,181949,95412,,,,,,AmortizationOfDeferredSalesCommissions
+cash,quarter,line,"Stock-based compensation, net of any amounts capitalized",1265280,1195955,,,,,,ShareBasedCompensation
+cash,quarter,line,Net accretion of discounts on investments,-3628,-18469,,,,,,AccretionAmortizationOfDiscountsAndPremiumsInvestments
+cash,quarter,line,Net realized and unrealized losses on strategic investments,17128,35520,,,,,,DebtAndEquitySecuritiesGainLoss
+cash,quarter,line,Amortization of debt issuance costs,7293,6220,,,,,,AmortizationOfFinancingCosts
+cash,quarter,line,Asset impairment related to office facility exits,17902,108715,,,,,,AssetImpairmentCharges
+cash,quarter,line,Deferred income tax,-8604,-3445,,,,,,DeferredIncomeTaxExpenseBenefit
+cash,quarter,line,"Non-cash restructuring recoveries, net",0,-11159,,,,,,snow_NonCashRestructuringChargesRecoveriesNet
+cash,quarter,line,"Other, net",9826,-2273,,,,,,OtherNoncashIncomeExpense
+cash,quarter,head,"Changes in operating assets and liabilities, net of effects of business combinations:",,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,quarter,line,Accounts receivable,-39359,-12625,,,,,,IncreaseDecreaseInAccountsReceivable
+cash,quarter,line,Deferred commissions,-204565,-181680,,,,,,snow_IncreaseDecreaseInCapitalizedContractCost
+cash,quarter,line,Prepaid expenses and other assets,6108,-2515,,,,,,IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets
+cash,quarter,line,Accounts payable,181400,36296,,,,,,IncreaseDecreaseInAccountsPayable
+cash,quarter,line,Accrued expenses and other liabilities,91108,217846,,,,,,IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities
+cash,quarter,line,Operating lease liabilities,-55209,-42387,,,,,,snow_IncreaseDecreaseInOperatingLeaseLiabilities
+cash,quarter,line,Deferred revenue,-501316,-172419,,,,,,IncreaseDecreaseInContractWithCustomerLiability
+cash,quarter,total,Net cash provided by operating activities,504634,440788,,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,Cash flows from investing activities:,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,quarter,line,Purchases of property and equipment,-22306,-85559,,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,quarter,line,"Cash paid for business combinations, net of cash, cash equivalents and restricted cash acquired",-254449,-164230,,,,,,snow_PaymentsToAcquireBusinessesNetOfCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsAcquired
+cash,quarter,line,Purchases of intangible assets,0,-1311,,,,,,PaymentsToAcquireIntangibleAssets
+cash,quarter,line,Purchases of investments,-2106439,-1990216,,,,,,PaymentsToAcquireInvestments
+cash,quarter,line,Sales of investments,263535,19397,,,,,,snow_ProceedsFromSaleOfInvestments
+cash,quarter,line,Maturities and redemptions of investments,1077976,2114923,,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities
+cash,quarter,total,Net cash used in investing activities,-1041683,-106996,,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,Cash flows from financing activities:,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,Proceeds from exercise of stock options,86531,63295,,,,,,ProceedsFromStockOptionsExercised
+cash,quarter,line,Proceeds from issuance of common stock under employee stock purchase plan,108809,88123,,,,,,ProceedsFromStockPlans
+cash,quarter,line,Taxes paid related to net share settlement of equity awards,-603495,-485221,,,,,,PaymentsRelatedToTaxWithholdingForShareBasedCompensation
+cash,quarter,line,Repurchases of common stock,-300003,-723534,,,,,,PaymentsForRepurchaseOfCommonStock
+cash,quarter,line,Distributions to noncontrolling interest holders,0,-2145,,,,,,PaymentsToMinorityShareholders
+cash,quarter,line,Payments of deferred purchase consideration for business combinations,-2250,-600,,,,,,snow_PaymentsForDeferredConsiderationRelatedToBusinessCombinations
+cash,quarter,line,Repurchase of convertible senior notes,-548359,0,,,,,,snow_RepurchaseOfConvertibleDebt
+cash,quarter,line,Gross proceeds from issuance of convertible senior notes,4300000,0,,,,,,ProceedsFromConvertibleDebt
+cash,quarter,line,Cash paid for issuance costs on convertible senior notes,-55200,0,,,,,,PaymentsOfDebtIssuanceCosts
+cash,quarter,line,Purchases of capped calls related to convertible senior notes,-439620,0,,,,,,snow_PaymentForCappedCallsRelatedToConvertibleSeniorNotes
+cash,quarter,total,Net cash provided by (used in) financing activities,2546413,-1060082,,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,line,"Effect of exchange rate changes on cash, cash equivalents, and restricted cash",-7521,12243,,,,,,EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,total,"Net increase (decrease) in cash, cash equivalents, and restricted cash",2001843,-714047,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,"Cash, cash equivalents, and restricted cash—beginning of period",2864303,2698678,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,"Cash, cash equivalents, and restricted cash—end of period",4866146,1984631,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,head,Supplemental disclosures of non-cash investing and financing activities:,,,,,,,,CashFlowNoncashInvestingAndFinancingActivitiesDisclosureAbstract
+cash,quarter,line,Non-cash consideration for business combinations,420590,0,,,,,,snow_NonCashConsiderationReceivedInBusinessCombination
+cash,quarter,head,"Reconciliation of cash, cash equivalents, and restricted cash:",,,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsAbstract
+cash,quarter,line,Cash and cash equivalents,4850102,1941657,,,,,,CashAndCashEquivalentsAtCarryingValue
+cash,quarter,line,Restricted cash—included in other assets and prepaid expenses and other current assets,16044,42974,,,,,,RestrictedCash
+cash,quarter,total,"Total cash, cash equivalents, and restricted cash",4866146,1984631,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents

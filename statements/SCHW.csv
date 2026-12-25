@@ -1,281 +1,281 @@
-part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,v8
+part,when,kind,label,v1,v2,v3,v4,v5,v6,v7,tag
 report,year,10-K,for the period to 2025-12-31,https://www.sec.gov/Archives/edgar/data/316709/000031670926000009/schw-20251231.htm,filed 2026-02-25,,,,,,
 income,year,title,"Consolidated Statements of Income - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/316709/000031670926000009/R3.htm,,,,,,,
 income,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-income,year,head,Net Revenues,,,,,,,,
-income,year,line,Interest revenue,15504,15537,16111,,,,,
-income,year,line,Interest expense,-3754,-6393,-6684,,,,,
-income,year,total,Net interest revenue,11750,9144,9427,,,,,
-income,year,total,Total net revenues,23921,19606,18837,,,,,
-income,year,head,Expenses Excluding Interest,,,,,,,,
-income,year,line,Compensation and benefits,6491,6043,6315,,,,,
-income,year,line,Professional services,1197,1053,1058,,,,,
-income,year,line,Occupancy and equipment,1117,1060,1254,,,,,
-income,year,line,Advertising and market development,420,397,397,,,,,
-income,year,line,Communications,620,591,629,,,,,
-income,year,line,Depreciation and amortization,850,916,804,,,,,
-income,year,line,Amortization of acquired intangible assets,512,519,534,,,,,
-income,year,line,Regulatory fees and assessments,287,398,547,,,,,
-income,year,line,Other,968,937,921,,,,,
-income,year,total,Total expenses excluding interest,12462,11914,12459,,,,,
-income,year,total,Income before taxes on income,11459,7692,6378,,,,,
-income,year,line,Taxes on income,2607,1750,1311,,,,,
-income,year,total,Net Income,8852,5942,5067,,,,,
-income,year,line,Preferred stock dividends and other,435,464,418,,,,,
-income,year,total,Net Income Available to Common Stockholders,8417,5478,4649,,,,,
-income,year,head,Weighted-Average Common Shares Outstanding:,,,,,,,,
-income,year,line,Basic (in shares),1804,1828,1824,,,,,
-income,year,line,Diluted (in shares),1809,1834,1831,,,,,
-income,year,head,Earnings Per Common Shares Outstanding,,,,,,,,
-income,year,line,Basic (in USD per share),4.67,3.00,2.55,,,,,
-income,year,line,Diluted (in USD per share),4.65,2.99,2.54,,,,,
-income,year,head,Asset management and administration fees,,,,,,,,
-income,year,head,Net Revenues,,,,,,,,
-income,year,line,Revenues from contracts with customers,6506,5716,4756,,,,,
-income,year,head,Trading revenue,,,,,,,,
-income,year,head,Net Revenues,,,,,,,,
-income,year,line,Revenues from contracts with customers,3921,3264,3230,,,,,
-income,year,head,Bank deposit account fees,,,,,,,,
-income,year,head,Net Revenues,,,,,,,,
-income,year,line,Revenues from contracts with customers,977,729,705,,,,,
-income,year,head,Other,,,,,,,,
-income,year,head,Net Revenues,,,,,,,,
-income,year,line,Revenues from contracts with customers,767,753,719,,,,,
+income,year,head,Net Revenues,,,,,,,,RevenuesAbstract
+income,year,line,Interest revenue,15504,15537,16111,,,,,InterestIncomeOperating
+income,year,line,Interest expense,-3754,-6393,-6684,,,,,InterestExpenseOperating
+income,year,total,Net interest revenue,11750,9144,9427,,,,,InterestIncomeExpenseNet
+income,year,total,Total net revenues,23921,19606,18837,,,,,Revenues
+income,year,head,Expenses Excluding Interest,,,,,,,,NoninterestExpenseAbstract
+income,year,line,Compensation and benefits,6491,6043,6315,,,,,LaborAndRelatedExpense
+income,year,line,Professional services,1197,1053,1058,,,,,ProfessionalFees
+income,year,line,Occupancy and equipment,1117,1060,1254,,,,,OccupancyNet
+income,year,line,Advertising and market development,420,397,397,,,,,MarketingAndAdvertisingExpense
+income,year,line,Communications,620,591,629,,,,,Communication
+income,year,line,Depreciation and amortization,850,916,804,,,,,schw_DepreciationAndAmortizationExcludingAmortizationOfIntangibleAssets
+income,year,line,Amortization of acquired intangible assets,512,519,534,,,,,AmortizationOfIntangibleAssets
+income,year,line,Regulatory fees and assessments,287,398,547,,,,,schw_RegulatoryFeesAndAssessments
+income,year,line,Other,968,937,921,,,,,OtherExpenses
+income,year,total,Total expenses excluding interest,12462,11914,12459,,,,,NoninterestExpense
+income,year,total,Income before taxes on income,11459,7692,6378,,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,year,line,Taxes on income,2607,1750,1311,,,,,IncomeTaxExpenseBenefit
+income,year,total,Net Income,8852,5942,5067,,,,,NetIncomeLoss
+income,year,line,Preferred stock dividends and other,435,464,418,,,,,PreferredStockDividendsAndOtherAdjustments
+income,year,total,Net Income Available to Common Stockholders,8417,5478,4649,,,,,NetIncomeLossAvailableToCommonStockholdersBasic
+income,year,head,Weighted-Average Common Shares Outstanding:,,,,,,,,WeightedAverageNumberOfSharesOutstandingAbstract
+income,year,line,Basic (in shares),1804,1828,1824,,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,year,line,Diluted (in shares),1809,1834,1831,,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,year,head,Earnings Per Common Shares Outstanding,,,,,,,,EarningsPerShareAbstract
+income,year,line,Basic (in USD per share),4.67,3.00,2.55,,,,,EarningsPerShareBasic
+income,year,line,Diluted (in USD per share),4.65,2.99,2.54,,,,,EarningsPerShareDiluted
+income,year,head,Asset management and administration fees,,,,,,,,srt_ProductOrServiceAxis=schw_AssetManagementAndAdministrationServiceMember
+income,year,head,Net Revenues,,,,,,,,RevenuesAbstract
+income,year,line,Revenues from contracts with customers,6506,5716,4756,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,Trading revenue,,,,,,,,srt_ProductOrServiceAxis=schw_TradingRevenueServiceMember
+income,year,head,Net Revenues,,,,,,,,RevenuesAbstract
+income,year,line,Revenues from contracts with customers,3921,3264,3230,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,Bank deposit account fees,,,,,,,,srt_ProductOrServiceAxis=schw_BankDepositAccountFeesMember
+income,year,head,Net Revenues,,,,,,,,RevenuesAbstract
+income,year,line,Revenues from contracts with customers,977,729,705,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,year,head,Other,,,,,,,,srt_ProductOrServiceAxis=us-gaap_ProductAndServiceOtherMember
+income,year,head,Net Revenues,,,,,,,,RevenuesAbstract
+income,year,line,Revenues from contracts with customers,767,753,719,,,,,RevenueFromContractWithCustomerExcludingAssessedTax
 balance,year,title,Consolidated Balance Sheets - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/316709/000031670926000009/R5.htm,,,,,,,
 balance,year,dates,,"at Dec. 31, 2025","at Dec. 31, 2024",,,,,,
-balance,year,head,Assets,,,,,,,,
-balance,year,line,Cash and cash equivalents,46030,42083,,,,,,
-balance,year,line,"Cash and investments segregated and on deposit for regulatory purposes (including resale agreements of $16,901 and $10,075 at December 31, 2025 and 2024, respectively)",42931,38221,,,,,,
-balance,year,line,"Receivables from brokers, dealers, and clearing organizations",7190,2440,,,,,,
-balance,year,line,Receivables from brokerage clients — net,104660,85374,,,,,,
-balance,year,line,Available for sale securities,62357,82994,,,,,,
-balance,year,line,"Held to maturity securities (including assets pledged of $1,270 and $5,920 at December 31, 2025 and 2024, respectively)",133969,146453,,,,,,
-balance,year,line,Bank loans — net,57955,45215,,,,,,
-balance,year,line,"Equipment, office facilities, and property — net",3091,3338,,,,,,
-balance,year,line,Goodwill,11951,11951,,,,,,
-balance,year,line,Acquired intangible assets — net,7233,7743,,,,,,
-balance,year,line,Other assets,13628,14031,,,,,,
-balance,year,total,Total assets,490995,479843,,,,,,
-balance,year,head,Liabilities and Stockholders’ Equity,,,,,,,,
-balance,year,line,Bank deposits,255747,259121,,,,,,
-balance,year,line,"Payables to brokers, dealers, and clearing organizations",25689,13336,,,,,,
-balance,year,line,Payables to brokerage clients,116341,101559,,,,,,
-balance,year,line,Accrued expenses and other liabilities,12831,12325,,,,,,
-balance,year,line,Other short-term borrowings,6913,5999,,,,,,
-balance,year,line,Federal Home Loan Bank borrowings,1850,16700,,,,,,
-balance,year,line,Long-term debt,22199,22428,,,,,,
-balance,year,total,Total liabilities,441570,431468,,,,,,
-balance,year,head,Stockholders’ equity:,,,,,,,,
-balance,year,line,"Preferred stock — $.01 par value per share; aggregate liquidation preference of $6,871 and $9,329 at December 31, 2025 and 2024, respectively",6763,9191,,,,,,
-balance,year,line,Additional paid-in capital,27996,27639,,,,,,
-balance,year,line,Retained earnings,44065,37568,,,,,,
-balance,year,line,"Treasury stock, at cost — 315,863,800 and 242,977,194 shares at December 31, 2025 and 2024, respectively",-18437,-11196,,,,,,
-balance,year,line,Accumulated other comprehensive income (loss),-10983,-14848,,,,,,
-balance,year,total,Total stockholders’ equity,49425,48375,,,,,,
-balance,year,total,Total liabilities and stockholders’ equity,490995,479843,,,,,,
-balance,year,head,Common Stock,,,,,,,,
-balance,year,head,Stockholders’ equity:,,,,,,,,
-balance,year,line,Common stock,21,20,,,,,,
-balance,year,head,Nonvoting Common Stock,,,,,,,,
-balance,year,head,Stockholders’ equity:,,,,,,,,
-balance,year,line,Common stock,0,1,,,,,,
+balance,year,head,Assets,,,,,,,,AssetsAbstract
+balance,year,line,Cash and cash equivalents,46030,42083,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,year,line,"Cash and investments segregated and on deposit for regulatory purposes (including resale agreements of $16,901 and $10,075 at December 31, 2025 and 2024, respectively)",42931,38221,,,,,,CashAndSecuritiesSegregatedUnderFederalAndOtherRegulations
+balance,year,line,"Receivables from brokers, dealers, and clearing organizations",7190,2440,,,,,,ReceivablesFromBrokersDealersAndClearingOrganizations
+balance,year,line,Receivables from brokerage clients — net,104660,85374,,,,,,ReceivablesFromCustomers
+balance,year,line,Available for sale securities,62357,82994,,,,,,DebtSecuritiesAvailableForSaleExcludingAccruedInterest
+balance,year,line,"Held to maturity securities (including assets pledged of $1,270 and $5,920 at December 31, 2025 and 2024, respectively)",133969,146453,,,,,,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss
+balance,year,line,Bank loans — net,57955,45215,,,,,,FinancingReceivableExcludingAccruedInterestAfterAllowanceForCreditLoss
+balance,year,line,"Equipment, office facilities, and property — net",3091,3338,,,,,,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization
+balance,year,line,Goodwill,11951,11951,,,,,,Goodwill
+balance,year,line,Acquired intangible assets — net,7233,7743,,,,,,IntangibleAssetsNetExcludingGoodwill
+balance,year,line,Other assets,13628,14031,,,,,,OtherAssets
+balance,year,total,Total assets,490995,479843,,,,,,Assets
+balance,year,head,Liabilities and Stockholders’ Equity,,,,,,,,LiabilitiesAndStockholdersEquityAbstract
+balance,year,line,Bank deposits,255747,259121,,,,,,Deposits
+balance,year,line,"Payables to brokers, dealers, and clearing organizations",25689,13336,,,,,,srt_PayablesToBrokerDealersAndClearingOrganizations
+balance,year,line,Payables to brokerage clients,116341,101559,,,,,,srt_PayablesToCustomers
+balance,year,line,Accrued expenses and other liabilities,12831,12325,,,,,,AccruedLiabilitiesCurrentAndNoncurrent
+balance,year,line,Other short-term borrowings,6913,5999,,,,,,OtherShortTermBorrowings
+balance,year,line,Federal Home Loan Bank borrowings,1850,16700,,,,,,AdvancesFromFederalHomeLoanBanks
+balance,year,line,Long-term debt,22199,22428,,,,,,LongTermDebtAndCapitalLeaseObligations
+balance,year,total,Total liabilities,441570,431468,,,,,,Liabilities
+balance,year,head,Stockholders’ equity:,,,,,,,,StockholdersEquityAbstract
+balance,year,line,"Preferred stock — $.01 par value per share; aggregate liquidation preference of $6,871 and $9,329 at December 31, 2025 and 2024, respectively",6763,9191,,,,,,PreferredStockValue
+balance,year,line,Additional paid-in capital,27996,27639,,,,,,AdditionalPaidInCapital
+balance,year,line,Retained earnings,44065,37568,,,,,,RetainedEarningsAccumulatedDeficit
+balance,year,line,"Treasury stock, at cost — 315,863,800 and 242,977,194 shares at December 31, 2025 and 2024, respectively",-18437,-11196,,,,,,TreasuryStockCommonValue
+balance,year,line,Accumulated other comprehensive income (loss),-10983,-14848,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,year,total,Total stockholders’ equity,49425,48375,,,,,,StockholdersEquity
+balance,year,total,Total liabilities and stockholders’ equity,490995,479843,,,,,,LiabilitiesAndStockholdersEquity
+balance,year,head,Common Stock,,,,,,,,StatementClassOfStockAxis=us-gaap_CommonStockMember
+balance,year,head,Stockholders’ equity:,,,,,,,,StockholdersEquityAbstract
+balance,year,line,Common stock,21,20,,,,,,CommonStockValue
+balance,year,head,Nonvoting Common Stock,,,,,,,,StatementClassOfStockAxis=us-gaap_NonvotingCommonStockMember
+balance,year,head,Stockholders’ equity:,,,,,,,,StockholdersEquityAbstract
+balance,year,line,Common stock,0,1,,,,,,CommonStockValue
 cash,year,title,Consolidated Statements of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/316709/000031670926000009/R9.htm,,,,,,,
 cash,year,dates,,"12 months to Dec. 31, 2025","12 months to Dec. 31, 2024","12 months to Dec. 31, 2023",,,,,
-cash,year,head,Cash Flows from Operating Activities,,,,,,,,
-cash,year,line,Net income,8852,5942,5067,,,,,
-cash,year,head,Adjustments to reconcile net income to net cash provided by (used for) operating activities:,,,,,,,,
-cash,year,line,Share-based compensation,317,337,320,,,,,
-cash,year,line,Depreciation and amortization,850,916,804,,,,,
-cash,year,line,Amortization of acquired intangible assets,512,519,534,,,,,
-cash,year,line,Provision (benefit) for deferred income taxes,361,-191,-478,,,,,
-cash,year,line,"Premium amortization, net, on available for sale and held to maturity securities",695,806,830,,,,,
-cash,year,line,Other,729,552,702,,,,,
-cash,year,head,Net change in:,,,,,,,,
-cash,year,line,Investments segregated and on deposit for regulatory purposes,-4510,-14090,23759,,,,,
-cash,year,line,"Receivables from brokers, dealers, and clearing organizations",-4750,887,-451,,,,,
-cash,year,line,Receivables from brokerage clients,-19390,-16779,-2135,,,,,
-cash,year,line,Other assets,-1298,92,-1569,,,,,
-cash,year,line,"Payables to brokers, dealers, and clearing organizations",12353,6688,1808,,,,,
-cash,year,line,Payables to brokerage clients,14782,16773,-12652,,,,,
-cash,year,line,Accrued expenses and other liabilities,-192,218,3048,,,,,
-cash,year,total,Net cash provided by (used for) operating activities,9311,2670,19587,,,,,
-cash,year,head,Cash Flows from Investing Activities,,,,,,,,
-cash,year,line,Purchases of available for sale securities,-8496,-2986,-1487,,,,,
-cash,year,line,Proceeds from sales of available for sale securities,8987,3532,8465,,,,,
-cash,year,line,Principal payments on available for sale securities,22958,25589,36508,,,,,
-cash,year,line,Purchases of held to maturity securities,-1083,0,0,,,,,
-cash,year,line,Principal payments on held to maturity securities,15262,14721,15461,,,,,
-cash,year,line,Net change in bank loans,-12807,-4787,99,,,,,
-cash,year,line,"Purchases of equipment, office facilities, and property",-548,-620,-700,,,,,
-cash,year,line,Purchases of FHLB stock,-1023,-895,-1869,,,,,
-cash,year,line,Proceeds from sales of FHLB stock,1656,1388,1344,,,,,
-cash,year,line,Purchases of Federal Reserve stock,-9,-189,-221,,,,,
-cash,year,line,Proceeds from sales of Federal Reserve stock,11,0,98,,,,,
-cash,year,line,Other investing activities,-370,-322,-287,,,,,
-cash,year,total,Net cash provided by (used for) investing activities,24538,35431,57411,,,,,
-cash,year,head,Cash Flows from Financing Activities,,,,,,,,
-cash,year,line,Net change in bank deposits,-3374,-30832,-76771,,,,,
-cash,year,line,Proceeds from FHLB borrowings,28360,23001,49200,,,,,
-cash,year,line,Repayments of FHLB borrowings,-43210,-32701,-35200,,,,,
-cash,year,line,Proceeds from other short-term borrowings,37046,27017,17000,,,,,
-cash,year,line,Repayments of other short-term borrowings,-36184,-27571,-15104,,,,,
-cash,year,line,Issuances of long-term debt,1986,0,6097,,,,,
-cash,year,line,Repayments of long-term debt,-2248,-3682,-831,,,,,
-cash,year,line,Repurchases of common stock and nonvoting common stock,-7346,0,-2842,,,,,
-cash,year,line,Redemption and repurchase of preferred stock,-2458,0,-467,,,,,
-cash,year,line,Dividends paid,-2329,-2275,-2276,,,,,
-cash,year,line,Proceeds from stock options exercised,156,84,49,,,,,
-cash,year,line,Other financing activities,-101,-101,-100,,,,,
-cash,year,total,Net cash provided by (used for) financing activities,-29702,-47060,-61245,,,,,
-cash,year,total,"Increase (Decrease) in Cash and Cash Equivalents, including Amounts Restricted",4147,-8959,15753,,,,,
-cash,year,line,"Cash and Cash Equivalents, including Amounts Restricted at Beginning of Year",65514,74473,58720,,,,,
-cash,year,line,"Cash and Cash Equivalents, including Amounts Restricted at End of Year",69661,65514,74473,,,,,
-cash,year,head,Non-cash investing activity:,,,,,,,,
-cash,year,line,"Changes in accrued equipment, office facilities, and property purchases",54,-13,104,,,,,
-cash,year,head,Cash paid during the year for:,,,,,,,,
-cash,year,line,Interest,4557,6655,5623,,,,,
-cash,year,line,Amounts included in the measurement of lease liabilities,246,260,255,,,,,
-cash,year,line,Leased assets obtained in exchange for new operating lease liabilities,322,153,118,,,,,
-cash,year,line,Leased assets obtained in exchange for new finance lease liabilities,11,0,48,,,,,
+cash,year,head,Cash Flows from Operating Activities,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Net income,8852,5942,5067,,,,,NetIncomeLoss
+cash,year,head,Adjustments to reconcile net income to net cash provided by (used for) operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,year,line,Share-based compensation,317,337,320,,,,,ShareBasedCompensation
+cash,year,line,Depreciation and amortization,850,916,804,,,,,schw_DepreciationAndAmortizationExcludingAmortizationOfIntangibleAssets
+cash,year,line,Amortization of acquired intangible assets,512,519,534,,,,,AmortizationOfIntangibleAssets
+cash,year,line,Provision (benefit) for deferred income taxes,361,-191,-478,,,,,DeferredIncomeTaxExpenseBenefit
+cash,year,line,"Premium amortization, net, on available for sale and held to maturity securities",695,806,830,,,,,AccretionAmortizationOfDiscountsAndPremiumsInvestments
+cash,year,line,Other,729,552,702,,,,,OtherNoncashIncomeExpense
+cash,year,head,Net change in:,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,year,line,Investments segregated and on deposit for regulatory purposes,-4510,-14090,23759,,,,,IncreaseDecreaseOfRestrictedInvestments
+cash,year,line,"Receivables from brokers, dealers, and clearing organizations",-4750,887,-451,,,,,IncreaseDecreaseInBrokerageReceivables
+cash,year,line,Receivables from brokerage clients,-19390,-16779,-2135,,,,,schw_IncreaseDecreaseInReceivablesFromBrokerageClients
+cash,year,line,Other assets,-1298,92,-1569,,,,,IncreaseDecreaseInOtherOperatingAssets
+cash,year,line,"Payables to brokers, dealers, and clearing organizations",12353,6688,1808,,,,,IncreaseDecreaseInPayablesToBrokerDealers
+cash,year,line,Payables to brokerage clients,14782,16773,-12652,,,,,IncreaseDecreaseInPayablesToCustomers
+cash,year,line,Accrued expenses and other liabilities,-192,218,3048,,,,,IncreaseDecreaseInAccruedLiabilities
+cash,year,total,Net cash provided by (used for) operating activities,9311,2670,19587,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,year,head,Cash Flows from Investing Activities,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,year,line,Purchases of available for sale securities,-8496,-2986,-1487,,,,,PaymentsToAcquireAvailableForSaleSecuritiesDebt
+cash,year,line,Proceeds from sales of available for sale securities,8987,3532,8465,,,,,ProceedsFromSaleOfAvailableForSaleSecuritiesDebt
+cash,year,line,Principal payments on available for sale securities,22958,25589,36508,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities
+cash,year,line,Purchases of held to maturity securities,-1083,0,0,,,,,PaymentsToAcquireHeldToMaturitySecurities
+cash,year,line,Principal payments on held to maturity securities,15262,14721,15461,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfHeldToMaturitySecurities
+cash,year,line,Net change in bank loans,-12807,-4787,99,,,,,PaymentsForProceedsFromLoansReceivable
+cash,year,line,"Purchases of equipment, office facilities, and property",-548,-620,-700,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,year,line,Purchases of FHLB stock,-1023,-895,-1869,,,,,PaymentsToAcquireFederalHomeLoanBankStock
+cash,year,line,Proceeds from sales of FHLB stock,1656,1388,1344,,,,,ProceedsFromSaleOfFederalHomeLoanBankStock
+cash,year,line,Purchases of Federal Reserve stock,-9,-189,-221,,,,,PaymentsToAcquireFederalReserveStock
+cash,year,line,Proceeds from sales of Federal Reserve stock,11,0,98,,,,,ProceedsFromSaleOfFederalReserveStock
+cash,year,line,Other investing activities,-370,-322,-287,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,year,total,Net cash provided by (used for) investing activities,24538,35431,57411,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,year,head,Cash Flows from Financing Activities,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,year,line,Net change in bank deposits,-3374,-30832,-76771,,,,,IncreaseDecreaseInDeposits
+cash,year,line,Proceeds from FHLB borrowings,28360,23001,49200,,,,,ProceedsFromFederalHomeLoanBankBorrowings
+cash,year,line,Repayments of FHLB borrowings,-43210,-32701,-35200,,,,,RepaymentsOfFederalHomeLoanBankBorrowings
+cash,year,line,Proceeds from other short-term borrowings,37046,27017,17000,,,,,ProceedsFromOtherShortTermDebt
+cash,year,line,Repayments of other short-term borrowings,-36184,-27571,-15104,,,,,RepaymentsOfOtherShortTermDebt
+cash,year,line,Issuances of long-term debt,1986,0,6097,,,,,ProceedsFromIssuanceOfOtherLongTermDebt
+cash,year,line,Repayments of long-term debt,-2248,-3682,-831,,,,,schw_RepaymentOfLongTermDebtAndFinanceLeases
+cash,year,line,Repurchases of common stock and nonvoting common stock,-7346,0,-2842,,,,,PaymentsForRepurchaseOfCommonStock
+cash,year,line,Redemption and repurchase of preferred stock,-2458,0,-467,,,,,PaymentsForRepurchaseOfPreferredStockAndPreferenceStock
+cash,year,line,Dividends paid,-2329,-2275,-2276,,,,,PaymentsOfDividends
+cash,year,line,Proceeds from stock options exercised,156,84,49,,,,,ProceedsFromStockOptionsExercised
+cash,year,line,Other financing activities,-101,-101,-100,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,year,total,Net cash provided by (used for) financing activities,-29702,-47060,-61245,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,year,total,"Increase (Decrease) in Cash and Cash Equivalents, including Amounts Restricted",4147,-8959,15753,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,year,line,"Cash and Cash Equivalents, including Amounts Restricted at Beginning of Year",65514,74473,58720,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,line,"Cash and Cash Equivalents, including Amounts Restricted at End of Year",69661,65514,74473,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,year,head,Non-cash investing activity:,,,,,,,,schw_NoncashInvestingItemsAbstract
+cash,year,line,"Changes in accrued equipment, office facilities, and property purchases",54,-13,104,,,,,schw_NoncashChangesInCapitalExpendituresIncurredByNotYetPaid
+cash,year,head,Cash paid during the year for:,,,,,,,,schw_CashPaidDuringPeriodForAbstract
+cash,year,line,Interest,4557,6655,5623,,,,,InterestPaidNet
+cash,year,line,Amounts included in the measurement of lease liabilities,246,260,255,,,,,OperatingLeasePayments
+cash,year,line,Leased assets obtained in exchange for new operating lease liabilities,322,153,118,,,,,RightOfUseAssetObtainedInExchangeForOperatingLeaseLiability
+cash,year,line,Leased assets obtained in exchange for new finance lease liabilities,11,0,48,,,,,RightOfUseAssetObtainedInExchangeForFinanceLeaseLiability
 report,quarter,10-Q,for the period to 2026-09-30,https://www.sec.gov/Archives/edgar/data/316709/000031670926000038/schw-20260930.htm,filed 2026-11-06,,,,,,
 income,quarter,title,"Condensed Consolidated Statements of Income - USD ($) shares in Millions, $ in Millions",https://www.sec.gov/Archives/edgar/data/316709/000031670926000038/R2.htm,,,,,,,
 income,quarter,dates,,"3 months to Sep. 30, 2026","3 months to Sep. 30, 2025","9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,
-income,quarter,head,Net Revenues,,,,,,,,
-income,quarter,line,Interest revenue,4473,3956,12581,11500,,,,
-income,quarter,line,Interest expense,-997,-906,-2604,-2922,,,,
-income,quarter,total,Net interest revenue,3476,3050,9977,8578,,,,
-income,quarter,total,Total net revenues,7171,6135,20725,17585,,,,
-income,quarter,head,Expenses Excluding Interest,,,,,,,,
-income,quarter,line,Compensation and benefits,1756,1653,5358,4861,,,,
-income,quarter,line,Professional services,325,293,935,853,,,,
-income,quarter,line,Occupancy and equipment,316,280,902,824,,,,
-income,quarter,line,Advertising and market development,114,101,326,305,,,,
-income,quarter,line,Communications,172,149,533,478,,,,
-income,quarter,line,Depreciation and amortization,196,212,595,644,,,,
-income,quarter,line,Amortization of acquired intangible assets,141,127,415,385,,,,
-income,quarter,line,Regulatory fees and assessments,73,59,211,225,,,,
-income,quarter,line,Other,301,240,816,731,,,,
-income,quarter,total,Total expenses excluding interest,3394,3114,10091,9306,,,,
-income,quarter,total,Income before taxes on income,3777,3021,10634,8279,,,,
-income,quarter,line,Taxes on income,871,663,2449,1886,,,,
-income,quarter,total,Net Income,2906,2358,8185,6393,,,,
-income,quarter,line,Preferred stock dividends and other,95,81,296,343,,,,
-income,quarter,total,Net Income Available to Common Stockholders,2811,2277,7889,6050,,,,
-income,quarter,head,Weighted-Average Common Shares Outstanding:,,,,,,,,
-income,quarter,line,Basic (in shares),1728,1806,1736,1815,,,,
-income,quarter,line,Diluted (in shares),1733,1811,1741,1820,,,,
-income,quarter,head,Earnings Per Common Shares Outstanding,,,,,,,,
-income,quarter,line,Basic (in USD per share),1.63,1.26,4.54,3.33,,,,
-income,quarter,line,Diluted (in USD per share),1.62,1.26,4.53,3.33,,,,
-income,quarter,head,Asset management and administration fees,,,,,,,,
-income,quarter,head,Net Revenues,,,,,,,,
-income,quarter,line,Revenues from contracts with customers,1913,1673,5497,4773,,,,
-income,quarter,head,Trading revenue,,,,,,,,
-income,quarter,head,Net Revenues,,,,,,,,
-income,quarter,line,Revenues from contracts with customers,1158,995,3462,2855,,,,
-income,quarter,head,Bank deposit account fees,,,,,,,,
-income,quarter,head,Net Revenues,,,,,,,,
-income,quarter,line,Revenues from contracts with customers,345,247,973,739,,,,
-income,quarter,head,Other,,,,,,,,
-income,quarter,head,Net Revenues,,,,,,,,
-income,quarter,line,Revenues from contracts with customers,279,170,816,640,,,,
+income,quarter,head,Net Revenues,,,,,,,,RevenuesAbstract
+income,quarter,line,Interest revenue,4473,3956,12581,11500,,,,InterestIncomeOperating
+income,quarter,line,Interest expense,-997,-906,-2604,-2922,,,,InterestExpenseOperating
+income,quarter,total,Net interest revenue,3476,3050,9977,8578,,,,InterestIncomeExpenseNet
+income,quarter,total,Total net revenues,7171,6135,20725,17585,,,,Revenues
+income,quarter,head,Expenses Excluding Interest,,,,,,,,NoninterestExpenseAbstract
+income,quarter,line,Compensation and benefits,1756,1653,5358,4861,,,,LaborAndRelatedExpense
+income,quarter,line,Professional services,325,293,935,853,,,,ProfessionalFees
+income,quarter,line,Occupancy and equipment,316,280,902,824,,,,OccupancyNet
+income,quarter,line,Advertising and market development,114,101,326,305,,,,MarketingAndAdvertisingExpense
+income,quarter,line,Communications,172,149,533,478,,,,Communication
+income,quarter,line,Depreciation and amortization,196,212,595,644,,,,schw_DepreciationAndAmortizationExcludingAmortizationOfIntangibleAssets
+income,quarter,line,Amortization of acquired intangible assets,141,127,415,385,,,,AmortizationOfIntangibleAssets
+income,quarter,line,Regulatory fees and assessments,73,59,211,225,,,,schw_RegulatoryFeesAndAssessments
+income,quarter,line,Other,301,240,816,731,,,,OtherExpenses
+income,quarter,total,Total expenses excluding interest,3394,3114,10091,9306,,,,NoninterestExpense
+income,quarter,total,Income before taxes on income,3777,3021,10634,8279,,,,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest
+income,quarter,line,Taxes on income,871,663,2449,1886,,,,IncomeTaxExpenseBenefit
+income,quarter,total,Net Income,2906,2358,8185,6393,,,,NetIncomeLoss
+income,quarter,line,Preferred stock dividends and other,95,81,296,343,,,,PreferredStockDividendsAndOtherAdjustments
+income,quarter,total,Net Income Available to Common Stockholders,2811,2277,7889,6050,,,,NetIncomeLossAvailableToCommonStockholdersBasic
+income,quarter,head,Weighted-Average Common Shares Outstanding:,,,,,,,,WeightedAverageNumberOfSharesOutstandingDilutedDisclosureItemsAbstract
+income,quarter,line,Basic (in shares),1728,1806,1736,1815,,,,WeightedAverageNumberOfSharesOutstandingBasic
+income,quarter,line,Diluted (in shares),1733,1811,1741,1820,,,,WeightedAverageNumberOfDilutedSharesOutstanding
+income,quarter,head,Earnings Per Common Shares Outstanding,,,,,,,,EarningsPerShareAbstract
+income,quarter,line,Basic (in USD per share),1.63,1.26,4.54,3.33,,,,EarningsPerShareBasic
+income,quarter,line,Diluted (in USD per share),1.62,1.26,4.53,3.33,,,,EarningsPerShareDiluted
+income,quarter,head,Asset management and administration fees,,,,,,,,srt_ProductOrServiceAxis=schw_AssetManagementAndAdministrationServiceMember
+income,quarter,head,Net Revenues,,,,,,,,RevenuesAbstract
+income,quarter,line,Revenues from contracts with customers,1913,1673,5497,4773,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,head,Trading revenue,,,,,,,,srt_ProductOrServiceAxis=schw_TradingRevenueServiceMember
+income,quarter,head,Net Revenues,,,,,,,,RevenuesAbstract
+income,quarter,line,Revenues from contracts with customers,1158,995,3462,2855,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,head,Bank deposit account fees,,,,,,,,srt_ProductOrServiceAxis=schw_BankDepositAccountFeesMember
+income,quarter,head,Net Revenues,,,,,,,,RevenuesAbstract
+income,quarter,line,Revenues from contracts with customers,345,247,973,739,,,,RevenueFromContractWithCustomerExcludingAssessedTax
+income,quarter,head,Other,,,,,,,,srt_ProductOrServiceAxis=us-gaap_ProductAndServiceOtherMember
+income,quarter,head,Net Revenues,,,,,,,,RevenuesAbstract
+income,quarter,line,Revenues from contracts with customers,279,170,816,640,,,,RevenueFromContractWithCustomerExcludingAssessedTax
 balance,quarter,title,Condensed Consolidated Balance Sheets - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/316709/000031670926000038/R4.htm,,,,,,,
 balance,quarter,dates,,"at Sep. 30, 2026","at Dec. 31, 2025",,,,,,
-balance,quarter,head,Assets,,,,,,,,
-balance,quarter,line,"Cash and cash equivalents (including resale agreements of $3,400 at September 30, 2026)",36657,46030,,,,,,
-balance,quarter,line,"Cash and investments segregated and on deposit for regulatory purposes (including resale agreements of $12,226 and $16,901 at September 30, 2026 and December 31, 2025, respectively)",31768,42931,,,,,,
-balance,quarter,line,"Receivables from brokers, dealers, and clearing organizations",27229,7190,,,,,,
-balance,quarter,line,Receivables from brokerage clients — net,128143,104660,,,,,,
-balance,quarter,line,"Available for sale securities (amortized cost of $63,531 and $66,225 at September 30, 2026 and December 31, 2025, respectively; including assets pledged of $4,165 and $281, respectively)",58964,62357,,,,,,
-balance,quarter,line,"Held to maturity securities (including assets pledged of $1,270 at December 31, 2025)",126572,133969,,,,,,
-balance,quarter,line,Bank loans — net,72292,57955,,,,,,
-balance,quarter,line,"Equipment, office facilities, and property — net",3782,3091,,,,,,
-balance,quarter,line,Goodwill,12290,11951,,,,,,
-balance,quarter,line,Acquired intangible assets — net,7141,7233,,,,,,
-balance,quarter,line,Other assets,15836,13628,,,,,,
-balance,quarter,total,Total assets,520674,490995,,,,,,
-balance,quarter,head,Liabilities and Stockholders’ Equity,,,,,,,,
-balance,quarter,line,Bank deposits,244108,255747,,,,,,
-balance,quarter,line,"Payables to brokers, dealers, and clearing organizations",46452,25689,,,,,,
-balance,quarter,line,Payables to brokerage clients,125240,116341,,,,,,
-balance,quarter,line,Accrued expenses and other liabilities,13407,12831,,,,,,
-balance,quarter,line,Other short-term borrowings,14213,6913,,,,,,
-balance,quarter,line,Federal Home Loan Bank borrowings,2000,1850,,,,,,
-balance,quarter,line,Long-term debt,23808,22199,,,,,,
-balance,quarter,total,Total liabilities,469228,441570,,,,,,
-balance,quarter,head,Stockholders’ equity:,,,,,,,,
-balance,quarter,line,"Preferred stock — $.01 par value per share; aggregate liquidation preference of $6,315 and $6,871 at September 30, 2026 and December 31, 2025, respectively",6213,6763,,,,,,
-balance,quarter,line,Additional paid-in capital,28303,27996,,,,,,
-balance,quarter,line,Retained earnings,50312,44065,,,,,,
-balance,quarter,line,"Treasury stock, at cost — 348,720,630 and 315,863,800 shares at September 30, 2026 and December 31, 2025, respectively",-22197,-18437,,,,,,
-balance,quarter,line,Accumulated other comprehensive loss,-11206,-10983,,,,,,
-balance,quarter,total,Total stockholders’ equity,51446,49425,,,,,,
-balance,quarter,total,Total liabilities and stockholders’ equity,520674,490995,,,,,,
-balance,quarter,head,Common stock,,,,,,,,
-balance,quarter,head,Stockholders’ equity:,,,,,,,,
-balance,quarter,line,Common stock,21,21,,,,,,
-balance,quarter,head,Nonvoting common stock,,,,,,,,
-balance,quarter,head,Stockholders’ equity:,,,,,,,,
-balance,quarter,line,Common stock,0,0,,,,,,
+balance,quarter,head,Assets,,,,,,,,AssetsAbstract
+balance,quarter,line,"Cash and cash equivalents (including resale agreements of $3,400 at September 30, 2026)",36657,46030,,,,,,CashAndCashEquivalentsAtCarryingValue
+balance,quarter,line,"Cash and investments segregated and on deposit for regulatory purposes (including resale agreements of $12,226 and $16,901 at September 30, 2026 and December 31, 2025, respectively)",31768,42931,,,,,,CashAndSecuritiesSegregatedUnderFederalAndOtherRegulations
+balance,quarter,line,"Receivables from brokers, dealers, and clearing organizations",27229,7190,,,,,,ReceivablesFromBrokersDealersAndClearingOrganizations
+balance,quarter,line,Receivables from brokerage clients — net,128143,104660,,,,,,ReceivablesFromCustomers
+balance,quarter,line,"Available for sale securities (amortized cost of $63,531 and $66,225 at September 30, 2026 and December 31, 2025, respectively; including assets pledged of $4,165 and $281, respectively)",58964,62357,,,,,,DebtSecuritiesAvailableForSaleExcludingAccruedInterest
+balance,quarter,line,"Held to maturity securities (including assets pledged of $1,270 at December 31, 2025)",126572,133969,,,,,,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss
+balance,quarter,line,Bank loans — net,72292,57955,,,,,,FinancingReceivableExcludingAccruedInterestAfterAllowanceForCreditLoss
+balance,quarter,line,"Equipment, office facilities, and property — net",3782,3091,,,,,,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization
+balance,quarter,line,Goodwill,12290,11951,,,,,,Goodwill
+balance,quarter,line,Acquired intangible assets — net,7141,7233,,,,,,IntangibleAssetsNetExcludingGoodwill
+balance,quarter,line,Other assets,15836,13628,,,,,,OtherAssets
+balance,quarter,total,Total assets,520674,490995,,,,,,Assets
+balance,quarter,head,Liabilities and Stockholders’ Equity,,,,,,,,LiabilitiesAndStockholdersEquityAbstract
+balance,quarter,line,Bank deposits,244108,255747,,,,,,Deposits
+balance,quarter,line,"Payables to brokers, dealers, and clearing organizations",46452,25689,,,,,,srt_PayablesToBrokerDealersAndClearingOrganizations
+balance,quarter,line,Payables to brokerage clients,125240,116341,,,,,,srt_PayablesToCustomers
+balance,quarter,line,Accrued expenses and other liabilities,13407,12831,,,,,,AccruedLiabilitiesCurrentAndNoncurrent
+balance,quarter,line,Other short-term borrowings,14213,6913,,,,,,OtherShortTermBorrowings
+balance,quarter,line,Federal Home Loan Bank borrowings,2000,1850,,,,,,AdvancesFromFederalHomeLoanBanks
+balance,quarter,line,Long-term debt,23808,22199,,,,,,LongTermDebtAndCapitalLeaseObligations
+balance,quarter,total,Total liabilities,469228,441570,,,,,,Liabilities
+balance,quarter,head,Stockholders’ equity:,,,,,,,,StockholdersEquityAbstract
+balance,quarter,line,"Preferred stock — $.01 par value per share; aggregate liquidation preference of $6,315 and $6,871 at September 30, 2026 and December 31, 2025, respectively",6213,6763,,,,,,PreferredStockValue
+balance,quarter,line,Additional paid-in capital,28303,27996,,,,,,AdditionalPaidInCapital
+balance,quarter,line,Retained earnings,50312,44065,,,,,,RetainedEarningsAccumulatedDeficit
+balance,quarter,line,"Treasury stock, at cost — 348,720,630 and 315,863,800 shares at September 30, 2026 and December 31, 2025, respectively",-22197,-18437,,,,,,TreasuryStockCommonValue
+balance,quarter,line,Accumulated other comprehensive loss,-11206,-10983,,,,,,AccumulatedOtherComprehensiveIncomeLossNetOfTax
+balance,quarter,total,Total stockholders’ equity,51446,49425,,,,,,StockholdersEquity
+balance,quarter,total,Total liabilities and stockholders’ equity,520674,490995,,,,,,LiabilitiesAndStockholdersEquity
+balance,quarter,head,Common stock,,,,,,,,StatementClassOfStockAxis=us-gaap_CommonStockMember
+balance,quarter,head,Stockholders’ equity:,,,,,,,,StockholdersEquityAbstract
+balance,quarter,line,Common stock,21,21,,,,,,CommonStockValue
+balance,quarter,head,Nonvoting common stock,,,,,,,,StatementClassOfStockAxis=us-gaap_NonvotingCommonStockMember
+balance,quarter,head,Stockholders’ equity:,,,,,,,,StockholdersEquityAbstract
+balance,quarter,line,Common stock,0,0,,,,,,CommonStockValue
 cash,quarter,title,Condensed Consolidated Statements of Cash Flows - USD ($) $ in Millions,https://www.sec.gov/Archives/edgar/data/316709/000031670926000038/R8.htm,,,,,,,
 cash,quarter,dates,,"9 months to Sep. 30, 2026","9 months to Sep. 30, 2025",,,,,,
-cash,quarter,head,Cash Flows from Operating Activities,,,,,,,,
-cash,quarter,line,Net income,8185,6393,,,,,,
-cash,quarter,head,Adjustments to reconcile net income to net cash provided by (used for) operating activities:,,,,,,,,
-cash,quarter,line,Share-based compensation,295,259,,,,,,
-cash,quarter,line,Depreciation and amortization,595,644,,,,,,
-cash,quarter,line,Amortization of acquired intangible assets,415,385,,,,,,
-cash,quarter,line,Provision (benefit) for deferred income taxes,-30,397,,,,,,
-cash,quarter,line,"Premium amortization, net, on available for sale and held to maturity securities",450,524,,,,,,
-cash,quarter,line,Other,628,525,,,,,,
-cash,quarter,head,Net change in:,,,,,,,,
-cash,quarter,line,Investments segregated and on deposit for regulatory purposes,19402,-8671,,,,,,
-cash,quarter,line,"Receivables from brokers, dealers, and clearing organizations",-20013,-2288,,,,,,
-cash,quarter,line,Receivables from brokerage clients,-23544,-8509,,,,,,
-cash,quarter,line,Other assets,-2792,-1038,,,,,,
-cash,quarter,line,"Payables to brokers, dealers, and clearing organizations",20763,9071,,,,,,
-cash,quarter,line,Payables to brokerage clients,8899,13838,,,,,,
-cash,quarter,line,Accrued expenses and other liabilities,3,-1456,,,,,,
-cash,quarter,total,Net cash provided by (used for) operating activities,13256,10074,,,,,,
-cash,quarter,head,Cash Flows from Investing Activities,,,,,,,,
-cash,quarter,line,Purchases of available for sale securities,-11461,-2746,,,,,,
-cash,quarter,line,Proceeds from sales of available for sale securities,6091,5411,,,,,,
-cash,quarter,line,Principal payments on available for sale securities,7586,20405,,,,,,
-cash,quarter,line,Purchases of held to maturity securities,-2336,-676,,,,,,
-cash,quarter,line,Principal payments on held to maturity securities,10921,11707,,,,,,
-cash,quarter,line,Net change in bank loans,-14369,-8426,,,,,,
-cash,quarter,line,"Cash paid for acquisition, net of cash acquired",-577,0,,,,,,
-cash,quarter,line,"Purchases of equipment, office facilities, and property",-639,-390,,,,,,
-cash,quarter,line,Purchases of FHLB stock,-103,-589,,,,,,
-cash,quarter,line,Proceeds from sales of FHLB stock,103,1262,,,,,,
-cash,quarter,line,Purchases of Federal Reserve stock,-5,-9,,,,,,
-cash,quarter,line,Proceeds from sales of Federal Reserve stock,30,8,,,,,,
-cash,quarter,line,Other investing activities,-537,-268,,,,,,
-cash,quarter,total,Net cash provided by (used for) investing activities,-5296,25689,,,,,,
-cash,quarter,head,Cash Flows from Financing Activities,,,,,,,,
-cash,quarter,line,Net change in bank deposits,-11639,-20064,,,,,,
-cash,quarter,line,Proceeds from FHLB borrowings,2500,16760,,,,,,
-cash,quarter,line,Repayments of FHLB borrowings,-2350,-32610,,,,,,
-cash,quarter,line,Proceeds from other short-term borrowings,67901,27528,,,,,,
-cash,quarter,line,Repayments of other short-term borrowings,-60797,-27023,,,,,,
-cash,quarter,line,Issuances of long-term debt,5813,0,,,,,,
-cash,quarter,line,Repayments of long-term debt,-4121,-2243,,,,,,
-cash,quarter,line,Repurchases of common stock and nonvoting common stock,-3877,-4581,,,,,,
-cash,quarter,line,Net proceeds from preferred stock offerings,1480,0,,,,,,
-cash,quarter,line,Redemption of preferred stock,-2055,-2458,,,,,,
-cash,quarter,line,Dividends paid,-1912,-1765,,,,,,
-cash,quarter,line,Proceeds from stock options exercised,126,141,,,,,,
-cash,quarter,line,Other financing activities,-163,-97,,,,,,
-cash,quarter,total,Net cash provided by (used for) financing activities,-9094,-46412,,,,,,
-cash,quarter,total,"Increase (Decrease) in Cash and Cash Equivalents, including Amounts Restricted",-1134,-10649,,,,,,
-cash,quarter,line,"Cash and Cash Equivalents, including Amounts Restricted at Beginning of Year",69661,65514,,,,,,
-cash,quarter,line,"Cash and Cash Equivalents, including Amounts Restricted at End of Period",68527,54865,,,,,,
-cash,quarter,head,Non-cash investing activity:,,,,,,,,
-cash,quarter,line,"Changes in accrued equipment, office facilities, and property purchases",645,54,,,,,,
-cash,quarter,head,Non-cash financing activity:,,,,,,,,
-cash,quarter,line,Common stock repurchased during the period but settled after period end,0,20,,,,,,
-cash,quarter,head,Cash paid during the year for:,,,,,,,,
-cash,quarter,line,Interest,3139,3572,,,,,,
-cash,quarter,line,"Income taxes, net",2547,955,,,,,,
-cash,quarter,line,Amounts included in the measurement of lease liabilities,184,186,,,,,,
-cash,quarter,line,Leased assets obtained in exchange for new operating lease liabilities,139,239,,,,,,
+cash,quarter,head,Cash Flows from Operating Activities,,,,,,,,NetCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Net income,8185,6393,,,,,,NetIncomeLoss
+cash,quarter,head,Adjustments to reconcile net income to net cash provided by (used for) operating activities:,,,,,,,,AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesAbstract
+cash,quarter,line,Share-based compensation,295,259,,,,,,ShareBasedCompensation
+cash,quarter,line,Depreciation and amortization,595,644,,,,,,schw_DepreciationAndAmortizationExcludingAmortizationOfIntangibleAssets
+cash,quarter,line,Amortization of acquired intangible assets,415,385,,,,,,AmortizationOfIntangibleAssets
+cash,quarter,line,Provision (benefit) for deferred income taxes,-30,397,,,,,,DeferredIncomeTaxExpenseBenefit
+cash,quarter,line,"Premium amortization, net, on available for sale and held to maturity securities",450,524,,,,,,AccretionAmortizationOfDiscountsAndPremiumsInvestments
+cash,quarter,line,Other,628,525,,,,,,OtherNoncashIncomeExpense
+cash,quarter,head,Net change in:,,,,,,,,IncreaseDecreaseInOperatingCapitalAbstract
+cash,quarter,line,Investments segregated and on deposit for regulatory purposes,19402,-8671,,,,,,IncreaseDecreaseOfRestrictedInvestments
+cash,quarter,line,"Receivables from brokers, dealers, and clearing organizations",-20013,-2288,,,,,,IncreaseDecreaseInBrokerageReceivables
+cash,quarter,line,Receivables from brokerage clients,-23544,-8509,,,,,,schw_IncreaseDecreaseInReceivablesFromBrokerageClients
+cash,quarter,line,Other assets,-2792,-1038,,,,,,IncreaseDecreaseInOtherOperatingAssets
+cash,quarter,line,"Payables to brokers, dealers, and clearing organizations",20763,9071,,,,,,IncreaseDecreaseInPayablesToBrokerDealers
+cash,quarter,line,Payables to brokerage clients,8899,13838,,,,,,IncreaseDecreaseInPayablesToCustomers
+cash,quarter,line,Accrued expenses and other liabilities,3,-1456,,,,,,IncreaseDecreaseInAccruedLiabilities
+cash,quarter,total,Net cash provided by (used for) operating activities,13256,10074,,,,,,NetCashProvidedByUsedInOperatingActivities
+cash,quarter,head,Cash Flows from Investing Activities,,,,,,,,NetCashProvidedByUsedInInvestingActivitiesAbstract
+cash,quarter,line,Purchases of available for sale securities,-11461,-2746,,,,,,PaymentsToAcquireAvailableForSaleSecuritiesDebt
+cash,quarter,line,Proceeds from sales of available for sale securities,6091,5411,,,,,,ProceedsFromSaleOfAvailableForSaleSecuritiesDebt
+cash,quarter,line,Principal payments on available for sale securities,7586,20405,,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities
+cash,quarter,line,Purchases of held to maturity securities,-2336,-676,,,,,,PaymentsToAcquireHeldToMaturitySecurities
+cash,quarter,line,Principal payments on held to maturity securities,10921,11707,,,,,,ProceedsFromMaturitiesPrepaymentsAndCallsOfHeldToMaturitySecurities
+cash,quarter,line,Net change in bank loans,-14369,-8426,,,,,,PaymentsForProceedsFromLoansReceivable
+cash,quarter,line,"Cash paid for acquisition, net of cash acquired",-577,0,,,,,,PaymentsToAcquireBusinessesNetOfCashAcquired
+cash,quarter,line,"Purchases of equipment, office facilities, and property",-639,-390,,,,,,PaymentsToAcquirePropertyPlantAndEquipment
+cash,quarter,line,Purchases of FHLB stock,-103,-589,,,,,,PaymentsToAcquireFederalHomeLoanBankStock
+cash,quarter,line,Proceeds from sales of FHLB stock,103,1262,,,,,,ProceedsFromSaleOfFederalHomeLoanBankStock
+cash,quarter,line,Purchases of Federal Reserve stock,-5,-9,,,,,,PaymentsToAcquireFederalReserveStock
+cash,quarter,line,Proceeds from sales of Federal Reserve stock,30,8,,,,,,ProceedsFromSaleOfFederalReserveStock
+cash,quarter,line,Other investing activities,-537,-268,,,,,,PaymentsForProceedsFromOtherInvestingActivities
+cash,quarter,total,Net cash provided by (used for) investing activities,-5296,25689,,,,,,NetCashProvidedByUsedInInvestingActivities
+cash,quarter,head,Cash Flows from Financing Activities,,,,,,,,NetCashProvidedByUsedInFinancingActivitiesAbstract
+cash,quarter,line,Net change in bank deposits,-11639,-20064,,,,,,IncreaseDecreaseInDeposits
+cash,quarter,line,Proceeds from FHLB borrowings,2500,16760,,,,,,ProceedsFromFederalHomeLoanBankBorrowings
+cash,quarter,line,Repayments of FHLB borrowings,-2350,-32610,,,,,,RepaymentsOfFederalHomeLoanBankBorrowings
+cash,quarter,line,Proceeds from other short-term borrowings,67901,27528,,,,,,ProceedsFromOtherShortTermDebt
+cash,quarter,line,Repayments of other short-term borrowings,-60797,-27023,,,,,,RepaymentsOfOtherShortTermDebt
+cash,quarter,line,Issuances of long-term debt,5813,0,,,,,,ProceedsFromIssuanceOfOtherLongTermDebt
+cash,quarter,line,Repayments of long-term debt,-4121,-2243,,,,,,schw_RepaymentOfLongTermDebtAndFinanceLeases
+cash,quarter,line,Repurchases of common stock and nonvoting common stock,-3877,-4581,,,,,,PaymentsForRepurchaseOfCommonStock
+cash,quarter,line,Net proceeds from preferred stock offerings,1480,0,,,,,,ProceedsFromIssuanceOfPreferredStockAndPreferenceStock
+cash,quarter,line,Redemption of preferred stock,-2055,-2458,,,,,,PaymentsForRepurchaseOfPreferredStockAndPreferenceStock
+cash,quarter,line,Dividends paid,-1912,-1765,,,,,,PaymentsOfDividends
+cash,quarter,line,Proceeds from stock options exercised,126,141,,,,,,ProceedsFromStockOptionsExercised
+cash,quarter,line,Other financing activities,-163,-97,,,,,,ProceedsFromPaymentsForOtherFinancingActivities
+cash,quarter,total,Net cash provided by (used for) financing activities,-9094,-46412,,,,,,NetCashProvidedByUsedInFinancingActivities
+cash,quarter,total,"Increase (Decrease) in Cash and Cash Equivalents, including Amounts Restricted",-1134,-10649,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect
+cash,quarter,line,"Cash and Cash Equivalents, including Amounts Restricted at Beginning of Year",69661,65514,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,line,"Cash and Cash Equivalents, including Amounts Restricted at End of Period",68527,54865,,,,,,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents
+cash,quarter,head,Non-cash investing activity:,,,,,,,,schw_NoncashInvestingItemsAbstract
+cash,quarter,line,"Changes in accrued equipment, office facilities, and property purchases",645,54,,,,,,CapitalExpendituresIncurredButNotYetPaid
+cash,quarter,head,Non-cash financing activity:,,,,,,,,schw_NoncashFinancingItemsAbstract
+cash,quarter,line,Common stock repurchased during the period but settled after period end,0,20,,,,,,schw_NoncashTransactionCommonStockRepurchased
+cash,quarter,head,Cash paid during the year for:,,,,,,,,schw_CashPaidDuringPeriodForAbstract
+cash,quarter,line,Interest,3139,3572,,,,,,InterestPaidNet
+cash,quarter,line,"Income taxes, net",2547,955,,,,,,IncomeTaxesPaidNet
+cash,quarter,line,Amounts included in the measurement of lease liabilities,184,186,,,,,,OperatingLeasePayments
+cash,quarter,line,Leased assets obtained in exchange for new operating lease liabilities,139,239,,,,,,RightOfUseAssetObtainedInExchangeForOperatingLeaseLiability
