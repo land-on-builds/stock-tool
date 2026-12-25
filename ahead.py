@@ -106,6 +106,28 @@ def its_own_words(text, seen=None):
     return out[:MOST]
 
 
+TABLE_ROW = re.compile(r"^[A-Z][^$]{2,70}?\s\(?\$?\d[\d,.]*\)? ?(M|B|%|million|billion)? ?[-–—] ?\(?\$?\d[\d,.]*", re.M)
+
+
+def its_own_table(text):
+    """Some companies only put the forecast in a table under "Guidance". Copies its rows, with the
+    table's own column names in front. Used only when no forecast is written out in words."""
+    lines = [" ".join(x.split()) for x in text.split("\n")]
+    lines = [x for x in lines if x]
+    for i, line in enumerate(lines):
+        if not re.search(r"\b(guidance|outlook)\b", line, re.I):
+            continue
+        after = lines[i + 1:i + 22]
+        rows = [n for n, x in enumerate(after) if TABLE_ROW.match(x) and ABOUT_MONEY.search(x) and len(x) < 200]
+        if len(rows) < 2 or rows[0] > 6:
+            continue
+        head = [x for x in after[:rows[0]] if len(x) < 90 and (re.search(r"\b20\d\d\b|\bFY ?\d\d|\bin (millions|thousands)\b", x) or re.fullmatch(r"(Prior|Previous|Current|Updated|New|Low|High|[ -])+", x))]
+        if not re.search(r"20\d\d|FY", " ".join(head) + line):
+            continue
+        return [f"{' '.join(head)}: {after[n]}".lstrip(": ") for n in rows][:MOST]
+    return []
+
+
 def newest_release(c):
     """The newest earnings release: an 8-K filed under item 2.02."""
     best = None
@@ -135,6 +157,10 @@ def said(feed, c, before):
         for words in its_own_words(plain(feed.get(address).decode("utf-8", "replace")), seen):
             if len(rows) < MOST:
                 rows.append({"part": "said", "label": words, "link": address})
+    if not rows:
+        for page in pages[:2]:
+            address = "https://www.sec.gov" + page
+            rows = rows or [{"part": "said", "label": words, "link": address} for words in its_own_table(plain(feed.get(address).decode("utf-8", "replace")))]
     if not rows:  # remember that we looked
         rows = [{"part": "said", "label": "", "link": "https://www.sec.gov" + pages[0] if pages else new["folder"] + "/"}]
     return [dict(r, stock=c.stock["ticker"], order=i, as_of=new["as_of"], form="8-K", filed=new["filed"]) for i, r in enumerate(rows)]

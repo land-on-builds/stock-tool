@@ -67,6 +67,15 @@ class ItsOwnWords(unittest.TestCase):
     def test_no_forecast_means_no_line(self):
         self.assertEqual(ahead.its_own_words("We had a great quarter.\nRevenue was $5 billion.\nWe expect to keep investing."), [])
 
+    def test_a_forecast_that_is_only_a_table(self):
+        row = lambda *cells: "<tr>" + "".join(f"<td>{x}</td>" for x in cells) + "</tr>"
+        page = ("<p>Guidance</p><p>Below is our view.</p><table>" + row("", "Q4 2026", "Full Year 2026") + row("All in millions", "Low - High", "Low - High")
+                + row("Revenue", "$342-$346", "$1,231-$1,235") + row("Adjusted EBITDA", "$5-$9", "($51)-($47)") + "</table>")
+        self.assertEqual(ahead.its_own_table(ahead.plain(page)),
+                         ["Q4 2026 Full Year 2026 All in millions Low - High Low - High: Revenue $342-$346 $1,231-$1,235",
+                          "Q4 2026 Full Year 2026 All in millions Low - High Low - High: Adjusted EBITDA $5-$9 ($51)-($47)"])
+        self.assertEqual(ahead.its_own_table("Revenue 2020 - 2021\nGuidance\nWe had a good year."), [])
+
 
 class Signed(unittest.TestCase):
     def test_debt_by_year_needs_the_whole_table(self):
