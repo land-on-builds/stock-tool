@@ -77,7 +77,7 @@
   {"ticker": "PLMR", "cik": ["1761312"], "extra": {"x1": ["PolicyholderBenefitsAndClaimsIncurredNet", "LiabilityForUnpaidClaimsAndClaimsAdjustmentExpenseIncurredClaims1"], "x2": ["PremiumsEarnedNet"]}},
   {"ticker": "PLTR"},
   {"ticker": "PNC", "skip": ["ocf", "capex", "fcf", "op", "int", "cover", "cash", "debt"], "labels": {"sales": ["RevenuesNetOfInterestExpense", "Revenues"]}, "extra": {"x1": ["ProvisionForLoanLeaseAndOtherLosses", "ProvisionForLoanAndLeaseLosses", "ProvisionForCreditLosses", "ProvisionForLoanLossesExpensed", "FinancingReceivableCreditLossExpenseReversal"]}},
-  {"ticker": "PR", "cik": ["1658566"], "labels": {"capex": [["PaymentsToAcquireOilAndGasProperty", "PaymentsToAcquireOilAndGasPropertyAndEquipment"], ["PaymentsToExploreAndDevelopOilAndGasProperties"], ["PaymentsToAcquireOtherPropertyPlantAndEquipment"]]}},
+  {"ticker": "PR", "swaps": true, "cik": ["1658566"], "labels": {"capex": [["PaymentsToAcquireOilAndGasProperty", "PaymentsToAcquireOilAndGasPropertyAndEquipment"], ["PaymentsToExploreAndDevelopOilAndGasProperties"], ["PaymentsToAcquireOtherPropertyPlantAndEquipment"]]}},
   {"ticker": "RIOT"},
   {"ticker": "ROOT", "cik": ["1788882"], "extra": {"x1": ["PolicyholderBenefitsAndClaimsIncurredNet", "LiabilityForUnpaidClaimsAndClaimsAdjustmentExpenseIncurredClaims1"], "x2": ["PremiumsEarnedNet"]}},
   {"ticker": "RTX"},

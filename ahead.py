@@ -375,10 +375,11 @@ def watch(c, made):
         got = c.line(own.get("diluted") or labels, "shares")
         now, then = c.quarter_or_year(got), c.quarter_or_year(got, dt.timedelta(days=365))
         up = sec.total(now) / sec.total(then) - 1
-        return {"now": sec.total(now) / MILLION, "before": sec.total(then) / MILLION, "unit": "n", "answer": "look" if up > 0.03 else "ok",
+        return {"now": sec.total(now) / MILLION, "before": sec.total(then) / MILLION, "unit": "n", "answer": "look" if up > 0.03 and not s.get("swaps") else "ok",
                 "rows": [r for _, r in now + then],
                 "words": ("The share count is about the same as a year ago." if abs(up) < 0.002
-                          else f"The share count is {'up' if up >= 0 else 'down'} {abs(up):.1%} in a year.") + (" Your slice got smaller." if up > 0.03 else ""),
+                          else f"The share count is {'up' if up >= 0 else 'down'} {abs(up):.1%} in a year.") + (" That counts partners swapping their shares into regular ones, so it isn't all new shares." if s.get("swaps")
+                          else " Your slice got smaller." if up > 0.03 else ""),
                 "rule": "Worth a look if the share count grew over 3%.",
                 "math": f"{sec.total(now) / MILLION:,.0f} / {sec.total(then) / MILLION:,.0f} - 1"}
     put("Share count", shares)
