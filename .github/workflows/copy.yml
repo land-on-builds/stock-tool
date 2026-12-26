@@ -1,59 +1,19 @@
-name: Copy company numbers from the SEC
-
+name: Try more SEC sources
 on:
-  schedule:
-    - cron: "23 11 * * 1-5"   # weekday mornings, before the market opens
-  workflow_dispatch:
-    inputs:
-      show_labels:
-        description: "yes = also list each company's SEC labels in the log"
-        default: "no"
-      again:
-        description: "yes = read every earnings release and statement again, even if nothing is new"
-        default: "no"
   push:
-    paths: ["copy_sec.py", "ahead.py", "statements.py", "stocks.json", ".github/workflows/copy.yml"]
-
+    branches: ["try-more-sources"]
 permissions:
-  contents: write
-
-concurrency:
-  group: copy
-
+  contents: read
 jobs:
-  copy:
+  look:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
       - name: Get the files
         env:
           TOKEN: ${{ github.token }}
-        run: git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
-      - name: Test the math first
-        run: python3 -m unittest discover -s tests
-      - name: List what the SEC has, for testing
-        if: ${{ inputs.show_labels == 'dump' }}
+        run: git clone --depth 1 --branch try-more-sources "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
+      - name: Look at what the SEC has
         env:
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
-        run: python3 dump.py
-      - name: Copy the numbers
-        if: ${{ inputs.show_labels != 'dump' }}
-        env:
-          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}  # who is calling, kept private
-          SHOW_LABELS: ${{ inputs.show_labels }}
-          AGAIN: ${{ inputs.again }}
-        run: python3 copy_sec.py
-      - name: Copy the full statements
-        if: ${{ !cancelled() && inputs.show_labels != 'dump' }}   # a problem with the numbers shouldn't stop these, or the other way round
-        env:
-          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
-          AGAIN: ${{ inputs.again }}
-        run: python3 statements.py
-      - name: Save them
-        if: ${{ !cancelled() }}
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add numbers.csv years.csv look.csv runs.csv $(ls -d ahead.csv watch.csv company_numbers.json statements statement_runs.csv 2>/dev/null)
-          git diff --cached --quiet || git commit -m "SEC numbers, $(date -u +%F)"
-          git push
+        run: python3 try_sources.py
