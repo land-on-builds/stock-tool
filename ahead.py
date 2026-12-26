@@ -78,13 +78,16 @@ def sentences(line):
     return [p.strip() for p in parts if p.strip()]
 
 
-def its_own_words(text, seen=None):
-    """Sentences where the company puts a number on its own future. Copied, never reworded."""
-    out, seen, left, heading = [], set() if seen is None else seen, 0, ""
+def its_own_words(text, seen=None, heads=None, most=None):
+    """Sentences where the company puts a number on its own future. Copied, never reworded.
+    heads, when given, is filled with the heading each sentence sat under."""
+    out, seen, left, heading, last = [], set() if seen is None else seen, 0, "", ""
     for line in lines_of(text):
         if len(line) < 110 and HEADING.search(line) and not NOT_A_FORECAST.search(line):
             left = 12  # a list of forecasts usually follows
             heading = line if line[-1] == ":" else ""
+        if len(line) < 160 and re.search(r"\b(outlook|guidance)\b", line, re.I) and re.search(r"\bquarter\b|\bQ[1-4]\b", line, re.I) and not re.search(r"\d%|\$", line):
+            last = line
         elif left:
             left -= 1
             if not LIST_LINE.match(line) and not LOOKS_AHEAD.search(line):
@@ -106,7 +109,9 @@ def its_own_words(text, seen=None):
                 continue
             seen |= {key, amounts}
             out.append(one if one[-1] in ".!?”\"" else one + ".")
-    return out[:MOST]
+            if heads is not None:
+                heads[out[-1]] = last
+    return out[:most or MOST]
 
 
 TABLE_ROW = re.compile(r"^[A-Z][^$]{2,70}?\s\(?\$?\d[\d,.]*\)? ?(M|B|%|million|billion)? ?[-–—] ?\(?\$?\d[\d,.]*", re.M)
@@ -160,6 +165,13 @@ def newest_release(c):
     return best
 
 
+def pages_of(feed, release):
+    """The pages attached to a release that hold what the company said."""
+    index = feed.get(f"{release['folder']}/{release['accn']}-index.htm").decode("utf-8", "replace")
+    return [m for row in re.findall(r"<tr.*?</tr>", index, re.S) if re.search(r">\s*EX-99", row)
+            for m in re.findall(r'href="(?:/ix\?doc=)?(/Archives/[^"]+\.htm)"', row)]
+
+
 def said(feed, c, before):
     """One line for each forecast. Asks the SEC only when there is a newer release."""
     new = newest_release(c)
@@ -168,9 +180,7 @@ def said(feed, c, before):
     old = [r for r in before if r["part"] == "said"]
     if old and new["folder"] in old[0]["link"] and os.environ.get("AGAIN") != "yes":
         return old
-    index = feed.get(f"{new['folder']}/{new['accn']}-index.htm").decode("utf-8", "replace")
-    pages = [m for row in re.findall(r"<tr.*?</tr>", index, re.S) if re.search(r">\s*EX-99", row)
-             for m in re.findall(r'href="(?:/ix\?doc=)?(/Archives/[^"]+\.htm)"', row)]
+    pages = pages_of(feed, new)
     rows, seen = [], set()
     for page in pages[:2]:
         address = "https://www.sec.gov" + page

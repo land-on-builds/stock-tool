@@ -774,6 +774,9 @@ def length_so_far(c):
 
 def main(argv=None):
     import ahead as forward
+    import kept as promise
+    import parts as pieces_of
+    import people
     a = argparse.ArgumentParser(description="Copy company numbers from the SEC")
     a.add_argument("--out", default=HERE)
     a.add_argument("--stocks", default=os.path.join(HERE, "stocks.json"))
@@ -792,13 +795,18 @@ def main(argv=None):
     old_numbers, old_years, old_look = read_csv(path("numbers.csv")), read_csv(path("years.csv")), read_csv(path("look.csv"))
     before = {r["key"]: r for r in old_numbers}
     old_ahead, old_watch = read_csv(path("ahead.csv")), read_csv(path("watch.csv"))
+    old_said, old_kept, old_parts = read_csv(path("promises.csv")), read_csv(path("kept.csv")), read_csv(path("parts.csv"))
+    old_people, old_events, old_forms = read_csv(path("insiders.csv")), read_csv(path("events.csv")), read_csv(path("form4.csv"))
     numbers, years, look, ahead, watch, trouble = [], [], [], [], [], []
+    promises, kept, parts, insiders, events, form4 = [], [], [], [], [], []
+    budget = [people.A_RUN]
     for stock in stocks:
         t = stock["ticker"]
         keep = lambda rows: [r for r in rows if r["stock"] == t]
         if only and t not in only:
             numbers += keep(old_numbers); years += keep(old_years); look += keep(old_look)
-            ahead += keep(old_ahead); watch += keep(old_watch)
+            ahead += keep(old_ahead); watch += keep(old_watch); promises += keep(old_said); kept += keep(old_kept); parts += keep(old_parts)
+            insiders += keep(old_people); events += keep(old_events); form4 += keep(old_forms)
             continue
         try:
             if not stock["cik"]:
@@ -809,6 +817,8 @@ def main(argv=None):
             for r in keep(old_numbers):
                 numbers.append(dict(r, status=f"old number kept: {e}"))
             years += keep(old_years); look += keep(old_look); ahead += keep(old_ahead); watch += keep(old_watch)
+            promises += keep(old_said); kept += keep(old_kept); parts += keep(old_parts)
+            insiders += keep(old_people); events += keep(old_events); form4 += keep(old_forms)
             continue
         if os.environ.get("SHOW_LABELS") == "yes":
             show_labels(c)
@@ -826,6 +836,24 @@ def main(argv=None):
         except (urllib.error.URLError, KeyError, ValueError, OSError) as e:
             trouble.append(f"{t}: its earnings release couldn't be read: {e}")
             ahead += [r for r in keep(old_ahead) if r["part"] == "said"]
+        # Each of these stands alone: if one can't be read, its last good lines stay.
+        def attempt(name, work, old):
+            try:
+                return work()
+            except (Problem, urllib.error.URLError, KeyError, ValueError, OSError, IndexError, SyntaxError) as e:  # a broken page shows up as a SyntaxError
+                trouble.append(f"{t}: {name}: {type(e).__name__} {e}"[:200])
+                return old
+        if feed.folder:
+            continue
+        mine = attempt("old forecasts", lambda: promise.promises(feed, c, keep(old_said)), keep(old_said))
+        promises += mine
+        kept += attempt("said against did", lambda: promise.kept(c, mine), keep(old_kept))
+        parts += attempt("sales by part", lambda: pieces_of.parts(feed, c, keep(old_parts)), keep(old_parts))
+        events += attempt("new filings", lambda: people.events(c, now.date()), keep(old_events))
+        forms, complete = attempt("insider trades", lambda: people.form4s(feed, c, old_forms, budget, now.date()), (keep(old_forms), False))
+        form4 += forms
+        insiders += people.insiders(c, forms, complete, now.date()) or [r for r in keep(old_people) if r["part"] != "pay"]
+        insiders += attempt("the boss's pay", lambda: people.pay(feed, c, keep(old_people)), [r for r in keep(old_people) if r["part"] == "pay"])
     if not any(r["status"] == "ok" for r in numbers):
         sys.exit("Nothing could be copied, so nothing was changed.\n" + "\n".join(trouble))
     write_csv(path("numbers.csv"), NUMBER_COLUMNS, numbers)
@@ -833,6 +861,13 @@ def main(argv=None):
     write_csv(path("look.csv"), LOOK_COLUMNS, look)
     write_csv(path("ahead.csv"), forward.AHEAD_COLUMNS, ahead)
     write_csv(path("watch.csv"), forward.WATCH_COLUMNS, watch)
+    if not feed.folder:
+        write_csv(path("promises.csv"), promise.PROMISE_COLUMNS, promises)
+        write_csv(path("kept.csv"), promise.KEPT_COLUMNS, kept)
+        write_csv(path("parts.csv"), pieces_of.PART_COLUMNS, parts)
+        write_csv(path("insiders.csv"), people.INSIDER_COLUMNS, insiders)
+        write_csv(path("events.csv"), people.EVENT_COLUMNS, events)
+        write_csv(path("form4.csv"), people.FORM4_COLUMNS, form4)
     runs = read_csv(path("runs.csv"))[-399:]
     runs.append({"ran_at": now.strftime("%Y-%m-%d %H:%M UTC"), "stocks": len({r["stock"] for r in numbers}),
                  "numbers": sum(r["status"] == "ok" for r in numbers), "problems": len(trouble), "what": " | ".join(trouble)})
