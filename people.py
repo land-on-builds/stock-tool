@@ -173,7 +173,17 @@ FORMS = [(re.compile(r"^NT 10-[KQ]"), "Said its report will be late", "look"), (
          (re.compile(r"^(S-1|424B4)$"), "Is selling shares to the public", "note"), (re.compile(r"^25(-NSE)?$"), "Something of its is leaving the stock exchange", "note")]
 
 
-def events(c, today):
+def about_it(feed, c, link):
+    """A 13D is listed under both the buyer and the company it bought. Keep it only when this is the company it's about."""
+    try:
+        xml = feed.get(re.sub(r"/xsl[^/]+/", "/", link)).decode("utf-8", "replace")
+    except (urllib.error.URLError, OSError):
+        return False
+    m = re.search(r"<(?:\w+:)?issuerCIK>\s*0*(\d+)", xml, re.I)
+    return bool(m) and m[1] in {str(int(k)) for k in c.stock["cik"]}
+
+
+def events(c, today, feed=None):
     since, out, seen = (today - dt.timedelta(days=EVENT_WINDOW)).isoformat(), [], set()
     for cik, r in c.recent.items():
         for i, form in enumerate(r["form"]):
@@ -184,6 +194,8 @@ def events(c, today):
                 found = [(code.strip(), *ITEMS[code.strip()]) for code in r.get("items", [""] * len(r["form"]))[i].split(",") if code.strip() in ITEMS]
             else:
                 found = [(form, words, level) for want, words, level in FORMS if want.match(form)][:1]
+                if found and "13D" in form and not (feed and about_it(feed, c, link)):
+                    continue
             for code, words, level in found:
                 if (r["accessionNumber"][i], code) not in seen:
                     seen.add((r["accessionNumber"][i], code))

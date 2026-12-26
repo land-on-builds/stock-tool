@@ -105,7 +105,11 @@ def growth(pairs):
 
 def nice(name):
     name = re.sub(r"[,.]? ?(INC|CORP|CO|LTD|PLC|N\.?V|LLC|LP|HOLDINGS?|GROUP|COMPANY|COMPANIES|CORPORATION|INCORPORATED|/[A-Z]+/?)\.?(?=\W|$)", "", name.upper()).strip(" ,.&")
-    return " ".join(w if len(w) <= 3 and w not in ("AIR", "THE", "OIL") else w.capitalize() for w in name.split())[:28]
+    name = " ".join(w for w in name.split() if w not in ("COM", "/DE/", "/DE"))
+    name = name.replace("INTERNATIONAL BUSINESS MACHINES", "IBM")
+    fixed = {"AT&T": "AT&T", "JPMORGAN": "JPMorgan", "T-MOBILE": "T-Mobile", "OF": "of", "AND": "and", "THE": "the", "UNITEDHEALTH": "UnitedHealth", "FEDEX": "FedEx", "CONOCOPHILLIPS": "ConocoPhillips"}
+    kept_big = {"IBM", "RTX", "CVS", "UPS", "CDW", "DXC", "EOG", "CF", "GE", "HP", "PNC", "US", "BJ'S", "KLA", "CNH", "CCO", "CVR", "NRG", "II", "III"}
+    return " ".join(fixed.get(w, w if w in kept_big else "-".join(p.capitalize() for p in w.split("-"))) for w in name.split())[:28].strip()
 
 
 def lines(stocks, memory, files, today):
@@ -183,6 +187,9 @@ def main():
             if name != names[0]:
                 for g in got["groups"].values():
                     g["q"] = {}
+            if name not in names[first:first + 4]  + names[first + 8:first + 12]:  # its yearly reports belong to a year that has only begun
+                for g in got["groups"].values():
+                    g["y"] = {}
             memory["files"][name] = got
             print(name, len(got["groups"]), "industries,", sum(len(g["q"]) for g in got["groups"].values()), "companies with a quarter", flush=True)
     memory["files"] = {n: memory["files"][n] for n in want if n in memory["files"]}

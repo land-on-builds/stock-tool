@@ -849,7 +849,7 @@ def main(argv=None):
         promises += mine
         kept += attempt("said against did", lambda: promise.kept(c, mine), keep(old_kept))
         parts += attempt("sales by part", lambda: pieces_of.parts(feed, c, keep(old_parts)), keep(old_parts))
-        events += attempt("new filings", lambda: people.events(c, now.date()), keep(old_events))
+        events += attempt("new filings", lambda: people.events(c, now.date(), feed), keep(old_events))
         forms, complete = attempt("insider trades", lambda: people.form4s(feed, c, old_forms, budget, now.date()), (keep(old_forms), False))
         form4 += forms
         insiders += people.insiders(c, forms, complete, now.date()) or [r for r in keep(old_people) if r["part"] != "pay"]
