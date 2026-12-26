@@ -1,0 +1,751 @@
+stock,part,order,who,role,did,shares,price,dollars,people,when,since,link,year,paid,got,stock100,peers100
+AAL,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000006201&type=4&dateb=&owner=only&count=40,,,,,
+AAL,sum,1,,,sold,229245.0,,3474616,2,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000006201&type=4&dateb=&owner=only&count=40,,,,,
+AAL,sum,2,,,sold on a preset plan,125799.0,,2195073,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000006201&type=4&dateb=&owner=only&count=40,,,,,
+AAL,trade,0,Johnson Stephen L,Vice Chair,sold,90000.0,14.95,1345308,,2026-07-29,,https://www.sec.gov/Archives/edgar/data/6201/000119312526324366/xslF345X06/ownership.xml,,,,,
+AAL,trade,1,Johnson Stephen L,Vice Chair,sold,60000.0,15.28,916668,,2026-07-31,,https://www.sec.gov/Archives/edgar/data/6201/000119312526330661/xslF345X06/ownership.xml,,,,,
+AAL,trade,2,Owens Angela,SVP Corporate Controller,sold,40077.0,15.26,611623,,2026-07-31,,https://www.sec.gov/Archives/edgar/data/6201/000119312526329074/xslF345X06/ownership.xml,,,,,
+AAL,trade,3,Owens Angela,SVP Corporate Controller,sold,39168.0,15.34,601017,,2026-07-28,,https://www.sec.gov/Archives/edgar/data/6201/000119312526323844/xslF345X06/ownership.xml,,,,,
+AAL,pay,0,,,,,,,,2026-04-28,,https://www.sec.gov/Archives/edgar/data/6201/000119312526187096/d83928ddef14a.htm,2025-12-31,13871825.0,3351805.0,97.21,84.59
+AAL,pay,1,,,,,,,,2026-04-28,,https://www.sec.gov/Archives/edgar/data/6201/000119312526187096/d83928ddef14a.htm,2024-12-31,15610843.0,23988818.0,61.0,60.99
+AAL,pay,2,,,,,,,,2026-04-28,,https://www.sec.gov/Archives/edgar/data/6201/000119312526187096/d83928ddef14a.htm,2023-12-31,31438162.0,33817502.0,48.08,61.6
+AAL,pay,3,,,,,,,,2026-04-28,,https://www.sec.gov/Archives/edgar/data/6201/000119312526187096/d83928ddef14a.htm,2022-12-31,6537694.0,3881181.0,44.52,48.04
+AAL,pay,4,,,,,,,,2026-04-28,,https://www.sec.gov/Archives/edgar/data/6201/000119312526187096/d83928ddef14a.htm,2021-12-31,7238011.0,8128613.0,62.85,74.23
+AAPL,pay,0,,,,,,,,2026-01-08,,https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl014016-def14a.htm,2025-09-27,74294811.0,108423733.0,233.88,279.51
+AAPL,pay,1,,,,,,,,2026-01-08,,https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl014016-def14a.htm,2024-09-28,74609802.0,168980568.0,207.59,206.32
+AAPL,pay,2,,,,,,,,2026-01-08,,https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl014016-def14a.htm,2023-09-30,63209845.0,106643588.0,155.24,132.03
+AAPL,pay,3,,,,,,,,2026-01-08,,https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl014016-def14a.htm,2022-09-24,99420097.0,128833021.0,135.59,92.83
+AAPL,pay,4,,,,,,,,2026-01-08,,https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl014016-def14a.htm,2021-09-25,98734394.0,311845801.0,131.69,136.94
+ABBV,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551152&type=4&dateb=&owner=only&count=40,,,,,
+ABBV,sum,1,,,sold,73329.0,,20103238,2,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551152&type=4&dateb=&owner=only&count=40,,,,,
+ABBV,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551152&type=4&dateb=&owner=only&count=40,,,,,
+ABBV,trade,0,Stewart Jeffrey Ryan,"EVP, CHIEF COMMERCIAL OFFICER",sold,40619.0,293.6,11925738,,2026-11-09,,https://www.sec.gov/Archives/edgar/data/1551152/000176167526000007/xslF345X06/form4-11122026_051120.xml,,,,,
+ABBV,trade,1,Donoghoe Nicholas,"EVP, CHIEF BUS/STRAT OFFICER",sold,32710.0,250.0,8177500,,2026-08-14,,https://www.sec.gov/Archives/edgar/data/1551152/000176295126000006/xslF345X06/form4-08182026_050811.xml,,,,,
+ABBV,pay,0,,,,,,,,2026-03-23,,https://www.sec.gov/Archives/edgar/data/1551152/000110465926033387/abbv-20260508xdef14a.htm,2025-12-31,32530984.0,57365441.0,259.36,186.74
+ABBV,pay,1,,,,,,,,2026-03-23,,https://www.sec.gov/Archives/edgar/data/1551152/000110465926033387/abbv-20260508xdef14a.htm,2024-12-31,28502888.0,67567568.0,194.82,150.75
+ABBV,pay,2,,,,,,,,2026-03-23,,https://www.sec.gov/Archives/edgar/data/1551152/000110465926033387/abbv-20260508xdef14a.htm,2023-12-31,25661972.0,34672518.0,163.86,143.33
+ABBV,pay,3,,,,,,,,2026-03-23,,https://www.sec.gov/Archives/edgar/data/1551152/000110465926033387/abbv-20260508xdef14a.htm,2022-12-31,26287185.0,67395343.0,164.23,133.03
+ABBV,pay,4,,,,,,,,2026-03-23,,https://www.sec.gov/Archives/edgar/data/1551152/000110465926033387/abbv-20260508xdef14a.htm,2021-12-31,23912154.0,66387875.0,132.4,123.44
+ADBE,sum,0,,,bought,10000.0,,1945130,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000796343&type=4&dateb=&owner=only&count=40,,,,,
+ADBE,sum,1,,,sold,225416.0,,51300312,2,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000796343&type=4&dateb=&owner=only&count=40,,,,,
+ADBE,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000796343&type=4&dateb=&owner=only&count=40,,,,,
+ADBE,trade,0,Ricks David A,Director,bought,10000.0,194.51,1945130,,2026-06-25,,https://www.sec.gov/Archives/edgar/data/796343/000079634326000118/xslF345X06/wk-form4_1782505207.xml,,,,,
+ADBE,trade,1,Narayen Shantanu,Chair and CEO,sold,125000.0,250.76,31344876,,2026-09-17,,https://www.sec.gov/Archives/edgar/data/796343/000122415426000003/xslF345X06/wk-form4_1789769889.xml,,,,,
+ADBE,trade,2,Narayen Shantanu,Director,sold,100000.0,198.45,19845474,,2026-12-16,,https://www.sec.gov/Archives/edgar/data/796343/000079634326000185/xslF345X06/wk-form4_1797547182.xml,,,,,
+ADBE,trade,3,Forusz Jillian,SVP & CAO,sold,416.0,264.33,109961,,2026-07-29,,https://www.sec.gov/Archives/edgar/data/796343/000079634326000137/xslF345X06/wk-form4_1785531148.xml,,,,,
+ADBE,pay,0,,,,,,,,2026-02-27,,https://www.sec.gov/Archives/edgar/data/796343/000079634326000043/adbe-20260227.htm,2025-11-28,51173935.0,-17392652.0,67.11,187.96
+ADBE,pay,1,,,,,,,,2026-02-27,,https://www.sec.gov/Archives/edgar/data/796343/000079634326000043/adbe-20260227.htm,2024-11-29,52390182.0,10104834.0,108.15,173.44
+ADBE,pay,2,,,,,,,,2026-02-27,,https://www.sec.gov/Archives/edgar/data/796343/000079634326000043/adbe-20260227.htm,2023-12-01,44932578.0,127736069.0,128.39,145.87
+ADBE,pay,3,,,,,,,,2026-02-27,,https://www.sec.gov/Archives/edgar/data/796343/000079634326000043/adbe-20260227.htm,2022-12-02,31600311.0,-95281472.0,71.6,103.55
+ADBE,pay,4,,,,,,,,2026-02-27,,https://www.sec.gov/Archives/edgar/data/796343/000079634326000043/adbe-20260227.htm,2021-12-03,36128725.0,104746141.0,129.24,126.3
+AI,pay,0,,,,,,,,2026-08-28,,https://www.sec.gov/Archives/edgar/data/1577526/000157752626000110/ai-20260827.htm,2026-04-30,36167342.0,20075265.0,13.33,256.94
+AI,pay,1,,,,,,,,2026-08-28,,https://www.sec.gov/Archives/edgar/data/1577526/000157752626000110/ai-20260827.htm,2025-04-30,25516876.0,39480848.0,33.22,172.25
+AI,pay,2,,,,,,,,2026-08-28,,https://www.sec.gov/Archives/edgar/data/1577526/000157752626000110/ai-20260827.htm,2024-04-30,24764958.0,82190636.0,34.0,151.38
+AI,pay,3,,,,,,,,2026-08-28,,https://www.sec.gov/Archives/edgar/data/1577526/000157752626000110/ai-20260827.htm,2023-04-30,31712200.0,49955502.0,26.89,110.13
+AI,pay,4,,,,,,,,2026-08-28,,https://www.sec.gov/Archives/edgar/data/1577526/000157752626000110/ai-20260827.htm,2022-04-30,26865979.0,-488891227.0,25.64,101.89
+ALK,sum,0,,,bought,25000.0,,1001510,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000766421&type=4&dateb=&owner=only&count=40,,,,,
+ALK,sum,1,,,sold,5300.0,,263256,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000766421&type=4&dateb=&owner=only&count=40,,,,,
+ALK,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000766421&type=4&dateb=&owner=only&count=40,,,,,
+ALK,trade,0,Minicucci Benito,CEO AND PRESIDENT,bought,25000.0,40.06,1001510,,2026-08-20,,https://www.sec.gov/Archives/edgar/data/766421/000145145526000011/xslF345X06/wk-form4_1787345970.xml,,,,,
+ALK,trade,1,Harrison Andrew R,EVP AND CCO,sold,5300.0,49.67,263256,,2026-08-03,,https://www.sec.gov/Archives/edgar/data/766421/000154403026000010/xslF345X06/wk-form4_1785874656.xml,,,,,
+ALK,pay,0,,,,,,,,2026-03-30,,https://www.sec.gov/Archives/edgar/data/766421/000119312526132048/alk-20260330.htm,2025-12-31,9904339.0,0.0,96.73,84.59
+ALK,pay,1,,,,,,,,2026-03-30,,https://www.sec.gov/Archives/edgar/data/766421/000119312526132048/alk-20260330.htm,2024-12-31,8645983.0,21207301.0,124.52,80.73
+ALK,pay,2,,,,,,,,2026-03-30,,https://www.sec.gov/Archives/edgar/data/766421/000119312526132048/alk-20260330.htm,2023-12-31,10313054.0,7007555.0,75.13,81.54
+ALK,pay,3,,,,,,,,2026-03-30,,https://www.sec.gov/Archives/edgar/data/766421/000119312526132048/alk-20260330.htm,2022-12-31,6487981.0,3004559.0,82.58,63.58
+ALK,pay,4,,,,,,,,2026-03-30,,https://www.sec.gov/Archives/edgar/data/766421/000119312526132048/alk-20260330.htm,2021-12-31,5130162.0,2381082.0,100.19,98.26
+ALL,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000899051&type=4&dateb=&owner=only&count=40,,,,,
+ALL,sum,1,,,sold,202646.0,,52746895,2,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000899051&type=4&dateb=&owner=only&count=40,,,,,
+ALL,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000899051&type=4&dateb=&owner=only&count=40,,,,,
+ALL,trade,0,Wilson Thomas J,"Chairman, President & CEO",sold,130917.0,260.01,34039233,,2026-11-10,,https://www.sec.gov/Archives/edgar/data/899051/000089905126000160/xslF345X06/form4.xml,,,,,
+ALL,trade,1,Wilson Thomas J,"Chairman, President & CEO",sold,43077.0,260.16,11207050,,2026-11-06,,https://www.sec.gov/Archives/edgar/data/899051/000089905126000159/xslF345X06/form4.xml,,,,,
+ALL,trade,2,DeBiase Christine M.,"EVP, CLO and General Counsel",sold,28652.0,261.78,7500613,,2026-11-06,,https://www.sec.gov/Archives/edgar/data/899051/000089905126000158/xslF345X06/form4.xml,,,,,
+ALL,pay,0,,,,,,,,2026-04-10,,https://www.sec.gov/Archives/edgar/data/899051/000089905126000063/all-20260410.htm,2025-12-31,22920898.0,45082152.0,214.0,214.0
+ALL,pay,1,,,,,,,,2026-04-10,,https://www.sec.gov/Archives/edgar/data/899051/000089905126000063/all-20260410.htm,2024-12-31,26744295.0,57020722.0,194.0,200.0
+ALL,pay,2,,,,,,,,2026-04-10,,https://www.sec.gov/Archives/edgar/data/899051/000089905126000063/all-20260410.htm,2023-12-31,16487957.0,8025133.0,138.0,158.0
+ALL,pay,3,,,,,,,,2026-04-10,,https://www.sec.gov/Archives/edgar/data/899051/000089905126000063/all-20260410.htm,2022-12-31,15005001.0,30035131.0,130.0,149.0
+ALL,pay,4,,,,,,,,2026-04-10,,https://www.sec.gov/Archives/edgar/data/899051/000089905126000063/all-20260410.htm,2021-12-31,19066920.0,27585626.0,110.0,131.0
+ALLY,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000040729&type=4&dateb=&owner=only&count=40,,,,,
+ALLY,sum,1,,,sold,12831.0,,495884,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000040729&type=4&dateb=&owner=only&count=40,,,,,
+ALLY,sum,2,,,sold on a preset plan,5000.0,,221168,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000040729&type=4&dateb=&owner=only&count=40,,,,,
+ALLY,trade,0,Patterson Kathleen L.,Chief HR & Corp Citizenship,sold,12831.0,38.65,495884,,2026-10-21,,https://www.sec.gov/Archives/edgar/data/40729/000204774926000006/xslF345X06/primarydocument.xml,,,,,
+ALLY,trade,1,Richard Stephanie N,Chief Risk Officer,sold on a preset plan,5000.0,44.23,221168,,2026-08-04,,https://www.sec.gov/Archives/edgar/data/40729/000204584826000007/xslF345X06/primarydocument.xml,,,,,
+ALLY,pay,0,,,,,,,,2026-03-18,,https://www.sec.gov/Archives/edgar/data/40729/000119312526113819/ally-20260318.htm,2025-12-31,12770194.0,17459478.0,149.0,203.0
+ALLY,pay,1,,,,,,,,2026-03-18,,https://www.sec.gov/Archives/edgar/data/40729/000119312526113819/ally-20260318.htm,2024-12-31,20940508.0,22304323.0,138.0,173.0
+ALLY,pay,2,,,,,,,,2026-03-18,,https://www.sec.gov/Archives/edgar/data/40729/000119312526113819/ally-20260318.htm,2023-12-31,13394384.0,18920463.0,130.0,133.0
+ALLY,pay,3,,,,,,,,2026-03-18,,https://www.sec.gov/Archives/edgar/data/40729/000119312526113819/ally-20260318.htm,2022-12-31,14439223.0,4257400.0,87.0,118.0
+ALLY,pay,4,,,,,,,,2026-03-18,,https://www.sec.gov/Archives/edgar/data/40729/000119312526113819/ally-20260318.htm,2021-12-31,15545746.0,21790378.0,164.0,132.0
+AMD,pay,0,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/2488/000119312526129057/d85856ddef14a.htm,2025-12-28,55161779.0,146727337.0,234.0,547.0
+AMD,pay,1,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/2488/000119312526129057/d85856ddef14a.htm,2024-12-28,30996392.0,-18654655.0,271.0,537.0
+AMD,pay,2,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/2488/000119312526129057/d85856ddef14a.htm,2023-12-30,30348281.0,189834854.0,319.0,282.0
+AMD,pay,3,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/2488/000119312526129057/d85856ddef14a.htm,2022-12-31,30219921.0,-160142075.0,140.0,134.0
+AMD,pay,4,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/2488/000119312526129057/d85856ddef14a.htm,2021-12-25,29498107.0,188407046.0,317.0,214.0
+AMZN,pay,0,,,,,,,,2026-04-09,,https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm,2025-12-31,2069861.0,13205807.0,142.0,
+AMZN,pay,1,,,,,,,,2026-04-09,,https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm,2024-12-31,1596889.0,92371410.0,135.0,
+AMZN,pay,2,,,,,,,,2026-04-09,,https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm,2023-12-31,1357764.0,109566048.0,93.0,
+AMZN,pay,3,,,,,,,,2026-04-09,,https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm,2022-12-31,1298723.0,-147737654.0,52.0,
+AMZN,pay,4,,,,,,,,2026-04-09,,https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm,2021-12-31,212701169.0,208002373.0,102.0,
+APLD,sum,0,,,bought,450803.0,,7908736,3,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001144879&type=4&dateb=&owner=only&count=40,,,,,
+APLD,sum,1,,,sold,200000.0,,4191562,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001144879&type=4&dateb=&owner=only&count=40,,,,,
+APLD,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001144879&type=4&dateb=&owner=only&count=40,,,,,
+APLD,trade,0,Zhang Jason Gechen,President,bought,300000.0,18.86,5658000,,2026-10-16,,https://www.sec.gov/Archives/edgar/data/1144879/000190044526000006/xslF345X06/wk-form4_1792407990.xml,,,,,
+APLD,trade,1,Cummins Wes,CEO; Chairman,bought,55803.0,18.04,1006686,,2026-10-16,,https://www.sec.gov/Archives/edgar/data/1144879/000139193526000009/xslF345X06/wk-form4_1792408298.xml,,,,,
+APLD,trade,2,Zhang Jason Gechen,President,bought,75000.0,12.91,968250,,2026-11-27,,https://www.sec.gov/Archives/edgar/data/1144879/000190044526000008/xslF345X06/wk-form4_1796077595.xml,,,,,
+APLD,trade,3,Miller Douglas S,Director,bought,20000.0,13.79,275800,,2026-11-30,,https://www.sec.gov/Archives/edgar/data/1144879/000162828026076532/xslF345X06/wk-form4_1796163144.xml,,,,,
+APLD,pay,0,,,,,,,,2026-09-25,,https://www.sec.gov/Archives/edgar/data/1144879/000149315226044325/formdef14a.htm,2026-05-31,189217520.0,458787192.0,979.0,461.0
+APLD,pay,1,,,,,,,,2026-09-25,,https://www.sec.gov/Archives/edgar/data/1144879/000149315226044325/formdef14a.htm,2025-05-31,27708092.0,29648593.0,141.0,128.0
+APLD,pay,2,,,,,,,,2026-09-25,,https://www.sec.gov/Archives/edgar/data/1144879/000149315226044325/formdef14a.htm,2024-05-31,1237002.0,-2864834.0,88.0,126.0
+APLD,pay,3,,,,,,,,2026-09-25,,https://www.sec.gov/Archives/edgar/data/1144879/000149315226044325/formdef14a.htm,2023-05-31,5954578.0,19471246.0,173.0,82.0
+AVGO,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001730168&type=4&dateb=&owner=only&count=40,,,,,
+AVGO,sum,1,,,sold,144175.0,,56410754,5,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001730168&type=4&dateb=&owner=only&count=40,,,,,
+AVGO,sum,2,,,sold on a preset plan,2059024.0,,750328486,2,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001730168&type=4&dateb=&owner=only&count=40,,,,,
+AVGO,trade,0,Tan Hock E,President and CEO,sold,43836.0,392.66,17212647,,2026-12-23,,https://www.sec.gov/Archives/edgar/data/1730168/000173016826000102/xslF345X06/wk-form4_1798068837.xml,,,,,
+AVGO,trade,1,Brazeal Mark David,Chief Legal & Corp Affairs Ofc,sold,25000.0,401.33,10033225,,2026-07-10,,https://www.sec.gov/Archives/edgar/data/1730168/000173016826000070/xslF345X06/wk-form4_1784075021.xml,,,,,
+AVGO,trade,2,Brazeal Mark David,Chief Legal & Corp Affairs Ofc,sold,25000.0,387.0,9675000,,2026-06-25,,https://www.sec.gov/Archives/edgar/data/1730168/000173016826000064/xslF345X06/wk-form4_1782775021.xml,,,,,
+AVGO,trade,3,Brazeal Mark David,Chief Legal & Corp Affairs Ofc,sold,25000.0,379.19,9479700,,2026-07-08,,https://www.sec.gov/Archives/edgar/data/1730168/000173016826000066/xslF345X06/wk-form4_1783723055.xml,,,,,
+AVGO,pay,0,,,,,,,,2026-03-02,,https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm,2025-11-02,205278006.0,2268000000.0,1182.35,243.37
+AVGO,pay,1,,,,,,,,2026-03-02,,https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm,2024-11-03,2634542.0,1150000000.0,535.1,187.18
+AVGO,pay,2,,,,,,,,2026-03-02,,https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm,2023-10-29,161826161.0,768000000.0,261.58,131.38
+AVGO,pay,3,,,,,,,,2026-03-02,,https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm,2022-10-30,60606971.0,50000000.0,143.7,106.05
+AVGO,pay,4,,,,,,,,2026-03-02,,https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm,2021-10-31,60703627.0,84000000.0,156.83,144.43
+AXP,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000004962&type=4&dateb=&owner=only&count=40,,,,,
+AXP,sum,1,,,sold,422982.0,,140042155,4,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000004962&type=4&dateb=&owner=only&count=40,,,,,
+AXP,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000004962&type=4&dateb=&owner=only&count=40,,,,,
+AXP,trade,0,Squeri Stephen J,Chairman and CEO,sold,299401.0,332.16,99448560,,2026-11-04,,https://www.sec.gov/Archives/edgar/data/4962/000000496226000429/xslF345X06/form4.xml,,,,,
+AXP,trade,1,Seeger Laureen,Chief Legal Officer,sold,69860.0,328.17,22925956,,2026-11-02,,https://www.sec.gov/Archives/edgar/data/4962/000000496226000424/xslF345X06/form4.xml,,,,,
+AXP,trade,2,Marrs Anna,"Group Pres., GMNS",sold,44910.0,327.2,14694719,,2026-11-02,,https://www.sec.gov/Archives/edgar/data/4962/000000496226000422/xslF345X06/form4.xml,,,,,
+AXP,trade,3,Herena Monique,Chief Colleague Exp. Officer,sold,8811.0,337.41,2972920,,2026-08-18,,https://www.sec.gov/Archives/edgar/data/4962/000000496226000348/xslF345X06/form4.xml,,,,,
+AXP,pay,0,,,,,,,,2026-03-25,,https://www.sec.gov/Archives/edgar/data/4962/000110465926034163/tm2519434-8_def14a.htm,2025-12-31,46239805.0,95383330.0,326.0,203.0
+AXP,pay,1,,,,,,,,2026-03-25,,https://www.sec.gov/Archives/edgar/data/4962/000110465926034163/tm2519434-8_def14a.htm,2024-12-31,37164405.0,122450045.0,258.0,176.0
+AXP,pay,2,,,,,,,,2026-03-25,,https://www.sec.gov/Archives/edgar/data/4962/000110465926034163/tm2519434-8_def14a.htm,2023-12-31,35676905.0,62343130.0,161.0,135.0
+AXP,pay,3,,,,,,,,2026-03-25,,https://www.sec.gov/Archives/edgar/data/4962/000110465926034163/tm2519434-8_def14a.htm,2022-12-31,48029631.0,42946184.0,125.0,121.0
+AXP,pay,4,,,,,,,,2026-03-25,,https://www.sec.gov/Archives/edgar/data/4962/000110465926034163/tm2519434-8_def14a.htm,2021-12-31,25513922.0,49856563.0,137.0,135.0
+BA,sum,0,,,bought,11770.0,,2008915,3,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000012927&type=4&dateb=&owner=only&count=40,,,,,
+BA,sum,1,,,sold,2994.0,,523666,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000012927&type=4&dateb=&owner=only&count=40,,,,,
+BA,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000012927&type=4&dateb=&owner=only&count=40,,,,,
+BA,trade,0,Buckley Mortimer J,Director,bought,5820.0,171.55,998421,,2026-10-30,,https://www.sec.gov/Archives/edgar/data/12927/000122520826008642/xslF345X06/doc4.xml,,,,,
+BA,trade,1,Mollenkopf Steven M,Director,bought,2950.0,173.03,510427,,2026-10-30,,https://www.sec.gov/Archives/edgar/data/12927/000122520826008641/xslF345X06/doc4.xml,,,,,
+BA,trade,2,Johri Akhil,Director,bought,3000.0,166.69,500067,,2026-11-17,,https://www.sec.gov/Archives/edgar/data/12927/000122520826009059/xslF345X06/doc4.xml,,,,,
+BA,trade,3,Raymond David Christopher,"EVP, Pres. & CEO, BGS",sold,2994.0,174.91,523666,,2026-11-09,,https://www.sec.gov/Archives/edgar/data/12927/000122520826008886/xslF345X06/doc4.xml,,,,,
+BA,pay,0,,,,,,,,2026-03-06,,https://www.sec.gov/Archives/edgar/data/12927/000119312526096787/d39411ddef14a.htm,2025-12-31,23581389.0,31921725.0,101.0,230.0
+BA,pay,1,,,,,,,,2026-03-06,,https://www.sec.gov/Archives/edgar/data/12927/000119312526096787/d39411ddef14a.htm,2024-12-31,18388629.0,19904513.0,83.0,162.0
+BA,pay,2,,,,,,,,2026-03-06,,https://www.sec.gov/Archives/edgar/data/12927/000119312526096787/d39411ddef14a.htm,2023-12-31,32770519.0,44395006.0,122.0,142.0
+BA,pay,3,,,,,,,,2026-03-06,,https://www.sec.gov/Archives/edgar/data/12927/000119312526096787/d39411ddef14a.htm,2022-12-31,22597178.0,15203730.0,89.0,133.0
+BA,pay,4,,,,,,,,2026-03-06,,https://www.sec.gov/Archives/edgar/data/12927/000119312526096787/d39411ddef14a.htm,2021-12-31,21167410.0,17795369.0,94.0,113.0
+BAC,pay,0,,,,,,,,2026-03-23,,https://www.sec.gov/Archives/edgar/data/70858/000119312526118929/d43888ddef14a.htm,2025-12-31,33711521.0,53507725.0,205.0,196.0
+BAC,pay,1,,,,,,,,2026-03-23,,https://www.sec.gov/Archives/edgar/data/70858/000119312526118929/d43888ddef14a.htm,2024-12-31,28738702.0,47777368.0,160.0,148.0
+BAC,pay,2,,,,,,,,2026-03-23,,https://www.sec.gov/Archives/edgar/data/70858/000119312526118929/d43888ddef14a.htm,2023-12-31,28571192.0,32139080.0,119.0,108.0
+BAC,pay,3,,,,,,,,2026-03-23,,https://www.sec.gov/Archives/edgar/data/70858/000119312526118929/d43888ddef14a.htm,2022-12-31,30177503.0,11009642.0,114.0,109.0
+BAC,pay,4,,,,,,,,2026-03-23,,https://www.sec.gov/Archives/edgar/data/70858/000119312526118929/d43888ddef14a.htm,2021-12-31,23729169.0,49888896.0,150.0,138.0
+CAT,sum,0,,,bought,1350.0,,829025,2,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000018230&type=4&dateb=&owner=only&count=40,,,,,
+CAT,sum,1,,,sold,32401.0,,26211764,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000018230&type=4&dateb=&owner=only&count=40,,,,,
+CAT,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000018230&type=4&dateb=&owner=only&count=40,,,,,
+CAT,trade,0,Fish James C Jr,Director,bought,1000.0,620.39,620390,,2026-11-02,,https://www.sec.gov/Archives/edgar/data/18230/000110465926121809/xslF345X06/tm2628874-1_4seq1.xml,,,,,
+CAT,trade,1,MacLennan David,Director,bought,350.0,596.1,208635,,2026-11-12,,https://www.sec.gov/Archives/edgar/data/18230/000110465926127088/xslF345X06/tm2629746-1_4seq1.xml,,,,,
+CAT,trade,2,Creed Joseph E,Chief Executive Officer,sold,32401.0,808.98,26211764,,2026-08-28,,https://www.sec.gov/Archives/edgar/data/18230/000110465926104202/xslF345X06/tm2624382-1_4seq1.xml,,,,,
+CAT,pay,0,,,,,,,,2026-04-30,,https://www.sec.gov/Archives/edgar/data/18230/000130817926000358/cat014496-def14a.htm,2025-12-31,22191496.0,82309936.0,346.12,189.72
+CAT,pay,1,,,,,,,,2026-04-30,,https://www.sec.gov/Archives/edgar/data/18230/000130817926000358/cat014496-def14a.htm,2024-12-31,25261296.0,45738387.0,215.91,158.87
+CAT,pay,2,,,,,,,,2026-04-30,,https://www.sec.gov/Archives/edgar/data/18230/000130817926000358/cat014496-def14a.htm,2023-12-31,25830332.0,39641382.0,173.2,135.24
+CAT,pay,3,,,,,,,,2026-04-30,,https://www.sec.gov/Archives/edgar/data/18230/000130817926000358/cat014496-def14a.htm,2022-12-31,20607600.0,34096694.0,137.52,114.48
+CAT,pay,4,,,,,,,,2026-04-30,,https://www.sec.gov/Archives/edgar/data/18230/000130817926000358/cat014496-def14a.htm,2021-12-31,24298032.0,34172491.0,115.95,121.12
+CB,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000896159&type=4&dateb=&owner=only&count=40,,,,,
+CB,sum,1,,,sold,74870.0,,27457196,6,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000896159&type=4&dateb=&owner=only&count=40,,,,,
+CB,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000896159&type=4&dateb=&owner=only&count=40,,,,,
+CB,trade,0,Wayland Joseph F,Executive Vice President and*,sold,14694.0,379.76,5580178,,2026-12-07,,https://www.sec.gov/Archives/edgar/data/896159/000119312526491019/xslF345X06/ownership.xml,,,,,
+CB,trade,1,Greenberg Evan G,Chairman & CEO,sold,13889.0,360.02,5000322,,2026-10-29,,https://www.sec.gov/Archives/edgar/data/896159/000119312526443849/xslF345X06/ownership.xml,,,,,
+CB,trade,2,Boroughs Timothy Alan,Executive Vice President*,sold,13596.0,356.77,4850704,,2026-10-26,,https://www.sec.gov/Archives/edgar/data/896159/000119312526436146/xslF345X06/ownership.xml,,,,,
+CB,trade,3,O'Brien Frances D.,Chief Risk Officer,sold,8794.0,371.53,3267269,,2026-11-24,,https://www.sec.gov/Archives/edgar/data/896159/000119312526480255/xslF345X06/ownership.xml,,,,,
+CB,pay,0,,,,,,,,2026-04-03,,https://www.sec.gov/Archives/edgar/data/896159/000110465926039513/tm2527783-7_def14a.htm,2025-12-31,33180582.0,58465778.0,219.13,228.54
+CB,pay,1,,,,,,,,2026-04-03,,https://www.sec.gov/Archives/edgar/data/896159/000110465926039513/tm2527783-7_def14a.htm,2024-12-31,30138094.0,55361558.0,191.46,193.19
+CB,pay,2,,,,,,,,2026-04-03,,https://www.sec.gov/Archives/edgar/data/896159/000110465926039513/tm2527783-7_def14a.htm,2023-12-31,27661317.0,35703017.0,154.54,151.38
+CB,pay,3,,,,,,,,2026-04-03,,https://www.sec.gov/Archives/edgar/data/896159/000110465926039513/tm2527783-7_def14a.htm,2022-12-31,25152070.0,44160566.0,148.35,142.22
+CB,pay,4,,,,,,,,2026-04-03,,https://www.sec.gov/Archives/edgar/data/896159/000110465926039513/tm2527783-7_def14a.htm,2021-12-31,23181184.0,42028742.0,127.88,122.68
+CF,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001324404&type=4&dateb=&owner=only&count=40,,,,,
+CF,sum,1,,,sold,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001324404&type=4&dateb=&owner=only&count=40,,,,,
+CF,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001324404&type=4&dateb=&owner=only&count=40,,,,,
+CF,pay,0,,,,,,,,2026-03-17,,https://www.sec.gov/Archives/edgar/data/1324404/000110465926029482/tm261459-1_def14a.htm,2025-12-31,13711938.0,15597638.0,222.57,147.62
+CF,pay,1,,,,,,,,2026-03-17,,https://www.sec.gov/Archives/edgar/data/1324404/000110465926029482/tm261459-1_def14a.htm,2024-12-31,12296083.0,13389821.0,239.84,108.66
+CF,pay,2,,,,,,,,2026-03-17,,https://www.sec.gov/Archives/edgar/data/1324404/000110465926029482/tm261459-1_def14a.htm,2023-12-31,12899559.0,9465171.0,217.94,133.73
+CF,pay,3,,,,,,,,2026-03-17,,https://www.sec.gov/Archives/edgar/data/1324404/000110465926029482/tm261459-1_def14a.htm,2022-12-31,14279027.0,33759455.0,228.76,161.73
+CF,pay,4,,,,,,,,2026-03-17,,https://www.sec.gov/Archives/edgar/data/1324404/000110465926029482/tm261459-1_def14a.htm,2021-12-31,11685670.0,31665167.0,187.11,157.14
+CIFR,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001819989&type=4&dateb=&owner=only&count=40,,,,,
+CIFR,sum,1,,,sold,100000.0,,746000,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001819989&type=4&dateb=&owner=only&count=40,,,,,
+CIFR,sum,2,,,sold on a preset plan,225000.0,,4935375,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001819989&type=4&dateb=&owner=only&count=40,,,,,
+CIFR,trade,0,Kelly Patrick Arthur,Co-President and COO,sold,100000.0,7.46,746000,,2026-12-21,,https://www.sec.gov/Archives/edgar/data/1819989/000188761626000028/xslF345X06/wk-form4_1798070880.xml,,,,,
+CIFR,trade,1,Page Tyler,Chief Executive Officer,sold on a preset plan,225000.0,21.93,4935375,,2026-07-09,,https://www.sec.gov/Archives/edgar/data/1819989/000188762326000016/xslF345X06/wk-form4_1783720739.xml,,,,,
+CIFR,pay,0,,,,,,,,2026-04-20,,https://www.sec.gov/Archives/edgar/data/1819989/000181998926000016/cifr-20260420.htm,2025-12-31,14968623.0,155535793.0,2635.71,148.72
+CIFR,pay,1,,,,,,,,2026-04-20,,https://www.sec.gov/Archives/edgar/data/1819989/000181998926000016/cifr-20260420.htm,2024-12-31,17347733.0,28950962.0,828.57,159.56
+CIFR,pay,2,,,,,,,,2026-04-20,,https://www.sec.gov/Archives/edgar/data/1819989/000181998926000016/cifr-20260420.htm,2023-12-31,5656500.0,13868063.0,737.5,133.15
+CMCSA,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001166691&type=4&dateb=&owner=only&count=40,,,,,
+CMCSA,sum,1,,,sold,209633.0,,5416502,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001166691&type=4&dateb=&owner=only&count=40,,,,,
+CMCSA,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001166691&type=4&dateb=&owner=only&count=40,,,,,
+CMCSA,trade,0,Cavanagh Michael J,Co-CEO,sold,209633.0,25.84,5416502,,2026-12-15,,https://www.sec.gov/Archives/edgar/data/1166691/000122520826009701/xslF345X06/doc4.xml,,,,,
+CMCSA,pay,0,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/1166691/000119312526177138/cmcsa-20260424.htm,2025-12-31,35148413.0,13692402.0,65.57,96.29
+CMCSA,pay,1,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/1166691/000119312526177138/cmcsa-20260424.htm,2024-12-31,33861622.0,-1594783.0,79.33,92.14
+CMCSA,pay,2,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/1166691/000119312526177138/cmcsa-20260424.htm,2023-12-31,35473666.0,71202103.0,89.99,77.65
+CMCSA,pay,3,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/1166691/000119312526177138/cmcsa-20260424.htm,2022-12-31,32069850.0,-4091854.0,69.73,70.97
+CMCSA,pay,4,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/1166691/000119312526177138/cmcsa-20260424.htm,2021-12-31,33978581.0,31854876.0,97.78,91.76
+COF,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000927628&type=4&dateb=&owner=only&count=40,,,,,
+COF,sum,1,,,sold,8960.0,,1928980,2,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000927628&type=4&dateb=&owner=only&count=40,,,,,
+COF,sum,2,,,sold on a preset plan,231523.0,,47247824,7,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000927628&type=4&dateb=&owner=only&count=40,,,,,
+COF,trade,0,Zamsky Michael,Chief Credit & Fin'l Risk Off.,sold,5473.0,218.02,1193223,,2026-08-10,,https://www.sec.gov/Archives/edgar/data/927628/000193826126000008/xslF345X06/wk-form4_1786479329.xml,,,,,
+COF,trade,1,Golden Timothy P,"SVP, Chief Accounting Officer",sold,3487.0,211.0,735757,,2026-07-29,,https://www.sec.gov/Archives/edgar/data/927628/000170686526000007/xslF345X06/wk-form4_1785444712.xml,,,,,
+COF,trade,2,Fairbank Richard D,Chairman and CEO,sold on a preset plan,90743.0,204.86,18589425,,2026-11-04,,https://www.sec.gov/Archives/edgar/data/927628/000123803226000013/xslF345X06/wk-form4_1793999332.xml,,,,,
+COF,trade,3,Fairbank Richard D,Chairman and CEO,sold on a preset plan,90743.0,202.86,18407891,,2026-10-27,,https://www.sec.gov/Archives/edgar/data/927628/000123803226000010/xslF345X06/wk-form4_1793304389.xml,,,,,
+COF,pay,0,,,,,,,,2026-03-25,,https://www.sec.gov/Archives/edgar/data/927628/000119312526124131/d701179ddef14a.htm,2025-12-31,64971137.0,94125501.0,268.21,203.47
+COF,pay,1,,,,,,,,2026-03-25,,https://www.sec.gov/Archives/edgar/data/927628/000119312526124131/d701179ddef14a.htm,2024-12-31,30829070.0,56390154.0,189.44,173.9
+COF,pay,2,,,,,,,,2026-03-25,,https://www.sec.gov/Archives/edgar/data/927628/000119312526124131/d701179ddef14a.htm,2023-12-31,28589573.0,56015379.0,137.03,133.2
+COF,pay,3,,,,,,,,2026-03-25,,https://www.sec.gov/Archives/edgar/data/927628/000119312526124131/d701179ddef14a.htm,2022-12-31,27605311.0,758823.0,94.95,118.77
+COF,pay,4,,,,,,,,2026-03-25,,https://www.sec.gov/Archives/edgar/data/927628/000119312526124131/d701179ddef14a.htm,2021-12-31,20457553.0,44692866.0,145.28,132.75
+COP,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001163165&type=4&dateb=&owner=only&count=40,,,,,
+COP,sum,1,,,sold,30437.0,,4107064,4,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001163165&type=4&dateb=&owner=only&count=40,,,,,
+COP,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001163165&type=4&dateb=&owner=only&count=40,,,,,
+COP,trade,0,Rose Kelly Brunetti,SVP & General Counsel,sold,15000.0,134.51,2017725,,2026-08-20,,https://www.sec.gov/Archives/edgar/data/1163165/000119312526361073/xslF345X06/ownership.xml,,,,,
+COP,trade,1,Lundquist Andrew D,Senior Vice President,sold,9487.0,135.15,1282168,,2026-08-21,,https://www.sec.gov/Archives/edgar/data/1163165/000119312526362752/xslF345X06/ownership.xml,,,,,
+COP,trade,2,McRaven William H.,Director,sold,5768.0,135.58,782025,,2026-11-25,,https://www.sec.gov/Archives/edgar/data/1163165/000119312526482117/xslF345X06/ownership.xml,,,,,
+COP,trade,3,Kinney Shannon Browning,SVP & General Counsel,sold,182.0,138.16,25145,,2026-12-03,,https://www.sec.gov/Archives/edgar/data/1163165/000119312526488401/xslF345X06/ownership.xml,,,,,
+COP,pay,0,,,,,,,,2026-03-30,,https://www.sec.gov/Archives/edgar/data/1163165/000110465926036366/tm2523177-3_def14a.htm,2025-12-31,23450085.0,22778058.0,279.04,285.59
+COP,pay,1,,,,,,,,2026-03-30,,https://www.sec.gov/Archives/edgar/data/1163165/000110465926036366/tm2523177-3_def14a.htm,2024-12-31,23116284.0,12303427.0,285.61,260.85
+COP,pay,2,,,,,,,,2026-03-30,,https://www.sec.gov/Archives/edgar/data/1163165/000110465926036366/tm2523177-3_def14a.htm,2023-12-31,20770673.0,35636692.0,325.04,250.57
+COP,pay,3,,,,,,,,2026-03-30,,https://www.sec.gov/Archives/edgar/data/1163165/000110465926036366/tm2523177-3_def14a.htm,2022-12-31,19972339.0,74688355.0,317.26,273.91
+COP,pay,4,,,,,,,,2026-03-30,,https://www.sec.gov/Archives/edgar/data/1163165/000110465926036366/tm2523177-3_def14a.htm,2021-12-31,23886640.0,59903247.0,185.98,159.24
+CORZ,pay,0,,,,,,,,2026-03-31,,https://www.sec.gov/Archives/edgar/data/1839341/000119312526134857/d119389ddef14a.htm,2025-12-31,22923204.0,74800401.0,423.26,152.17
+CORZ,pay,1,,,,,,,,2026-03-31,,https://www.sec.gov/Archives/edgar/data/1839341/000119312526134857/d119389ddef14a.htm,2024-12-31,41938321.0,58399480.0,408.43,124.73
+COST,pay,0,,,,,,,,2026-12-09,,https://www.sec.gov/Archives/edgar/data/909832/000090983226000176/cost-20261209.htm,2026-08-30,14915361.0,15479525.0,221.45,97.56
+COST,pay,1,,,,,,,,2026-12-09,,https://www.sec.gov/Archives/edgar/data/909832/000090983226000176/cost-20261209.htm,2025-08-31,13932597.0,15633675.0,219.67,93.85
+COST,pay,2,,,,,,,,2026-12-09,,https://www.sec.gov/Archives/edgar/data/909832/000090983226000176/cost-20261209.htm,2024-09-01,16049870.0,29445370.0,206.75,83.74
+COST,pay,3,,,,,,,,2026-12-09,,https://www.sec.gov/Archives/edgar/data/909832/000090983226000176/cost-20261209.htm,2023-09-03,16870623.0,18733773.0,122.55,69.79
+COST,pay,4,,,,,,,,2026-12-09,,https://www.sec.gov/Archives/edgar/data/909832/000090983226000176/cost-20261209.htm,2022-08-28,9905070.0,11868875.0,118.85,69.39
+CRM,pay,0,,,,,,,,2026-04-16,,https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm,2026-01-31,49379252.0,-49207128.0,94.12,256.61
+CRM,pay,1,,,,,,,,2026-04-16,,https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm,2025-01-31,55074656.0,87075724.0,151.49,197.73
+CRM,pay,2,,,,,,,,2026-04-16,,https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm,2024-01-31,39642173.0,100570098.0,124.62,150.6
+CRM,pay,3,,,,,,,,2026-04-16,,https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm,2023-01-31,29868893.0,-15648986.0,74.47,97.23
+CRM,pay,4,,,,,,,,2026-04-16,,https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm,2022-01-31,28602112.0,31528547.0,103.13,125.39
+CSCO,pay,0,,,,,,,,2026-10-29,,https://www.sec.gov/Archives/edgar/data/858877/000130817926000439/csco-20261029.htm,2026-07-25,48527813.0,132209757.0,237.22,253.2
+CSCO,pay,1,,,,,,,,2026-10-29,,https://www.sec.gov/Archives/edgar/data/858877/000130817926000439/csco-20261029.htm,2025-07-26,52838751.0,94076610.0,139.84,199.0
+CSCO,pay,2,,,,,,,,2026-10-29,,https://www.sec.gov/Archives/edgar/data/858877/000130817926000439/csco-20261029.htm,2024-07-27,39202654.0,16581418.0,94.85,159.91
+CSCO,pay,3,,,,,,,,2026-10-29,,https://www.sec.gov/Archives/edgar/data/858877/000130817926000439/csco-20261029.htm,2023-07-29,31843708.0,74562431.0,99.97,119.7
+CSCO,pay,4,,,,,,,,2026-10-29,,https://www.sec.gov/Archives/edgar/data/858877/000130817926000439/csco-20261029.htm,2022-07-30,29283936.0,6127283.0,84.33,94.49
+CVX,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000093410&type=4&dateb=&owner=only&count=40,,,,,
+CVX,sum,1,,,sold,1313855.0,,260064930,7,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000093410&type=4&dateb=&owner=only&count=40,,,,,
+CVX,sum,2,,,sold on a preset plan,43100.0,,9766243,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000093410&type=4&dateb=&owner=only&count=40,,,,,
+CVX,trade,0,Hess John B,Director,sold,810665.0,194.12,157368733,,2026-08-03,,https://www.sec.gov/Archives/edgar/data/93410/000009341026000164/xslF345X06/form4.xml,,,,,
+CVX,trade,1,Wirth Michael K,Chairman and CEO,sold,317100.0,200.46,63566861,,2026-08-14,,https://www.sec.gov/Archives/edgar/data/93410/000009341026000173/xslF345X06/form4.xml,,,,,
+CVX,trade,2,Nelson Mark A,Vice Chairman,sold,112000.0,210.48,23573304,,2026-11-10,,https://www.sec.gov/Archives/edgar/data/93410/000009341026000202/xslF345X06/form4.xml,,,,,
+CVX,trade,3,Gustavson Jeff B,"President, New Energies",sold,24439.0,230.71,5638275,,2026-11-02,,https://www.sec.gov/Archives/edgar/data/93410/000009341026000198/xslF345X06/form4.xml,,,,,
+CVX,pay,0,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm,2025-12-31,26828240.0,17696603.0,222.0,275.0
+CVX,pay,1,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm,2024-12-31,32716940.0,32819290.0,202.0,230.0
+CVX,pay,2,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm,2023-12-31,27385655.0,-23775565.0,199.0,228.0
+CVX,pay,3,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm,2022-12-31,24192742.0,87365079.0,231.0,218.0
+CVX,pay,4,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm,2021-12-31,22610285.0,54351572.0,146.0,139.0
+DAL,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000027904&type=4&dateb=&owner=only&count=40,,,,,
+DAL,sum,1,,,sold,497444.0,,45180424,6,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000027904&type=4&dateb=&owner=only&count=40,,,,,
+DAL,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000027904&type=4&dateb=&owner=only&count=40,,,,,
+DAL,trade,0,Bastian Edward H,Chief Executive Officer,sold,206510.0,92.8,19163302,,2026-08-04,,https://www.sec.gov/Archives/edgar/data/27904/000168316826006000/xslF345X06/ownership.xml,,,,,
+DAL,trade,1,Bastian Edward H,Chief Executive Officer,sold,50000.0,82.0,4100000,,2026-10-29,,https://www.sec.gov/Archives/edgar/data/27904/000168316826008205/xslF345X06/ownership.xml,,,,,
+DAL,trade,2,Carter Peter W,President,sold,44950.0,89.29,4013451,,2026-11-04,,https://www.sec.gov/Archives/edgar/data/27904/000168316826008387/xslF345X06/ownership.xml,,,,,
+DAL,trade,3,Sear Steven M,EVP - Global Sales & Distrib,sold,40460.0,93.55,3785154,,2026-08-05,,https://www.sec.gov/Archives/edgar/data/27904/000168316826006058/xslF345X06/ownership.xml,,,,,
+DAL,pay,0,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/27904/000130817926000345/dal014970-def14a.htm,2025-12-31,19222401.0,105500600.0,177.0,88.0
+DAL,pay,1,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/27904/000130817926000345/dal014970-def14a.htm,2024-12-31,27117069.0,56429052.0,152.0,83.0
+DAL,pay,2,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/27904/000130817926000345/dal014970-def14a.htm,2023-12-31,34214328.0,39811315.0,101.0,83.0
+DAL,pay,3,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/27904/000130817926000345/dal014970-def14a.htm,2022-12-31,9606387.0,7613922.0,82.0,64.0
+DAL,pay,4,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/27904/000130817926000345/dal014970-def14a.htm,2021-12-31,12360420.0,11616466.0,97.0,98.0
+DE,pay,0,,,,,,,,2026-01-14,,https://www.sec.gov/Archives/edgar/data/315189/000110465926003618/de-20260225xdef14a.htm,2025-11-02,27925424.0,14950301.0,217.99,221.76
+DE,pay,1,,,,,,,,2026-01-14,,https://www.sec.gov/Archives/edgar/data/315189/000110465926003618/de-20260225xdef14a.htm,2024-10-27,27801672.0,31011148.0,189.96,190.66
+DE,pay,2,,,,,,,,2026-01-14,,https://www.sec.gov/Archives/edgar/data/315189/000110465926003618/de-20260225xdef14a.htm,2023-10-29,26722519.0,28995124.0,165.72,133.62
+DE,pay,3,,,,,,,,2026-01-14,,https://www.sec.gov/Archives/edgar/data/315189/000110465926003618/de-20260225xdef14a.htm,2022-10-30,20300151.0,38631080.0,179.84,128.81
+DE,pay,4,,,,,,,,2026-01-14,,https://www.sec.gov/Archives/edgar/data/315189/000110465926003618/de-20260225xdef14a.htm,2021-10-31,19912826.0,48000087.0,153.17,139.83
+DIS,pay,0,,,,,,,,2026-01-22,,https://www.sec.gov/Archives/edgar/data/1744489/000174448926000013/dis-20260122.htm,2025-09-27,45842574.0,63461475.0,94.13,224.99
+DIS,pay,1,,,,,,,,2026-01-22,,https://www.sec.gov/Archives/edgar/data/1744489/000174448926000013/dis-20260122.htm,2024-09-28,41114015.0,40704301.0,78.96,180.06
+DIS,pay,2,,,,,,,,2026-01-22,,https://www.sec.gov/Archives/edgar/data/1744489/000174448926000013/dis-20260122.htm,2023-09-30,31587166.0,21754776.0,66.14,128.38
+DIS,pay,3,,,,,,,,2026-01-22,,https://www.sec.gov/Archives/edgar/data/1744489/000174448926000013/dis-20260122.htm,2022-10-01,24183003.0,2102205.0,76.97,96.57
+DIS,pay,4,,,,,,,,2026-01-22,,https://www.sec.gov/Archives/edgar/data/1744489/000174448926000013/dis-20260122.htm,2021-10-02,32464293.0,41482221.0,143.62,130.93
+DVN,sum,0,,,bought,3913.0,,199876,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001090012&type=4&dateb=&owner=only&count=40,,,,,
+DVN,sum,1,,,sold,6756.0,,344218,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001090012&type=4&dateb=&owner=only&count=40,,,,,
+DVN,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001090012&type=4&dateb=&owner=only&count=40,,,,,
+DVN,trade,0,Gaspar Clay M,PRESIDENT AND CEO,bought,3913.0,51.08,199876,,2026-09-14,,https://www.sec.gov/Archives/edgar/data/1090012/000109001226000124/xslF345X06/form4.xml,,,,,
+DVN,trade,1,Lowe Robert Ferrall Iii,EVP EXPLORATION & PRODUCTION,sold,6756.0,50.95,344218,,2026-09-14,,https://www.sec.gov/Archives/edgar/data/1090012/000109001226000123/xslF345X06/form4.xml,,,,,
+DVN,pay,0,,,,,,,,2026-05-28,,https://www.sec.gov/Archives/edgar/data/1090012/000110465926067065/tm261373-2_def14a.htm,2025-12-31,12566.0,13660.0,292.0,242.0
+DVN,pay,1,,,,,,,,2026-05-28,,https://www.sec.gov/Archives/edgar/data/1090012/000110465926067065/tm261373-2_def14a.htm,2024-12-31,17040.0,6709.0,163.0,157.0
+DVN,pay,2,,,,,,,,2026-05-28,,https://www.sec.gov/Archives/edgar/data/1090012/000110465926067065/tm261373-2_def14a.htm,2023-12-31,14883.0,814.0,226.0,152.0
+DVN,pay,3,,,,,,,,2026-05-28,,https://www.sec.gov/Archives/edgar/data/1090012/000110465926067065/tm261373-2_def14a.htm,2022-12-31,14525.0,41216.0,285.0,143.0
+DVN,pay,4,,,,,,,,2026-05-28,,https://www.sec.gov/Archives/edgar/data/1090012/000110465926067065/tm261373-2_def14a.htm,2021-12-31,11915.0,48059.0,191.0,121.0
+EOG,pay,0,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/821189/000110465926036125/eog-20260520xdef14a.htm,2025-12-31,17576636.0,10130594.0,268.0,282.89
+EOG,pay,1,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/821189/000110465926036125/eog-20260520xdef14a.htm,2024-12-31,16214625.0,17100529.0,302.39,280.65
+EOG,pay,2,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/821189/000110465926036125/eog-20260520xdef14a.htm,2023-12-31,14558772.0,11497316.0,289.92,296.63
+EOG,pay,3,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/821189/000110465926036125/eog-20260520xdef14a.htm,2022-12-31,12641202.0,18973135.0,295.91,296.53
+EOG,pay,4,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/821189/000110465926036125/eog-20260520xdef14a.htm,2021-12-31,9752887.0,23431751.0,188.62,187.09
+FANG,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001539838&type=4&dateb=&owner=only&count=40,,,,,
+FANG,sum,1,,,sold,117826.0,,23984311,7,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001539838&type=4&dateb=&owner=only&count=40,,,,,
+FANG,sum,2,,,sold on a preset plan,66666.0,,12738215,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001539838&type=4&dateb=&owner=only&count=40,,,,,
+FANG,trade,0,Stice Travis D.,Director,sold,75000.0,204.31,15323272,,2026-09-11,,https://www.sec.gov/Archives/edgar/data/1539838/000153983826000160/xslF345X06/wk-form4_1789416421.xml,,,,,
+FANG,trade,1,Van't Hof Matthew Kaes,Chief Executive Officer,sold,10000.0,214.66,2146608,,2026-08-20,,https://www.sec.gov/Archives/edgar/data/1539838/000153983826000154/xslF345X06/wk-form4_1787601703.xml,,,,,
+FANG,trade,2,Wesson Daniel N,Exec. VP & COO,sold,7500.0,215.21,1614054,,2026-08-20,,https://www.sec.gov/Archives/edgar/data/1539838/000153983826000153/xslF345X06/wk-form4_1787601697.xml,,,,,
+FANG,trade,3,Dick Teresa L.,"EVP Accounting, Assist. Sec.",sold,5000.0,210.0,1050000,,2026-09-15,,https://www.sec.gov/Archives/edgar/data/1539838/000153983826000165/xslF345X06/wk-form4_1789675425.xml,,,,,
+FANG,pay,0,,,,,,,,2026-04-09,,https://www.sec.gov/Archives/edgar/data/1539838/000130817926000242/fang015366-def14a.htm,2025-12-31,20502775.0,16582404.0,383.98,269.59
+FANG,pay,1,,,,,,,,2026-04-09,,https://www.sec.gov/Archives/edgar/data/1539838/000130817926000242/fang015366-def14a.htm,2024-12-31,21324079.0,29117415.0,406.86,283.83
+FANG,pay,2,,,,,,,,2026-04-09,,https://www.sec.gov/Archives/edgar/data/1539838/000130817926000242/fang015366-def14a.htm,2023-12-31,17583386.0,34309377.0,368.65,313.17
+FANG,pay,3,,,,,,,,2026-04-09,,https://www.sec.gov/Archives/edgar/data/1539838/000130817926000242/fang015366-def14a.htm,2022-12-31,17152470.0,17650787.0,308.19,322.61
+FANG,pay,4,,,,,,,,2026-04-09,,https://www.sec.gov/Archives/edgar/data/1539838/000130817926000242/fang015366-def14a.htm,2021-12-31,13529128.0,23965903.0,227.44,189.49
+FDX,pay,0,,,,,,,,2026-08-17,,https://www.sec.gov/Archives/edgar/data/1048911/000110465926097836/tm2531093-3_def14a.htm,2026-05-31,27554018.0,51307097.0,144.29,135.97
+FDX,pay,1,,,,,,,,2026-08-17,,https://www.sec.gov/Archives/edgar/data/1048911/000110465926097836/tm2531093-3_def14a.htm,2025-05-31,12873691.0,7273193.0,74.76,93.26
+FDX,pay,2,,,,,,,,2026-08-17,,https://www.sec.gov/Archives/edgar/data/1048911/000110465926097836/tm2531093-3_def14a.htm,2024-05-31,12382507.0,15909634.0,85.24,96.74
+FDX,pay,3,,,,,,,,2026-08-17,,https://www.sec.gov/Archives/edgar/data/1048911/000110465926097836/tm2531093-3_def14a.htm,2023-05-31,13249823.0,12796020.0,71.69,87.08
+FDX,pay,4,,,,,,,,2026-08-17,,https://www.sec.gov/Archives/edgar/data/1048911/000110465926097836/tm2531093-3_def14a.htm,2022-05-31,10596150.0,-19560048.0,72.2,90.8
+GD,pay,0,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/40533/000130817926000168/gd014595-def14a.htm,2025-12-31,25924082.0,51230765.0,253.0,230.0
+GD,pay,1,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/40533/000130817926000168/gd014595-def14a.htm,2024-12-31,23794702.0,25948804.0,194.0,162.0
+GD,pay,2,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/40533/000130817926000168/gd014595-def14a.htm,2023-12-31,22582776.0,31647903.0,187.0,142.0
+GD,pay,3,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/40533/000130817926000168/gd014595-def14a.htm,2022-12-31,21478167.0,48651910.0,175.0,133.0
+GD,pay,4,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/40533/000130817926000168/gd014595-def14a.htm,2021-12-31,23553861.0,42557364.0,144.0,113.0
+GE,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000040545&type=4&dateb=&owner=only&count=40,,,,,
+GE,sum,1,,,sold,36674.0,,12757638,3,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000040545&type=4&dateb=&owner=only&count=40,,,,,
+GE,sum,2,,,sold on a preset plan,18200.0,,6218012,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000040545&type=4&dateb=&owner=only&count=40,,,,,
+GE,trade,0,Giglietti Robert M.,Vice President,sold,14796.0,332.54,4920327,,2026-11-04,,https://www.sec.gov/Archives/edgar/data/40545/000195306326000011/xslF345X06/wk-form4_1793912986.xml,,,,,
+GE,trade,1,Giglietti Robert M.,Vice President,sold,10242.0,369.92,3788752,,2026-08-11,,https://www.sec.gov/Archives/edgar/data/40545/000195306326000009/xslF345X06/wk-form4_1786565044.xml,,,,,
+GE,trade,2,Ali Mohamed,Senior Vice President,sold,8096.0,353.71,2863613,,2026-07-24,,https://www.sec.gov/Archives/edgar/data/40545/000205295126000007/xslF345X06/wk-form4_1785269156.xml,,,,,
+GE,trade,3,Procacci Riccardo,Senior Vice President,sold,2023.0,324.84,657151,,2026-11-17,,https://www.sec.gov/Archives/edgar/data/40545/000201592926000009/xslF345X06/wk-form4_1795036254.xml,,,,,
+GE,pay,0,,,,,,,,2026-03-12,,https://www.sec.gov/Archives/edgar/data/40545/000004054526000018/ge-20260312.htm,2025-12-31,45616160.0,213466111.0,586.0,189.0
+GE,pay,1,,,,,,,,2026-03-12,,https://www.sec.gov/Archives/edgar/data/40545/000004054526000018/ge-20260312.htm,2024-12-31,88954586.0,284666600.0,316.0,158.0
+GE,pay,2,,,,,,,,2026-03-12,,https://www.sec.gov/Archives/edgar/data/40545/000004054526000018/ge-20260312.htm,2023-12-31,14698285.0,182548275.0,191.0,135.0
+GE,pay,3,,,,,,,,2026-03-12,,https://www.sec.gov/Archives/edgar/data/40545/000004054526000018/ge-20260312.htm,2022-12-31,8198024.0,-23798500.0,98.0,114.0
+GE,pay,4,,,,,,,,2026-03-12,,https://www.sec.gov/Archives/edgar/data/40545/000004054526000018/ge-20260312.htm,2021-12-31,22663449.0,21302944.0,110.0,121.0
+GOOGL,pay,0,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm,2025-12-31,10906079.0,213903156.0,360.95,138.27
+GOOGL,pay,1,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm,2024-12-31,10800694.0,215748120.0,218.2,115.41
+GOOGL,pay,2,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm,2023-12-31,8802824.0,235105454.0,160.89,86.6
+GOOGL,pay,3,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm,2022-12-31,225985145.0,115820786.0,101.3,59.35
+GOOGL,pay,4,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm,2021-12-31,6322599.0,267277583.0,165.17,97.88
+GS,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000886982&type=4&dateb=&owner=only&count=40,,,,,
+GS,sum,1,,,sold,13825.0,,12716935,2,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000886982&type=4&dateb=&owner=only&count=40,,,,,
+GS,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000886982&type=4&dateb=&owner=only&count=40,,,,,
+GS,trade,0,Solomon David M,Chairman of the Board and CEO,sold,12000.0,910.72,10928695,,2026-10-27,,https://www.sec.gov/Archives/edgar/data/886982/000169370926000011/xslF345X06/wk-form4_1793135541.xml,,,,,
+GS,trade,1,Leslie Ericka T,Chief Administrative Officer,sold,600.0,1033.8,620280,,2026-08-28,,https://www.sec.gov/Archives/edgar/data/886982/000191038826000010/xslF345X06/wk-form4_1788293040.xml,,,,,
+GS,trade,2,Leslie Ericka T,Chief Administrative Officer,sold,250.0,1151.8,287951,,2026-07-15,,https://www.sec.gov/Archives/edgar/data/886982/000191038826000005/xslF345X06/wk-form4_1784318618.xml,,,,,
+GS,trade,3,Leslie Ericka T,Chief Administrative Officer,sold,300.0,812.32,243697,,2026-11-27,,https://www.sec.gov/Archives/edgar/data/886982/000191038826000018/xslF345X06/wk-form4_1796159003.xml,,,,,
+GS,pay,0,,,,,,,,2026-03-20,,https://www.sec.gov/Archives/edgar/data/886982/000119312526117433/gs-20260319.htm,2025-12-31,118891684.0,309806309.0,375.0,203.0
+GS,pay,1,,,,,,,,2026-03-20,,https://www.sec.gov/Archives/edgar/data/886982/000119312526117433/gs-20260319.htm,2024-12-31,31290110.0,119993627.0,240.0,176.0
+GS,pay,2,,,,,,,,2026-03-20,,https://www.sec.gov/Archives/edgar/data/886982/000119312526117433/gs-20260319.htm,2023-12-31,27003260.0,12679678.0,158.0,135.0
+GS,pay,3,,,,,,,,2026-03-20,,https://www.sec.gov/Archives/edgar/data/886982/000119312526117433/gs-20260319.htm,2022-12-31,32165331.0,27305561.0,136.0,121.0
+GS,pay,4,,,,,,,,2026-03-20,,https://www.sec.gov/Archives/edgar/data/886982/000119312526117433/gs-20260319.htm,2021-12-31,40682451.0,97365822.0,148.0,135.0
+GTLB,sum,0,,,bought,6865.0,,247761,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001653482&type=4&dateb=&owner=only&count=40,,,,,
+GTLB,sum,1,,,sold,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001653482&type=4&dateb=&owner=only&count=40,,,,,
+GTLB,sum,2,,,sold on a preset plan,2551083.0,,122292808,3,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001653482&type=4&dateb=&owner=only&count=40,,,,,
+GTLB,trade,0,Staples William,Chief Executive Officer,bought,2677.0,46.62,124802,,2026-09-30,,https://www.sec.gov/Archives/edgar/data/1653482/000165348226000174/xslF345X06/wk-form4_1790887592.xml,,,,,
+GTLB,trade,1,Staples William,Chief Executive Officer,bought,4188.0,29.36,122960,,2026-06-30,,https://www.sec.gov/Archives/edgar/data/1653482/000165348226000141/xslF345X06/wk-form4_1782943530.xml,,,,,
+GTLB,trade,2,Sijbrandij Sytse,Director,sold on a preset plan,2116200.0,47.77,101089788,,2026-09-28,,https://www.sec.gov/Archives/edgar/data/1653482/000165348226000170/xslF345X06/wk-form4_1790635890.xml,,,,,
+GTLB,trade,3,Sijbrandij Sytse,Director,sold on a preset plan,116200.0,53.27,6190375,,2026-10-19,,https://www.sec.gov/Archives/edgar/data/1653482/000165348226000176/xslF345X06/wk-form4_1792614191.xml,,,,,
+GTLB,pay,0,,,,,,,,2026-05-01,,https://www.sec.gov/Archives/edgar/data/1653482/000165348226000085/gtlb-20260501.htm,2026-01-31,1047060.0,-28969282.0,33.67,212.8
+GTLB,pay,1,,,,,,,,2026-05-01,,https://www.sec.gov/Archives/edgar/data/1653482/000165348226000085/gtlb-20260501.htm,2025-01-31,39082244.0,46550767.0,70.0,169.0
+GTLB,pay,2,,,,,,,,2026-05-01,,https://www.sec.gov/Archives/edgar/data/1653482/000165348226000085/gtlb-20260501.htm,2024-01-31,3600.0,97396301.0,68.0,133.0
+GTLB,pay,3,,,,,,,,2026-05-01,,https://www.sec.gov/Archives/edgar/data/1653482/000165348226000085/gtlb-20260501.htm,2023-01-31,3600.0,-57377922.0,48.0,88.0
+GTLB,pay,4,,,,,,,,2026-05-01,,https://www.sec.gov/Archives/edgar/data/1653482/000165348226000085/gtlb-20260501.htm,2022-01-31,27289978.0,146867481.0,62.0,105.0
+HD,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000354950&type=4&dateb=&owner=only&count=40,,,,,
+HD,sum,1,,,sold,44615.0,,15242309,6,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000354950&type=4&dateb=&owner=only&count=40,,,,,
+HD,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000354950&type=4&dateb=&owner=only&count=40,,,,,
+HD,trade,0,Decker Edward P.,Chair,sold,19350.0,338.53,6550556,,2026-11-18,,https://www.sec.gov/Archives/edgar/data/354950/000035495026000188/xslF345X06/wk-form4_1795213546.xml,,,,,
+HD,trade,1,Campbell Ann Marie,President & COO,sold,12436.0,346.77,4312400,,2026-11-25,,https://www.sec.gov/Archives/edgar/data/354950/000035495026000192/xslF345X06/wk-form4_1795641486.xml,,,,,
+HD,trade,2,McPhail Richard V,EVP & CFO,sold,5989.0,348.4,2086568,,2026-08-19,,https://www.sec.gov/Archives/edgar/data/354950/000035495026000152/xslF345X06/wk-form4_1787344336.xml,,,,,
+HD,trade,3,Roseborough Teresa Wynn,"EVP, Gen. Counsel & Corp. Sec.",sold,3000.0,346.68,1040040,,2026-11-23,,https://www.sec.gov/Archives/edgar/data/354950/000035495026000191/xslF345X06/wk-form4_1795641444.xml,,,,,
+HD,pay,0,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/354950/000035495026000090/hd-20260406.htm,2026-02-01,16191127.0,12120694.0,156.3,164.1
+HD,pay,1,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/354950/000035495026000090/hd-20260406.htm,2025-02-02,15574678.0,20017546.0,203.8,227.9
+HD,pay,2,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/354950/000035495026000090/hd-20260406.htm,2024-01-28,14419252.0,18272399.0,171.6,165.2
+HD,pay,3,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/354950/000035495026000090/hd-20260406.htm,2023-01-29,14619789.0,7501985.0,148.8,124.0
+HD,pay,4,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/354950/000035495026000090/hd-20260406.htm,2022-01-30,13059751.0,51702946.0,168.0,149.7
+HIG,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000874766&type=4&dateb=&owner=only&count=40,,,,,
+HIG,sum,1,,,sold,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000874766&type=4&dateb=&owner=only&count=40,,,,,
+HIG,sum,2,,,sold on a preset plan,31597.0,,4289293,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000874766&type=4&dateb=&owner=only&count=40,,,,,
+HIG,trade,0,Costello Beth Ann,EVP and CFO,sold on a preset plan,31597.0,135.75,4289293,,2026-11-02,,https://www.sec.gov/Archives/edgar/data/874766/000122520826008664/xslF345X06/doc4.xml,,,,,
+HIG,pay,0,,,,,,,,2026-04-09,,https://www.sec.gov/Archives/edgar/data/874766/000087476626000025/hig-20260409.htm,2025-12-31,22114212.0,48028798.0,312.0,210.0
+HIG,pay,1,,,,,,,,2026-04-09,,https://www.sec.gov/Archives/edgar/data/874766/000087476626000025/hig-20260409.htm,2024-12-31,19343348.0,48649863.0,244.0,202.0
+HIG,pay,2,,,,,,,,2026-04-09,,https://www.sec.gov/Archives/edgar/data/874766/000087476626000025/hig-20260409.htm,2023-12-31,16408250.0,11750729.0,176.0,159.0
+HIG,pay,3,,,,,,,,2026-04-09,,https://www.sec.gov/Archives/edgar/data/874766/000087476626000025/hig-20260409.htm,2022-12-31,16086469.0,26534011.0,162.0,146.0
+HIG,pay,4,,,,,,,,2026-04-09,,https://www.sec.gov/Archives/edgar/data/874766/000087476626000025/hig-20260409.htm,2021-12-31,15824348.0,38804005.0,144.0,132.0
+HIPO,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001828105&type=4&dateb=&owner=only&count=40,,,,,
+HIPO,sum,1,,,sold,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001828105&type=4&dateb=&owner=only&count=40,,,,,
+HIPO,sum,2,,,sold on a preset plan,38258.0,,1290365,4,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001828105&type=4&dateb=&owner=only&count=40,,,,,
+HIPO,trade,0,Boettcher Laura,Chief Operating Officer,sold on a preset plan,5867.0,37.37,219235,,2026-11-16,,https://www.sec.gov/Archives/edgar/data/1828105/000214036526000006/xslF345X06/primarydocument.xml,,,,,
+HIPO,trade,1,McCathron Richard,Chief Executive Officer,sold on a preset plan,5000.0,35.25,176250,,2026-11-09,,https://www.sec.gov/Archives/edgar/data/1828105/000129417226000023/xslF345X06/primarydocument.xml,,,,,
+HIPO,trade,2,McCathron Richard,Chief Executive Officer,sold on a preset plan,5000.0,34.18,170900,,2026-10-09,,https://www.sec.gov/Archives/edgar/data/1828105/000129417226000021/xslF345X06/primarydocument.xml,,,,,
+HIPO,trade,3,McCathron Richard,Chief Executive Officer,sold on a preset plan,5000.0,32.23,161150,,2026-09-09,,https://www.sec.gov/Archives/edgar/data/1828105/000129417226000019/xslF345X06/primarydocument.xml,,,,,
+HIPO,pay,0,,,,,,,,2026-04-22,,https://www.sec.gov/Archives/edgar/data/1828105/000119312526170319/d48732ddef14a.htm,2025-12-31,5997265.0,6233558.0,221.18,191.86
+HIPO,pay,1,,,,,,,,2026-04-22,,https://www.sec.gov/Archives/edgar/data/1828105/000119312526170319/d48732ddef14a.htm,2024-12-31,2849375.0,6549271.0,196.84,189.95
+HIPO,pay,2,,,,,,,,2026-04-22,,https://www.sec.gov/Archives/edgar/data/1828105/000119312526170319/d48732ddef14a.htm,2023-12-31,2660000.0,2025520.0,67.06,132.6
+HON,pay,0,,,,,,,,2026-04-10,,https://www.sec.gov/Archives/edgar/data/773840/000077384026000029/hon-20260409.htm,2025-12-31,20381435.0,10865674.0,107.8,189.1
+HON,pay,1,,,,,,,,2026-04-10,,https://www.sec.gov/Archives/edgar/data/773840/000077384026000029/hon-20260409.htm,2024-12-31,18277193.0,21623963.0,115.09,158.45
+HON,pay,2,,,,,,,,2026-04-10,,https://www.sec.gov/Archives/edgar/data/773840/000077384026000029/hon-20260409.htm,2023-12-31,23029368.0,21520786.0,104.61,135.07
+HON,pay,3,,,,,,,,2026-04-10,,https://www.sec.gov/Archives/edgar/data/773840/000077384026000029/hon-20260409.htm,2022-12-31,25437598.0,36729811.0,104.59,114.34
+HON,pay,4,,,,,,,,2026-04-10,,https://www.sec.gov/Archives/edgar/data/773840/000077384026000029/hon-20260409.htm,2021-12-31,26100120.0,15687973.0,99.71,121.08
+HOOD,pay,0,,,,,,,,2026-04-22,,https://www.sec.gov/Archives/edgar/data/1783879/000178387926000053/hood-20260422.htm,2025-12-31,3004978.0,1020806245.0,324.81,116.53
+HOOD,pay,1,,,,,,,,2026-04-22,,https://www.sec.gov/Archives/edgar/data/1783879/000178387926000053/hood-20260422.htm,2024-12-31,2137451.0,91877214.0,107.01,116.92
+HOOD,pay,2,,,,,,,,2026-04-22,,https://www.sec.gov/Archives/edgar/data/1783879/000178387926000053/hood-20260422.htm,2023-12-31,2438338.0,-6729202.0,36.59,87.37
+HOOD,pay,3,,,,,,,,2026-04-22,,https://www.sec.gov/Archives/edgar/data/1783879/000178387926000053/hood-20260422.htm,2022-12-31,1297529.0,-40020404.0,23.38,65.92
+HOOD,pay,4,,,,,,,,2026-04-22,,https://www.sec.gov/Archives/edgar/data/1783879/000178387926000053/hood-20260422.htm,2021-12-31,796124647.0,175168894.0,51.01,96.85
+IBKR,sum,0,,,bought,150.0,,12866,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001381197&type=4&dateb=&owner=only&count=40,,,,,
+IBKR,sum,1,,,sold,25000.0,,2065250,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001381197&type=4&dateb=&owner=only&count=40,,,,,
+IBKR,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001381197&type=4&dateb=&owner=only&count=40,,,,,
+IBKR,trade,0,Conkling Lori A,Director,bought,25.0,94.53,2363,,2026-09-01,,https://www.sec.gov/Archives/edgar/data/1381197/000138119726000149/xslF345X06/ownership.xml,,,,,
+IBKR,trade,1,Conkling Lori A,Director,bought,25.0,88.03,2201,,2026-07-01,,https://www.sec.gov/Archives/edgar/data/1381197/000138119726000113/xslF345X06/ownership.xml,,,,,
+IBKR,trade,2,Conkling Lori A,Director,bought,25.0,87.03,2176,,2026-08-03,,https://www.sec.gov/Archives/edgar/data/1381197/000138119726000140/xslF345X06/ownership.xml,,,,,
+IBKR,trade,3,Conkling Lori A,Director,bought,25.0,85.42,2136,,2026-10-01,,https://www.sec.gov/Archives/edgar/data/1381197/000138119726000151/xslF345X06/ownership.xml,,,,,
+IBKR,pay,0,,,,,,,,2026-03-11,,https://www.sec.gov/Archives/edgar/data/1381197/000138119726000066/ibkr-20260311.htm,2025-12-31,19669486.0,42156235.0,434.0,196.0
+IBKR,pay,1,,,,,,,,2026-03-11,,https://www.sec.gov/Archives/edgar/data/1381197/000138119726000066/ibkr-20260311.htm,2024-12-31,17333150.0,53300542.0,297.0,166.0
+IBKR,pay,2,,,,,,,,2026-03-11,,https://www.sec.gov/Archives/edgar/data/1381197/000138119726000066/ibkr-20260311.htm,2023-12-31,15379511.0,19849625.0,138.0,133.0
+IBKR,pay,3,,,,,,,,2026-03-11,,https://www.sec.gov/Archives/edgar/data/1381197/000138119726000066/ibkr-20260311.htm,2022-12-31,14041987.0,8571380.0,120.0,105.0
+IBKR,pay,4,,,,,,,,2026-03-11,,https://www.sec.gov/Archives/edgar/data/1381197/000138119726000066/ibkr-20260311.htm,2021-12-31,12289397.0,19472820.0,131.0,129.0
+IBM,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000051143&type=4&dateb=&owner=only&count=40,,,,,
+IBM,sum,1,,,sold,25000.0,,5758088,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000051143&type=4&dateb=&owner=only&count=40,,,,,
+IBM,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000051143&type=4&dateb=&owner=only&count=40,,,,,
+IBM,trade,0,Thomas Robert David,Senior Vice President,sold,25000.0,230.32,5758088,,2026-08-26,,https://www.sec.gov/Archives/edgar/data/51143/000200500726000005/xslF345X06/primarydocument.xml,,,,,
+IBM,pay,0,,,,,,,,2026-03-10,,https://www.sec.gov/Archives/edgar/data/51143/000005114326000025/ibm-20260306.htm,2025-12-31,37989685.0,83586950.0,303.0,210.0
+IBM,pay,1,,,,,,,,2026-03-10,,https://www.sec.gov/Archives/edgar/data/51143/000005114326000025/ibm-20260306.htm,2024-12-31,25143682.0,57111357.0,219.0,169.0
+IBM,pay,2,,,,,,,,2026-03-10,,https://www.sec.gov/Archives/edgar/data/51143/000005114326000025/ibm-20260306.htm,2023-12-31,20398426.0,32769352.0,157.0,135.0
+IBM,pay,3,,,,,,,,2026-03-10,,https://www.sec.gov/Archives/edgar/data/51143/000005114326000025/ibm-20260306.htm,2022-12-31,16580075.0,23935007.0,129.0,92.0
+IBM,pay,4,,,,,,,,2026-03-10,,https://www.sec.gov/Archives/edgar/data/51143/000005114326000025/ibm-20260306.htm,2021-12-31,17550959.0,23798901.0,117.0,130.0
+INTC,sum,0,,,bought,255263.0,,19709665,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000050863&type=4&dateb=&owner=only&count=40,,,,,
+INTC,sum,1,,,sold,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000050863&type=4&dateb=&owner=only&count=40,,,,,
+INTC,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000050863&type=4&dateb=&owner=only&count=40,,,,,
+INTC,trade,0,Tan Lip Bu,CEO,bought,105263.0,95.0,9999985,,2026-08-11,,https://www.sec.gov/Archives/edgar/data/50863/000005086326000177/xslF345X06/form4.xml,,,,,
+INTC,trade,1,Tan Lip Bu,CEO,bought,150000.0,64.73,9709680,,2026-11-02,,https://www.sec.gov/Archives/edgar/data/50863/000005086326000195/xslF345X06/form4.xml,,,,,
+INTC,pay,0,,,,,,,,2026-03-23,,https://www.sec.gov/Archives/edgar/data/50863/000005086326000061/proxy2026.htm,,,,,
+JBLU,sum,0,,,bought,200000.0,,623844,2,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001158463&type=4&dateb=&owner=only&count=40,,,,,
+JBLU,sum,1,,,sold,57241.0,,222095,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001158463&type=4&dateb=&owner=only&count=40,,,,,
+JBLU,sum,2,,,sold on a preset plan,87253.0,,487929,2,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001158463&type=4&dateb=&owner=only&count=40,,,,,
+JBLU,trade,0,Mittal Nik,Director,bought,100000.0,3.24,323844,,2026-11-03,,https://www.sec.gov/Archives/edgar/data/1158463/000115846326000098/xslF345X06/wk-form4_1793829435.xml,,,,,
+JBLU,trade,1,Boneparth Peter,Director,bought,100000.0,3.0,300000,,2026-10-29,,https://www.sec.gov/Archives/edgar/data/1158463/000107854326000003/xslF345X06/wk-form4_1793658128.xml,,,,,
+JBLU,trade,2,Christie Warren,Chief Operating Officer,sold,57241.0,3.88,222095,,2026-12-04,,https://www.sec.gov/Archives/edgar/data/1158463/000115846326000100/xslF345X06/wk-form4_1796773537.xml,,,,,
+JBLU,trade,3,Hurley Ursula L,Chief Financial Officer,sold on a preset plan,77253.0,5.76,444949,,2026-07-30,,https://www.sec.gov/Archives/edgar/data/1158463/000115846326000082/xslF345X06/wk-form4_1785791914.xml,,,,,
+JBLU,pay,0,,,,,,,,2026-04-02,,https://www.sec.gov/Archives/edgar/data/1158463/000115846326000041/jblu-20260402.htm,2025-12-31,5191318.0,971222.0,31.0,85.0
+JBLU,pay,1,,,,,,,,2026-04-02,,https://www.sec.gov/Archives/edgar/data/1158463/000115846326000041/jblu-20260402.htm,2024-12-31,6757308.0,8122337.0,54.0,81.0
+JBLU,pay,2,,,,,,,,2026-04-02,,https://www.sec.gov/Archives/edgar/data/1158463/000115846326000041/jblu-20260402.htm,2023-12-31,10779925.0,9082921.0,38.0,82.0
+JBLU,pay,3,,,,,,,,2026-04-02,,https://www.sec.gov/Archives/edgar/data/1158463/000115846326000041/jblu-20260402.htm,2022-12-31,3457274.0,1855782.0,45.0,64.0
+JBLU,pay,4,,,,,,,,2026-04-02,,https://www.sec.gov/Archives/edgar/data/1158463/000115846326000041/jblu-20260402.htm,2021-12-31,3449755.0,3439434.0,98.0,98.0
+JNJ,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000200406&type=4&dateb=&owner=only&count=40,,,,,
+JNJ,sum,1,,,sold,272412.0,,71496969,5,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000200406&type=4&dateb=&owner=only&count=40,,,,,
+JNJ,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000200406&type=4&dateb=&owner=only&count=40,,,,,
+JNJ,trade,0,Duato Joaquin,CEO and Chairman of the Board,sold,123291.0,261.17,32199927,,2026-08-13,,https://www.sec.gov/Archives/edgar/data/200406/000020040626000173/xslF345X06/wk-form4_1786739711.xml,,,,,
+JNJ,trade,1,Duato Joaquin,CEO and Chairman of the Board,sold,48480.0,258.15,12515010,,2026-08-05,,https://www.sec.gov/Archives/edgar/data/200406/000020040626000171/xslF345X06/wk-form4_1786139443.xml,,,,,
+JNJ,trade,2,Schmid Timothy,"EVP, WW Chair, MedTech",sold,33597.0,274.74,9230440,,2026-09-02,,https://www.sec.gov/Archives/edgar/data/200406/000020040626000179/xslF345X06/wk-form4_1788527285.xml,,,,,
+JNJ,trade,3,Broadhurst Vanessa,"EVP, Global Corp Affairs",sold,23054.0,251.27,5792686,,2026-07-20,,https://www.sec.gov/Archives/edgar/data/200406/000020040626000148/xslF345X06/wk-form4_1784669273.xml,,,,,
+JNJ,pay,0,,,,,,,,2026-03-11,,https://www.sec.gov/Archives/edgar/data/200406/000020040626000063/jnj-20260309.htm,2025-12-28,32758111.0,68275237.0,151.55,188.57
+JNJ,pay,1,,,,,,,,2026-03-11,,https://www.sec.gov/Archives/edgar/data/200406/000020040626000063/jnj-20260309.htm,2024-12-29,24302360.0,16980925.0,102.75,148.25
+JNJ,pay,2,,,,,,,,2026-03-11,,https://www.sec.gov/Archives/edgar/data/200406/000020040626000063/jnj-20260309.htm,2023-12-31,28397240.0,13839320.0,107.93,137.01
+JNJ,pay,3,,,,,,,,2026-03-11,,https://www.sec.gov/Archives/edgar/data/200406/000020040626000063/jnj-20260309.htm,2023-01-01,13099487.0,18910984.0,118.08,136.6
+JNJ,pay,4,,,,,,,,2026-03-11,,https://www.sec.gov/Archives/edgar/data/200406/000020040626000063/jnj-20260309.htm,2022-01-02,26741959.0,39418762.0,111.4,125.9
+JPM,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000019617&type=4&dateb=&owner=only&count=40,,,,,
+JPM,sum,1,,,sold,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000019617&type=4&dateb=&owner=only&count=40,,,,,
+JPM,sum,2,,,sold on a preset plan,5000.0,,1785544,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000019617&type=4&dateb=&owner=only&count=40,,,,,
+JPM,trade,0,Leopold Robin,Head of Human Resources,sold on a preset plan,2500.0,361.41,903518,,2026-08-11,,https://www.sec.gov/Archives/edgar/data/19617/000122520826007064/xslF345X06/doc4.xml,,,,,
+JPM,trade,1,Leopold Robin,Head of Human Resources,sold on a preset plan,2500.0,352.81,882026,,2026-09-10,,https://www.sec.gov/Archives/edgar/data/19617/000122520826007727/xslF345X06/doc4.xml,,,,,
+JPM,pay,0,,,,,,,,2026-04-06,,https://www.sec.gov/Archives/edgar/data/19617/000001961726000096/jpm-20260402.htm,2025-12-31,40632724.0,246827058.0,289.18,203.21
+JPM,pay,1,,,,,,,,2026-04-06,,https://www.sec.gov/Archives/edgar/data/19617/000001961726000096/jpm-20260402.htm,2024-12-31,37683462.0,226833211.0,210.58,176.67
+JPM,pay,2,,,,,,,,2026-04-06,,https://www.sec.gov/Archives/edgar/data/19617/000001961726000096/jpm-20260402.htm,2023-12-31,35960259.0,104594286.0,145.96,135.32
+JPM,pay,3,,,,,,,,2026-04-06,,https://www.sec.gov/Archives/edgar/data/19617/000001961726000096/jpm-20260402.htm,2022-12-31,35610013.0,38222111.0,111.64,120.66
+JPM,pay,4,,,,,,,,2026-04-06,,https://www.sec.gov/Archives/edgar/data/19617/000001961726000096/jpm-20260402.htm,2021-12-31,85159860.0,131255455.0,127.73,134.87
+KNSL,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001669162&type=4&dateb=&owner=only&count=40,,,,,
+KNSL,sum,1,,,sold,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001669162&type=4&dateb=&owner=only&count=40,,,,,
+KNSL,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001669162&type=4&dateb=&owner=only&count=40,,,,,
+KNSL,pay,0,,,,,,,,2026-04-09,,https://www.sec.gov/Archives/edgar/data/1669162/000166916226000020/knsl-20260409.htm,2025-12-31,7423891.0,6436571.0,197.22,234.32
+KNSL,pay,1,,,,,,,,2026-04-09,,https://www.sec.gov/Archives/edgar/data/1669162/000166916226000020/knsl-20260409.htm,2024-12-31,6773862.0,8242146.0,234.16,212.86
+KNSL,pay,2,,,,,,,,2026-04-09,,https://www.sec.gov/Archives/edgar/data/1669162/000166916226000020/knsl-20260409.htm,2023-12-31,5223077.0,6126808.0,168.39,157.12
+KNSL,pay,3,,,,,,,,2026-04-09,,https://www.sec.gov/Archives/edgar/data/1669162/000166916226000020/knsl-20260409.htm,2022-12-31,3783912.0,4064879.0,131.27,141.79
+KNSL,pay,4,,,,,,,,2026-04-09,,https://www.sec.gov/Archives/edgar/data/1669162/000166916226000020/knsl-20260409.htm,2021-12-31,3028861.0,3427664.0,119.16,119.28
+KO,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000021344&type=4&dateb=&owner=only&count=40,,,,,
+KO,sum,1,,,sold,372261.0,,34313800,5,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000021344&type=4&dateb=&owner=only&count=40,,,,,
+KO,sum,2,,,sold on a preset plan,620974.0,,56602357,2,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000021344&type=4&dateb=&owner=only&count=40,,,,,
+KO,trade,0,Murphy John,President and CFO,sold,152483.0,87.31,13313580,,2026-07-31,,https://www.sec.gov/Archives/edgar/data/21344/000002134426000158/xslF345X06/form4.xml,,,,,
+KO,trade,1,Perez Beatriz R,Executive Vice President,sold,67548.0,94.91,6411051,,2026-11-02,,https://www.sec.gov/Archives/edgar/data/21344/000002134426000169/xslF345X06/form4.xml,,,,,
+KO,trade,2,Arroyo Manuel,Executive Vice President,sold,57581.0,99.4,5723834,,2026-11-17,,https://www.sec.gov/Archives/edgar/data/21344/000002134426000177/xslF345X06/form4.xml,,,,,
+KO,trade,3,Quan Nancy,Executive Vice President,sold,50000.0,90.39,4519260,,2026-08-19,,https://www.sec.gov/Archives/edgar/data/21344/000002134426000165/xslF345X06/form4.xml,,,,,
+KO,pay,0,,,,,,,,2026-03-16,,https://www.sec.gov/Archives/edgar/data/21344/000110465926028215/ko-20260429xdef14a.htm,2025-12-31,31208165.0,61649669.0,148.0,113.0
+KO,pay,1,,,,,,,,2026-03-16,,https://www.sec.gov/Archives/edgar/data/21344/000110465926028215/ko-20260429xdef14a.htm,2024-12-31,28002284.0,40592982.0,128.0,112.0
+KO,pay,2,,,,,,,,2026-03-16,,https://www.sec.gov/Archives/edgar/data/21344/000110465926028215/ko-20260429xdef14a.htm,2023-12-31,24742908.0,19275773.0,118.0,117.0
+KO,pay,3,,,,,,,,2026-03-16,,https://www.sec.gov/Archives/edgar/data/21344/000110465926028215/ko-20260429xdef14a.htm,2022-12-31,22822519.0,54495284.0,123.0,122.0
+KO,pay,4,,,,,,,,2026-03-16,,https://www.sec.gov/Archives/edgar/data/21344/000110465926028215/ko-20260429xdef14a.htm,2021-12-31,24883878.0,60511538.0,111.0,113.0
+LLY,pay,0,,,,,,,,2026-03-20,,https://www.sec.gov/Archives/edgar/data/59478/000005947826000029/lly-20260317.htm,2025-12-31,36698337.0,75185008.0,670.56,154.11
+LLY,pay,1,,,,,,,,2026-03-20,,https://www.sec.gov/Archives/edgar/data/59478/000005947826000029/lly-20260317.htm,2024-12-31,29242926.0,80583515.0,478.17,123.43
+LLY,pay,2,,,,,,,,2026-03-20,,https://www.sec.gov/Archives/edgar/data/59478/000005947826000029/lly-20260317.htm,2023-12-31,26565732.0,120865280.0,358.72,118.45
+LLY,pay,3,,,,,,,,2026-03-20,,https://www.sec.gov/Archives/edgar/data/59478/000005947826000029/lly-20260317.htm,2022-12-31,21398135.0,64088705.0,222.94,124.87
+LLY,pay,4,,,,,,,,2026-03-20,,https://www.sec.gov/Archives/edgar/data/59478/000005947826000029/lly-20260317.htm,2021-12-31,21509985.0,75705116.0,166.08,116.73
+LMND,sum,0,,,bought,28000.0,,1010240,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001691421&type=4&dateb=&owner=only&count=40,,,,,
+LMND,sum,1,,,sold,21897.0,,1188308,3,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001691421&type=4&dateb=&owner=only&count=40,,,,,
+LMND,sum,2,,,sold on a preset plan,76108.0,,5949525,2,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001691421&type=4&dateb=&owner=only&count=40,,,,,
+LMND,trade,0,Wininger Shai,President,bought,28000.0,36.08,1010240,,2026-12-14,,https://www.sec.gov/Archives/edgar/data/1691421/000180336526000011/xslF345X06/wk-form4_1797351755.xml,,,,,
+LMND,trade,1,Peters John Sheldon,Chief Insurance Officer,sold,11000.0,52.55,578050,,2026-08-13,,https://www.sec.gov/Archives/edgar/data/1691421/000181629926000021/xslF345X06/wk-form4_1787000748.xml,,,,,
+LMND,trade,2,Peters John Sheldon,Chief Insurance Officer,sold,3444.0,79.0,272076,,2026-07-06,,https://www.sec.gov/Archives/edgar/data/1691421/000181629926000016/xslF345X06/wk-form4_1783561243.xml,,,,,
+LMND,trade,3,Bixby Timothy E,Chief Financial Officer,sold,1893.0,54.63,103415,,2026-09-03,,https://www.sec.gov/Archives/edgar/data/1691421/000123214226000008/xslF345X06/wk-form4_1788903219.xml,,,,,
+LMND,pay,0,,,,,,,,2026-04-22,,https://www.sec.gov/Archives/edgar/data/1691421/000169142126000024/lmnd-20260422.htm,2025-12-31,6076514.0,18522699.0,58.0,180.0
+LMND,pay,1,,,,,,,,2026-04-22,,https://www.sec.gov/Archives/edgar/data/1691421/000169142126000024/lmnd-20260422.htm,2024-12-31,3958582.0,16012660.0,45.0,190.0
+LMND,pay,2,,,,,,,,2026-04-22,,https://www.sec.gov/Archives/edgar/data/1691421/000169142126000024/lmnd-20260422.htm,2023-12-31,1751549.0,2091626.0,20.0,153.0
+LMND,pay,3,,,,,,,,2026-04-22,,https://www.sec.gov/Archives/edgar/data/1691421/000169142126000024/lmnd-20260422.htm,2022-12-31,8075513.0,835501.0,17.0,141.0
+LMND,pay,4,,,,,,,,2026-04-22,,https://www.sec.gov/Archives/edgar/data/1691421/000169142126000024/lmnd-20260422.htm,2021-12-31,21511997.0,2941997.0,52.0,139.0
+LMT,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000936468&type=4&dateb=&owner=only&count=40,,,,,
+LMT,sum,1,,,sold,9883.0,,117623,3,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000936468&type=4&dateb=&owner=only&count=40,,,,,
+LMT,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000936468&type=4&dateb=&owner=only&count=40,,,,,
+LMT,trade,0,Lightfoot Robert M Jr,President Space,sold,2606.0,45.14,117623,,2026-08-12,,https://www.sec.gov/Archives/edgar/data/936468/000122520826007101/xslF345X06/doc4.xml,,,,,
+LMT,pay,0,,,,,,,,2026-03-26,,https://www.sec.gov/Archives/edgar/data/936468/000093646826000004/lmt-20260326.htm,2025-12-31,23453308.0,19116609.0,156.36,230.49
+LMT,pay,1,,,,,,,,2026-03-26,,https://www.sec.gov/Archives/edgar/data/936468/000093646826000004/lmt-20260326.htm,2024-12-31,23753914.0,25604840.0,142.73,136.24
+LMT,pay,2,,,,,,,,2026-03-26,,https://www.sec.gov/Archives/edgar/data/936468/000093646826000004/lmt-20260326.htm,2023-12-31,22813775.0,14124440.0,129.72,119.09
+LMT,pay,3,,,,,,,,2026-03-26,,https://www.sec.gov/Archives/edgar/data/936468/000093646826000004/lmt-20260326.htm,2022-12-31,24810545.0,45201355.0,135.57,111.54
+LMT,pay,4,,,,,,,,2026-03-26,,https://www.sec.gov/Archives/edgar/data/936468/000093646826000004/lmt-20260326.htm,2021-12-31,18111211.0,18685666.0,96.54,95.03
+LUV,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000092380&type=4&dateb=&owner=only&count=40,,,,,
+LUV,sum,1,,,sold,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000092380&type=4&dateb=&owner=only&count=40,,,,,
+LUV,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000092380&type=4&dateb=&owner=only&count=40,,,,,
+LUV,pay,0,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/92380/000119312526127237/d121727ddef14a.htm,2025-12-31,16587882.0,21865552.0,95.0,88.0
+LUV,pay,1,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/92380/000119312526127237/d121727ddef14a.htm,2024-12-31,10562384.0,9346471.0,66.0,63.0
+LUV,pay,2,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/92380/000119312526127237/d121727ddef14a.htm,2023-12-31,9307298.0,8542469.0,55.0,63.0
+LUV,pay,3,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/92380/000119312526127237/d121727ddef14a.htm,2022-12-31,5333960.0,4758729.0,63.0,48.0
+LUV,pay,4,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/92380/000119312526127237/d121727ddef14a.htm,2021-12-31,5819756.0,6016459.0,80.0,74.0
+MCD,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000063908&type=4&dateb=&owner=only&count=40,,,,,
+MCD,sum,1,,,sold,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000063908&type=4&dateb=&owner=only&count=40,,,,,
+MCD,sum,2,,,sold on a preset plan,1500.0,,417180,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000063908&type=4&dateb=&owner=only&count=40,,,,,
+MCD,trade,0,Banner Jonathan,EVP - Chief Impact Officer,sold on a preset plan,750.0,279.0,209250,,2026-11-11,,https://www.sec.gov/Archives/edgar/data/63908/000194355126000005/xslF345X06/form4.xml,,,,,
+MCD,trade,1,Banner Jonathan,EVP - Chief Impact Officer,sold on a preset plan,750.0,277.24,207930,,2026-11-13,,https://www.sec.gov/Archives/edgar/data/63908/000194355126000007/xslF345X06/form4.xml,,,,,
+MCD,pay,0,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/63908/000119312526145548/mcd-20260407.htm,2025-12-31,20574525.0,17916531.0,160.0,173.0
+MCD,pay,1,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/63908/000119312526145548/mcd-20260407.htm,2024-12-31,18195263.0,12729663.0,148.0,150.0
+MCD,pay,2,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/63908/000119312526145548/mcd-20260407.htm,2023-12-31,19155001.0,36852582.0,148.0,131.0
+MCD,pay,3,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/63908/000119312526145548/mcd-20260407.htm,2022-12-31,17770514.0,29572322.0,128.0,113.0
+MCD,pay,4,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/63908/000119312526145548/mcd-20260407.htm,2021-12-31,20028132.0,40175283.0,128.0,121.0
+META,pay,0,,,,,,,,2026-04-16,,https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm,2025-12-31,25125904.0,25125904.0,243.32,445.33
+META,pay,1,,,,,,,,2026-04-16,,https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm,2024-12-31,27219874.0,27219874.0,215.16,263.18
+META,pay,2,,,,,,,,2026-04-16,,https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm,2023-12-31,24399968.0,24399968.0,129.58,151.42
+META,pay,3,,,,,,,,2026-04-16,,https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm,2022-12-31,27110418.0,27110418.0,44.05,92.25
+META,pay,4,,,,,,,,2026-04-16,,https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm,2021-12-31,26823061.0,26823061.0,123.13,131.33
+MOS,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001285785&type=4&dateb=&owner=only&count=40,,,,,
+MOS,sum,1,,,sold,23000.0,,508760,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001285785&type=4&dateb=&owner=only&count=40,,,,,
+MOS,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001285785&type=4&dateb=&owner=only&count=40,,,,,
+MOS,trade,0,Precourt Walter F. Iii,SVP - Chief Admin Officer,sold,23000.0,22.12,508760,,2026-08-19,,https://www.sec.gov/Archives/edgar/data/1285785/000128578526000116/xslF345X06/wk-form4_1787343213.xml,,,,,
+MOS,pay,0,,,,,,,,2026-04-16,,https://www.sec.gov/Archives/edgar/data/1285785/000128578526000061/mos-20260415.htm,2025-12-31,10410935.0,10983095.0,116.32,138.87
+MOS,pay,1,,,,,,,,2026-04-16,,https://www.sec.gov/Archives/edgar/data/1285785/000128578526000061/mos-20260415.htm,2024-12-31,9880653.0,6249396.0,115.1,125.63
+MOS,pay,2,,,,,,,,2026-04-16,,https://www.sec.gov/Archives/edgar/data/1285785/000128578526000061/mos-20260415.htm,2023-12-31,11881204.0,34083294.0,162.38,125.68
+MOS,pay,3,,,,,,,,2026-04-16,,https://www.sec.gov/Archives/edgar/data/1285785/000128578526000061/mos-20260415.htm,2022-12-31,12063106.0,37592472.0,194.22,111.67
+MOS,pay,4,,,,,,,,2026-04-16,,https://www.sec.gov/Archives/edgar/data/1285785/000128578526000061/mos-20260415.htm,2021-12-31,12297011.0,41855959.0,172.15,127.28
+MRK,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000310158&type=4&dateb=&owner=only&count=40,,,,,
+MRK,sum,1,,,sold,286423.0,,38589453,5,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000310158&type=4&dateb=&owner=only&count=40,,,,,
+MRK,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000310158&type=4&dateb=&owner=only&count=40,,,,,
+MRK,trade,0,Zachary Jennifer,"EVP, General Counsel",sold,80315.0,133.46,10718495,,2026-08-12,,https://www.sec.gov/Archives/edgar/data/310158/000031015826000221/xslF345X06/form4.xml,,,,,
+MRK,trade,1,DeLuca Richard R.,"EVP&Pres, Merck Animal Heallth",sold,58185.0,148.01,8611875,,2026-11-12,,https://www.sec.gov/Archives/edgar/data/310158/000031015826000252/xslF345X06/form4.xml,,,,,
+MRK,trade,2,Williams David Michael,"EVP,Chief Info&Digital Officer",sold,52847.0,128.77,6805145,,2026-08-05,,https://www.sec.gov/Archives/edgar/data/310158/000031015826000214/xslF345X06/form4.xml,,,,,
+MRK,trade,3,DeLuca Richard R.,"EVP&Pres, Merck Animal Heallth",sold,45320.0,131.12,5942369,,2026-08-12,,https://www.sec.gov/Archives/edgar/data/310158/000031015826000219/xslF345X06/form4.xml,,,,,
+MRK,pay,0,,,,,,,,2026-04-08,,https://www.sec.gov/Archives/edgar/data/310158/000119312526147704/d85708ddef14a.htm,2025-12-31,20797845.0,15760172.0,158.08,198.33
+MRK,pay,1,,,,,,,,2026-04-08,,https://www.sec.gov/Archives/edgar/data/310158/000119312526147704/d85708ddef14a.htm,2024-12-31,23186064.0,14725823.0,144.0,145.51
+MRK,pay,2,,,,,,,,2026-04-08,,https://www.sec.gov/Archives/edgar/data/310158/000119312526147704/d85708ddef14a.htm,2023-12-31,20273287.0,26701326.0,153.61,134.12
+MRK,pay,3,,,,,,,,2026-04-08,,https://www.sec.gov/Archives/edgar/data/310158/000119312526147704/d85708ddef14a.htm,2022-12-31,18650093.0,52474235.0,152.09,130.07
+MRK,pay,4,,,,,,,,2026-04-08,,https://www.sec.gov/Archives/edgar/data/310158/000119312526147704/d85708ddef14a.htm,2021-12-31,15196920.0,14390893.0,101.81,122.48
+MS,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000895421&type=4&dateb=&owner=only&count=40,,,,,
+MS,sum,1,,,sold,43199.0,,9336149,4,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000895421&type=4&dateb=&owner=only&count=40,,,,,
+MS,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000895421&type=4&dateb=&owner=only&count=40,,,,,
+MS,trade,0,Pizzi Michael A.,Head Technology & Operations,sold,24165.0,215.55,5208825,,2026-07-17,,https://www.sec.gov/Archives/edgar/data/895421/000162828026048651/xslF345X06/wk-form4_1784318789.xml,,,,,
+MS,trade,1,Yeshaya Sharon,Chief Financial Officer,sold,15554.0,222.51,3460921,,2026-07-16,,https://www.sec.gov/Archives/edgar/data/895421/000162828026048656/xslF345X06/wk-form4_1784318862.xml,,,,,
+MS,trade,2,Miscik Judith A,Director,sold,2480.0,183.21,454348,,2026-11-06,,https://www.sec.gov/Archives/edgar/data/895421/000162828026072728/xslF345X06/wk-form4_1794344998.xml,,,,,
+MS,trade,3,Schapiro Mary L,Director,sold,1000.0,212.06,212055,,2026-07-28,,https://www.sec.gov/Archives/edgar/data/895421/000162828026050605/xslF345X06/wk-form4_1785355597.xml,,,,,
+MS,pay,0,,,,,,,,2026-04-02,,https://www.sec.gov/Archives/edgar/data/895421/000114036126012975/ny20058185x1_def14a.htm,2025-12-31,37187657.0,92936732.0,304.0,203.0
+MS,pay,1,,,,,,,,2026-04-02,,https://www.sec.gov/Archives/edgar/data/895421/000114036126012975/ny20058185x1_def14a.htm,2024-12-31,24881032.0,64477440.0,289.0,173.0
+MS,pay,2,,,,,,,,2026-04-02,,https://www.sec.gov/Archives/edgar/data/895421/000114036126012975/ny20058185x1_def14a.htm,2023-12-31,32951606.0,41898167.0,207.0,133.0
+MS,pay,3,,,,,,,,2026-04-02,,https://www.sec.gov/Archives/edgar/data/895421/000114036126012975/ny20058185x1_def14a.htm,2022-12-31,39398905.0,31379534.0,181.0,118.0
+MS,pay,4,,,,,,,,2026-04-02,,https://www.sec.gov/Archives/edgar/data/895421/000114036126012975/ny20058185x1_def14a.htm,2021-12-31,34941635.0,81936888.0,202.0,132.0
+MSFT,pay,0,,,,,,,,2026-10-21,,https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a.htm,2026-06-30,90628977.0,30083543.0,143.0,260.0
+MSFT,pay,1,,,,,,,,2026-10-21,,https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a.htm,2025-06-30,96496790.0,131138799.0,190.0,184.0
+MSFT,pay,2,,,,,,,,2026-10-21,,https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a.htm,2024-06-30,79106183.0,171304590.0,169.0,162.0
+MSFT,pay,3,,,,,,,,2026-10-21,,https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a.htm,2023-06-30,48512537.0,93155708.0,128.0,112.0
+MSFT,pay,4,,,,,,,,2026-10-21,,https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a.htm,2022-06-30,54946310.0,56936384.0,96.0,82.0
+NFLX,pay,0,,,,,,,,2026-04-16,,https://www.sec.gov/Archives/edgar/data/1065280/000119312526159286/d20613ddef14a.htm,2025-12-31,53905972.0,55552263.0,173.4,138.27
+NFLX,pay,1,,,,,,,,2026-04-16,,https://www.sec.gov/Archives/edgar/data/1065280/000119312526159286/d20613ddef14a.htm,2024-12-31,61922397.0,117146823.0,164.84,115.41
+NFLX,pay,2,,,,,,,,2026-04-16,,https://www.sec.gov/Archives/edgar/data/1065280/000119312526159286/d20613ddef14a.htm,2023-12-31,49834936.0,57780177.0,90.04,86.6
+NFLX,pay,3,,,,,,,,2026-04-16,,https://www.sec.gov/Archives/edgar/data/1065280/000119312526159286/d20613ddef14a.htm,2022-12-31,51073237.0,51073237.0,54.53,59.35
+NFLX,pay,4,,,,,,,,2026-04-16,,https://www.sec.gov/Archives/edgar/data/1065280/000119312526159286/d20613ddef14a.htm,2021-12-31,40823725.0,40823725.0,111.41,97.88
+NKE,pay,0,,,,,,,,2026-07-15,,https://www.sec.gov/Archives/edgar/data/320187/000032018726000089/nke-20260715.htm,2026-05-31,36340876.0,19275855.0,36.47,48.36
+NKE,pay,1,,,,,,,,2026-07-15,,https://www.sec.gov/Archives/edgar/data/320187/000032018726000089/nke-20260715.htm,2025-05-31,28442712.0,17010238.0,65.09,81.16
+NKE,pay,2,,,,,,,,2026-07-15,,https://www.sec.gov/Archives/edgar/data/320187/000032018726000089/nke-20260715.htm,2024-05-31,29184701.0,13158408.0,100.23,124.83
+NKE,pay,3,,,,,,,,2026-07-15,,https://www.sec.gov/Archives/edgar/data/320187/000032018726000089/nke-20260715.htm,2023-05-31,32789885.0,29391856.0,109.51,116.84
+NKE,pay,4,,,,,,,,2026-07-15,,https://www.sec.gov/Archives/edgar/data/320187/000032018726000089/nke-20260715.htm,2022-05-31,28838060.0,19617425.0,122.26,120.4
+NOC,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001133421&type=4&dateb=&owner=only&count=40,,,,,
+NOC,sum,1,,,sold,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001133421&type=4&dateb=&owner=only&count=40,,,,,
+NOC,sum,2,,,sold on a preset plan,193.0,,106468,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001133421&type=4&dateb=&owner=only&count=40,,,,,
+NOC,trade,0,Welsh Mark A Iii,Director,sold on a preset plan,98.0,555.65,54454,,2026-11-02,,https://www.sec.gov/Archives/edgar/data/1133421/000162828026069214/xslF345X06/wk-form4_1793723117.xml,,,,,
+NOC,trade,1,Welsh Mark A Iii,Director,sold on a preset plan,95.0,547.53,52015,,2026-08-03,,https://www.sec.gov/Archives/edgar/data/1133421/000162828026052370/xslF345X06/wk-form4_1785865555.xml,,,,,
+NOC,pay,0,,,,,,,,2026-04-03,,https://www.sec.gov/Archives/edgar/data/1133421/000113342126000007/noc-20260401.htm,2025-12-31,25400000.0,46134000.0,203.19,212.68
+NOC,pay,1,,,,,,,,2026-04-03,,https://www.sec.gov/Archives/edgar/data/1133421/000113342126000007/noc-20260401.htm,2024-12-31,24400000.0,26400000.0,148.07,125.3
+NOC,pay,2,,,,,,,,2026-04-03,,https://www.sec.gov/Archives/edgar/data/1133421/000113342126000007/noc-20260401.htm,2023-12-31,24737493.0,13440872.0,145.27,111.48
+NOC,pay,3,,,,,,,,2026-04-03,,https://www.sec.gov/Archives/edgar/data/1133421/000113342126000007/noc-20260401.htm,2022-12-31,20700000.0,54746734.0,166.57,106.08
+NOC,pay,4,,,,,,,,2026-04-03,,https://www.sec.gov/Archives/edgar/data/1133421/000113342126000007/noc-20260401.htm,2021-12-31,19900000.0,38900000.0,116.47,91.84
+NVDA,pay,0,,,,,,,,2026-05-12,,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm,2026-01-25,36343830.0,162180936.0,1445.67,198.1
+NVDA,pay,1,,,,,,,,2026-05-12,,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm,2025-01-26,49866251.0,344188027.0,1100.69,168.46
+NVDA,pay,2,,,,,,,,2026-05-12,,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm,2024-01-28,34167902.0,234132305.0,470.88,134.78
+NVDA,pay,3,,,,,,,,2026-05-12,,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm,2023-01-29,21356924.0,-4118947.0,157.05,94.13
+NVDA,pay,4,,,,,,,,2026-05-12,,https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm,2022-01-30,23737661.0,105543768.0,175.98,111.83
+ORCL,sum,0,,,bought,25000.0,,3483800,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001341439&type=4&dateb=&owner=only&count=40,,,,,
+ORCL,sum,1,,,sold,2631.0,,399123,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001341439&type=4&dateb=&owner=only&count=40,,,,,
+ORCL,sum,2,,,sold on a preset plan,433444.0,,68607040,2,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001341439&type=4&dateb=&owner=only&count=40,,,,,
+ORCL,trade,0,Rusckowski Stephen H,Director,bought,25000.0,139.35,3483800,,2026-09-29,,https://www.sec.gov/Archives/edgar/data/1341439/000134143926000099/xslF345X06/form4.xml,,,,,
+ORCL,trade,1,Smith Maria,"EVP, Chief Accounting Officer",sold,2631.0,151.7,399123,,2026-09-22,,https://www.sec.gov/Archives/edgar/data/1341439/000134143926000096/xslF345X06/form4.xml,,,,,
+ORCL,trade,2,Henley Jeffrey,Vice Chairman,sold on a preset plan,400000.0,159.16,63664040,,2026-06-24,,https://www.sec.gov/Archives/edgar/data/1341439/000134143926000064/xslF345X06/form4.xml,,,,,
+ORCL,trade,3,Sicilia Michael D.,Chief Executive Officer,sold on a preset plan,22562.0,151.59,3420174,,2026-09-22,,https://www.sec.gov/Archives/edgar/data/1341439/000134143926000094/xslF345X06/form4.xml,,,,,
+ORCL,pay,0,,,,,,,,2026-09-25,,https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm,2026-05-31,627472419.0,413038464.0,206.82,189.86
+ORCL,pay,1,,,,,,,,2026-09-25,,https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm,2025-05-31,1113417.0,461805673.0,231.5,172.38
+ORCL,pay,2,,,,,,,,2026-09-25,,https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm,2024-05-31,6464234.0,94264234.0,132.03,136.76
+ORCL,pay,3,,,,,,,,2026-09-25,,https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm,2023-05-31,5250680.0,304050680.0,106.8,68.89
+ORCL,pay,4,,,,,,,,2026-09-25,,https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm,2022-05-31,138192032.0,139242032.0,37.95,42.02
+OXY,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000797468&type=4&dateb=&owner=only&count=40,,,,,
+OXY,sum,1,,,sold,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000797468&type=4&dateb=&owner=only&count=40,,,,,
+OXY,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000797468&type=4&dateb=&owner=only&count=40,,,,,
+OXY,pay,0,,,,,,,,2026-03-19,,https://www.sec.gov/Archives/edgar/data/797468/000162828026019816/oxy-20260319.htm,2025-12-31,18055969.0,11322463.0,252.0,268.0
+OXY,pay,1,,,,,,,,2026-03-19,,https://www.sec.gov/Archives/edgar/data/797468/000162828026019816/oxy-20260319.htm,2024-12-31,18535061.0,4282967.0,296.0,234.0
+OXY,pay,2,,,,,,,,2026-03-19,,https://www.sec.gov/Archives/edgar/data/797468/000162828026019816/oxy-20260319.htm,2023-12-31,17735019.0,15008117.0,353.0,235.0
+OXY,pay,3,,,,,,,,2026-03-19,,https://www.sec.gov/Archives/edgar/data/797468/000162828026019816/oxy-20260319.htm,2022-12-31,14969510.0,59216041.0,367.0,236.0
+OXY,pay,4,,,,,,,,2026-03-19,,https://www.sec.gov/Archives/edgar/data/797468/000162828026019816/oxy-20260319.htm,2021-12-31,11068539.0,25210335.0,168.0,147.0
+PATH,pay,0,,,,,,,,2026-05-12,,https://www.sec.gov/Archives/edgar/data/1734722/000173472226000027/path-20260512.htm,2026-01-31,1347430.0,1347430.0,18.25,232.28
+PATH,pay,1,,,,,,,,2026-05-12,,https://www.sec.gov/Archives/edgar/data/1734722/000173472226000027/path-20260512.htm,2025-01-31,15946894.0,1075713.0,20.61,179.0
+PATH,pay,2,,,,,,,,2026-05-12,,https://www.sec.gov/Archives/edgar/data/1734722/000173472226000027/path-20260512.htm,2024-01-31,16504656.0,34913743.0,33.3,141.22
+PATH,pay,3,,,,,,,,2026-05-12,,https://www.sec.gov/Archives/edgar/data/1734722/000173472226000027/path-20260512.htm,2023-01-31,54055629.0,52437490.0,22.26,94.95
+PATH,pay,4,,,,,,,,2026-05-12,,https://www.sec.gov/Archives/edgar/data/1734722/000173472226000027/path-20260512.htm,2022-01-31,669646.0,669646.0,52.94,113.78
+PEP,sum,0,,,bought,184646.0,,23686389,1,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000077476&type=4&dateb=&owner=only&count=40,,,,,
+PEP,sum,1,,,sold,32900.0,,4458565,2,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000077476&type=4&dateb=&owner=only&count=40,,,,,
+PEP,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000077476&type=4&dateb=&owner=only&count=40,,,,,
+PEP,trade,0,Pohlad Robert C,Director,bought,184646.0,128.28,23686389,,2026-10-14,,https://www.sec.gov/Archives/edgar/data/77476/000106127226000004/xslF345X06/wk-form4_1792180971.xml,,,,,
+PEP,trade,1,Laguarta Ramon,Chairman and CEO,sold,30000.0,135.13,4053891,,2026-10-21,,https://www.sec.gov/Archives/edgar/data/77476/000163025326000007/xslF345X06/wk-form4_1792785637.xml,,,,,
+PEP,trade,2,Flavell David,"EVP, Gen Counsel & Corp Sec",sold,2900.0,139.54,404674,,2026-07-27,,https://www.sec.gov/Archives/edgar/data/77476/000184681226000003/xslF345X06/wk-form4_1785355300.xml,,,,,
+PEP,pay,0,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/77476/000130817926000169/pep015012_def14a.htm,2025-12-27,23903545.0,1401981.0,112.86,111.09
+PEP,pay,1,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/77476/000130817926000169/pep015012_def14a.htm,2024-12-28,28814759.0,12937279.0,114.99,114.06
+PEP,pay,2,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/77476/000130817926000169/pep015012_def14a.htm,2023-12-30,33906212.0,36541470.0,124.44,117.7
+PEP,pay,3,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/77476/000130817926000169/pep015012_def14a.htm,2022-12-31,28388228.0,39459410.0,128.69,124.45
+PEP,pay,4,,,,,,,,2026-03-27,,https://www.sec.gov/Archives/edgar/data/77476/000130817926000169/pep015012_def14a.htm,2021-12-25,25506607.0,42875825.0,120.54,114.32
+PFE,pay,0,,,,,,,,2026-03-12,,https://www.sec.gov/Archives/edgar/data/78003/000007800326000033/pfe-20260312.htm,2025-12-31,27585301.0,33705501.0,86.0,187.0
+PFE,pay,1,,,,,,,,2026-03-12,,https://www.sec.gov/Archives/edgar/data/78003/000007800326000033/pfe-20260312.htm,2024-12-31,24648727.0,38522253.0,86.0,151.0
+PFE,pay,2,,,,,,,,2026-03-12,,https://www.sec.gov/Archives/edgar/data/78003/000007800326000033/pfe-20260312.htm,2023-12-31,21562064.0,-62146536.0,88.0,143.0
+PFE,pay,3,,,,,,,,2026-03-12,,https://www.sec.gov/Archives/edgar/data/78003/000007800326000033/pfe-20260312.htm,2022-12-31,33017453.0,5662152.0,149.0,133.0
+PFE,pay,4,,,,,,,,2026-03-12,,https://www.sec.gov/Archives/edgar/data/78003/000007800326000033/pfe-20260312.htm,2021-12-31,24353219.0,115175594.0,167.0,123.0
+PG,pay,0,,,,,,,,2026-08-28,,https://www.sec.gov/Archives/edgar/data/80424/000119312526372211/pg-20260826.htm,2026-06-30,19073909.0,10804041.0,123.37,145.5
+PG,pay,1,,,,,,,,2026-08-28,,https://www.sec.gov/Archives/edgar/data/80424/000119312526372211/pg-20260826.htm,2025-06-30,21909816.0,15425410.0,150.71,170.04
+PG,pay,2,,,,,,,,2026-08-28,,https://www.sec.gov/Archives/edgar/data/80424/000119312526372211/pg-20260826.htm,2024-06-30,22963881.0,37998329.0,152.28,151.6
+PG,pay,3,,,,,,,,2026-08-28,,https://www.sec.gov/Archives/edgar/data/80424/000119312526372211/pg-20260826.htm,2023-06-30,21715625.0,26736735.0,136.63,140.17
+PG,pay,4,,,,,,,,2026-08-28,,https://www.sec.gov/Archives/edgar/data/80424/000119312526372211/pg-20260826.htm,2022-06-30,18595382.0,34333232.0,126.14,131.49
+PGR,pay,0,,,,,,,,2026-03-23,,https://www.sec.gov/Archives/edgar/data/80661/000008066126000099/pgr-20260318.htm,2025-12-31,17705924.0,25770278.0,254.12,228.85
+PGR,pay,1,,,,,,,,2026-03-23,,https://www.sec.gov/Archives/edgar/data/80661/000008066126000099/pgr-20260318.htm,2024-12-31,16377514.0,61138966.0,261.98,209.2
+PGR,pay,2,,,,,,,,2026-03-23,,https://www.sec.gov/Archives/edgar/data/80661/000008066126000099/pgr-20260318.htm,2023-12-31,15636618.0,49003116.0,173.05,154.7
+PGR,pay,3,,,,,,,,2026-03-23,,https://www.sec.gov/Archives/edgar/data/80661/000008066126000099/pgr-20260318.htm,2022-12-31,12748826.0,48474661.0,140.52,139.68
+PGR,pay,4,,,,,,,,2026-03-23,,https://www.sec.gov/Archives/edgar/data/80661/000008066126000099/pgr-20260318.htm,2021-12-31,14462961.0,26403691.0,110.82,117.51
+PLMR,pay,0,,,,,,,,2026-04-10,,https://www.sec.gov/Archives/edgar/data/1761312/000207187626000105/i26118_plmr-def14a.htm,2025-12-31,8961148.0,19619802.0,155.07,154.23
+PLMR,pay,1,,,,,,,,2026-04-10,,https://www.sec.gov/Archives/edgar/data/1761312/000207187626000105/i26118_plmr-def14a.htm,2024-12-31,5469403.0,19217308.0,121.51,155.08
+PLMR,pay,2,,,,,,,,2026-04-10,,https://www.sec.gov/Archives/edgar/data/1761312/000207187626000105/i26118_plmr-def14a.htm,2023-12-31,3541369.0,4787065.0,63.87,124.95
+PLMR,pay,3,,,,,,,,2026-04-10,,https://www.sec.gov/Archives/edgar/data/1761312/000207187626000105/i26118_plmr-def14a.htm,2022-12-31,3000327.0,-1497733.0,51.97,115.42
+PLMR,pay,4,,,,,,,,2026-04-10,,https://www.sec.gov/Archives/edgar/data/1761312/000207187626000105/i26118_plmr-def14a.htm,2021-12-31,19246249.0,16982053.0,73.37,113.19
+PLTR,pay,0,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm,2025-12-31,8623000.0,11094359597.0,754.78,258.38
+PLTR,pay,1,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm,2024-12-31,4630170.0,6792542595.0,321.15,208.3
+PLTR,pay,2,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm,2023-12-31,3498197.0,1099624082.0,72.91,152.48
+PLTR,pay,3,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm,2022-12-31,5492603.0,-1709637930.0,27.26,96.6
+PLTR,pay,4,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm,2021-12-31,4483614.0,-894125580.0,77.32,134.53
+PNC,pay,0,,,,,,,,2026-03-11,,https://www.sec.gov/Archives/edgar/data/713676/000119312526102189/d62941ddef14a.htm,2025-12-31,29503081.0,35678671.0,167.9,196.0
+PNC,pay,1,,,,,,,,2026-03-11,,https://www.sec.gov/Archives/edgar/data/713676/000119312526102189/d62941ddef14a.htm,2024-12-31,22352785.0,33453083.0,149.6,147.9
+PNC,pay,2,,,,,,,,2026-03-11,,https://www.sec.gov/Archives/edgar/data/713676/000119312526102189/d62941ddef14a.htm,2023-12-31,19950306.0,20752986.0,115.6,107.8
+PNC,pay,3,,,,,,,,2026-03-11,,https://www.sec.gov/Archives/edgar/data/713676/000119312526102189/d62941ddef14a.htm,2022-12-31,20197045.0,19142607.0,112.6,108.7
+PNC,pay,4,,,,,,,,2026-03-11,,https://www.sec.gov/Archives/edgar/data/713676/000119312526102189/d62941ddef14a.htm,2021-12-31,17506270.0,26625622.0,138.2,138.3
+PR,pay,0,,,,,,,,2026-04-06,,https://www.sec.gov/Archives/edgar/data/1658566/000165856626000062/pr-20260406.htm,2025-12-31,11432842.0,13763416.0,1015.0,243.0
+PR,pay,1,,,,,,,,2026-04-06,,https://www.sec.gov/Archives/edgar/data/1658566/000165856626000062/pr-20260406.htm,2023-12-31,4297.0,27411929.0,940.0,251.0
+PR,pay,2,,,,,,,,2026-04-06,,https://www.sec.gov/Archives/edgar/data/1658566/000165856626000062/pr-20260406.htm,2022-12-31,25512520.0,51416285.0,630.0,229.0
+PR,pay,3,,,,,,,,2026-04-06,,https://www.sec.gov/Archives/edgar/data/1658566/000165856626000062/pr-20260406.htm,2021-12-31,8677260.0,42802771.0,399.0,167.0
+RIOT,pay,0,,,,,,,,2026-04-30,,https://www.sec.gov/Archives/edgar/data/1167419/000110465926053098/riot-20260609xdef14a.htm,2025-12-31,3460222.0,19491919.0,74.57,92.95
+RIOT,pay,1,,,,,,,,2026-04-30,,https://www.sec.gov/Archives/edgar/data/1167419/000110465926053098/riot-20260609xdef14a.htm,2024-12-31,83532328.0,55439295.0,911.61,383.88
+RIOT,pay,2,,,,,,,,2026-04-30,,https://www.sec.gov/Archives/edgar/data/1167419/000110465926053098/riot-20260609xdef14a.htm,2023-12-31,13490590.0,42806252.0,1381.25,146.52
+RIOT,pay,3,,,,,,,,2026-04-30,,https://www.sec.gov/Archives/edgar/data/1167419/000110465926053098/riot-20260609xdef14a.htm,2022-12-31,21500269.0,4979102.0,302.68,105.56
+RIOT,pay,4,,,,,,,,2026-04-30,,https://www.sec.gov/Archives/edgar/data/1167419/000110465926053098/riot-20260609xdef14a.htm,2021-12-31,21876868.0,23262732.0,1993.75,134.57
+ROOT,pay,0,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/1788882/000178888226000033/root-20260423.htm,2025-12-31,8163348.0,14113264.0,25.54,86.52
+ROOT,pay,1,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/1788882/000178888226000033/root-20260423.htm,2024-12-31,10653120.0,33628828.0,25.67,92.13
+ROOT,pay,2,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/1788882/000178888226000033/root-20260423.htm,2023-12-31,8687806.0,9709825.0,3.71,61.2
+ROOT,pay,3,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/1788882/000178888226000033/root-20260423.htm,2022-12-31,5126730.0,-3002565.0,1.59,50.59
+ROOT,pay,4,,,,,,,,2026-04-24,,https://www.sec.gov/Archives/edgar/data/1788882/000178888226000033/root-20260423.htm,2021-12-31,5784695.0,-25185719.0,19.73,82.94
+RTX,pay,0,,,,,,,,2026-03-09,,https://www.sec.gov/Archives/edgar/data/101829/000130817926000036/rtx014050-def14a.htm,2025-12-31,24846826.0,88622978.0,287.64,230.45
+RTX,pay,1,,,,,,,,2026-03-09,,https://www.sec.gov/Archives/edgar/data/101829/000130817926000036/rtx014050-def14a.htm,2024-12-31,18004831.0,48639528.0,178.17,162.31
+RTX,pay,2,,,,,,,,2026-03-09,,https://www.sec.gov/Archives/edgar/data/101829/000130817926000036/rtx014050-def14a.htm,2023-12-31,21929459.0,-3811432.0,126.58,141.88
+RTX,pay,3,,,,,,,,2026-03-09,,https://www.sec.gov/Archives/edgar/data/101829/000130817926000036/rtx014050-def14a.htm,2022-12-31,22609036.0,45201677.0,147.94,132.89
+RTX,pay,4,,,,,,,,2026-03-09,,https://www.sec.gov/Archives/edgar/data/101829/000130817926000036/rtx014050-def14a.htm,2021-12-31,23316063.0,39680968.0,123.27,113.22
+SBUX,pay,0,,,,,,,,2026-01-26,,https://www.sec.gov/Archives/edgar/data/829224/000121390026007780/ea0270973-01.htm,2025-09-28,30992773.0,3634603.0,110.47,165.21
+SBUX,pay,1,,,,,,,,2026-01-26,,https://www.sec.gov/Archives/edgar/data/829224/000121390026007780/ea0270973-01.htm,2024-09-29,95801676.0,96434632.0,125.74,137.32
+SBUX,pay,2,,,,,,,,2026-01-26,,https://www.sec.gov/Archives/edgar/data/829224/000121390026007780/ea0270973-01.htm,2023-10-01,14604531.0,20654309.0,114.96,107.23
+SBUX,pay,3,,,,,,,,2026-01-26,,https://www.sec.gov/Archives/edgar/data/829224/000121390026007780/ea0270973-01.htm,2022-10-02,16718154.0,374558.0,103.93,94.25
+SBUX,pay,4,,,,,,,,2026-01-26,,https://www.sec.gov/Archives/edgar/data/829224/000121390026007780/ea0270973-01.htm,2021-10-03,20425162.0,61589251.0,136.25,119.15
+SCHW,pay,0,,,,,,,,2026-04-06,,https://www.sec.gov/Archives/edgar/data/316709/000119312526142826/d930509ddef14a.htm,2025-12-31,18755222.0,27233933.0,201.0,231.0
+SCHW,pay,1,,,,,,,,2026-04-06,,https://www.sec.gov/Archives/edgar/data/316709/000119312526142826/d930509ddef14a.htm,2024-12-31,26388559.0,29406845.0,147.0,183.0
+SCHW,pay,2,,,,,,,,2026-04-06,,https://www.sec.gov/Archives/edgar/data/316709/000119312526142826/d930509ddef14a.htm,2023-12-31,23871744.0,4173708.0,135.0,143.0
+SCHW,pay,3,,,,,,,,2026-04-06,,https://www.sec.gov/Archives/edgar/data/316709/000119312526142826/d930509ddef14a.htm,2022-12-31,24386329.0,57877151.0,160.0,126.0
+SCHW,pay,4,,,,,,,,2026-04-06,,https://www.sec.gov/Archives/edgar/data/316709/000119312526142826/d930509ddef14a.htm,2021-12-31,21938404.0,41631785.0,160.0,140.0
+SKWD,pay,0,,,,,,,,2026-03-25,,https://www.sec.gov/Archives/edgar/data/1519449/000151944926000021/skwd-20260324.htm,2025-12-31,5532117.0,6101366.0,267.59,127.6
+SKWD,pay,1,,,,,,,,2026-03-25,,https://www.sec.gov/Archives/edgar/data/1519449/000151944926000021/skwd-20260324.htm,2024-12-31,4641869.0,17050183.0,264.61,128.3
+SKWD,pay,2,,,,,,,,2026-03-25,,https://www.sec.gov/Archives/edgar/data/1519449/000151944926000021/skwd-20260324.htm,2023-12-31,8621743.0,23150543.0,177.38,103.37
+SNOW,pay,0,,,,,,,,2026-05-18,,https://www.sec.gov/Archives/edgar/data/1640147/000164014726000019/snow-20260518.htm,2026-01-31,22310492.0,28100039.0,70.73,256.43
+SNOW,pay,1,,,,,,,,2026-05-18,,https://www.sec.gov/Archives/edgar/data/1640147/000164014726000019/snow-20260518.htm,2025-01-31,101325374.0,94331809.0,66.62,204.12
+SNOW,pay,2,,,,,,,,2026-05-18,,https://www.sec.gov/Archives/edgar/data/1640147/000164014726000019/snow-20260518.htm,2024-01-31,21225625.0,22370841.0,71.81,159.97
+SNOW,pay,3,,,,,,,,2026-05-18,,https://www.sec.gov/Archives/edgar/data/1640147/000164014726000019/snow-20260518.htm,2023-01-31,23687578.0,-494671832.0,57.42,106.58
+SNOW,pay,4,,,,,,,,2026-05-18,,https://www.sec.gov/Archives/edgar/data/1640147/000164014726000019/snow-20260518.htm,2022-01-31,775196.0,-17750504.0,101.27,126.43
+SOFI,pay,0,,,,,,,,2026-04-30,,https://www.sec.gov/Archives/edgar/data/1818874/000181887426000032/sofi-20260430.htm,2025-12-31,30275733.0,149095531.0,116.0,175.0
+SOFI,pay,1,,,,,,,,2026-04-30,,https://www.sec.gov/Archives/edgar/data/1818874/000181887426000032/sofi-20260430.htm,2024-12-31,28072183.0,64579825.0,68.0,145.0
+SOFI,pay,2,,,,,,,,2026-04-30,,https://www.sec.gov/Archives/edgar/data/1818874/000181887426000032/sofi-20260430.htm,2023-12-31,18263886.0,71327408.0,44.0,112.0
+SOFI,pay,3,,,,,,,,2026-04-30,,https://www.sec.gov/Archives/edgar/data/1818874/000181887426000032/sofi-20260430.htm,2022-12-31,12893293.0,-121490627.0,20.0,77.0
+SOFI,pay,4,,,,,,,,2026-04-30,,https://www.sec.gov/Archives/edgar/data/1818874/000181887426000032/sofi-20260430.htm,2021-12-31,102998110.0,119107305.0,70.0,114.0
+T,pay,0,,,,,,,,2026-03-23,,https://www.sec.gov/Archives/edgar/data/732717/000119312526119888/d919223ddef14a.htm,2025-12-31,29906872.0,43038808.0,155.0,213.0
+T,pay,1,,,,,,,,2026-03-23,,https://www.sec.gov/Archives/edgar/data/732717/000119312526119888/d919223ddef14a.htm,2024-12-31,26410845.0,44542542.0,136.0,160.0
+T,pay,2,,,,,,,,2026-03-23,,https://www.sec.gov/Archives/edgar/data/732717/000119312526119888/d919223ddef14a.htm,2023-12-31,26450157.0,23872707.0,95.0,114.0
+T,pay,3,,,,,,,,2026-03-23,,https://www.sec.gov/Archives/edgar/data/732717/000119312526119888/d919223ddef14a.htm,2022-12-31,22915526.0,22874696.0,97.0,73.0
+T,pay,4,,,,,,,,2026-03-23,,https://www.sec.gov/Archives/edgar/data/732717/000119312526119888/d919223ddef14a.htm,2021-12-31,24820879.0,20751888.0,92.0,122.0
+TMUS,pay,0,,,,,,,,2026-04-27,,https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm,2025-12-31,50408096.0,63432371.0,156.0,112.0
+TMUS,pay,1,,,,,,,,2026-04-27,,https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm,2024-12-31,30040245.0,70190679.0,167.0,109.0
+TMUS,pay,2,,,,,,,,2026-04-27,,https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm,2023-12-31,37488851.0,55021146.0,119.0,89.0
+TMUS,pay,3,,,,,,,,2026-04-27,,https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm,2022-12-31,29060048.0,86602023.0,104.0,82.0
+TMUS,pay,4,,,,,,,,2026-04-27,,https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm,2021-12-31,22610659.0,-15052969.0,86.0,91.0
+TRUP,pay,0,,,,,,,,2026-04-27,,https://www.sec.gov/Archives/edgar/data/1371285/000137128526000081/trup-20260427.htm,2025-12-31,4113742.0,2580122.0,31.22,166.8
+TRUP,pay,1,,,,,,,,2026-04-27,,https://www.sec.gov/Archives/edgar/data/1371285/000137128526000081/trup-20260427.htm,2024-12-31,4408563.0,6556782.0,131.12,188.76
+TRUP,pay,2,,,,,,,,2026-04-27,,https://www.sec.gov/Archives/edgar/data/1371285/000137128526000081/trup-20260427.htm,2023-12-31,321898.0,-231457.0,83.0,176.19
+TRUP,pay,3,,,,,,,,2026-04-27,,https://www.sec.gov/Archives/edgar/data/1371285/000137128526000081/trup-20260427.htm,2022-12-31,1656281.0,-4037131.0,129.3,105.7
+TRUP,pay,4,,,,,,,,2026-04-27,,https://www.sec.gov/Archives/edgar/data/1371285/000137128526000081/trup-20260427.htm,2021-12-31,4962422.0,5890092.0,359.17,175.96
+TRV,pay,0,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/86312/000008631226000103/trv-20260406.htm,2025-12-31,26968756.0,55596018.0,228.51,223.2
+TRV,pay,1,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/86312/000008631226000103/trv-20260406.htm,2024-12-31,23059498.0,61198386.0,186.72,194.97
+TRV,pay,2,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/86312/000008631226000103/trv-20260406.htm,2023-12-31,22730072.0,27638689.0,145.01,152.45
+TRV,pay,3,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/86312/000008631226000103/trv-20260406.htm,2022-12-31,21072397.0,50398377.0,139.52,138.86
+TRV,pay,4,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/86312/000008631226000103/trv-20260406.htm,2021-12-31,19853697.0,37338163.0,113.97,134.26
+TSLA,pay,0,,,,,,,,2026-10-19,,https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm,2025-12-31,158359000000.0,10370000000.0,191.0,233.0
+UAL,pay,0,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/100517/000110465926040467/tmb-20260519xdef14a.htm,2025-12-31,32282253.0,45643992.0,258.54,87.62
+UAL,pay,1,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/100517/000110465926040467/tmb-20260519xdef14a.htm,2024-12-31,33924988.0,96724681.0,224.51,82.68
+UAL,pay,2,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/100517/000110465926040467/tmb-20260519xdef14a.htm,2023-12-31,18573299.0,23055816.0,95.4,82.72
+UAL,pay,3,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/100517/000110465926040467/tmb-20260519xdef14a.htm,2022-12-31,9796602.0,9915781.0,87.17,63.99
+UAL,pay,4,,,,,,,,2026-04-07,,https://www.sec.gov/Archives/edgar/data/100517/000110465926040467/tmb-20260519xdef14a.htm,2021-12-31,9845064.0,11099444.0,101.23,98.25
+UAN,sum,0,,,bought,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001425292&type=4&dateb=&owner=only&count=40,,,,,
+UAN,sum,1,,,sold,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001425292&type=4&dateb=&owner=only&count=40,,,,,
+UAN,sum,2,,,sold on a preset plan,0,,0,0,,2026-06-26,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001425292&type=4&dateb=&owner=only&count=40,,,,,
+UAN,pay,0,,,,,,,,2025-04-22,,https://www.sec.gov/Archives/edgar/data/1425292/000142529225000009/cvi-20250422.htm,,,,,
+UNH,pay,0,,,,,,,,2026-04-21,,https://www.sec.gov/Archives/edgar/data/731766/000110465926046125/tm261387-6_def14a.htm,2025-12-31,60938062.0,56498799.0,102.0,148.0
+UNH,pay,1,,,,,,,,2026-04-21,,https://www.sec.gov/Archives/edgar/data/731766/000110465926046125/tm261387-6_def14a.htm,2024-12-31,26339215.0,24226014.0,153.0,129.0
+UNH,pay,2,,,,,,,,2026-04-21,,https://www.sec.gov/Archives/edgar/data/731766/000110465926046125/tm261387-6_def14a.htm,2023-12-31,23534936.0,20178170.0,157.0,126.0
+UNH,pay,3,,,,,,,,2026-04-21,,https://www.sec.gov/Archives/edgar/data/731766/000110465926046125/tm261387-6_def14a.htm,2022-12-31,20865106.0,31259796.0,155.0,124.0
+UNH,pay,4,,,,,,,,2026-04-21,,https://www.sec.gov/Archives/edgar/data/731766/000110465926046125/tm261387-6_def14a.htm,2021-12-31,18433143.0,55452750.0,145.0,126.0
+UPS,pay,0,,,,,,,,2026-03-19,,https://www.sec.gov/Archives/edgar/data/1090727/000162828026019856/ups-20260319.htm,2025-12-31,22878788.0,10260804.0,74.69,136.89
+UPS,pay,1,,,,,,,,2026-03-19,,https://www.sec.gov/Archives/edgar/data/1090727/000162828026019856/ups-20260319.htm,2024-12-31,24063977.0,9185261.0,87.89,120.71
+UPS,pay,2,,,,,,,,2026-03-19,,https://www.sec.gov/Archives/edgar/data/1090727/000162828026019856/ups-20260319.htm,2023-12-31,23390051.0,15171604.0,105.29,121.34
+UPS,pay,3,,,,,,,,2026-03-19,,https://www.sec.gov/Archives/edgar/data/1090727/000162828026019856/ups-20260319.htm,2022-12-31,18965201.0,13072062.0,111.96,108.02
+UPS,pay,4,,,,,,,,2026-03-19,,https://www.sec.gov/Archives/edgar/data/1090727/000162828026019856/ups-20260319.htm,2021-12-31,27620893.0,43250361.0,133.61,129.04
+USB,pay,0,,,,,,,,2026-03-10,,https://www.sec.gov/Archives/edgar/data/36104/000110465926025844/tm261379-1_def14a.htm,2025-12-31,19054648.0,21430988.0,142.0,196.0
+USB,pay,1,,,,,,,,2026-03-10,,https://www.sec.gov/Archives/edgar/data/36104/000110465926025844/tm261379-1_def14a.htm,2024-12-31,19339327.0,22927793.0,122.0,148.0
+USB,pay,2,,,,,,,,2026-03-10,,https://www.sec.gov/Archives/edgar/data/36104/000110465926025844/tm261379-1_def14a.htm,2023-12-31,22916957.0,19239627.0,105.0,108.0
+USB,pay,3,,,,,,,,2026-03-10,,https://www.sec.gov/Archives/edgar/data/36104/000110465926025844/tm261379-1_def14a.htm,2022-12-31,16157514.0,14217402.0,101.0,109.0
+USB,pay,4,,,,,,,,2026-03-10,,https://www.sec.gov/Archives/edgar/data/36104/000110465926025844/tm261379-1_def14a.htm,2021-12-31,19166276.0,21662399.0,124.0,138.0
+VZ,pay,0,,,,,,,,2026-04-06,,https://www.sec.gov/Archives/edgar/data/732712/000130817926000210/vz014688_def14a.htm,2025-12-31,34311016.0,34137740.0,93.65,213.25
+VZ,pay,1,,,,,,,,2026-04-06,,https://www.sec.gov/Archives/edgar/data/732712/000130817926000210/vz014688_def14a.htm,2024-12-31,24160024.0,24752482.0,86.02,159.67
+VZ,pay,2,,,,,,,,2026-04-06,,https://www.sec.gov/Archives/edgar/data/732712/000130817926000210/vz014688_def14a.htm,2023-12-31,24129317.0,17840203.0,76.01,113.86
+VZ,pay,3,,,,,,,,2026-04-06,,https://www.sec.gov/Archives/edgar/data/732712/000130817926000210/vz014688_def14a.htm,2022-12-31,19832750.0,9173486.0,73.97,73.08
+VZ,pay,4,,,,,,,,2026-04-06,,https://www.sec.gov/Archives/edgar/data/732712/000130817926000210/vz014688_def14a.htm,2021-12-31,20342871.0,10522628.0,92.47,121.57
+WFC,pay,0,,,,,,,,2026-03-18,,https://www.sec.gov/Archives/edgar/data/72971/000007297126000200/wfc-20260318.htm,2025-12-31,94522642.0,136245977.0,347.0,196.0
+WFC,pay,1,,,,,,,,2026-03-18,,https://www.sec.gov/Archives/edgar/data/72971/000007297126000200/wfc-20260318.htm,2024-12-31,30313559.0,70403899.0,256.0,148.0
+WFC,pay,2,,,,,,,,2026-03-18,,https://www.sec.gov/Archives/edgar/data/72971/000007297126000200/wfc-20260318.htm,2023-12-31,25966198.0,36448161.0,174.0,108.0
+WFC,pay,3,,,,,,,,2026-03-18,,https://www.sec.gov/Archives/edgar/data/72971/000007297126000200/wfc-20260318.htm,2022-12-31,24642526.0,15956505.0,142.0,109.0
+WFC,pay,4,,,,,,,,2026-03-18,,https://www.sec.gov/Archives/edgar/data/72971/000007297126000200/wfc-20260318.htm,2021-12-31,21350906.0,46809640.0,161.0,138.0
+WMT,pay,0,,,,,,,,2026-04-23,,https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm,2026-01-31,29240930.0,36488421.0,272.28,164.12
+WMT,pay,1,,,,,,,,2026-04-23,,https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm,2025-01-31,27408854.0,101500051.0,222.2,161.2
+WMT,pay,2,,,,,,,,2026-04-23,,https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm,2024-01-31,26968924.0,47471296.0,123.22,114.73
+WMT,pay,3,,,,,,,,2026-04-23,,https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm,2023-01-31,25306714.0,30987575.0,105.67,88.85
+WMT,pay,4,,,,,,,,2026-04-23,,https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm,2022-01-31,25670673.0,31528037.0,101.1,108.64
+WULF,pay,0,,,,,,,,2026-04-28,,https://www.sec.gov/Archives/edgar/data/1083301/000108330126000077/wulf-20260428.htm,2025-12-31,39411005.0,60296005.0,115.0,
+WULF,pay,1,,,,,,,,2026-04-28,,https://www.sec.gov/Archives/edgar/data/1083301/000108330126000077/wulf-20260428.htm,2024-12-31,6912640.0,13411995.0,57.0,
+WULF,pay,2,,,,,,,,2026-04-28,,https://www.sec.gov/Archives/edgar/data/1083301/000108330126000077/wulf-20260428.htm,2023-12-31,2394178.0,2394178.0,24.0,
+WULF,pay,3,,,,,,,,2026-04-28,,https://www.sec.gov/Archives/edgar/data/1083301/000108330126000077/wulf-20260428.htm,2022-12-31,2402173.0,2402173.0,7.0,
+WULF,pay,4,,,,,,,,2026-04-28,,https://www.sec.gov/Archives/edgar/data/1083301/000108330126000077/wulf-20260428.htm,2021-12-31,964343.0,820233.0,151.0,
+XOM,pay,0,,,,,,,,2026-04-08,,https://www.sec.gov/Archives/edgar/data/34088/000119312526147614/d16317ddef14a.htm,2025-12-31,32998628.0,60042706.0,356.0,228.0
+XOM,pay,1,,,,,,,,2026-04-08,,https://www.sec.gov/Archives/edgar/data/34088/000119312526147614/d16317ddef14a.htm,2024-12-31,44052537.0,48838037.0,307.0,192.0
+XOM,pay,2,,,,,,,,2026-04-08,,https://www.sec.gov/Archives/edgar/data/34088/000119312526147614/d16317ddef14a.htm,2023-12-31,36919898.0,23567917.0,276.0,201.0
+XOM,pay,3,,,,,,,,2026-04-08,,https://www.sec.gov/Archives/edgar/data/34088/000119312526147614/d16317ddef14a.htm,2022-12-31,35909231.0,89747677.0,294.0,196.0
+XOM,pay,4,,,,,,,,2026-04-08,,https://www.sec.gov/Archives/edgar/data/34088/000119312526147614/d16317ddef14a.htm,2021-12-31,23572488.0,40080212.0,157.0,136.0
