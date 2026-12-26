@@ -37,7 +37,7 @@ class Promises(unittest.TestCase):
 
     def test_old_range_then_new_range(self):
         got = self.read("Raises 2026 Adjusted Diluted EPS Guidance Range from $13.76 - $13.96 to $13.95 - $13.99.")
-        self.assertEqual(got, [("eps_adj", ("year", 2026), 13.95, 13.99, False)])
+        self.assertEqual(got, [("eps_adj", ("year", 2026), 13.95, 13.99, False, (13.76, 13.96))])
 
     def test_what_it_already_did_is_left_out(self):
         self.assertEqual(self.read("The company also achieved adjusted diluted earnings per share1 of $2.78, compared to guidance of $2.25 to $2.75."), [])

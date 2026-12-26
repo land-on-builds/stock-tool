@@ -189,11 +189,13 @@ def forecasts_in(words, heading, clock):
             if re.search(r"margin|tax rate|\b(prior|previous)\b", m.group(), re.I):
                 continue
             text = m.group()
-            moved = re.search(rf"\bfrom {MONEY.replace('?P<a>', '').replace('?P<b>', '').replace('?P<pm>', '').replace('?P<pd>', '')} to {MONEY}", words[m.start():], re.I) if code != "growth" else None
-            use = moved or m
+            moved = re.search(rf"\bfrom (?P<old>{MONEY.replace('?P<a>', '').replace('?P<b>', '').replace('?P<pm>', '').replace('?P<pd>', '')}) to {MONEY}", words[m.start():], re.I) if code != "growth" else None
+            use, was = moved or m, None
             try:
                 got = a_range(use, code == "growth")
-            except ValueError:
+                if moved:
+                    was = a_range(re.match(MONEY, moved["old"], re.I))
+            except (ValueError, TypeError):
                 continue
             if not got:
                 continue
@@ -209,7 +211,7 @@ def forecasts_in(words, heading, clock):
             if not period:
                 continue
             used.append((m.start(), m.end()))
-            out.append((code, period, low, high, rough))
+            out.append((code, period, low, high, rough) + ((was[:2],) if was else ()))
             # the same number for a second period: “… and $9.00-$11.00 for the full year 2026”
             second = re.match(rf" for the (?:first|second|third|fourth) quarter(?: of)?(?: fiscal)?(?: 20\d\d)? and {MONEY} for the full year(?: (20\d\d))?", words[m.end():], re.I)
             if second and code != "growth":
@@ -340,10 +342,10 @@ def kept(c, said):
         except Problem:
             continue
         for p in (p for p in said if p["filed"] == filed and p["words"]):
-            for code, period, low, high, rough in forecasts_in(p["words"], p["heading"], clock):
+            for code, period, low, high, rough, *was in forecasts_in(p["words"], p["heading"], clock):
                 if code == "eps" and own_count:
                     code = "eps_adj"
-                item = {"low": low, "high": high, "rough": rough, "filed": filed, "words": p["words"], "link": p["link"]}
+                item = {"low": low, "high": high, "rough": rough, "filed": filed, "words": p["words"], "link": p["link"], "was": was[0] if was else None}
                 if period[0] == "quarter":
                     if code in ("sales", "opinc", "eps"):
                         quarters.setdefault((period[1], code), item)
@@ -372,11 +374,15 @@ def kept(c, said):
         if not chain:
             continue
         last, path, moves = chain[-1], [], []
+        step = lambda a, b: "same" if abs(b - a) <= abs(a) * 0.005 else "raised" if b > a else "cut"
         for old, new in zip(chain, chain[1:]):
             a, b = old["low"] + old["high"], new["low"] + new["high"]
-            moves.append("same" if abs(b - a) <= abs(a) * 0.005 else "raised" if b > a else "cut")
+            if new["was"] and step(a, sum(new["was"])) != "same":  # it changed in between, outside these releases, often for a deal
+                moves.append("changed")
+                a = sum(new["was"])
+            moves.append(step(a, b))
         for x in chain:
-            path.append(f"{x['filed']}:{sec.tidy(size(code, x['low']))}:{sec.tidy(size(code, x['high']))}")
+            path.append(":".join([x["filed"]] + [str(sec.tidy(size(code, v))) for v in (x["low"], x["high"], *(x["was"] or ()))]))
         did = actual(c, code, "year", last["ends"]) if code in ("sales", "opinc", "eps", "growth") else None
         if not did and not moves:
             continue
