@@ -25,6 +25,9 @@ def words(page):
 
 
 def main():
+    """Every number the program's own labels use, back to 2009, with the day each was filed. Used once, to test rules on past data."""
+    source = open(os.path.join(sec.HERE, "copy_sec.py"), encoding="utf-8").read() + open(os.path.join(sec.HERE, "stocks.json"), encoding="utf-8").read()
+    wanted = set(re.findall(r"[\"']([A-Z][A-Za-z]{5,})[\"']", source)) | {"EntityCommonStockSharesOutstanding"}
     with open(os.path.join(sec.HERE, "stocks.json"), encoding="utf-8") as f:
         stocks = json.load(f)["stocks"]
     feed = sec.Feed(os.environ["SEC_CONTACT"])
@@ -41,16 +44,18 @@ def main():
                               ("accessionNumber", "form", "filingDate", "reportDate", "primaryDocument", "items")}})
                 for group in feed.json(f"{sec.FEED}/api/xbrl/companyfacts/CIK{full}.json").get("facts", {}).values():
                     for label, body in group.items():
+                        if label not in wanted:
+                            continue
                         for unit, rows in body.get("units", {}).items():
                             if unit not in ("USD", "USD/shares", "shares"):
                                 continue
                             got = [[x.get("start", ""), x["end"], x["val"], x["accn"], x["form"], x["filed"]] for x in rows
-                                   if x["form"] in sec.COUNTED and x["end"] >= "2019-06"]
+                                   if x["form"] in sec.COUNTED and x["end"] >= "2009-01"]
                             if got:
                                 facts.setdefault(label + "|" + unit, []).extend(got)
             pack("facts", s["ticker"], facts)
             pack("about", s["ticker"], about)
-            for a in about:
+            for a in []:
                 r = a["recent"]
                 hit = next((i for i, x in enumerate(r["items"]) if r["form"][i] == "8-K" and "2.02" in x), None)
                 if hit is None:
