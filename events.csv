@@ -23,7 +23,6 @@ ALK,2026-12-10,8-K,7.01,Shared news with investors,quiet,https://www.sec.gov/Arc
 ALK,2026-11-06,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/766421/000076642126000049/alk-20260930.htm
 ALK,2026-10-20,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/766421/000076642126000046/alk-20261020.htm
 ALK,2026-10-20,8-K,7.01,Shared news with investors,quiet,https://www.sec.gov/Archives/edgar/data/766421/000076642126000046/alk-20261020.htm
-ALK,2026-09-29,8-K,7.01,Shared news with investors,quiet,https://www.sec.gov/Archives/edgar/data/766421/000076642126000043/alk-20260929.htm
 ALL,2026-12-17,8-K,7.01,Shared news with investors,quiet,https://www.sec.gov/Archives/edgar/data/899051/000089905126000168/all-20261217.htm
 ALL,2026-12-15,8-K,8.01,Shared other news,quiet,https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm
 ALL,2026-11-19,8-K,7.01,Shared news with investors,quiet,https://www.sec.gov/Archives/edgar/data/899051/000089905126000162/all-20261119.htm
@@ -159,6 +158,7 @@ DIS,2026-11-23,8-K,5.02,A leader or director came or left,note,https://www.sec.g
 DIS,2026-11-17,8-K,7.01,Shared news with investors,quiet,https://www.sec.gov/Archives/edgar/data/1744489/000174448926000067/dis-20261117.htm
 DIS,2026-11-17,10-K,10-K,Filed its yearly report,note,https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm
 DIS,2026-11-17,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/dis-20261117.htm
+DVN,2026-12-28,8-K,5.02,A leader or director came or left,note,https://www.sec.gov/Archives/edgar/data/1090012/000119312526510730/d210109d8k.htm
 DVN,2026-11-06,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/1090012/000119312526451216/dvn-20260930.htm
 DVN,2026-11-05,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/1090012/000119312526449884/d120646d8k.htm
 DVN,2026-10-08,8-K,7.01,Shared news with investors,quiet,https://www.sec.gov/Archives/edgar/data/1090012/000119312526417944/d141547d8k.htm
@@ -185,8 +185,6 @@ FDX,2026-10-28,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Arc
 FDX,2026-10-28,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/1048911/000104891126000128/fdx-20261028.htm
 FDX,2026-10-28,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/1048911/000104891126000126/fdx-20261028.htm
 FDX,2026-10-26,8-K,5.02,A leader or director came or left,note,https://www.sec.gov/Archives/edgar/data/1048911/000110465926118604/tm2628225d1_8k.htm
-FDX,2026-09-29,8-K,5.07,Counted shareholder votes,quiet,https://www.sec.gov/Archives/edgar/data/1048911/000110465926111970/tm2626524d1_8k.htm
-FDX,2026-09-29,8-K,8.01,Shared other news,quiet,https://www.sec.gov/Archives/edgar/data/1048911/000110465926111970/tm2626524d1_8k.htm
 GD,2026-12-04,8-K/A,5.02,A leader or director came or left,note,https://www.sec.gov/Archives/edgar/data/40533/000119312526488476/d167878d8ka.htm
 GD,2026-10-30,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/40533/000004053326000038/gd-20261004.htm
 GD,2026-10-30,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/40533/000004053326000036/gd-20261030.htm
@@ -372,7 +370,6 @@ PNC,2026-11-03,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Arc
 PNC,2026-10-23,8-K,8.01,Shared other news,quiet,https://www.sec.gov/Archives/edgar/data/713676/000162828026067044/pnc-20261020.htm
 PNC,2026-10-15,8-K,7.01,Shared news with investors,quiet,https://www.sec.gov/Archives/edgar/data/713676/000162828026065997/pnc-20261015.htm
 PNC,2026-10-15,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/713676/000162828026065936/pnc-20261015.htm
-PNC,2026-09-29,8-K,8.01,Shared other news,quiet,https://www.sec.gov/Archives/edgar/data/713676/000162828026063770/pnc-20260929.htm
 PR,2026-12-09,8-K,5.02,A leader or director came or left,note,https://www.sec.gov/Archives/edgar/data/1658566/000165856626000128/pr-20261203.htm
 PR,2026-12-09,8-K,7.01,Shared news with investors,quiet,https://www.sec.gov/Archives/edgar/data/1658566/000165856626000128/pr-20261203.htm
 PR,2026-11-05,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/1658566/000165856626000124/pr-20260930.htm
@@ -425,9 +422,6 @@ TSLA,2026-12-04,8-K,5.07,Counted shareholder votes,quiet,https://www.sec.gov/Arc
 TSLA,2026-10-22,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm
 TSLA,2026-10-21,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/tsla-20261021.htm
 TSLA,2026-10-02,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/tsla-20261002.htm
-TSLA,2026-09-29,8-K,1.01,Signed a big contract,note,https://www.sec.gov/Archives/edgar/data/1318605/000162828026063820/tsla-20260929.htm
-TSLA,2026-09-29,8-K,1.02,Ended a big contract,look,https://www.sec.gov/Archives/edgar/data/1318605/000162828026063820/tsla-20260929.htm
-TSLA,2026-09-29,8-K,2.03,Took on new debt,note,https://www.sec.gov/Archives/edgar/data/1318605/000162828026063820/tsla-20260929.htm
 UAL,2026-12-21,8-K,5.02,A leader or director came or left,note,https://www.sec.gov/Archives/edgar/data/100517/000110465926139611/tm2632237d1_8k.htm
 UAL,2026-12-04,8-K,1.01,Signed a big contract,note,https://www.sec.gov/Archives/edgar/data/100517/000114036126047026/ef20086807_8-k.htm
 UAL,2026-12-04,8-K,3.03,Changed what shareholders are entitled to,note,https://www.sec.gov/Archives/edgar/data/100517/000114036126047026/ef20086807_8-k.htm
@@ -457,7 +451,6 @@ USB,2026-10-15,8-K,7.01,Shared news with investors,quiet,https://www.sec.gov/Arc
 VZ,2026-10-29,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/732712/000073271226000052/vz-20260930.htm
 VZ,2026-10-27,25-NSE,25-NSE,Something of its is leaving the stock exchange,note,https://www.sec.gov/Archives/edgar/data/732712/000087666126000865/xslF25X02/primary_doc.xml
 VZ,2026-10-26,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/732712/000073271226000049/vz-20261026.htm
-VZ,2026-09-29,8-K,5.02,A leader or director came or left,note,https://www.sec.gov/Archives/edgar/data/732712/000119312526407520/d130372d8k.htm
 WFC,2026-10-28,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/72971/000007297126000327/wfc-20260930.htm
 WFC,2026-10-13,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/72971/000007297126000318/wfc-20261013.htm
 WFC,2026-10-13,8-K,7.01,Shared news with investors,quiet,https://www.sec.gov/Archives/edgar/data/72971/000007297126000318/wfc-20261013.htm
@@ -465,6 +458,8 @@ WMT,2026-11-30,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Arc
 WMT,2026-11-19,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/wmt-20261119.htm
 WMT,2026-11-16,8-K,5.02,A leader or director came or left,note,https://www.sec.gov/Archives/edgar/data/104169/000010416926000165/wmt-20261113.htm
 WMT,2026-10-23,8-K,8.01,Shared other news,quiet,https://www.sec.gov/Archives/edgar/data/104169/000119312526429539/d184548d8k.htm
+WULF,2026-12-28,8-K,1.01,Signed a big contract,note,https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/wulf-20261228.htm
+WULF,2026-12-28,8-K,2.03,Took on new debt,note,https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/wulf-20261228.htm
 WULF,2026-12-16,8-K,7.01,Shared news with investors,quiet,https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/wulf-20261216.htm
 WULF,2026-12-16,8-K,8.01,Shared other news,quiet,https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/wulf-20261216.htm
 WULF,2026-12-14,8-K,7.01,Shared news with investors,quiet,https://www.sec.gov/Archives/edgar/data/1083301/000162828026078720/wulf-20261214.htm
