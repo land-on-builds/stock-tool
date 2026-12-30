@@ -177,8 +177,6 @@ FANG,2026-11-16,8-K,7.01,Shared news with investors,quiet,https://www.sec.gov/Ar
 FANG,2026-11-04,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/1539838/000153983826000183/fang-20260930.htm
 FANG,2026-11-02,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/1539838/000153983826000180/fang-20261102.htm
 FANG,2026-10-08,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/1539838/000153983826000177/fang-20261008.htm
-FANG,2026-09-30,8-K,1.01,Signed a big contract,note,https://www.sec.gov/Archives/edgar/data/1539838/000110465926112325/tm2626600d1_8k.htm
-FANG,2026-09-30,8-K,5.02,A leader or director came or left,note,https://www.sec.gov/Archives/edgar/data/1539838/000110465926112325/tm2626600d1_8k.htm
 FDX,2026-12-04,8-K,8.01,Shared other news,quiet,https://www.sec.gov/Archives/edgar/data/1048911/000110465926134827/tm2631206d1_8k.htm
 FDX,2026-11-09,8-K,5.02,A leader or director came or left,note,https://www.sec.gov/Archives/edgar/data/1048911/000110465926124508/tm2629226d1_8k.htm
 FDX,2026-10-28,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/1048911/000104891126000131/fdx-20260930.htm
@@ -191,6 +189,7 @@ GD,2026-10-30,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/
 GD,2026-10-08,8-K,5.02,A leader or director came or left,note,https://www.sec.gov/Archives/edgar/data/40533/000119312526417188/d122892d8k.htm
 GE,2026-10-20,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/40545/000004054526000064/ge-20260930.htm
 GE,2026-10-20,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/40545/000004054526000063/ge-20261020.htm
+GOOGL,2026-12-29,8-K,1.05,Reported a serious cyber attack,look,https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm
 GOOGL,2026-11-24,8-K,8.01,Shared other news,quiet,https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm
 GOOGL,2026-11-05,8-K,8.01,Shared other news,quiet,https://www.sec.gov/Archives/edgar/data/1652044/000119312526449835/d174184d8k.htm
 GOOGL,2026-10-29,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm
@@ -209,8 +208,6 @@ HD,2026-11-17,8-K,5.02,A leader or director came or left,note,https://www.sec.go
 HD,2026-11-17,8-K,7.01,Shared news with investors,quiet,https://www.sec.gov/Archives/edgar/data/354950/000035495026000182/hd-20261113.htm
 HIG,2026-10-26,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/874766/000087476626000079/hig-20261026.htm
 HIG,2026-10-26,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/874766/000087476626000078/hig-20260930.htm
-HIG,2026-09-30,8-K,5.02,A leader or director came or left,note,https://www.sec.gov/Archives/edgar/data/874766/000087476626000067/hig-20260930.htm
-HIG,2026-09-30,8-K,7.01,Shared news with investors,quiet,https://www.sec.gov/Archives/edgar/data/874766/000087476626000067/hig-20260930.htm
 HIPO,2026-12-17,8-K,5.02,A leader or director came or left,note,https://www.sec.gov/Archives/edgar/data/1828105/000182810526000054/hippo-20261215.htm
 HIPO,2026-12-17,8-K,7.01,Shared news with investors,quiet,https://www.sec.gov/Archives/edgar/data/1828105/000182810526000054/hippo-20261215.htm
 HIPO,2026-10-29,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/1828105/000182810526000051/hippo-20260930.htm
