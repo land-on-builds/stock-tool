@@ -225,8 +225,6 @@ IBKR,2026-10-15,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edga
 IBM,2026-11-02,25-NSE,25-NSE,Something of its is leaving the stock exchange,note,https://www.sec.gov/Archives/edgar/data/51143/000087666126000884/xslF25X02/primary_doc.xml
 IBM,2026-10-22,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm
 IBM,2026-10-21,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/51143/000005114326000093/ibm-20261021.htm
-IBM,2026-10-01,8-K,5.02,A leader or director came or left,note,https://www.sec.gov/Archives/edgar/data/51143/000005114326000086/ibm-20261001.htm
-IBM,2026-10-01,8-K,5.03,Changed its own rules,quiet,https://www.sec.gov/Archives/edgar/data/51143/000005114326000086/ibm-20261001.htm
 INTC,2026-10-30,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm
 INTC,2026-10-29,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/intc-20261029.htm
 JBLU,2026-10-26,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/1158463/000115846326000097/jblu-20260930.htm
@@ -299,14 +297,13 @@ MSFT,2026-10-28,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Ar
 MSFT,2026-10-28,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-20261028.htm
 NFLX,2026-10-21,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm
 NFLX,2026-10-20,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/nflx-20261020.htm
+NKE,2026-12-30,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/320187/000032018726000235/nke-20261130.htm
 NKE,2026-12-17,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/nke-20261217.htm
 NKE,2026-11-19,8-K/A,5.02,A leader or director came or left,note,https://www.sec.gov/Archives/edgar/data/320187/000032018726000212/nke-20260915.htm
 NKE,2026-11-19,8-K,5.02,A leader or director came or left,note,https://www.sec.gov/Archives/edgar/data/320187/000032018726000211/nke-20261113.htm
 NKE,2026-11-17,8-K,7.01,Shared news with investors,quiet,https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/nke-20261117.htm
 NKE,2026-11-09,8-K,5.02,A leader or director came or left,note,https://www.sec.gov/Archives/edgar/data/320187/000032018726000197/nke-20261104.htm
 NKE,2026-10-02,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/320187/000032018726000193/nke-20260831.htm
-NKE,2026-10-01,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/nke-20261001.htm
-NKE,2026-10-01,8-K,2.05,Is cutting jobs or closing something,look,https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/nke-20261001.htm
 NOC,2026-11-30,8-K,5.02,A leader or director came or left,note,https://www.sec.gov/Archives/edgar/data/1133421/000162828026076247/noc-20261123.htm
 NOC,2026-10-20,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/1133421/000113342126000038/noc-20260930.htm
 NOC,2026-10-20,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/1133421/000113342126000037/noc-20261020.htm
@@ -372,6 +369,8 @@ PR,2026-12-09,8-K,7.01,Shared news with investors,quiet,https://www.sec.gov/Arch
 PR,2026-11-05,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/1658566/000165856626000124/pr-20260930.htm
 PR,2026-11-04,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/1658566/000165856626000122/pr-20261104.htm
 PR,2026-11-04,8-K,7.01,Shared news with investors,quiet,https://www.sec.gov/Archives/edgar/data/1658566/000165856626000122/pr-20261104.htm
+RIOT,2026-12-30,8-K,1.01,Signed a big contract,note,https://www.sec.gov/Archives/edgar/data/1167419/000110465926141708/riot-20261229x8k.htm
+RIOT,2026-12-30,8-K,2.03,Took on new debt,note,https://www.sec.gov/Archives/edgar/data/1167419/000110465926141708/riot-20261229x8k.htm
 RIOT,2026-11-04,10-Q,10-Q,Filed its quarterly report,note,https://www.sec.gov/Archives/edgar/data/1167419/000110465926122417/riot-20260930x10q.htm
 RIOT,2026-11-04,8-K,1.02,Ended a big contract,look,https://www.sec.gov/Archives/edgar/data/1167419/000110465926122368/riot-20261029x8k.htm
 RIOT,2026-11-04,8-K,2.02,Reported results,note,https://www.sec.gov/Archives/edgar/data/1167419/000110465926122368/riot-20261029x8k.htm
